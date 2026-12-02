@@ -278,10 +278,11 @@
       "url": "https://seller-us.tiktok.com",
       "flow": "site survey",
       "priority": 20,
-      "status": "captured",
+      "status": "blocked",
       "urlVerified": "ok",
       "finalUrl": "https://seller-us.tiktok.com/account/login?redirect_url=https%3A%2F%2Fseller-us.tiktok.com%2Fhomepage",
-      "focus": "seller signup"
+      "focus": "seller signup",
+      "blockedReason": "Redirects to a seller login wall; only 2 pages reachable logged out."
     },
     {
       "id": "bigcommerce",
@@ -302,10 +303,11 @@
       "url": "https://shop.app/shop-pay",
       "flow": "site survey",
       "priority": 22,
-      "status": "captured",
+      "status": "blocked",
       "urlVerified": "ok",
       "finalUrl": "https://shop.app/buy-with-shop",
-      "focus": "merchant-facing explanation and buyer flow"
+      "focus": "merchant-facing explanation and buyer flow",
+      "blockedReason": "Consumer landing page that hands off to Shopify; only 2 pages reachable."
     },
     {
       "id": "lightspeed",

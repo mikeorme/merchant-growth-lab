@@ -38,8 +38,8 @@ for (const gone of ['calibration/', 'data/']) { const r = await p.goto(B + gone)
 expect404 = false;
 await p.goto(B + 'archive/'); ok((await p.locator('h1').innerText()).trim() === 'Archive' && (await p.locator('.lead').count()) === 0, 'archive title is plain and has no subtitle'); ok((await p.locator('#cat tbody tr').count()) === 100, 'archive lists 100');
 ok((await p.locator('#f-mine').count()) === 0, 'archive has no "scored by you" filter');
-await p.locator('#f-status').selectOption('evaluated'); ok((await p.locator('#cat tbody tr:visible').count()) === 15, 'status filter shows the 15 examined sites');
-await p.locator('#f-status').selectOption('blocked'); ok((await p.locator('#cat tbody tr:visible').count()) === 4, 'four bot-blocked sites are listed as blocked');
+await p.locator('#f-status').selectOption('evaluated'); ok((await p.locator('#cat tbody tr:visible').count()) === 16, 'status filter shows the 16 examined sites');
+await p.locator('#f-status').selectOption('blocked'); ok((await p.locator('#cat tbody tr:visible').count()) === 6, 'six unreachable sites are listed as blocked');
 await p.locator('#f-status').selectOption('evaluated');
 await p.goto(B + 'compare/?ids=stripe,klaviyo'); ok((await p.locator('#out table').count()) === 1 && !(await p.locator('#out').innerText()).includes('you'), 'compare renders, Lab only');
 const d = await b.newContext({ viewport: { width: 1360, height: 900 }, colorScheme: 'dark' });

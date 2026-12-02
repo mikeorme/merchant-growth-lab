@@ -16,9 +16,9 @@ const exp = brief ? expById(brief.featured) : undefined;
       <p class="label">Brief for <span class="num">{brief.date}</span></p>
       <h1 class="brief-title">{brief.headline}</h1>
       {brief.oneLiner && <p class="lead">{brief.oneLiner}</p>}
-      {brief.batch.length > 0 && (
+      {brief.batch.filter((b) => expById(b)).length > 0 && (
         <p class="mute">Also filed today:
-          {brief.batch.map((b, i) => <>{i ? ', ' : ' '}<a href={base(`experience/${b}/`)}>{expById(b)?.name ?? b}</a> <span class="num">({accession(b)})</span></>)}.
+          {brief.batch.filter((b) => expById(b)).map((b, i) => <>{i ? ', ' : ' '}<a href={base(`experience/${b}/`)}>{expById(b)?.name ?? b}</a> <span class="num">({accession(b)})</span></>)}.
         </p>
       )}
       {brief.newFromNews && brief.newFromNews.length > 0 && (
