@@ -6,7 +6,8 @@
 //   3. Signup funnel: click the primary CTA up to 3 steps; stop at an account form or bot check.
 // Page text is saved to data/captures/<id>/page-N.txt so claims can be verified against it.
 // Never creates accounts, never enters data, never buys.
-import { chromium, devices } from 'playwright';
+import { devices } from 'playwright';
+import { launchBrowser } from './launch.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
@@ -44,7 +45,7 @@ const KINDS = [
   ['resources', /(blog|resources|learn|guides|academy|events|webinar|community|support|help|changelog|releases)/i, lite ? 0 : 1]
 ];
 
-const browser = await chromium.launch();
+const browser = await launchBrowser();
 const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
 const page = await ctx.newPage();
 const mctx = await browser.newContext({ ...devices['iPhone 14'] });
