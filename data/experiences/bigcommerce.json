@@ -1,0 +1,1261 @@
+{
+  "id": "bigcommerce",
+  "name": "BigCommerce",
+  "category": "store-builders",
+  "url": "https://www.bigcommerce.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-02",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Try for free"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Commerce built for momentum. | BigCommerce",
+      "url": "https://www.bigcommerce.com/",
+      "screenshot": "shots/bigcommerce/step-1.webp",
+      "textFile": "data/captures/bigcommerce/page-1.txt",
+      "elapsedMs": 9320,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Get your brand ready for agentic commerce.",
+        "h2: Endless solutions for every kind of brand.",
+        "h2: Why settle? Create a shopping experience that’s iconic.",
+        "h2: Connect with shoppers around the globe.",
+        "h2: Built for businesses rewriting the rules.",
+        "h2: AI is the new shopper. Be its first pick.",
+        "h2: B2B that moves at your speed.",
+        "h2: Sell your way. Get paid your way.",
+        "h2: Launch your store today.",
+        "h2: No credit card. No pressure.",
+        "h2: Build and connect your stack.",
+        "h2: Our experts, at your service.",
+        "h2: Better tools mean better results.",
+        "h3: The market leader in product feed management.",
+        "h3: The intuitive visual editor your team will love.",
+        "h2: Stay on the cutting edge of commerce.",
+        "h3: PODCAST",
+        "h3: Keeping Commerce Weird"
+      ],
+      "ctas": [
+        "Get a demo",
+        "Try for free",
+        "Learn more",
+        "Explore Agentic Commerce",
+        "Explore storefront design",
+        "Try checkout",
+        "Explore promotions",
+        "Explore B2B features",
+        "Contact us",
+        "Request a Demo",
+        "Free Tools",
+        "Contact Us",
+        "Contact Tech Support",
+        "Facebook"
+      ],
+      "prices": [
+        "ee apps and integrations See enterprise features 211% ROI within 8 months. $700K+ saved by retiring le",
+        "e enterprise features 211% ROI within 8 months. $700K+ saved by retiring legacy solution. 90% develop",
+        "nths. $700K+ saved by retiring legacy solution. 90% developer savings by year 3. *The Total Economi",
+        "w all services UPLIFT Desk reaches new heights. 226% increase in orders 203% increase in customers",
+        "k reaches new heights. 226% increase in orders 203% increase in customers SOLUTIONS Catalyst Verc",
+        "tory Mizuno USA goes composable for big growth. 90% decrease in time to complete checkout 12% incr",
+        "wth. 90% decrease in time to complete checkout 12% increase in average order value (AOV) SOLUTIONS",
+        "Colour gets outfitted for international growth. 45% increase in revenue 39% increase in orders SO",
+        "international growth. 45% increase in revenue 39% increase in orders SOLUTIONS Moustache Republi",
+        "story Music Direct builds a studio-grade site. 43% increase in conversion rate 73% decrease in av",
+        "io-grade site. 43% increase in conversion rate 73% decrease in average server response time SOLUTI"
+      ],
+      "description": "Power modern buying experiences across brands, regions, and channels — all from a single, scalable foundation. Learn more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Host Grotesk",
+            "body": "Host Grotesk",
+            "distinct": [
+              "Host Grotesk"
+            ]
+          },
+          "h1Px": 34,
+          "bodyPx": 17,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#031033",
+            "#e0e7f9",
+            "#121118"
+          ],
+          "accents": [
+            "#2664ff"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "2px",
+          "buttonHeightPx": 48,
+          "images": 88,
+          "videos": 0,
+          "svgs": 20,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11441,
+          "domNodes": 2860,
+          "domContentLoadedMs": 1048,
+          "loadMs": 5279
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card. No pressure.",
+            "Create your account in minutes. No credit card, no commitment. Your free trial is your actual store — not a staged setup."
+          ],
+          "links": 167
+        }
+      },
+      "mobileScreenshot": "shots/bigcommerce/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "BigCommerce Pricing and Plan Information | BigCommerce",
+      "url": "https://www.bigcommerce.com/pricing/",
+      "screenshot": "shots/bigcommerce/step-2.webp",
+      "textFile": "data/captures/bigcommerce/page-2.txt",
+      "elapsedMs": 17158,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Start with a free trial. Scale when you’re ready.",
+        "h3: Features",
+        "h3: Payment Processing",
+        "h3: Sales Channels",
+        "h3: Service & Support",
+        "h3: Make the move to BigCommerce today.",
+        "h2: Frequently asked questions",
+        "h3: Do you offer a free trial?",
+        "h3: Can I launch a store and complete transactions during my trial?",
+        "h3: What happens to my store at the end of my trial?",
+        "h3: Are there any contracts to sign?",
+        "h3: How do automatic upgrades work?",
+        "h3: What transactions count toward my trailing 12 months of sales/orders?",
+        "h3: How do I change my plan?"
+      ],
+      "ctas": [
+        "Get a demo",
+        "Try for free",
+        "Learn more",
+        "Start free trial",
+        "Request a demo",
+        "Start Your Free Trial",
+        "Do you offer a free trial?",
+        "Request a Demo",
+        "Free Tools",
+        "Contact Us",
+        "Contact Tech Support",
+        "Facebook"
+      ],
+      "prices": [
+        "cale when you’re ready. LIMITED-TIME OFFER Save 50% on your first year Purchase a Core, Growth, or S",
+        "ly Pay Annually Core New businesses with up to $30K in annual sales. $19.50 $39 Save 50% per mon",
+        "New businesses with up to $30K in annual sales. $19.50 $39 Save 50% per month, billed annually Up to",
+        "inesses with up to $30K in annual sales. $19.50 $39 Save 50% per month, billed annually Up to $30K",
+        "th up to $30K in annual sales. $19.50 $39 Save 50% per month, billed annually Up to $30K TTM GMV;",
+        "$39 Save 50% per month, billed annually Up to $30K TTM GMV; plan auto-upgrades to Growth Zero fees",
+        "+ Growth Established businesses scaling toward $100K in annual sales. $52.50 $105 Save 50% per mo",
+        "businesses scaling toward $100K in annual sales. $52.50 $105 Save 50% per month, billed annually Up t",
+        "es scaling toward $100K in annual sales. $52.50 $105 Save 50% per month, billed annually Up to $100",
+        "toward $100K in annual sales. $52.50 $105 Save 50% per month, billed annually Up to $100K TTM GMV;",
+        "$105 Save 50% per month, billed annually Up to $100K TTM GMV; plan auto-upgrades to Scale Zero fees",
+        "perations across channels, markets, or catalogs. $199.50 $399 Save 50% per month, billed annually Up t",
+        "across channels, markets, or catalogs. $199.50 $399 Save 50% per month, billed annually Up to $33,",
+        "nnels, markets, or catalogs. $199.50 $399 Save 50% per month, billed annually Up to $33,333/month",
+        "$399 Save 50% per month, billed annually Up to $33,333/month GMV; (0.9% on GMV above cap) Zero fees with Embe",
+        "month, billed annually Up to $33,333/month GMV; (0.9% on GMV above cap) Zero fees with Embedded Paymen",
+        "d strategic support. Custom pricing starting at $1,499 per month, billed annually Custom payment terms that fit y",
+        "using BigCommerce's GMV (gross order value minus 10%). You can find more information on GMV calculatio",
+        "GST, VAT). BigCommerce's pricing plans are: Core ($39/month), Growth ($105/month), Scale ($399/month), and Pe",
+        "ce's pricing plans are: Core ($39/month), Growth ($105/month), Scale ($399/month), and Performance (starting a",
+        "re: Core ($39/month), Growth ($105/month), Scale ($399/month), and Performance (starting at $1,499 per month,",
+        "Scale ($399/month), and Performance (starting at $1,499 per month, billed annually*). *Phone support is include",
+        "cale plan pricing works: Scale plan: Starting at $399/month (or $299/month billed annually) for up to $33,333",
+        "ng works: Scale plan: Starting at $399/month (or $299/month billed annually) for up to $33,333/month in GMV.",
+        "9/month (or $299/month billed annually) for up to $33,333/month in GMV. 0.9% overage rate applies on GMV above $3"
+      ],
+      "description": "BigCommerce offers the best pricing plans for you to grow your online store. Get started today with a risk-free 15 day free trial or call us for immediate help.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Host Grotesk",
+            "body": "Host Grotesk",
+            "distinct": [
+              "Host Grotesk"
+            ]
+          },
+          "h1Px": 34,
+          "bodyPx": 17,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#121118",
+            "#edeff3",
+            "#cfdcff"
+          ],
+          "accents": [
+            "#2664ff"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "2px",
+          "buttonHeightPx": 48,
+          "images": 133,
+          "videos": 0,
+          "svgs": 15,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5474,
+          "domNodes": 4267,
+          "domContentLoadedMs": 791,
+          "loadMs": 1272
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 6,
+          "badges": [
+            "New",
+            "Save 50%",
+            "Most Popular"
+          ],
+          "billingToggles": [],
+          "tables": 5,
+          "promos": [
+            "Start with a free trial.",
+            "Start free trial",
+            "Start free trial",
+            "Start free trial",
+            "*Promotional price applies to new customers only. Annual plan must be purchased by Dec 31, 2026 to qualify for discount.",
+            "Start Your Free Trial"
+          ],
+          "links": 149
+        }
+      },
+      "mobileScreenshot": "shots/bigcommerce/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "The ecommerce platform built for how you actually sell | BigCommerce",
+      "url": "https://www.bigcommerce.com/product/",
+      "screenshot": "shots/bigcommerce/step-3.webp",
+      "textFile": "data/captures/bigcommerce/page-3.txt",
+      "elapsedMs": 27419,
+      "clicks": 0,
+      "via": "nav: Product OverviewWhat you can do with BigCommerce.",
+      "headings": [
+        "h1: An open platform changes everything.",
+        "h2: You didn’t build a brand just to blend in.",
+        "h2: Make the last click feel effortless.",
+        "h2: Stop waiting to be discovered.",
+        "h3: Get found faster.",
+        "h3: Be everywhere shoppers are.",
+        "h3: Sell on your terms.",
+        "h2: Be everywhere that matters.",
+        "h2: B2B ecommerce without the back-and-forth.",
+        "h2: Bring us your complicated.",
+        "h3: Architected for growth.",
+        "h3: Trusted at scale.",
+        "h3: Build around your vision.",
+        "h2: The full platform.",
+        "h3: Multi-storefront",
+        "h3: Themes & design",
+        "h3: Multi-currency",
+        "h3: Search & merchandising",
+        "h3: Payment freedom",
+        "h3: Digital wallets",
+        "h3: Refunds & returns",
+        "h3: Customer-specific pricing",
+        "h3: Customer-specific catalogs",
+        "h3: Company account hierarchy",
+        "h3: Quoting & CPQ",
+        "h3: Invoicing & net terms",
+        "h3: Requisition lists & reordering",
+        "h3: AI discovery",
+        "h3: Agentic checkout",
+        "h3: BigCommerce Companion",
+        "h3: Marketplaces",
+        "h3: Social channels",
+        "h3: POS integrations",
+        "h3: Buy online, pick up in store",
+        "h3: Inventory management",
+        "h3: Order management",
+        "h3: Reporting & analytics",
+        "h3: Customer groups",
+        "h3: Composable commerce",
+        "h3: GraphQL Storefront API"
+      ],
+      "ctas": [
+        "Get a demo",
+        "Try for free",
+        "Learn more",
+        "Demo now",
+        "Request a Demo",
+        "Free Tools",
+        "Contact Us",
+        "Contact Tech Support",
+        "Facebook"
+      ],
+      "prices": [
+        "nts without losing control of your product data. 24% increase in total sales volume. Existing BigComm",
+        "nits from a single platform. Modernize your B2B 391% Three-year ROI with B2B Edition. #1 Ranked B2",
+        "fidently with enterprise-grade infrastructure and 99.98% uptime. Staging environments Test, preview, and"
+      ],
+      "description": "B2C, B2B, or both — BigCommerce is open by design, built for complex selling, and ready for AI commerce. Start free or talk to our team.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Host Grotesk",
+            "body": "Host Grotesk",
+            "distinct": [
+              "Host Grotesk"
+            ]
+          },
+          "h1Px": 34,
+          "bodyPx": 17,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#121118",
+            "#edeff3"
+          ],
+          "accents": [
+            "#2664ff"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "2px",
+          "buttonHeightPx": 48,
+          "images": 35,
+          "videos": 4,
+          "svgs": 33,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 15897,
+          "domNodes": 3409,
+          "domContentLoadedMs": 896,
+          "loadMs": 1812
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 176
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "BigCommerce Developers | BigCommerce Docs",
+      "url": "https://docs.bigcommerce.com/developer/docs/overview/quick-start",
+      "screenshot": "shots/bigcommerce/step-4.webp",
+      "textFile": "data/captures/bigcommerce/page-4.txt",
+      "elapsedMs": 33377,
+      "clicks": 0,
+      "via": "nav: Developer Center",
+      "headings": [
+        "h1: BigCommerce Developers",
+        "h2: What are you building?",
+        "h2: Get started in 3 steps",
+        "h3: Create a sandbox store",
+        "h3: Generate API credentials",
+        "h3: Make your first API call",
+        "h2: Make your first API request",
+        "h3: REST Management API",
+        "h3: REST Storefront API",
+        "h3: GraphQL Storefront API",
+        "h3: Customer Login API",
+        "h2: Learn about the platform",
+        "h2: Popular resources"
+      ],
+      "ctas": [
+        "Apps Quick Start",
+        "Quick Start",
+        "Getting Started",
+        "Starting the Development Server",
+        "Company address book",
+        "Quick start",
+        "Convert Country State"
+      ],
+      "prices": [],
+      "description": "Build, customize, and scale on the BigCommerce platform.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Plus Jakarta Sans",
+            "body": "Plus Jakarta Sans",
+            "distinct": [
+              "DM Sans",
+              "Plus Jakarta Sans"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#f2f5f8",
+            "#f8fafb",
+            "#ede9fe"
+          ],
+          "accents": [
+            "#0d35ff"
+          ],
+          "textColor": "#15171e",
+          "buttonRadius": "16px",
+          "buttonHeightPx": 198,
+          "images": 2,
+          "videos": 0,
+          "svgs": 58,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4655,
+          "domNodes": 2325,
+          "domContentLoadedMs": 1451,
+          "loadMs": 2369
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 655
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Ecommerce Payment Providers & Credit Card Solutions | BigCommerce",
+      "url": "https://www.bigcommerce.com/payments/",
+      "screenshot": "shots/bigcommerce/step-5.webp",
+      "textFile": "data/captures/bigcommerce/page-5.txt",
+      "elapsedMs": 39075,
+      "clicks": 0,
+      "via": "nav: Payments",
+      "headings": [
+        "h3: PAYMENTS",
+        "h1: More ways to get paid.",
+        "h2: Get paid: securely, efficiently, globally.",
+        "h3: Increase customer conversion.",
+        "h3: Go mobile.",
+        "h3: Comply from the word “go.”",
+        "h3: Embed payments with ease.",
+        "h3: Localize payments.",
+        "h3: Expand globally.",
+        "h3: LOOKING FOR AN INTEGRATED OPTION?",
+        "h3: Introducing BigCommerce Payments by PayPal.",
+        "h2: Support payments across the globe.",
+        "h3: North America",
+        "h3: Asia-Pacific",
+        "h3: Europe",
+        "h3: Latin America"
+      ],
+      "ctas": [
+        "Get a demo",
+        "Try for free",
+        "Learn more",
+        "Explore features",
+        "See providers by country",
+        "Explore BigCommerce Payments",
+        "Request a Demo",
+        "Free Tools",
+        "Contact Us",
+        "Contact Tech Support",
+        "Facebook"
+      ],
+      "prices": [],
+      "description": "Choose from 65+ pre-integrated payment gateways and credit card solutions on BigCommerce. Offer major cards and popular wallets, expand globally, and explore an integrated option with BigCommerce Payments.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Host Grotesk",
+            "body": "Host Grotesk",
+            "distinct": [
+              "Host Grotesk"
+            ]
+          },
+          "h1Px": 34,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#121118",
+            "#edeff3"
+          ],
+          "accents": [
+            "#2664ff"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "2px",
+          "buttonHeightPx": 48,
+          "images": 39,
+          "videos": 0,
+          "svgs": 19,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4023,
+          "domNodes": 1803,
+          "domContentLoadedMs": 1048,
+          "loadMs": 1838
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 143
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Help Center",
+      "href": "https://support.bigcommerce.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Developer Center",
+      "href": "https://developer.bigcommerce.com/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "🇦🇺Australia",
+      "href": "https://www.bigcommerce.com.au/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇩🇰Danmark",
+      "href": "https://www.bigcommerce.dk/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇩🇪Deutschland",
+      "href": "https://www.bigcommerce.de/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇪🇸España",
+      "href": "https://www.bigcommerce.es/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇫🇷France",
+      "href": "https://www.bigcommerce.fr/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇮🇳India",
+      "href": "https://www.bigcommerce.com/india/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇮🇹Italia",
+      "href": "https://www.bigcommerce.it/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇲🇽México",
+      "href": "https://www.bigcommerce.mx/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇳🇱Nederland",
+      "href": "https://www.bigcommerce.nl/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇳🇴Norge",
+      "href": "https://www.bigcommerce.no/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇦🇹Österreich",
+      "href": "https://www.bigcommerce.at/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇸🇬Singapore",
+      "href": "https://www.bigcommerce.sg/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇸🇪Sverige",
+      "href": "https://www.bigcommerce.se/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇬🇧United Kingdom",
+      "href": "https://www.bigcommerce.co.uk/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.bigcommerce.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Get a demo",
+      "href": "https://www.bigcommerce.com/request-a-demo/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Try for free",
+      "href": "https://www.bigcommerce.com/free-trial/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://support.bigcommerce.com/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Developer Center",
+      "href": "https://developer.bigcommerce.com/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "🇦🇺Australia",
+      "href": "https://www.bigcommerce.com.au/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇩🇰Danmark",
+      "href": "https://www.bigcommerce.dk/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇩🇪Deutschland",
+      "href": "https://www.bigcommerce.de/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇪🇸España",
+      "href": "https://www.bigcommerce.es/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇫🇷France",
+      "href": "https://www.bigcommerce.fr/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇮🇹Italia",
+      "href": "https://www.bigcommerce.it/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇲🇽México",
+      "href": "https://www.bigcommerce.mx/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇳🇱Nederland",
+      "href": "https://www.bigcommerce.nl/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇳🇴Norge",
+      "href": "https://www.bigcommerce.no/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇦🇹Österreich",
+      "href": "https://www.bigcommerce.at/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇸🇬Singapore",
+      "href": "https://www.bigcommerce.sg/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇸🇪Sverige",
+      "href": "https://www.bigcommerce.se/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "🇬🇧United Kingdom",
+      "href": "https://www.bigcommerce.co.uk/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Product OverviewWhat you can do with BigCommerce.",
+      "href": "https://www.bigcommerce.com/product/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Agentic CommerceAI-powered solutions for growth.",
+      "href": "https://www.bigcommerce.com/product/agentic-commerce/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "B2B Commerce",
+      "href": "https://www.bigcommerce.com/solutions/b2b-ecommerce-platform/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Catalog Enrichment",
+      "href": "https://www.bigcommerce.com/product/catalog-enrichment/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Channels & Advertising",
+      "href": "https://www.bigcommerce.com/solutions/omnichannel/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Product Feed Management",
+      "href": "https://www.bigcommerce.com/product/feedonomics-surface/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Multi-Storefront",
+      "href": "https://www.bigcommerce.com/solutions/multi-store/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Headless Commerce",
+      "href": "https://www.bigcommerce.com/solutions/headless-commerce/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "International Commerce",
+      "href": "https://www.bigcommerce.com/solutions/international/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Data & Analytics",
+      "href": "https://www.bigcommerce.com/solutions/big-open-data-solutions/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Checkout",
+      "href": "https://www.bigcommerce.com/product/checkout/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Payments",
+      "href": "https://www.bigcommerce.com/payments/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Inventory",
+      "href": "https://www.bigcommerce.com/product/inventory-management/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Shipping",
+      "href": "https://www.bigcommerce.com/product/shipping/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Promotions",
+      "href": "https://www.bigcommerce.com/product/promos-and-coupons/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "MCP Toolkit",
+      "href": "https://docs.bigcommerce.com/developer/api-reference/mcp/overview?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Security & Compliance ↗",
+      "href": "https://security.bigcommerce.com/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Hosting & Performance",
+      "href": "https://www.bigcommerce.com/product/secure-web-hosting/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Staging Pro",
+      "href": "https://www.bigcommerce.com/product/staging-pro/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Learn more",
+      "href": "https://www.bigcommerce.com/blog/category/professional-services/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Product ReleasesWhat’s new and what just shipped.",
+      "href": "https://www.bigcommerce.com/blog/category/product-info-updates/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://www.bigcommerce.com/case-study/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Customer Showcase",
+      "href": "https://www.bigcommerce.com/showcase/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Events",
+      "href": "https://www.bigcommerce.com/events/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Partners",
+      "href": "https://www.bigcommerce.com/partners/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Commerce Growth",
+      "href": "https://www.bigcommerce.com/blog/category/growth-strategies/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "B2B Ecommerce",
+      "href": "https://www.bigcommerce.com/blog/category/b2b/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Agentic CommerceNew",
+      "href": "https://www.bigcommerce.com/blog/category/ai/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Channels & Marketplaces",
+      "href": "https://www.bigcommerce.com/articles/omnichannel-retail/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Commerce Trends",
+      "href": "https://www.bigcommerce.com/blog/category/ecommerce-news-insights/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Holiday Commerce",
+      "href": "https://www.bigcommerce.com/blog/category/holiday/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Developer Blog",
+      "href": "https://www.bigcommerce.com/blog/category/developer-resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "All resources",
+      "href": "https://www.bigcommerce.com/resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Articles",
+      "href": "https://www.bigcommerce.com/articles/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.bigcommerce.com/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Guides",
+      "href": "https://www.bigcommerce.com/resources/guides/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Podcasts",
+      "href": "https://www.bigcommerce.com/make-it-big/podcast/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Reports",
+      "href": "https://www.bigcommerce.com/resources/reports/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://www.bigcommerce.com/resources/webinars/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Services",
+      "href": "https://www.bigcommerce.com/services/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Enterprise Pricing",
+      "href": "https://www.bigcommerce.com/enterprise-pricing/",
+      "area": "footer",
+      "kind": "pricing"
+    },
+    {
+      "label": "Become a Partner",
+      "href": "https://www.bigcommerce.com/partners/become-a-partner/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Find an Agency Partner",
+      "href": "https://partners.bigcommerce.com/directory/?ajs_aid=c03ae8d0-b324-4fd4-a13c-ddbe095e7771",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Find a Technology Partner",
+      "href": "https://www.bigcommerce.com/apps/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Powered by",
+      "href": "https://www.bigcommerce.com/partners/powered-by/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Free Tools",
+      "href": "https://www.bigcommerce.com/resources/tools/",
+      "area": "footer",
+      "kind": "resources"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "munchkin.marketo.net",
+      "scripts.clarity.ms",
+      "j.6sc.co",
+      "www.clarity.ms",
+      "ws.zoominfo.com",
+      "connect.facebook.net",
+      "www.redditstatic.com",
+      "snap.licdn.com",
+      "dx.mountain.com",
+      "www.googletagmanager.com",
+      "bat.bing.com",
+      "www.googleadservices.com",
+      "evs.cdp.bigcommerce.com",
+      "www.bigcommerce.com"
+    ],
+    "signals": [
+      "Next.js",
+      "Google Tag Manager dataLayer",
+      "Segment analytics"
+    ],
+    "server": "cloudflare",
+    "poweredBy": "Next.js"
+  },
+  "sources": [
+    "https://www.bigcommerce.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "BigCommerce leads with agentic commerce: preparing brands to be found and bought from by AI agents, on top of an open platform for B2C and B2B.",
+        "keyPoints": [
+          "Homepage h1: 'Get your brand ready for agentic commerce.'",
+          "Product page h1: 'An open platform changes everything.'",
+          "Segments named on the pages: B2C, B2B, headless, international and enterprise."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "An open ecommerce platform with built-in checkout, payments, catalogue, promotions and channels, and developer routes from hosted themes to fully headless.",
+        "keyPoints": [],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Storefront platform",
+              "Hosted store with Stencil themes, Catalyst (Next.js) or headless via GraphQL"
+            ],
+            [
+              "Payments",
+              "More than 65 pre-integrated online payment solutions across 150+ countries"
+            ],
+            [
+              "B2B",
+              "B2B Edition and B2B commerce features"
+            ],
+            [
+              "Agentic commerce",
+              "AI-agent ready discovery and buying features, plus an MCP toolkit"
+            ]
+          ]
+        },
+        "gaps": [
+          "Only five pages were surveyed (lite)."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Four tiers priced by trailing-12-month sales, with a 50% first-year promotion. The page and its footnote disagree on what Scale costs when billed annually.",
+        "keyPoints": [
+          "Promotion: 'Save 50% on your first year' for annual plans bought by Dec 31, 2026.",
+          "Core is $19.50 per month billed annually, against $39 list.",
+          "Scale shows $199.50 against $399 on the cards, but the footnote says Scale is '$399/month (or $299/month billed annually)'.",
+          "Plans auto-upgrade by sales: Core up to $30K, Growth up to $100K, Scale up to $33,333/month with 0.9% above it.",
+          "Performance starts at $1,499 per month, billed annually."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Promo price",
+            "List price"
+          ],
+          "rows": [
+            [
+              "Core",
+              "$19.50",
+              "$39"
+            ],
+            [
+              "Growth",
+              "$52.50",
+              "$105"
+            ],
+            [
+              "Scale",
+              "$199.50",
+              "$399"
+            ],
+            [
+              "Performance",
+              "Custom",
+              "starting at $1,499 per month"
+            ]
+          ]
+        },
+        "gaps": [
+          "Free trial length was not stated in the FAQ text captured."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A good-better-best ladder with a Most Popular badge on Scale and a time-limited discount; payments fees are used as an upsell lever.",
+        "keyPoints": [
+          "Most Popular badge sits on the Scale plan.",
+          "Auto-upgrade by sales volume is the upgrade path.",
+          "'Zero fees with Embedded Payment Providers' versus a monthly fee on open providers steers merchants toward bundled payments.",
+          "Homepage trial pitch: 'Your free trial is your actual store — not a staged setup.'"
+        ],
+        "gaps": [
+          "Merchant-facing catalogue, search and recommendation tools were only listed in navigation, not read."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A real developer platform: REST and GraphQL APIs, sandbox stores, and docs built for agents with llms.txt and an MCP server.",
+        "keyPoints": [
+          "Developer docs offer a REST Management API, a REST Storefront API and a GraphQL Storefront API.",
+          "Quick start: create a sandbox store, generate API credentials, make a first call.",
+          "Docs publish an llms.txt index and a Docs MCP Server for Cursor, Claude or Codex.",
+          "Storefront choices: Catalyst (Next.js), Stencil themes or headless."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The signup path was not reached in this lite survey. The pricing page and homepage both show 'Start free trial' buttons, and the homepage says 'No credit card. No pressure.' Nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Plans are framed by merchant stage and sales volume.",
+      "step": 2
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Plan prices are shown, but the Scale annual price conflicts with its footnote and open-provider fees are not quantified.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 5,
+      "evidence": "REST and GraphQL APIs, sandbox, llms.txt and an MCP server in public docs.",
+      "step": 4
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Four tiers with clear audience lines and a Most Popular badge.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Trial, 50% promotion, auto-upgrade ladder and a payments-fee lever.",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Promotion deadline is disclosed, but the Scale footnote shows a different annual price from the card.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "An open-platform ecommerce vendor with a deep developer surface and a promotion-led price ladder. The Scale plan's annual price is stated two ways on the same page.",
+    "pros": [
+      "Public docs, sandbox, llms.txt and MCP server show a real platform.",
+      "Tiers are tied to sales volume and auto-upgrade.",
+      "Payments are pre-integrated at scale."
+    ],
+    "cons": [
+      "Scale annual price differs between card and footnote.",
+      "Open-provider fees are not quantified on the page.",
+      "Lite survey: signup and merchant tools unread."
+    ],
+    "howItSells": "Leads with AI-agent readiness, then a half-price first year with a year-end deadline.",
+    "copy": [
+      "Auto-upgrade tiers tied to sales.",
+      "Docs written for agents as well as people."
+    ],
+    "avoid": [
+      "Stating one plan's price two different ways on one page."
+    ],
+    "tactics": [
+      "scarcity",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Free trial length.",
+      "Signup form.",
+      "Merchant merchandising tools in the admin."
+    ],
+    "hypothesis": {
+      "statement": "Removing the conflicting Scale footnote price will raise plan-card clicks for Scale.",
+      "metric": "Scale 'Start free trial' click-through",
+      "guardrail": "Support tickets about billing",
+      "decisionRule": "Ship if click-through rises or holds and billing tickets do not rise over four weeks."
+    }
+  },
+  "claims": [
+    {
+      "text": "Your free trial is your actual store — not a staged setup.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Save 50% on your first year",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Zero fees with Embedded Payment Providers",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "start trial to store setup"
+}

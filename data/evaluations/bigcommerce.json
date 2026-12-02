@@ -1,0 +1,131 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "BigCommerce leads with agentic commerce: preparing brands to be found and bought from by AI agents, on top of an open platform for B2C and B2B.",
+        "keyPoints": [
+          "Homepage h1: 'Get your brand ready for agentic commerce.'",
+          "Product page h1: 'An open platform changes everything.'",
+          "Segments named on the pages: B2C, B2B, headless, international and enterprise."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "An open ecommerce platform with built-in checkout, payments, catalogue, promotions and channels, and developer routes from hosted themes to fully headless.",
+        "keyPoints": [],
+        "table": {
+          "columns": ["Product", "What it does"],
+          "rows": [
+            ["Storefront platform", "Hosted store with Stencil themes, Catalyst (Next.js) or headless via GraphQL"],
+            ["Payments", "More than 65 pre-integrated online payment solutions across 150+ countries"],
+            ["B2B", "B2B Edition and B2B commerce features"],
+            ["Agentic commerce", "AI-agent ready discovery and buying features, plus an MCP toolkit"]
+          ]
+        },
+        "gaps": ["Only five pages were surveyed (lite)."]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Four tiers priced by trailing-12-month sales, with a 50% first-year promotion. The page and its footnote disagree on what Scale costs when billed annually.",
+        "keyPoints": [
+          "Promotion: 'Save 50% on your first year' for annual plans bought by Dec 31, 2026.",
+          "Core is $19.50 per month billed annually, against $39 list.",
+          "Scale shows $199.50 against $399 on the cards, but the footnote says Scale is '$399/month (or $299/month billed annually)'.",
+          "Plans auto-upgrade by sales: Core up to $30K, Growth up to $100K, Scale up to $33,333/month with 0.9% above it.",
+          "Performance starts at $1,499 per month, billed annually."
+        ],
+        "table": {
+          "columns": ["Plan", "Promo price", "List price"],
+          "rows": [
+            ["Core", "$19.50", "$39"],
+            ["Growth", "$52.50", "$105"],
+            ["Scale", "$199.50", "$399"],
+            ["Performance", "Custom", "starting at $1,499 per month"]
+          ]
+        },
+        "gaps": ["Free trial length was not stated in the FAQ text captured."]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A good-better-best ladder with a Most Popular badge on Scale and a time-limited discount; payments fees are used as an upsell lever.",
+        "keyPoints": [
+          "Most Popular badge sits on the Scale plan.",
+          "Auto-upgrade by sales volume is the upgrade path.",
+          "'Zero fees with Embedded Payment Providers' versus a monthly fee on open providers steers merchants toward bundled payments.",
+          "Homepage trial pitch: 'Your free trial is your actual store — not a staged setup.'"
+        ],
+        "gaps": ["Merchant-facing catalogue, search and recommendation tools were only listed in navigation, not read."]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A real developer platform: REST and GraphQL APIs, sandbox stores, and docs built for agents with llms.txt and an MCP server.",
+        "keyPoints": [
+          "Developer docs offer a REST Management API, a REST Storefront API and a GraphQL Storefront API.",
+          "Quick start: create a sandbox store, generate API credentials, make a first call.",
+          "Docs publish an llms.txt index and a Docs MCP Server for Cursor, Claude or Codex.",
+          "Storefront choices: Catalyst (Next.js), Stencil themes or headless."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The signup path was not reached in this lite survey. The pricing page and homepage both show 'Start free trial' buttons, and the homepage says 'No credit card. No pressure.' Nothing was entered.",
+  "scores": {
+    "jtbd_fit": { "score": 4, "evidence": "Plans are framed by merchant stage and sales volume.", "step": 2 },
+    "pricing_transparency": { "score": 3, "evidence": "Plan prices are shown, but the Scale annual price conflicts with its footnote and open-provider fees are not quantified.", "step": 2 },
+    "platform_depth": { "score": 5, "evidence": "REST and GraphQL APIs, sandbox, llms.txt and an MCP server in public docs.", "step": 4 },
+    "offer_packaging": { "score": 4, "evidence": "Four tiers with clear audience lines and a Most Popular badge.", "step": 2 },
+    "offer_architecture": { "score": 4, "evidence": "Trial, 50% promotion, auto-upgrade ladder and a payments-fee lever.", "step": 2 },
+    "persuasion_integrity": { "score": 3, "evidence": "Promotion deadline is disclosed, but the Scale footnote shows a different annual price from the card.", "step": 2 }
+  },
+  "read": {
+    "summary": "An open-platform ecommerce vendor with a deep developer surface and a promotion-led price ladder. The Scale plan's annual price is stated two ways on the same page.",
+    "pros": [
+      "Public docs, sandbox, llms.txt and MCP server show a real platform.",
+      "Tiers are tied to sales volume and auto-upgrade.",
+      "Payments are pre-integrated at scale."
+    ],
+    "cons": [
+      "Scale annual price differs between card and footnote.",
+      "Open-provider fees are not quantified on the page.",
+      "Lite survey: signup and merchant tools unread."
+    ],
+    "howItSells": "Leads with AI-agent readiness, then a half-price first year with a year-end deadline.",
+    "copy": ["Auto-upgrade tiers tied to sales.", "Docs written for agents as well as people."],
+    "avoid": ["Stating one plan's price two different ways on one page."],
+    "tactics": ["scarcity", "social_proof"],
+    "confidence": "low",
+    "unknowns": ["Free trial length.", "Signup form.", "Merchant merchandising tools in the admin."],
+    "hypothesis": {
+      "statement": "Removing the conflicting Scale footnote price will raise plan-card clicks for Scale.",
+      "metric": "Scale 'Start free trial' click-through",
+      "guardrail": "Support tickets about billing",
+      "decisionRule": "Ship if click-through rises or holds and billing tickets do not rise over four weeks."
+    }
+  },
+  "claims": [
+    {
+      "text": "Your free trial is your actual store — not a staged setup.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Save 50% on your first year",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Zero fees with Embedded Payment Providers",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ]
+}

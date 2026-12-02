@@ -1,0 +1,159 @@
+URL: https://docs.bigcommerce.com/developer/docs/overview/quick-start
+TITLE: BigCommerce Developers | BigCommerce Docs
+DESCRIPTION: Build, customize, and scale on the BigCommerce platform.
+
+For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page.
+Skip to navigation
+
+Build, customize, and scale on the BigCommerce platform. Whether you’re creating a storefront, building an app, or managing store data through APIs, these docs will get you there.
+
+New to the redesigned Developer Docs? Watch the Commerce Live walkthrough for a tour of what’s new — AI-powered search and chat, AI-ready page actions, an in-browser API Request Runner, a redesigned changelog, and richer feedback tools.
+
+What are you building?
+A Storefront
+
+Build with Catalyst (Next.js), customize Stencil themes, or go fully headless with the GraphQL Storefront API.
+
+An App or Integration
+
+Create single-click apps for the BigCommerce marketplace, build custom integrations, or extend checkout.
+
+Managing Store Data
+
+Use REST and GraphQL APIs to manage products, orders, customers, and store settings programmatically.
+
+A B2B Store
+
+Set up B2B Edition for wholesale and enterprise buyers with company accounts, quotes, and custom pricing.
+
+Get started in 3 steps
+1
+Create a sandbox store
+
+Sign up for a free BigCommerce trial store to test API calls and build integrations without affecting live data.
+
+2
+Generate API credentials
+
+Navigate to Settings > API Accounts in your store control panel. Create credentials with the scopes you need.
+
+3
+Make your first API call
+
+Explore the API Reference or follow the Apps Quick Start to build your first integration.
+
+Make your first API request
+REST Management API
+
+See the Guide to API Accounts for instructions on creating API accounts.
+
+You can experiment with our REST Management APIs using the Request Runner, which is built in to the API Reference for most endpoints. Copy and paste your store_hash and access_token into the form, then click Send.
+
+Visual Studio Code REST Client
+
+If you use Visual Studio Code, another way to make API requests is with the REST Client extension. Once you have it installed, create a new file called bigcommerce.http and paste in the following:
+
+@ACCESS_TOKEN = your_access_token
+@STORE_HASH = your_store_hash
+###
+GET https://api.bigcommerce.com/stores/{{STORE_HASH}}/v3/catalog/products
+X-Auth-Token: {{ACCESS_TOKEN}}
+Content-Type: application/json
+Accept: application/json
+
+Save and you’ll see the send request link above GET. Click send request and the response will open in a split window.
+
+Postman
+
+To try out REST endpoints and view responses, you can import our API specification files into Postman or any other tool that can import Open API Specification files.
+
+To view sample JSON request bodies for each REST API resource, see the API Reference for that resource.
+
+REST Storefront API
+
+To make your first requests in a browser with the REST Storefront APIs, see the step-by-step tutorial Working with Storefront Cart and Checkout APIs.
+
+GraphQL Storefront API
+
+This example uses Request Runner to make an initial request that creates a Storefront API token. It is a REST API request, so you will need to copy and paste your API credentials.
+
+In the allowed_cors_origins array, include the URL(s) of the storefront from which you plan to use the token.
+
+Example request: Create a storefront token
+POST https://api.bigcommerce.com/stores/{store_hash}/v3/storefront/api-token
+X-Auth-Token: {{access_token}}
+Content-Type: application/json
+Accept: application/json
+{
+  "channel_id": 1,            // int (only ID 1 currently accepted)
+  "expires_at": 1602288000,   // double UTC unix timestamp in seconds (required)
+  "allowed_cors_origins": [   // array (accepts 1 origin currently)
+    "https://example.com"
+  ]
+}
+
+While viewing your storefront in a browser, open the developer tools JavaScript console; for example, Google Chrome’s Console. Add your API token to the authorization header in the following code sample and add a valid Product ID for the entityId, then run the code in the console:
+
+Example query
+  fetch('/graphql', {
+    method: 'POST',
+    mode: 'cors',
+    headers: {
+      'Content-Type': 'application/json',
+      'Accept': 'application/json',
+      'Authorization': `Bearer {{TOKEN}}`
+    },
+    body: JSON.stringify({
+      query: `query SingleProduct {
+        site {
+          products (entityIds: {{product ID}}) {
+            edges {
+              node {
+                id
+                entityId
+                name
+                prices {
+                  price {
+                    value
+                    currencyCode
+                  }
+                }
+              }
+            }
+          }
+        }
+      }`
+    })
+  })
+  .then(res => res.json())
+  .then(res => console.log(res))
+  .catch(err => console.error(err));
+Customer Login API
+
+For more information, see the Customer Login API Overview.
+
+Learn about the platform
+What is BigCommerce?
+What makes BigCommerce unique?
+Popular resources
+Catalyst
+
+Next.js composable storefront framework.
+
+GraphQL Storefront
+
+Query storefront data with GraphQL.
+
+Webhooks
+
+Real-time store event notifications.
+
+API Reference
+
+Complete REST and GraphQL API docs.
+
+Docs MCP Server
+
+Connect Cursor, Claude, or Codex to the BigCommerce developer docs via MCP.
+
+New to BigCommerce? Join our developer community to connect with our developer relations team, product and engineering teams, and fellow developers.
