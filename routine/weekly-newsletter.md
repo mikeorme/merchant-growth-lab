@@ -22,7 +22,7 @@ You are producing one issue of **Offer Autopsy**, a weekly newsletter for produc
    - one tactic several sites share (a tagged middle plan, an annual toggle, a worked cost example, a calculator, a migration promise) with how each one words it;
    - a notable difference in how similar products present the same offer.
    Choose a pattern a PM or marketer could act on. Use 2 to 4 examples, from surveys captured within the last 45 days (check `capturedAt` in `data/experiences/<id>.json`; if too old, re-survey that one site with `node capture/capture.mjs <id> --lite` and re-apply nothing else).
-4. **Write `newsletter/issues/<date>.json`:**
+4. **Write `newsletter/issues/<date>.json`.** Number = last issue's number + 1. **Never overwrite an existing issue file**: if `<date>.json` already exists (only possible in a TEST RUN), use the last issue's date plus one day instead.
    ```json
    { "number": N, "date": "YYYY-MM-DD",
      "title": "Short, concrete, no hype",

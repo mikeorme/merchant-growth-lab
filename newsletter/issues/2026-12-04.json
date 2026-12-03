@@ -1,0 +1,40 @@
+{
+  "number": 2,
+  "date": "2026-12-04",
+  "title": "Most popular or recommended",
+  "pattern": "Four tools in our survey tag one pricing plan as the one to pick, but they use two different claims. 'Most Popular' says what other buyers did. 'Recommended' says what the vendor wants. A reader may trust the first more, and only the first is a statement that could be checked.",
+  "examples": [
+    {
+      "labId": "bigcommerce",
+      "step": 2,
+      "quote": "Most Popular",
+      "what": "BigCommerce puts the tag on the Scale card, described as for businesses scaling operations across channels, markets, or catalogs, priced from $399."
+    },
+    {
+      "labId": "recharge",
+      "step": 2,
+      "quote": "MOST POPULAR",
+      "what": "Recharge's tag sits above Scale at $499/mo, the plan whose button reads TALK TO US. The Starter plan at $149/mo carries TRY FOR FREE."
+    },
+    {
+      "labId": "klaviyo",
+      "step": 2,
+      "quote": "RECOMMENDED",
+      "what": "Klaviyo uses the vendor-voice tag above its Marketing plan, with the line Scale across channels. Turn traffic into repeat customers."
+    },
+    {
+      "labId": "squarespace",
+      "step": 2,
+      "quote": "Recommended",
+      "what": "Squarespace tags its Core plan at $29/mo as Recommended, next to a GET STARTED button."
+    }
+  ],
+  "stealThis": "If you tag a plan Most Popular, be ready to show the share of buyers behind it, and check that the tagged plan has a button a buyer can click without talking to sales. If you cannot back the claim, Recommended is the more honest word, and you can say for whom.",
+  "test": {
+    "change": "Swap the plan tag from Recommended to Most Popular, or the reverse, on the pricing page only.",
+    "primaryMetric": "paid conversion on the tagged plan",
+    "guardrail": "overall paid conversion",
+    "decisionRule": "Ship the variant that lifts tagged-plan conversion without lowering overall paid conversion after four weeks."
+  },
+  "trend": "Plan tags are cheap and every vendor has one. Interpretation: as buyers get used to them, the tag alone may do less, and the vendors that add a reason (for whom, and why) may stand out from the ones that only add a label."
+}
