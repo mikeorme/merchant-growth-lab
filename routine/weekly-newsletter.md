@@ -13,11 +13,9 @@ You are producing one issue of **Offer Autopsy**, a weekly newsletter for produc
 1. **Setup.** `npm ci`, then `node scripts/preflight.mjs` (stop per rule 5 if it fails). If a file `newsletter/issues/<date within the last 5 days>.json` already exists, stop: this week's issue was already made. (Exception: if the task prompt says TEST RUN, skip this check.) Today's date is the America/Denver date.
 2. **Price & Promise Changes (Pricing Watch).**
    ```bash
-   git clone --depth 1 https://github.com/mikeorme/teardown-engine /tmp/te
-   (cd /tmp/te/plugins/pricewatch && npm install --omit=dev --no-audit --no-fund)
-   node /tmp/te/plugins/pricewatch/scripts/pw.mjs check --dir newsletter/pricewatch
+   node scripts/pricewatch.mjs check --dir newsletter/pricewatch
    ```
-   Read `newsletter/pricewatch/reports/<UTC date>/changes.json`. For each page with significance `major` or `minor` (not baseline, error or copy-only), write `<id>.commentary.json` in the same folder: `{"headline": "...", "items": [{"observation": "...", "soWhat": "..."}]}`. One to three items, observation = only what the diff shows ("from $349 to $399", never "a $50 rise"), soWhat = labelled interpretation ("reads as", "may"). A price change is a fact; the reason is a hypothesis. Then `node /tmp/te/plugins/pricewatch/scripts/pw.mjs verify --dir newsletter/pricewatch` until it passes. Note the changes folder is named with the **UTC date**; the issue's `date` must use the **same date** so the renderer finds it (use the UTC date for both).
+   Read `newsletter/pricewatch/reports/<UTC date>/changes.json`. For each page with significance `major` or `minor` (not baseline, error or copy-only), write `<id>.commentary.json` in the same folder: `{"headline": "...", "items": [{"observation": "...", "soWhat": "..."}]}`. One to three items, observation = only what the diff shows ("from $349 to $399", never "a $50 rise"), soWhat = labelled interpretation ("reads as", "may"). A price change is a fact; the reason is a hypothesis. Then `node scripts/pricewatch.mjs verify --dir newsletter/pricewatch` until it passes. Note the changes folder is named with the **UTC date**; the issue's `date` must use the **same date** so the renderer finds it (use the UTC date for both).
    First week or a page that just got a baseline is normal: the renderer says so.
 3. **Choose the pattern.** Read `newsletter/issues/*.json` (past patterns and sites) so you do not repeat one. Scan `data/evaluations/*.json` (pricing, merchandising, positioning sections) and the saved pages in `data/captures/<site>/page-N.txt`. Good patterns, in order of preference:
    - one site saying the same thing two ways (headline vs fine print, card price vs footnote, trial wording, a "free" that has a catch);
