@@ -1,11 +1,13 @@
 // Verify a newsletter issue before it is rendered or sent.
 //   node scripts/verify-issue.mjs newsletter/issues/<date>.json [--live]
 // Rules
-//   1. Shape: title, pattern, 2-4 examples, stealThis, test{change,primaryMetric,guardrail,decisionRule}, trend.
-//   2. Each example cites a surveyed site (labId) and page number; its quote must appear verbatim in that page's saved text.
-//   3. Every price, percentage, count and hex colour in the prose (not test.decisionRule) must appear in the cited pages' text.
-//   4. Examples must come from surveys captured within 45 days of the issue date (override: issue.allowOld = true, and say why in the text).
-//   5. --live: re-fetch each cited URL and confirm the quote is STILL on the live page. A quote that has gone is a stale example: drop it.
+//   1. Shape: subject, preheader, title, anecdote (+ anecdoteFacts, never rendered), bluf, 2-4 exhibits, bill, keep, bury, mondayMove; prognosis optional.
+//   2. Each exhibit cites a surveyed site (labId) and page number; its quote must appear verbatim in that page's saved text.
+//      Optional exhibit.context lists more page numbers of the same site whose text the exhibit's prose may draw on.
+//   3. Every price, percentage, count and hex colour in the prose (not the anecdote) must appear in the cited pages' text.
+//   4. Exhibits must come from surveys captured within 45 days of the issue date (override: issue.allowOld = true).
+//   5. Voice: no methodology, no AI tells, no em dashes (see newsletter/VOICE.md). The reader never sees how the issue was made.
+//   6. --live: re-fetch each cited URL and confirm the quote is STILL on the live page. A quote that has gone is a stale example: drop it.
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -19,16 +21,27 @@ const specifics = (t) => stripC(t).match(/[$€£]\d[\d]*(?:\.\d+)?[kmb]?\b|\d+(
 const has = (corpus, tok) => new RegExp('(?<![\\d.])' + tok.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?!\\d|\\.\\d*[1-9]|[kmb]\\b)').test(corpus); // whole-figure match: $9 must not match $99 or $9.50, but $15 may match $15.00 and $100 must not match $100K
 const problems = []; const fail = (m) => problems.push(m);
 
+const words = (t) => String(t ?? '').split(/\s+/).filter(Boolean).length;
 if (!issue.title || issue.title.length < 5) fail('title missing');
-for (const k of ['pattern', 'stealThis', 'trend']) if (!issue[k] || String(issue[k]).length < 20) fail(`${k} missing or too short`);
-for (const k of ['change', 'primaryMetric', 'guardrail', 'decisionRule']) if (!issue.test?.[k]) fail(`test.${k} missing`);
-const exs = issue.examples ?? [];
-if (exs.length < 2 || exs.length > 4) fail(`needs 2 to 4 examples, has ${exs.length}`);
+if (!issue.subject || issue.subject.length < 5 || issue.subject.length > 50) fail('subject missing or longer than 50 characters (phones cut it off)');
+if (!issue.preheader || issue.preheader.length < 30 || issue.preheader.length > 110) fail('preheader must be 30 to 110 characters');
+if (words(issue.anecdote) < 50 || words(issue.anecdote) > 160) fail(`anecdote must be 50 to 160 words, has ${words(issue.anecdote)}`);
+if (!Array.isArray(issue.anecdoteFacts)) fail('anecdoteFacts missing: list each real-world claim in the anecdote and why you are sure of it (empty list only if the scene is plainly hypothetical)');
+for (const k of ['bluf', 'bill', 'keep', 'bury', 'mondayMove']) if (!issue[k] || String(issue[k]).length < 20) fail(`${k} missing or too short`);
+const exs = issue.exhibits ?? [];
+if (exs.length < 2 || exs.length > 4) fail(`needs 2 to 4 exhibits, has ${exs.length}`);
+
+// Voice: the reader must never see methodology or the usual AI tells.
+const banned = [/\bour (survey|dataset|research|data|analysis)\b/i, /\bin our\b/i, /\bcaptur(e|ed|es)\b/i, /\bsurvey(ed)?\b/i, /\bverif(y|ied)\b/i, /\bscrap(e|ed|ing)\b/i, /\bwe analy[sz]ed\b/i, /\bmethodolog/i, /\bdata ?set\b/i, /\btools? in\b/i,
+  /\bleverag/i, /\bdelve/i, /\bboasts?\b/i, /\bunderscor/i, /\brobust\b/i, /\bseamless/i, /fast-paced/i, /worth noting/i, /this highlights/i, /game[- ]chang/i, /\bunlock/i, /navigat\w* the/i, /here's the thing/i, /\bthe result\?/i,
+  /interpretation, not/i, /not a result/i, /not evidence/i, /—/];
+const shown = { subject: issue.subject, preheader: issue.preheader, title: issue.title, anecdote: issue.anecdote, bluf: issue.bluf, bill: issue.bill, keep: issue.keep, bury: issue.bury, mondayMove: issue.mondayMove, prognosis: issue.prognosis ?? '', ...Object.fromEntries(exs.map((e, i) => [`exhibit${i + 1}.what`, e.what])) };
+for (const [k, v] of Object.entries(shown)) for (const re of banned) { const m = String(v ?? '').match(re); if (m) fail(`${k}: reads like methodology or an AI tell ("${m[0]}"); rewrite it in the editor's voice`); }
 
 let corpus = '';
 const liveJobs = [];
 for (const [i, e] of exs.entries()) {
-  const tag = `example ${i + 1} (${e.labId})`;
+  const tag = `exhibit ${i + 1} (${e.labId})`;
   const tp = path.join(root, 'data/captures', String(e.labId), `page-${e.step}.txt`);
   const ep = path.join(root, 'data/experiences', `${e.labId}.json`);
   if (!fs.existsSync(tp) || !fs.existsSync(ep)) { fail(`${tag}: no saved page ${e.labId}/page-${e.step}`); continue; }
@@ -36,12 +49,13 @@ for (const [i, e] of exs.entries()) {
   const exp = JSON.parse(fs.readFileSync(ep, 'utf8')); const step = exp.steps.find((s) => s.n === e.step);
   if (!e.quote || !norm(text).includes(norm(e.quote))) fail(`${tag}: quote not found verbatim on page ${e.step}: "${(e.quote ?? '').slice(0, 60)}"`);
   if (!e.what || e.what.length < 20) fail(`${tag}: "what" missing`);
+  for (const n of e.context ?? []) { const cp = path.join(root, 'data/captures', String(e.labId), `page-${n}.txt`); if (fs.existsSync(cp)) corpus += ' ' + fs.readFileSync(cp, 'utf8'); else fail(`${tag}: context page ${n} not saved`); }
   const ageDays = (Date.parse(issue.date) - Date.parse(exp.capturedAt)) / 864e5;
   if (ageDays > 45 && !issue.allowOld) fail(`${tag}: survey is ${Math.round(ageDays)} days old (captured ${exp.capturedAt}); re-survey it or set allowOld with a reason`);
   if (live && step) liveJobs.push({ tag, url: step.url, quote: e.quote });
 }
 const cmap = stripC(corpus);
-const prose = { pattern: issue.pattern, stealThis: issue.stealThis, trend: issue.trend, title: issue.title, ...Object.fromEntries(exs.map((e, i) => [`example${i + 1}.what`, e.what])), ...Object.fromEntries(['change', 'primaryMetric', 'guardrail'].map((k) => [`test.${k}`, issue.test?.[k] ?? ''])) };
+const prose = Object.fromEntries(Object.entries(shown).filter(([k]) => k !== 'anecdote'));
 for (const [k, v] of Object.entries(prose)) for (const tok of specifics(String(v))) if (!has(cmap, tok)) fail(`${k} cites "${tok}", which is not on the cited pages: "${String(v).slice(0, 70)}"`);
 
 if (live && liveJobs.length && !problems.length) {

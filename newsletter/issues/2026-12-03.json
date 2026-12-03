@@ -1,40 +1,41 @@
 {
   "number": 1,
   "date": "2026-12-03",
-  "title": "Say the price once",
-  "pattern": "Three tools in our survey state the same offer two ways on the same site. A reader who notices has to decide which version to believe, and a careful buyer will ask.",
-  "examples": [
-    {
-      "labId": "loop-subscriptions",
-      "step": 2,
-      "quote": "flat monthly plans, $0 per-order fees, free migration",
-      "what": "Loop's pricing page opens with a promise of no per-order fees, then lists 15¢ per loyalty order on Starter and 10¢ on Pro, plus a percentage of transactions on both. (On a later look, its FAQ spells out that the promise means no flat per-order fee.)"
-    },
-    {
-      "labId": "shopify",
-      "step": 2,
-      "quote": "Try 3 days free, then $1/month for 3 months.",
-      "what": "Shopify's pricing page says what you pay after the trial: $1 a month for the first three months."
-    },
-    {
-      "labId": "shopify",
-      "step": 9,
-      "quote": "Try Shopify free for 3 days, no credit card required.",
-      "what": "Shopify's sales-channels page offers the same trial but says nothing about the $1 a month that follows."
-    },
+  "subject": "$399, $299 or $199.50? Yes.",
+  "preheader": "Your buyers believe the headline. Your invoice believes the footnote.",
+  "title": "When the pricing page argues with itself",
+  "anecdote": "In the late summer of 1992, Hoover's British arm made an offer simple enough for a bus shelter: buy any Hoover worth £100 or more, get two free return flights. People did the math faster than Hoover had. Vacuum cleaners left the shops by the carload, many bought by people who already owned one, and the flights turned out to sit behind a redemption process full of hurdles. Years of complaints and court cases followed, and three executives lost their jobs.\n\nThe poster was the promise. The paperwork was the price. Customers remembered which one they'd been sold.\n\nPricing pages run the same play on a smaller stage, usually with a footnote instead of a form.",
+  "anecdoteFacts": [
+    "Hoover UK free flights promotion began in 1992: two free return flights for buying a Hoover product worth at least £100 (Wikipedia 'Hoover free flights promotion'; Inc.; The Hustle).",
+    "Demand far exceeded projections; redemption was made difficult; complaints and legal cases ran for years (same sources).",
+    "Hoover's US parent fired three senior executives over it (Time, 1993; Wikipedia).",
+    "'Many bought by people who already owned one' is the widely reported pattern of buyers purchasing vacuums only for the flights (The Hustle, Wikipedia)."
+  ],
+  "bluf": "When a pricing page states one price up top and another in the fine print, buyers plan around the friendlier number and meet the other one on the invoice. BigCommerce, Loop and Shopify each do a version of it. Pick one number per plan and put it next to every button.",
+  "exhibits": [
     {
       "labId": "bigcommerce",
       "step": 2,
       "quote": "Scale plan: Starting at $399/month (or $299/month billed annually)",
-      "what": "BigCommerce's Scale card shows $199.50 a month billed annually, marked Save 50% against $399, while the footnote puts annual billing at $299."
+      "what": "The Scale card leads with $199.50, a Save 50% badge and $399 sitting next to it. The 50% is a first-year deal for new customers who buy an annual plan by Dec 31, and the footnote puts annual billing at $299. Three prices, one plan -- and a buyer budgeting off the card is budgeting off year one."
+    },
+    {
+      "labId": "loop-subscriptions",
+      "step": 2,
+      "quote": "flat monthly plans, $0 per-order fees, free migration",
+      "what": "Loop's headline promises no per-order fees. Further down, the plan cards list 15¢ per loyalty order on Starter and 10¢ on Pro. The FAQ squares it by saying there's no flat per-order fee, which is true, and also the kind of sentence you only write after someone has asked."
+    },
+    {
+      "labId": "shopify",
+      "step": 9,
+      "context": [2],
+      "quote": "Try Shopify free for 3 days, no credit card required.",
+      "what": "The sales-channels page sells the three-day trial and stops there. The pricing page finishes the sentence: then $1 a month for three months. Not a scandal. Just a buyer who meets the second half of the offer later than the first."
     }
   ],
-  "stealThis": "Keep one source of truth for price and trial terms and render it everywhere. If a headline promise has a footnote exception, move the exception into the headline.",
-  "test": {
-    "change": "Show the exact trial and price terms next to every start button, instead of only on the pricing page.",
-    "primaryMetric": "trial-to-paid rate",
-    "guardrail": "signup starts",
-    "decisionRule": "Ship if signup starts hold steady and billing-related support contacts fall over four weeks."
-  },
-  "trend": "Pricing pages keep accumulating layers: a headline, an annual discount, a trial, a usage fee, a footnote. Each layer is another place for two numbers to disagree. Expect the vendors that want trust to publish one worked total at a stated volume instead of leaving the buyer to add the layers up."
+  "bill": "For the buyer, it's a surprise on the first invoice, or the thirteenth. For the company, it's the support ticket that opens with \"I was told\", the refund request, and a customer who now reads every footnote you write. My guess is the cheapest discount in software is the one you never have to explain.",
+  "keep": "One price per plan, stored in one place, with every page reading from it.",
+  "bury": "Any headline that needs a footnote to stay true. If the footnote is the real deal, promote it.",
+  "mondayMove": "Put the full terms in one line next to every Start button: trial length, what you pay after, and the annual price. Watch billing tickets for a month, and roll it back if signup starts drop.",
+  "prognosis": "Expect more pages to publish one worked total -- here's what you'd pay at your size -- instead of leaving buyers to add up the layers. The first ones to do it get to look honest by default, which is cheaper than looking honest on appeal."
 }
