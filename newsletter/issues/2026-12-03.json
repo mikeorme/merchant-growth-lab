@@ -1,40 +1,40 @@
 {
-  "number": 1,
+  "number": 2,
   "date": "2026-12-03",
-  "title": "Say the price once",
-  "pattern": "Three tools in our survey state the same offer two ways on the same site. A reader who notices has to decide which version to believe, and a careful buyer will ask.",
+  "title": "Most popular or recommended",
+  "pattern": "Four tools in our survey tag one pricing plan as the one to pick, but they use two different claims. 'Most Popular' says what other buyers did. 'Recommended' says what the vendor wants. A reader may trust the first more, and only the first is a statement that could be checked.",
   "examples": [
-    {
-      "labId": "loop-subscriptions",
-      "step": 2,
-      "quote": "flat monthly plans, $0 per-order fees, free migration",
-      "what": "Loop's pricing page opens with a promise of no per-order fees, then lists 15¢ per loyalty order on Starter and 10¢ on Pro, plus a percentage of transactions on both. (On a later look, its FAQ spells out that the promise means no flat per-order fee.)"
-    },
-    {
-      "labId": "shopify",
-      "step": 2,
-      "quote": "Try 3 days free, then $1/month for 3 months.",
-      "what": "Shopify's pricing page says what you pay after the trial: $1 a month for the first three months."
-    },
-    {
-      "labId": "shopify",
-      "step": 9,
-      "quote": "Try Shopify free for 3 days, no credit card required.",
-      "what": "Shopify's sales-channels page offers the same trial but says nothing about the $1 a month that follows."
-    },
     {
       "labId": "bigcommerce",
       "step": 2,
-      "quote": "Scale plan: Starting at $399/month (or $299/month billed annually)",
-      "what": "BigCommerce's Scale card shows $199.50 a month billed annually, marked Save 50% against $399, while the footnote puts annual billing at $299."
+      "quote": "Most Popular",
+      "what": "BigCommerce puts the tag on the Scale card, described as for businesses scaling operations across channels, markets, or catalogs, priced from $399."
+    },
+    {
+      "labId": "recharge",
+      "step": 2,
+      "quote": "MOST POPULAR",
+      "what": "Recharge's tag sits above Scale at $499/mo, the plan whose button reads TALK TO US. The Starter plan at $149/mo carries TRY FOR FREE."
+    },
+    {
+      "labId": "klaviyo",
+      "step": 2,
+      "quote": "RECOMMENDED",
+      "what": "Klaviyo uses the vendor-voice tag above its Marketing plan, with the line Scale across channels. Turn traffic into repeat customers."
+    },
+    {
+      "labId": "squarespace",
+      "step": 2,
+      "quote": "Recommended",
+      "what": "Squarespace tags its Core plan at $29/mo as Recommended, next to a GET STARTED button."
     }
   ],
-  "stealThis": "Keep one source of truth for price and trial terms and render it everywhere. If a headline promise has a footnote exception, move the exception into the headline.",
+  "stealThis": "If you tag a plan Most Popular, be ready to show the share of buyers behind it, and check that the tagged plan has a button a buyer can click without talking to sales. If you cannot back the claim, Recommended is the more honest word, and you can say for whom.",
   "test": {
-    "change": "Show the exact trial and price terms next to every start button, instead of only on the pricing page.",
-    "primaryMetric": "trial-to-paid rate",
-    "guardrail": "signup starts",
-    "decisionRule": "Ship if signup starts hold steady and billing-related support contacts fall over four weeks."
+    "change": "Swap the plan tag from Recommended to Most Popular, or the reverse, on the pricing page only.",
+    "primaryMetric": "paid conversion on the tagged plan",
+    "guardrail": "overall paid conversion",
+    "decisionRule": "Ship the variant that lifts tagged-plan conversion without lowering overall paid conversion after four weeks."
   },
-  "trend": "Pricing pages keep accumulating layers: a headline, an annual discount, a trial, a usage fee, a footnote. Each layer is another place for two numbers to disagree. Expect the vendors that want trust to publish one worked total at a stated volume instead of leaving the buyer to add the layers up."
+  "trend": "Plan tags are cheap and every vendor has one. Interpretation: as buyers get used to them, the tag alone may do less, and the vendors that add a reason (for whom, and why) may stand out from the ones that only add a label."
 }
