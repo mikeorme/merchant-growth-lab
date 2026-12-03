@@ -1,0 +1,363 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Lightspeed sells itself as a POS and payments platform for in-person businesses in retail, hospitality and golf, with online selling attached. The About page frames it as serving the businesses that define local communities.",
+    "keyPoints": [
+     "Home h1: 'POS & PAYMENTS PLATFORM', with 'Sell in person and online from one connected platform'.",
+     "Three verticals are served by separate sites sections: Retail, Restaurant and Golf.",
+     "Home carousel includes a 'Not a retailer' route.",
+     "About: 'Lightspeed empowers the businesses at the heart of our communities'."
+    ],
+    "gaps": [
+     "Signup and demo-request paths were not reached."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "A POS-plus-payments core sold per vertical, with wholesale, inventory, insights, AI, capital and eCommerce as extensions. Golf has its own tee-sheet product.",
+    "keyPoints": [
+     "Retail nav lists 14 store types from Apparel to Sporting goods.",
+     "Other nav entries: Golf, eCommerce, Tee Sheet, Reporting & Intelligence, Hardware.",
+     "Platform nav: Website & App, Integrations, Partner Program, NuORDER by Lightspeed, Toolkit."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Retail POS",
+       "Sell in person and online, manage locations and suppliers, built-in wholesale"
+      ],
+      [
+       "Restaurant POS",
+       "Menus, floor plans, online, tableside and QR ordering"
+      ],
+      [
+       "Golf POS and Tee sheet",
+       "Pro shop and F&B POS, bookings and tee sheet"
+      ],
+      [
+       "Lightspeed Payments",
+       "Card payments with reconciliation, unified with the POS"
+      ],
+      [
+       "Open API",
+       "Build custom workflows"
+      ],
+      [
+       "Capital",
+       "Business funding with flexible repayment"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Retail shows three monthly tiers and a card-present rate, but every tier button says 'Contact sales'. Golf has no list price, only a quote and a processing-savings claim.",
+    "keyPoints": [
+     "The pricing nav link from the home page resolved to Golf pricing, not Retail.",
+     "Retail prices are in USD per month and vary by country selector.",
+     "Page footnote: prices reflect Lightspeed Retail (X-Series) and additional service fees may apply.",
+     "Page meta description says 'try it for free today', but no tier offers a trial button."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Price"
+     ],
+     "rows": [
+      [
+       "Basic",
+       "89 USD /mo"
+      ],
+      [
+       "Core",
+       "149 USD /mo"
+      ],
+      [
+       "Plus",
+       "289 USD /mo"
+      ],
+      [
+       "Card-present payments",
+       "2.6%+ 10c"
+      ]
+     ]
+    },
+    "gaps": [
+     "The annual price after the 'save up to 18%' toggle was not rendered in the text."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "Lightspeed packages its own offer as a three-step plan ladder with add-on rows and a custom multi-location lane. Merchants get loyalty and wholesale tools more than storefront merchandising.",
+    "keyPoints": [
+     "Tiers differ by row: AI Doc Import, NuORDER Catalog and Purchase Orders are marked Add-on or Included.",
+     "An annual toggle reads 'Annually (save up to 18%)'.",
+     "Multi-location buyers are sent to a call for a custom plan.",
+     "Merchant tools shown: in-store and online loyalty, built-in Lightspeed eCommerce, reports.",
+     "Golf adds a promotional engine, dynamic pricing and email marketing."
+    ],
+    "gaps": [
+     "Collections, search and recommendation tools were not shown."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "The marketing text points to an open API and a long integrations directory, but no developer documentation was reached.",
+    "keyPoints": [
+     "Retail page: 'Open API' to build custom workflows; API access is a feature row on the pricing table.",
+     "The integrations directory has filters across more than 50 categories.",
+     "Site stack: Cloudflare, PHP and Google Tag Manager, with Intercom and Datadog scripts."
+    ],
+    "gaps": [
+     "No API reference, changelog or SDK pages were found in the top-level nav."
+    ]
+   },
+   {
+    "id": "design",
+    "title": "Design",
+    "summary": "Bold uppercase headlines, white and near-black blocks and one red accent (#e81c1c). Measured type and buttons differ between home and pricing.",
+    "keyPoints": [
+     "Same accent #e81c1c on home, golf and retail pricing.",
+     "Body text is 16px on home and 18px on pricing; h1 is 46px on pricing.",
+     "Retail pricing buttons have a 30px radius; the golf pricing page showed no measured button.",
+     "Sticky header on all measured pages.",
+     "Merchant design control: 'highly customizable system' on the home page; no theme tooling surveyed."
+    ],
+    "gaps": [
+     "No screenshots were viewed; mobile and dark mode not assessed."
+    ]
+   },
+   {
+    "id": "company",
+    "title": "Company presentation",
+    "summary": "A scale-and-longevity story: GTV, location count and years in business. The location count is dated differently across pages.",
+    "keyPoints": [
+     "$98.1B processed in GTV in fiscal 2026, with a footnote that GTV is not revenue.",
+     "Home footnote: ~150,000 customer locations as of March 31, 2025; product and About pages: ~146K as of June 30, 2026.",
+     "Over 200 Michelin-starred restaurants cited on the Restaurant page.",
+     "About page links to a newsroom, investor relations and careers."
+    ],
+    "gaps": [
+     "The home count is a year older than the others, and higher."
+    ]
+   }
+  ]
+ },
+ "signupPath": "The capture followed the nav through home, pricing, products, platform, company, resources and customers, but did not reach a signup page, so no form was seen. Pricing tiers end in 'Contact sales', home and product pages offer 'Request a quote' and 'See how it works', and the retail page links a 'Free trial'. What any of them asks for was not observed.",
+ "signupEnd": "No signup step was captured. Calls to action seen: 'Contact sales', 'Request a quote', 'Get a quote', 'Free trial'; none was followed.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home and Retail pages name the job: sell in person and online from one connected platform; separate pages for restaurant and golf.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Product pages describe features and an integrations directory is public; no product screens or demo reached, a free trial link exists.",
+   "step": 3
+  },
+  "pricing_transparency": {
+   "score": 3,
+   "evidence": "Retail plans show $89, $149 and $289 a month and a 2.6%+ 10c card-present rate, but every tier ends in 'Contact sales' and golf pricing is quote-only.",
+   "step": 7
+  },
+  "product_breadth": {
+   "score": 4,
+   "evidence": "Retail, restaurant and golf each get their own POS page with named modules; the nav also lists eCommerce, Hardware and Reporting.",
+   "step": 3
+  },
+  "platform_depth": {
+   "score": 3,
+   "evidence": "Open API is mentioned and API access is a plan row; a large integrations directory is listed, but no API reference was reached.",
+   "step": 9
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Signup flow was not reached.",
+   "step": 1
+  },
+  "friction": {
+   "score": null,
+   "evidence": "Cannot tell from the surveyed pages.",
+   "step": 1
+  },
+  "trust": {
+   "score": null,
+   "evidence": "Cannot tell from the surveyed pages.",
+   "step": 1
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Cannot tell from the surveyed pages.",
+   "step": 1
+  },
+  "states": {
+   "score": null,
+   "evidence": "Cannot tell from the surveyed pages.",
+   "step": 1
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Cannot tell from the surveyed pages.",
+   "step": 1
+  },
+  "value_prop_clarity": {
+   "score": 4,
+   "evidence": "'POS & PAYMENTS PLATFORM' headline with 'Sell in person and online from one connected platform'.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "Specific customer figures (Ordering is 80% faster, inventory workflows 50% faster) and $98.1B GTV with a footnote, but the location count differs by page.",
+   "step": 1
+  },
+  "persuasion_integrity": {
+   "score": 4,
+   "evidence": "No countdowns; footnotes define GTV and say it is not revenue. A promo bar for an NRF event is the main pressure.",
+   "step": 3
+  },
+  "cta_logic": {
+   "score": 3,
+   "evidence": "'See how it works' and 'Request a quote' sit side by side on home and product pages; pricing tiers all route to sales.",
+   "step": 7
+  },
+  "company_narrative": {
+   "score": 3,
+   "evidence": "Community-business story is consistent, but the home page says ~150,000 locations while product and About pages say ~146K.",
+   "step": 1
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Three retail tiers with registers, payments, wholesale and AI Doc Import broken out by row; add-on versus included marked per tier.",
+   "step": 7
+  },
+  "offer_architecture": {
+   "score": 4,
+   "evidence": "Basic, Core and Plus ladder, an annual toggle (save up to 18%), add-ons, and a custom multi-location plan via a call.",
+   "step": 7
+  },
+  "merchant_merch_tools": {
+   "score": 3,
+   "evidence": "Loyalty, wholesale catalog (NuORDER) and reporting are listed; no collections, search or recommendation tooling shown for merchants.",
+   "step": 7
+  },
+  "visual_craft": {
+   "score": 3,
+   "evidence": "Heavy-weight uppercase headlines on white and near-black with a single red accent; not viewed in an image.",
+   "step": 1
+  },
+  "system_coherence": {
+   "score": 3,
+   "evidence": "Measured: h1 16px on home versus 46px on pricing, button radius 30px on retail pricing; the same accent #e81c1c throughout.",
+   "step": 7
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Cannot tell from the surveyed pages.",
+   "step": 1
+  }
+ },
+ "read": {
+  "summary": "A mature POS vendor with specific proof figures and three real vertical sites, undermined by number drift between pages and a pricing path that ends in sales on every tier.",
+  "pros": [
+   "Retail prices are published per tier, with the card-present rate.",
+   "Footnotes define GTV and date the location count.",
+   "Separate pages per vertical with specific modules.",
+   "Plan table marks Add-on versus Included per row."
+  ],
+  "cons": [
+   "Home says ~150,000 locations as of March 2025; other pages say ~146K as of June 2026.",
+   "Meta description offers a free trial; pricing tiers only offer 'Contact sales'.",
+   "The home page's pricing link opened Golf pricing, not Retail.",
+   "No developer docs reached from the top-level nav."
+  ],
+  "howItSells": "Sells scale and breadth: GTV, location counts, Michelin-starred restaurants, then customer stories with percentage gains. Pushes quote and sales routes over self-serve.",
+  "copy": [
+   "Footnote the date of every scale figure.",
+   "Mark each plan row as Add-on or Included."
+  ],
+  "avoid": [
+   "Leaving an older footnote count live on the home page.",
+   "Promising a trial in metadata while every button says contact sales."
+  ],
+  "tactics": [
+   "social_proof",
+   "authority"
+  ],
+  "confidence": "medium",
+  "unknowns": [
+   "What the free trial and quote forms ask for.",
+   "Annual price after the toggle.",
+   "Whether API docs exist outside the top nav.",
+   "Mobile experience."
+  ],
+  "hypothesis": {
+   "statement": "Replacing 'Contact sales' on the Basic tier with a start-free-trial button will raise started trials from retail pricing visitors.",
+   "metric": "Trial starts per retail pricing page visitor",
+   "guardrail": "Qualified sales conversations and trial-to-paid rate",
+   "decisionRule": "Ship if trial starts rise over two weeks and sales conversations do not fall below the agreed floor."
+  },
+  "subjects": {
+   "merchandising": {
+    "summary": "A clear three-tier ladder with row-level add-ons, but no self-serve purchase path.",
+    "pros": [
+     "Tiers differ visibly by row.",
+     "Annual discount toggle.",
+     "Custom multi-location lane."
+    ],
+    "cons": [
+     "Every tier ends in 'Contact sales'.",
+     "Merchant-side merchandising tools are thin in the text."
+    ]
+   },
+   "design": {
+    "summary": "Consistent accent and heavy headlines; measured type size changes between pages.",
+    "pros": [
+     "One red accent throughout.",
+     "Clear tier layout on pricing."
+    ],
+    "cons": [
+     "Body text 16px on home, 18px on pricing.",
+     "Not checked on mobile."
+    ]
+   }
+  }
+ },
+ "claims": [
+  {
+   "text": "Ordering is 80% faster for Squash Blossom",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "Over 200 Michelin-starred restaurants rely on Lightspeed",
+   "verdict": "plausible",
+   "step": 8,
+   "evidenceStep": null
+  },
+  {
+   "text": "Find the plan that's right for you and try it for free today",
+   "verdict": "unsupported",
+   "step": 7,
+   "evidenceStep": null
+  },
+  {
+   "text": "Switching to Lightspeed is easy.",
+   "verdict": "unsupported",
+   "step": 3,
+   "evidenceStep": null
+  }
+ ]
+}
