@@ -43,4 +43,11 @@ const md = [...(art('header.jpg') ? [`![](${art('header.jpg')})`, ''] : []), `# 
 if (issue.prognosis) md.push('', `**Prognosis.** ${issue.prognosis}`);
 const base = file.replace(/\.json$/, '');
 fs.writeFileSync(base + '.html', h.join('')); fs.writeFileSync(base + '.md', md.join('\n') + '\n');
+// Email copy: Gmail's send tool drops remote images, so the email carries them as inline attachments (cid:attN, in this order).
+const files = artFiles(issue).filter((f) => fs.existsSync(path.join(artDir(issue.date), f)));
+let email = h.join('');
+files.forEach((f, n) => { email = email.split(artUrl(issue.date, f)).join(`cid:att${n}`); });
+fs.writeFileSync(base + '.email.html', email);
+const sha = (f) => execFileSync('shasum', ['-a', '256', f]).toString().split(' ')[0];
+fs.writeFileSync(base + '.attachments.json', JSON.stringify(files.map((f) => { const abs = path.join(artDir(issue.date), f); return { filename: f, mimeType: 'image/jpeg', inline: true, content: `sha256:${sha(abs)}:${abs}` }; }), null, 2) + '\n');
 console.log(`SUBJECT: [Draft] ${issue.subject}`);
