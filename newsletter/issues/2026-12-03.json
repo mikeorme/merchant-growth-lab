@@ -2,12 +2,32 @@
   "number": 1,
   "date": "2026-12-03",
   "title": "Say the price once",
-  "pattern": "Three tools in our survey state the same offer two ways on the same site. A reader who notices has to pick which version to believe, and it is usually the cheaper-sounding one they remember when the first bill lands.",
+  "pattern": "Three tools in our survey state the same offer two ways on the same site. A reader who notices has to decide which version to believe, and a careful buyer will ask.",
   "examples": [
-    { "labId": "loop-subscriptions", "step": 2, "quote": "flat monthly plans, $0 per-order fees, free migration", "what": "Loop's pricing page opens with a promise of no per-order fees, then lists 15¢ per loyalty order on Starter and 10¢ on Pro, plus a percentage of transactions on both." },
-    { "labId": "shopify", "step": 2, "quote": "Try 3 days free, then $1/month for 3 months.", "what": "Shopify's pricing page says what you pay after the trial: $1 a month for the first three months." },
-    { "labId": "shopify", "step": 9, "quote": "Try Shopify free for 3 days, no credit card required.", "what": "Shopify's sales-channels page offers the same trial but says nothing about the $1 a month that follows." },
-    { "labId": "bigcommerce", "step": 2, "quote": "Scale plan: Starting at $399/month (or $299/month billed annually)", "what": "BigCommerce's Scale card shows $199.50 a month billed annually, marked Save 50% against $399, while the footnote puts annual billing at $299." }
+    {
+      "labId": "loop-subscriptions",
+      "step": 2,
+      "quote": "flat monthly plans, $0 per-order fees, free migration",
+      "what": "Loop's pricing page opens with a promise of no per-order fees, then lists 15¢ per loyalty order on Starter and 10¢ on Pro, plus a percentage of transactions on both. (On a later look, its FAQ spells out that the promise means no flat per-order fee.)"
+    },
+    {
+      "labId": "shopify",
+      "step": 2,
+      "quote": "Try 3 days free, then $1/month for 3 months.",
+      "what": "Shopify's pricing page says what you pay after the trial: $1 a month for the first three months."
+    },
+    {
+      "labId": "shopify",
+      "step": 9,
+      "quote": "Try Shopify free for 3 days, no credit card required.",
+      "what": "Shopify's sales-channels page offers the same trial but says nothing about the $1 a month that follows."
+    },
+    {
+      "labId": "bigcommerce",
+      "step": 2,
+      "quote": "Scale plan: Starting at $399/month (or $299/month billed annually)",
+      "what": "BigCommerce's Scale card shows $199.50 a month billed annually, marked Save 50% against $399, while the footnote puts annual billing at $299."
+    }
   ],
   "stealThis": "Keep one source of truth for price and trial terms and render it everywhere. If a headline promise has a footnote exception, move the exception into the headline.",
   "test": {

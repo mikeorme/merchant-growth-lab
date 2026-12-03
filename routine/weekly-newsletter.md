@@ -10,7 +10,7 @@ You are producing one issue of **Offer Autopsy**, a weekly newsletter for produc
 5. If something blocks you (preflight fails, no good pattern, verification keeps failing after 3 attempts), send ONE short plain note to the same mailbox saying what blocked the issue, then stop. Do not send a weak issue.
 
 ## Steps
-1. **Setup.** `npm ci`, then `node scripts/preflight.mjs` (stop per rule 5 if it fails). If a file `newsletter/issues/<date within the last 5 days>.json` already exists, stop: this week's issue was already made. Today's date is the America/Denver date.
+1. **Setup.** `npm ci`, then `node scripts/preflight.mjs` (stop per rule 5 if it fails). If a file `newsletter/issues/<date within the last 5 days>.json` already exists, stop: this week's issue was already made. (Exception: if the task prompt says TEST RUN, skip this check.) Today's date is the America/Denver date.
 2. **Price & Promise Changes (Pricing Watch).**
    ```bash
    git clone --depth 1 https://github.com/mikeorme/teardown-engine /tmp/te
