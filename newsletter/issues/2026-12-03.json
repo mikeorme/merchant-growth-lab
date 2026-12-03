@@ -4,6 +4,7 @@
   "subject": "$399, $299 or $199.50? Yes.",
   "preheader": "Your buyers believe the headline. Your invoice believes the footnote.",
   "title": "When the pricing page argues with itself",
+  "headerPrompt": "A cheerful vintage upright vacuum cleaner sprouting small airplane wings, lifting off a runway made from a giant paper price tag; tiny fine-print squiggles spill off the edge of the tag like confetti, and a small magnifying glass hovers over them.",
   "anecdote": "In the late summer of 1992, Hoover's British arm made an offer simple enough for a bus shelter: buy any Hoover worth £100 or more, get two free return flights. People did the math faster than Hoover had. Vacuum cleaners left the shops by the carload, many bought by people who already owned one, and the flights turned out to sit behind a redemption process full of hurdles. Years of complaints and court cases followed, and three executives lost their jobs.\n\nThe poster was the promise. The paperwork was the price. Customers remembered which one they'd been sold.\n\nPricing pages run the same play on a smaller stage, usually with a footnote instead of a form.",
   "anecdoteFacts": [
     "Hoover UK free flights promotion began in 1992: two free return flights for buying a Hoover product worth at least £100 (Wikipedia 'Hoover free flights promotion'; Inc.; The Hustle).",
@@ -28,7 +29,9 @@
     {
       "labId": "shopify",
       "step": 9,
-      "context": [2],
+      "context": [
+        2
+      ],
       "quote": "Try Shopify free for 3 days, no credit card required.",
       "what": "The sales-channels page sells the three-day trial and stops there. The pricing page finishes the sentence: then $1 a month for three months. Not a scandal. Just a buyer who meets the second half of the offer later than the first."
     }

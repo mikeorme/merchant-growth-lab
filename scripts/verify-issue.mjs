@@ -27,6 +27,7 @@ if (!issue.subject || issue.subject.length < 5 || issue.subject.length > 50) fai
 if (!issue.preheader || issue.preheader.length < 30 || issue.preheader.length > 110) fail('preheader must be 30 to 110 characters');
 if (words(issue.anecdote) < 50 || words(issue.anecdote) > 160) fail(`anecdote must be 50 to 160 words, has ${words(issue.anecdote)}`);
 if (!Array.isArray(issue.anecdoteFacts)) fail('anecdoteFacts missing: list each real-world claim in the anecdote and why you are sure of it (empty list only if the scene is plainly hypothetical)');
+if (!issue.headerPrompt || issue.headerPrompt.length < 40) fail('headerPrompt missing: one whimsical scene that sums up the issue, no text, no real brands or people');
 for (const k of ['bluf', 'bill', 'keep', 'bury', 'mondayMove']) if (!issue[k] || String(issue[k]).length < 20) fail(`${k} missing or too short`);
 const exs = issue.exhibits ?? [];
 if (exs.length < 2 || exs.length > 4) fail(`needs 2 to 4 exhibits, has ${exs.length}`);
