@@ -39,6 +39,21 @@ const banned = [/\bour (survey|dataset|research|data|analysis)\b/i, /\bin our\b/
 const shown = { subject: issue.subject, preheader: issue.preheader, title: issue.title, anecdote: issue.anecdote, bluf: issue.bluf, bill: issue.bill, keep: issue.keep, bury: issue.bury, mondayMove: issue.mondayMove, prognosis: issue.prognosis ?? '', ...Object.fromEntries(exs.map((e, i) => [`exhibit${i + 1}.what`, e.what])) };
 for (const [k, v] of Object.entries(shown)) for (const re of banned) { const m = String(v ?? '').match(re); if (m) fail(`${k}: reads like methodology or an AI tell ("${m[0]}"); rewrite it in the editor's voice`); }
 
+// Sentence construction (newsletter/VOICE.md, "Sentence patterns that read as machine-written").
+const tells = [[/\bmade \w+ enough (that|to)\b/i, 'appositive "made X enough that" tail'], [/,\s*so (soften|say|promote|move|fix|cut|drop|change|put|keep) (it|so|them)\b/i, 'imperative tag after a comma'], [/\bit's not [^.,;]+, it's\b/i, '"it\'s not X, it\'s Y"'], [/\bisn't an? [^.]{1,40}\.\s+it's an?\b/i, '"X isn\'t a Y. It\'s a Z."']];
+const sentenceFields = Object.entries(shown).filter(([k]) => !['subject', 'title'].includes(k));
+let dashes = 0, shortOnes = [];
+for (const [k, v] of sentenceFields) {
+  const text = String(v ?? '');
+  dashes += (text.match(/ -- /g) ?? []).length;
+  for (const [re, why] of tells) if (re.test(text)) fail(`${k}: ${why}; write it out as a full sentence with its reason`);
+  const sents = (text.replace(/\n+/g, ' ').match(/[^.!?]+[.!?]+["”’)]*/g) ?? []).map((x) => x.trim()).filter(Boolean);
+  for (let n = 1; n < sents.length; n++) { const a = sents[n - 1].toLowerCase().split(/\s+/).slice(0, 2).join(' '), b = sents[n].toLowerCase().split(/\s+/).slice(0, 2).join(' '); if (a === b && a.split(' ').length === 2) fail(`${k}: two sentences in a row start "${sents[n].split(/\s+/).slice(0, 2).join(' ')}" (a parallel construction); merge them into one sentence`); }
+  if (!['keep', 'bury'].includes(k)) for (const x of sents) { const w = x.replace(/["“”'‘’()]/g, '').split(/\s+/).filter(Boolean).length; if (w < 6) shortOnes.push(`${k}: "${x}"`); }
+}
+if (dashes > 1) fail(`${dashes} spaced double hyphens; use at most one per issue`);
+if (shortOnes.length > 1) fail(`more than one sentence under six words (fragments read as machine-written): ${shortOnes.join(' | ')}`);
+
 let corpus = '';
 const liveJobs = [];
 for (const [i, e] of exs.entries()) {

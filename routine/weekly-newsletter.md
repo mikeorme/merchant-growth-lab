@@ -19,7 +19,7 @@ You are producing one issue of **Offer Autopsy**, a weekly newsletter for produc
      "subject": "Under 40 characters. A hook, not a summary. (The renderer adds [Draft].)",
      "preheader": "40 to 100 characters of email preview text that pays off the subject without repeating it.",
      "title": "A human, descriptive headline that says what happens. Not a slogan, not a topic label.",
-     "headerPrompt": "One whimsical scene that sums up the issue for the header illustration: concrete objects doing something, a visual pun on the anecdote is good. No text, no real brands, logos or people (the script adds the house style).",
+     "headerPrompt": "One odd but exact arrangement of ordinary, inanimate objects that sums up the issue (see Header illustrations in VOICE.md). No faces, eyes or limbs on objects, no characters or mascots, no text, real brands, logos or people. Describe the objects and their arrangement only; the script picks the medium from the issue number.",
      "anecdote": "60 to 130 words, one to three short paragraphs separated by a blank line. A true, well-known story from history, sports, music, film, food or retail, or a plainly hypothetical everyday scene, that makes the reader feel the problem before any pricing page appears. End with a short turn to the subject. Never invent a fact, number, quote or person.",
      "anecdoteFacts": ["Each real-world claim in the anecdote and the well-known source you are sure of. Never shown to readers. If a detail is shaky, make the anecdote vaguer rather than more precise."],
      "bluf": "Two or three sentences: what this does to the buyer, who does it, and what to do about it.",

@@ -14,14 +14,24 @@ export const artDir = (date) => path.join(root, 'site/public/newsletter', date);
 export const artUrl = (date, f) => `${PAGES}/newsletter/${date}/${f}`;
 export const artFiles = (issue) => ['header.jpg', ...issue.exhibits.map((_, i) => `exhibit-${i + 1}.jpg`)];
 
-const STYLE = 'Whimsical digital illustration for an email newsletter header, wide landscape (1536x1024). Soft pastel palette (teal, cream, coral), clean flat shapes with a gentle grain texture, playful editorial style, a little empty space at the top. Absolutely no text, letters, numbers, logos, brand names or real people anywhere in the image.';
+// One real medium per issue, rotated by issue number, so the headers don't share one generated look.
+const MEDIA = [
+  'a two-color risograph print (one dark ink and one bright spot color on off-white paper) with visible grain and slight misregistration',
+  'a black ink editorial cartoon with loose crosshatching and a single flat wash of color, like a mid-century magazine spot illustration',
+  'a cut-paper collage photographed flat on a table: real paper textures, torn and scissor-cut edges, small natural shadows',
+  'a linocut print in black and one accent color, with carved marks and uneven ink coverage',
+  'an isometric technical drawing in white line on blueprint paper, with faint construction lines',
+  'a staged still-life photograph of real physical objects on a plain seamless backdrop, soft daylight, shallow depth of field'
+];
+export const mediumFor = (n) => MEDIA[(Math.max(1, Number(n) || 1) - 1) % MEDIA.length];
+const RULES = 'Wide landscape (1536x1024), a header for an email newsletter. One central idea, asymmetric composition, generous empty space, the honest imperfections of the medium. No anthropomorphism: no faces, eyes, smiles or limbs on objects, no characters or mascots. Use at most two or three colors that suit the medium; avoid soft pastel teal, cream and coral. Absolutely no text, letters, numbers, logos, brand names or real people.';
 const CODEX = process.env.CODEX_BIN || '/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex';
 
 async function header(issue) {
   if (!issue.headerPrompt || issue.headerPrompt.length < 40) throw new Error('issue.headerPrompt missing: describe one whimsical scene that sums up the issue (objects and action, no text, no real brands or people)');
   if (!fs.existsSync(CODEX)) throw new Error(`Codex CLI not found at ${CODEX}: the header image can only be made on the owner's Mac (ChatGPT app installed and signed in)`);
   const work = fs.mkdtempSync(path.join(os.tmpdir(), 'oa-header-'));
-  const prompt = `Use your built-in image_gen tool (not the CLI fallback) to generate ONE image, then copy the generated file into the current directory as header.png and reply with only its path. Image: ${issue.headerPrompt} ${STYLE}`;
+  const prompt = `Use your built-in image_gen tool (not the CLI fallback) to generate ONE image, then copy the generated file into the current directory as header.png and reply with only its path. Image: ${issue.headerPrompt} Medium: ${mediumFor(issue.number)}. ${RULES}`;
   execFileSync(CODEX, ['exec', '--skip-git-repo-check', '-s', 'workspace-write', '-C', work, prompt], { stdio: ['ignore', 'ignore', 'inherit'], timeout: 600000 });
   const png = path.join(work, 'header.png');
   if (!fs.existsSync(png)) throw new Error('Codex finished but no header.png was produced');
@@ -45,6 +55,29 @@ async function shots(issue) {
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 }).catch(() => {});
     await page.waitForTimeout(2500);
     for (const t of [/accept all/i, /^accept$/i, /i agree/i, /got it/i, /^ok$/i]) { const b = page.getByRole('button', { name: t }).first(); if (await b.isVisible({ timeout: 300 }).catch(() => false)) { await b.click({ timeout: 1000 }).catch(() => {}); break; } }
+    // Open collapsed FAQ answers and accordions (never links), so a quote inside one can be shown.
+    await page.evaluate(() => { document.querySelectorAll('details').forEach((d) => { d.open = true; }); }).catch(() => {});
+    for (const b of await page.locator('button[aria-expanded="false"], [role="button"][aria-expanded="false"]').all()) {
+      if (await b.evaluate((el) => !!el.closest('a') || !el.closest('main, section, [class*="faq" i], [id*="faq" i]')).catch(() => true)) continue;
+      const hit = await b.evaluate((el, q) => { const n = (t) => (t ?? '').replace(/\s+/g, ' ').toLowerCase(); const id = el.getAttribute('aria-controls'); const panel = id ? document.getElementById(id) : el.parentElement; return !!panel && n(panel.textContent).includes(n(q)); }, e.quote).catch(() => false);
+      if (hit) { await b.click({ timeout: 1500 }).catch(() => {}); await page.waitForTimeout(600); }
+    }
+    // Custom accordions: if the quote sits inside a container clipped to (near) zero height, click the heading just before that container.
+    const toggled = await page.evaluate((q) => {
+      const n = (t) => (t ?? '').replace(/\s+/g, ' ').trim().toLowerCase();
+      const el = [...document.querySelectorAll('body *')].filter((x) => n(x.textContent).includes(n(q))).sort((a, b) => a.textContent.length - b.textContent.length)[0];
+      if (!el) return false;
+      for (let a = el.parentElement; a && a !== document.body; a = a.parentElement) {
+        const st = getComputedStyle(a);
+        if (/(hidden|clip)/.test(st.overflow + st.overflowY) && a.getBoundingClientRect().height < Math.max(8, el.getBoundingClientRect().height - 2)) {
+          const head = a.previousElementSibling ?? a.parentElement?.firstElementChild;
+          if (head && head !== a && !head.closest('a')) { head.click(); return true; }
+          return false;
+        }
+      }
+      return false;
+    }, e.quote).catch(() => false);
+    if (toggled) await page.waitForTimeout(900);
     // Find the smallest visible element whose text contains the quote, highlight it, and frame it.
     const box = await page.evaluate((q) => {
       const norm = (t) => (t ?? '').replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim().toLowerCase();

@@ -2,29 +2,29 @@
   "number": 1,
   "date": "2026-12-03",
   "subject": "$399, $299 or $199.50? Yes.",
-  "preheader": "Your buyers believe the headline. Your invoice believes the footnote.",
+  "preheader": "BigCommerce, Loop and Shopify each describe one offer in two different ways on their own sites.",
   "title": "When the pricing page argues with itself",
-  "headerPrompt": "A cheerful vintage upright vacuum cleaner sprouting small airplane wings, lifting off a runway made from a giant paper price tag; tiny fine-print squiggles spill off the edge of the tag like confetti, and a small magnifying glass hovers over them.",
-  "anecdote": "In the late summer of 1992, Hoover's British arm made an offer simple enough for a bus shelter: buy any Hoover worth £100 or more, get two free return flights. People did the math faster than Hoover had. Vacuum cleaners left the shops by the carload, many bought by people who already owned one, and the flights turned out to sit behind a redemption process full of hurdles. Years of complaints and court cases followed, and three executives lost their jobs.\n\nThe poster was the promise. The paperwork was the price. Customers remembered which one they'd been sold.\n\nPricing pages run the same play on a smaller stage, usually with a footnote instead of a form.",
+  "headerPrompt": "An old upright vacuum cleaner riding an airport baggage carousel among ordinary suitcases, with a long paper luggage tag tied to its handle; the tag is blank except for a dense block of tiny, unreadable fine print along its bottom edge.",
+  "anecdote": "In August 1992, Hoover's British division started advertising a deal that fit comfortably on a poster: spend £100 or more on a Hoover product and get two free return flights to Europe, and later to America as well. A lot of people noticed that the flights were worth more than the vacuum cleaners, and they bought vacuum cleaners they didn't need. The poster didn't mention the redemption process, which came with forms, deadlines and travel conditions that many customers never got through, and the complaints turned into court cases that ran for years before Hoover's American parent fired three of the executives involved.\n\nI think about that promotion whenever a pricing page puts one number in large type and a different one in the small print, because the distance between what the large type promises and what the small print charges is where most of the trouble on pricing pages starts.",
   "anecdoteFacts": [
-    "Hoover UK free flights promotion began in 1992: two free return flights for buying a Hoover product worth at least £100 (Wikipedia 'Hoover free flights promotion'; Inc.; The Hustle).",
-    "Demand far exceeded projections; redemption was made difficult; complaints and legal cases ran for years (same sources).",
-    "Hoover's US parent fired three senior executives over it (Time, 1993; Wikipedia).",
-    "'Many bought by people who already owned one' is the widely reported pattern of buyers purchasing vacuums only for the flights (The Hustle, Wikipedia)."
+    "Hoover UK free flights promotion began in August 1992: two free return flights for buying a Hoover product worth at least £100; extended to US flights in November 1992 (Wikipedia 'Hoover free flights promotion'; The Hustle; Inc.).",
+    "Buyers bought vacuums mainly for the flights, which were worth more than the purchase (same sources).",
+    "Redemption involved application forms, deadlines and restrictive travel conditions; complaints and legal cases ran for years (same sources).",
+    "Maytag, Hoover's US parent, fired three senior Hoover Europe executives (Time, 1993; Wikipedia)."
   ],
-  "bluf": "When a pricing page states one price up top and another in the fine print, buyers plan around the friendlier number and meet the other one on the invoice. BigCommerce, Loop and Shopify each do a version of it. Pick one number per plan and put it next to every button.",
+  "bluf": "BigCommerce, Loop and Shopify each describe the same offer differently in different places on their own websites. A buyer plans around whichever version they read first, which is usually the cheaper-sounding one, so the simplest fix is to state one price for each plan and repeat it wherever there's a signup button.",
   "exhibits": [
     {
       "labId": "bigcommerce",
       "step": 2,
       "quote": "Scale plan: Starting at $399/month (or $299/month billed annually)",
-      "what": "The Scale card leads with $199.50, a Save 50% badge and $399 sitting next to it. The 50% is a first-year deal for new customers who buy an annual plan by Dec 31, and the footnote puts annual billing at $299. Three prices, one plan -- and a buyer budgeting off the card is budgeting off year one."
+      "what": "The Scale plan card shows $199.50 a month, with $399 struck through beside it and a badge reading Save 50%. That price is a first-year discount for new customers who buy an annual plan by Dec 31, and a footnote further down the page puts the regular annual rate at $299 a month, so anyone budgeting from the card is budgeting from a price that lasts twelve months."
     },
     {
       "labId": "loop-subscriptions",
       "step": 2,
       "quote": "flat monthly plans, $0 per-order fees, free migration",
-      "what": "Loop's headline promises no per-order fees. Further down, the plan cards list 15¢ per loyalty order on Starter and 10¢ on Pro. The FAQ squares it by saying there's no flat per-order fee, which is true, and also the kind of sentence you only write after someone has asked."
+      "what": "Loop's pricing page says near the top that its plans come with \"$0 per-order fees,\" and the plan cards below it list a charge of 15¢ per loyalty order on Starter and 10¢ on Pro. The FAQ reconciles the two by explaining that Loop doesn't charge a flat fee on every order, which is accurate, although I suspect that answer was written because enough customers asked."
     },
     {
       "labId": "shopify",
@@ -33,12 +33,12 @@
         2
       ],
       "quote": "Try Shopify free for 3 days, no credit card required.",
-      "what": "The sales-channels page sells the three-day trial and stops there. The pricing page finishes the sentence: then $1 a month for three months. Not a scandal. Just a buyer who meets the second half of the offer later than the first."
+      "what": "Shopify's sales-channels page advertises a three-day free trial and says nothing else about price. The pricing page completes the offer by explaining that after the three days you pay $1 a month for three months, so neither page is wrong, but a buyer who starts from the channels page finds out what comes after the trial only once they're in it."
     }
   ],
-  "bill": "For the buyer, it's a surprise on the first invoice, or the thirteenth. For the company, it's the support ticket that opens with \"I was told\", the refund request, and a customer who now reads every footnote you write. My guess is the cheapest discount in software is the one you never have to explain.",
-  "keep": "One price per plan, stored in one place, with every page reading from it.",
-  "bury": "Any headline that needs a footnote to stay true. If the footnote is the real deal, promote it.",
-  "mondayMove": "Put the full terms in one line next to every Start button: trial length, what you pay after, and the annual price. Watch billing tickets for a month, and roll it back if signup starts drop.",
-  "prognosis": "Expect more pages to publish one worked total -- here's what you'd pay at your size -- instead of leaving buyers to add up the layers. The first ones to do it get to look honest by default, which is cheaper than looking honest on appeal."
+  "bill": "A buyer pays for it with an invoice that doesn't match what they expected, either the first one or the one that arrives when a first-year discount runs out. The company usually hears about it through support tickets that begin with \"I was told,\" then through refund requests, and after that through customers who read everything it publishes with a bit more suspicion. My guess is that a discount which has to be explained after the sale costs more in support time and goodwill than it earned.",
+  "keep": "One price for each plan, kept in a single place that every page on the site pulls from.",
+  "bury": "Headline claims that are only true once you've read the footnote. If the footnote holds the real price, it belongs in the headline.",
+  "mondayMove": "Put the complete terms in one line beside every signup button: how long the trial lasts, what it costs afterward, and what the annual price is. Then watch billing-related support tickets for a month, and roll the change back if signups drop.",
+  "prognosis": "I expect more companies to publish a single worked example of what a store of a given size actually pays each month, rather than leaving buyers to add up the discounts and fees on their own. The companies that do it first will look more honest than their competitors without having changed a single price."
 }

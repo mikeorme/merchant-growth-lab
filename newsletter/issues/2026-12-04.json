@@ -2,39 +2,39 @@
   "number": 2,
   "date": "2026-12-04",
   "subject": "Most popular with whom?",
-  "preheader": "One badge is a statistic, the other is an opinion. Only one of them came with a checkout button.",
+  "preheader": "Recharge labels a plan Most Popular and gives it a single button that says TALK TO US.",
   "title": "Most Popular, Recommended, and the plan you can't buy",
-  "headerPrompt": "Two waiters at a tiny diner counter, each holding up a different paper badge on a stick toward a puzzled customer: one badge shows a crowd of little stick figures, the other a single raised thumb. Behind them a tall roadside sign with an endless scoreboard of tally marks, and a velvet rope blocking the best-looking menu item.",
-  "anecdote": "For decades McDonald's signs kept a running tally of burgers sold, updated like a scoreboard, until sometime in the mid-'90s the count stopped and the signs settled on \"Billions and Billions Served.\" Nobody demanded an audit. That's social proof at its purest: a claim about other people's choices, made big enough that you stop checking.\n\nNow picture a waiter leaning in. \"I'd go with the halibut tonight.\" Maybe it's great. Maybe the kitchen over-ordered halibut. Anyone who read Anthony Bourdain on ordering fish on a Monday knows to wonder which.\n\nPricing pages employ both waiters.",
+  "headerPrompt": "A restaurant table seen from directly above with one open menu on it; two small paper flags on toothpicks are stuck into the menu, one beside an ordinary dish and the other beside a dish hidden under a closed silver cloche that has a small padlock on its handle.",
+  "anecdote": "For decades, McDonald's signs kept a running count of how many hamburgers the company had sold. In 1994 it stopped updating the number and settled on \"Billions and Billions Served,\" which nobody has ever asked the company to prove. That sign works because it tells you what other customers did, and most people are more comfortable following a crowd than making a choice alone.\n\nA waiter who tells you the halibut is very good tonight is doing something different, because he's giving you his own opinion, and you can weigh it against whatever you know about the kitchen (anyone who has read Anthony Bourdain on ordering fish on a Monday knows to wonder about it). Pricing pages use both kinds of recommendation, and buyers don't always notice which one they're being given.",
   "anecdoteFacts": [
-    "McDonald's signs displayed a running count of hamburgers sold and stopped updating it around 1994, settling on 'Billions and Billions Served' (Marketplace 2017; Mashed citing The New York Times).",
-    "Anthony Bourdain's Kitchen Confidential (2000) famously advised against ordering fish on a Monday.",
-    "The waiter and halibut scene is plainly hypothetical ('picture')."
+    "McDonald's signs showed a running count of hamburgers sold and stopped updating it in 1994, settling on 'Billions and Billions Served' (Marketplace 2017; Mashed citing The New York Times).",
+    "Anthony Bourdain's Kitchen Confidential (2000) advised against ordering fish on a Monday.",
+    "The waiter and halibut scene is plainly hypothetical."
   ],
-  "bluf": "Most Popular is a claim about other buyers; Recommended is the vendor talking. Either badge only helps if the buyer can act on it, and Recharge puts Most Popular on a plan whose only button is TALK TO US. Tag a plan someone can buy today, and say who it's for.",
+  "bluf": "\"Most Popular\" is a claim about what other buyers chose, while \"Recommended\" is the vendor's own opinion, and either label only helps if the buyer can act on it right away. Recharge puts Most Popular on a plan whose only button says TALK TO US, so the plan it steers people toward is one they can't buy without a sales conversation. If you label a plan, label one that people can buy on the spot, and say who it's meant for.",
   "exhibits": [
     {
       "labId": "recharge",
       "step": 2,
       "quote": "MOST POPULAR",
-      "what": "Recharge crowns Scale, at $499/mo, the most popular plan, then gives it exactly one button: TALK TO US. Even the cheaper Starter plan's TRY FOR FREE opens a seven-field request form. The plan every visitor is told to want starts with a meeting."
+      "what": "Recharge labels its Scale plan, at $499/mo, as the most popular one, and the only button on that card says TALK TO US. Even the cheaper Starter plan's TRY FOR FREE button opens a seven-field request form rather than an account, which means a buyer who follows the page's advice ends up waiting for a call."
     },
     {
       "labId": "bigcommerce",
       "step": 2,
       "quote": "Most Popular",
-      "what": "BigCommerce puts Most Popular on Scale and stacks a Save 50% badge and a $199.50 first-year price on the same card. Two nudges at once: the crowd likes it, and it's on sale. Subtle it isn't, but at least the two badges agree with each other."
+      "what": "BigCommerce also puts Most Popular on its Scale plan, on the same card as a Save 50% badge and a first-year price of $199.50. Both labels push the buyer the same way, and the card has a button that starts a free trial, so someone who takes the hint can act on it immediately."
     },
     {
       "labId": "klaviyo",
       "step": 2,
       "quote": "RECOMMENDED",
-      "what": "Klaviyo goes with the vendor's voice: RECOMMENDED, over its Marketing plan, with a line about what it's for -- \"Scale across channels.\" It's an opinion and it reads like one, which turns out to be oddly disarming."
+      "what": "Klaviyo uses Recommended instead, above its Marketing plan, with a short line about who the plan is for (\"Scale across channels\"). It's plainly the company's own opinion, and because it doesn't pretend to be anything more than that, I found it easier to trust than a popularity claim with no number behind it."
     }
   ],
-  "bill": "A Most Popular badge on a sales-only plan turns a buyer who was ready to pay into a calendar invite. Some will take the meeting. My guess is more will open the next tab.\n\nAnd a popularity claim nobody can check is a small loan against trust. Fine, until someone asks to see the number.",
-  "keep": "A badge on a plan someone can buy today, with a reason attached: who it's for, or what most stores your size pick.",
-  "bury": "Most Popular on anything behind a sales call. If you can't produce the number, you're recommending -- so say Recommended, and say for whom.",
-  "mondayMove": "Click your own badge. If the plan it sits on leads to a form or a calendar, move the badge to your best self-serve plan, then watch paid signups on that plan for four weeks with total revenue as the guardrail.",
-  "prognosis": "Badges cost nothing, so every page has one, and a sign everyone has stops getting read. The next move is a badge with a reason, like \"most popular with stores your size.\" Specific beats loud."
+  "bill": "When the most popular plan requires a sales call, a buyer who was ready to pay gets a meeting request instead. Some of them will book the call, but I'd expect a fair number to open a competitor's pricing page while they wait. A popularity label also borrows a little of the buyer's trust, and it keeps that trust only as long as nobody asks how popular the plan really is.",
+  "keep": "A label on a plan someone can buy today, with a reason attached, such as who the plan suits or what most stores of a given size choose.",
+  "bury": "Most Popular on a plan that's only available through sales. If you can't back the claim with a number, call the plan Recommended and say who it's recommended for.",
+  "mondayMove": "Click your own label and see where it takes you. If the labeled plan leads to a form or a booking page, move the label to your best self-serve plan, and compare paid signups on that plan over the next four weeks with total revenue as the guardrail.",
+  "prognosis": "Because labels are free to add, nearly every pricing page has one now, and buyers have started to skim past them. I think the labels that keep working will be the specific ones, like \"most popular with stores your size,\" because they give the buyer a reason instead of a nudge."
 }
