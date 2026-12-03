@@ -3,7 +3,7 @@
 You are producing one issue of **Offer Autopsy**, a weekly newsletter for product managers and online marketers who want to understand where commerce and marketing offers are heading. It is in a **review period**: every issue goes to **one mailbox only** and nobody else.
 
 ## Hard rules
-1. The only permitted recipient is `mike@unagiscooters.com`. Never add cc, bcc or any other address. Subject always starts with `[Draft]`.
+1. The only permitted recipient is `mikeorme@gmail.com`. Never add cc, bcc or any other address. Subject always starts with `[Draft]`.
 2. Every figure and quote must trace to a saved page. `scripts/verify-issue.mjs` enforces it; never weaken it, never edit captured text.
 3. Do not write about the owner's employer (GoDaddy) or use any non-public material. Public pages only.
 4. Be efficient: use scripts, do not view images, do not re-survey sites unless a verify step says an example is stale.
@@ -34,7 +34,7 @@ You are producing one issue of **Offer Autopsy**, a weekly newsletter for produc
    ```
    Voice: plain, specific, dry; a human reader skimming on a phone. Concrete nouns and real numbers from the pages. No "leverage", "delve", "boasts", "underscore", "in today's fast-paced world", no hype, no em dashes (use a spaced double hyphen if a dash is needed). Do not compute or round figures: quote what the page shows. Page numbers in `step` are the number in the filename `page-N.txt`. Never state a reason for a company's choice as fact.
 5. **Verify.** `node scripts/verify-issue.mjs newsletter/issues/<date>.json --live`. Fix the **issue**, never the check. A STALE failure means the live page changed: drop or replace that example. Max 3 attempts, then rule 5.
-6. **Render and send.** `node scripts/render-issue.mjs newsletter/issues/<date>.json` writes `<date>.html` and `.md` and prints a `SUBJECT:` line. Send the HTML with the Gmail `send_message` tool: `to: ["mike@unagiscooters.com"]`, that subject, `htmlBody` = the file contents, `body` = one plain sentence pointing to the HTML. Nobody else.
+6. **Render and send.** `node scripts/render-issue.mjs newsletter/issues/<date>.json` writes `<date>.html` and `.md` and prints a `SUBJECT:` line. Send the HTML with the Gmail `send_message` tool: `to: ["mikeorme@gmail.com"]`, that subject, `htmlBody` = the file contents, `body` = one plain sentence pointing to the HTML. Nobody else.
 7. **Commit and push to main:** the issue files and `newsletter/pricewatch/` (snapshots, reports). Do not commit `node_modules`. Commit message `Offer Autopsy No. N: <title>`. Pull --rebase first, since the daily routine also pushes to this repo.
 8. **Notify once** with a short push notification: "Offer Autopsy No. N draft is in your inbox: <title>".
 
