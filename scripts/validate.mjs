@@ -10,6 +10,7 @@ const dims = new Set(rubric.lenses.flatMap((l) => l.dimensions.map((d) => d.id))
 const vExp = ajv.compile(readJson(path.join(root, 'data/schema/experience.schema.json')));
 const vBrief = ajv.compile(readJson(path.join(root, 'data/schema/brief.schema.json')));
 
+const has = (corpus, tok) => new RegExp('(?<![\\d.])' + tok.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?!\\d|\\.\\d*[1-9]|[kmb]\\b)').test(corpus); // whole-figure match: $9 must not match $99 or $9.50, but $15 may match $15.00 and $100 must not match $100K
 let bad = 0;
 const fail = (m) => { console.error('FAIL', m); bad++; };
 const ids = new Set();
@@ -37,10 +38,10 @@ for (const f of fs.existsSync(path.join(root, 'data/experiences')) ? fs.readdirS
   // every price, percentage, count and colour in a summary, key point or table cell must appear in this site's saved text or signals.
   const stripC = (t) => t.toLowerCase().replace(/(\d),(?=\d{3})/g, '$1').replace(/([$€£])\s+(?=\d)/g, '$1'); // sites often split a price across lines: '$' then '17'
   const corpusText = stripC(Object.values(pageText).join(' ') + ' ' + JSON.stringify((d.steps ?? []).map((st) => st.signals ?? {})) + ' ' + JSON.stringify(d.navMap ?? []));
-  const specifics = (t) => stripC(t).match(/[$€£]\d[\d]*(?:\.\d+)?|\d+(?:\.\d+)?(?:%|¢)|\d+\.\d+|\b\d{3,}\b|#[0-9a-f]{6}/g) ?? [];
+  const specifics = (t) => stripC(t).match(/[$€£]\d[\d]*(?:\.\d+)?[kmb]?\b|\d+(?:\.\d+)?(?:%|¢)|\d+\.\d+|\b\d{3,}\b|#[0-9a-f]{6}/g) ?? [];
   for (const sec of d.dossier?.sections ?? []) {
     const strings = [sec.summary, ...sec.keyPoints, ...(sec.table ? sec.table.rows.flat() : []), ...(sec.gaps ?? [])];
-    for (const str of strings) for (const tok of specifics(str)) if (!corpusText.includes(tok)) fail(`${f}: dossier ${sec.id} cites "${tok}", not found in captured text or signals: "${str.slice(0, 70)}"`);
+    for (const str of strings) for (const tok of specifics(str)) if (!has(corpusText, tok)) fail(`${f}: dossier ${sec.id} cites "${tok}", not found in captured text or signals: "${str.slice(0, 70)}"`);
     if (sec.table) for (const r of sec.table.rows) if (r.length !== sec.table.columns.length) fail(`${f}: dossier ${sec.id} table row width mismatch`);
   }
   if (d.status === 'evaluated' && d.surveyMode === 'full' && !d.dossier) fail(`${f}: full survey evaluated without a dossier`);
