@@ -877,7 +877,13 @@
     "unknowns": [
       "Per-product prices.",
       "Signup path."
-    ]
+    ],
+    "hypothesis": {
+      "statement": "Showing a starting price on the pricing page, matching the search snippet, will raise demo requests from pricing visitors.",
+      "metric": "Demo-request rate from the pricing page",
+      "guardrail": "Qualified-lead share and sales call volume",
+      "decisionRule": "Ship if demo requests rise by a pre-agreed margin over two weeks and qualified share holds."
+    }
   },
   "claims": [
     {

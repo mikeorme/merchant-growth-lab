@@ -818,7 +818,13 @@
     "unknowns": [
       "Signup form contents.",
       "Email and RCS pricing in full."
-    ]
+    ],
+    "hypothesis": {
+      "statement": "Putting the per-message rate beside the plan price and replacing '$0/mo' with the $49 minimum spend will raise trial starts.",
+      "metric": "Pricing-page trial-start rate",
+      "guardrail": "Trial-to-paid conversion",
+      "decisionRule": "Ship if trial starts hold or rise over two weeks and trial-to-paid does not fall."
+    }
   },
   "claims": [
     {
