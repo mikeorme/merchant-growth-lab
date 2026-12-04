@@ -1,0 +1,148 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Postscript sells SMS-first retention marketing for Shopify brands, now framed as an 'agentic' multichannel platform spanning SMS, RCS and email.",
+        "keyPoints": [
+          "Homepage h1: 'Retention, Rebuilt', with an AI-era rebuild story.",
+          "The SMS page claims 20,000+ brands and 38x ROI on SMS spend.",
+          "Compliance is a lead selling point, with TCPA litigation risk of $500 to $2,000 per send."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Published tiered SMS plans with per-message rates, plus an AI plan and add-ons; carrier fees pass through on their own line.",
+        "keyPoints": [
+          "Starter $0/mo with a $49 monthly minimum spend, Growth $100/mo, Professional $500/mo (marked Most Popular).",
+          "SMS rates fall by tier: $0.009, $0.008 and $0.007 per SMS.",
+          "Postscript AI Plan is $699/mo.",
+          "Free trial gives a $100 credit during the first 30 days."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "SMS rate"
+          ],
+          "rows": [
+            [
+              "Starter",
+              "$0/mo ($49 monthly minimum spend)",
+              "$0.009/SMS"
+            ],
+            [
+              "Growth",
+              "$100/mo",
+              "$0.008/SMS"
+            ],
+            [
+              "Professional",
+              "$500/mo",
+              "$0.007/SMS"
+            ],
+            [
+              "Postscript AI Plan",
+              "$699/mo",
+              "per message $0.003 \u2013 $0.30"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Postscript merchandises its own offer as a volume ladder where higher fixed fees buy lower message rates, anchored by a badge on the $500 tier. Merchant tools are messaging and acquisition tools, not catalogue tools.",
+        "keyPoints": [
+          "The Professional tier is badged Most Popular.",
+          "Add-ons: Postscript Plus (managed service) and CashBack (redeemable incentives with A/B testing).",
+          "Merchant-facing growth tools: onsite opt-in, keywords, segments.",
+          "No catalogue, search or recommendation tooling."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A public developer site covers getting started, webhooks, a JavaScript SDK, tutorials and a headless section.",
+        "keyPoints": [
+          "The nav also lists integrations, a partner programme and directory.",
+          "Next.js front end on Netlify."
+        ],
+        "gaps": [
+          "API reference depth and rate limits were not read."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The home and pricing pages carry 'Start Free Trial' buttons, but the lite survey did not click through to the signup form. Per the pricing FAQ, a trial gives a $100 credit for the first 30 days. What the form asks for was not reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and SMS page name the job: profitable SMS retention programs.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Plan prices, per-message rates and carrier-fee averages are published; the Contact us tier is the exception.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Public developer docs with webhooks, a JS SDK and a headless section; scope not read.",
+      "step": 4
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "38x ROI and 20,000+ brands are shown but unsourced; BFCM uptime is specific.",
+      "step": 5
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three SMS tiers with a Most Popular badge plus AI plan and add-ons.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A clear, published rate card for SMS with an AI plan layered on top. The pitch leans on compliance and ROI figures that are not sourced.",
+    "pros": [
+      "Plan prices and per-message rates are on the page.",
+      "The pricing FAQ states what a trial credit covers."
+    ],
+    "cons": [
+      "Headline ROI and brand counts have no source on the page.",
+      "The 'Starter $0/mo' label sits next to a $49 monthly minimum spend."
+    ],
+    "howItSells": "Sells risk reduction and ROI: compliance playbooks, a big ROI figure, and a ladder that rewards volume.",
+    "copy": [
+      "Pair the plan price with the per-message rate."
+    ],
+    "avoid": [
+      "A $0 label beside a minimum spend."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Signup form contents.",
+      "Email and RCS pricing in full."
+    ]
+  },
+  "claims": [
+    {
+      "text": "Compliance shouldn\u2019t be scary\u2014or slow you down.",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "We ship in weeks what legacy platforms scope in quarters.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

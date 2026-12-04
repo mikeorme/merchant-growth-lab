@@ -1,0 +1,1231 @@
+{
+  "id": "bold-subscriptions",
+  "name": "Bold Subscriptions",
+  "category": "subscription-commerce",
+  "url": "https://boldcommerce.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-04",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://apps.shopify.com/customer-pricing?irclickid=&irgwc=1&partner=4177337&affpt=excluded&utm_channel=affiliates&utm_source=4177337-impact&utm_medium=cpa&iradid=1061744",
+    "clicks": 2,
+    "from": "pricing",
+    "fields": [
+      {
+        "type": "select",
+        "label": "Change your language"
+      }
+    ],
+    "alternatives": [],
+    "submit": [],
+    "consent": [
+      "Resources Privacy policy FAQ Tutorial",
+      "This app needs access to the following data to work on your store. Learn why in the developer's privacy policy .",
+      "Terms of service"
+    ],
+    "pageHeightPx": 4281,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "760,000+ Online Merchants Have Installed Apps Bold's Built for Shopify",
+      "url": "https://boldcommerce.com/",
+      "screenshot": "shots/bold-subscriptions/step-1.webp",
+      "textFile": "data/captures/bold-subscriptions/page-1.txt",
+      "elapsedMs": 9767,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Built for the buy-again.",
+        "h2: The growth you're looking for is already in your customer list.",
+        "h3: Too many customers never come back.",
+        "h3: The ones who do aren't buying often enough.",
+        "h3: And when they do, they're not spending what they could.",
+        "h2: 6 apps built to win alone. Unstoppable together.",
+        "h3: rePete",
+        "h3: Subscriptions",
+        "h3: Upsell",
+        "h3: Custom Pricing",
+        "h3: Memberships",
+        "h3: Discounts",
+        "h2: Single apps add. The Bold App Stack compounds.",
+        "h3: More repeat customers",
+        "h3: More orders, more often",
+        "h3: At higher value",
+        "h3: Shopify Plus Certified",
+        "h2: We see what single-store tools never can.",
+        "h2: One app is a tool. A combination is a Maximizer. The Bold App Stack compounds.",
+        "h3: VIP pricing for subscribers",
+        "h3: Turn cancelled subscribers into repeat customers.",
+        "h3: Increase value per subscription",
+        "h2: Built to play well with everything you already run.",
+        "h3: Shopify Flow",
+        "h2: Read what's working.",
+        "h3: Custom Equine Nutrition",
+        "h3: Blind Barrels: Untapping Recurring Revenue",
+        "h3: Repete: Built on Bold",
+        "h2: Turn one-time buyers into forever customers.",
+        "h3: Products",
+        "h3: Company",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Explore apps",
+        "Learn more →",
+        "Facebook f",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "With the best App Suite for repeat commerce and over a decade of ecommerce experience Bold has the tech online retailers need to gain a competitive advantage.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "degular-display",
+            "body": "sharp-sans",
+            "distinct": [
+              "sharp-sans",
+              "degular-display"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#fafafa",
+            "#ffffff",
+            "#000a29",
+            "#29006b"
+          ],
+          "accents": [
+            "#29006b",
+            "#ff0088"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 50,
+          "videos": 6,
+          "svgs": 16,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9396,
+          "domNodes": 687,
+          "domContentLoadedMs": 3011,
+          "loadMs": 4497
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Bold Discounts"
+          ],
+          "links": 48
+        }
+      },
+      "mobileScreenshot": "shots/bold-subscriptions/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Best Custom Pricing App for Shopify Checkout. Now with Quantity Breaks",
+      "url": "https://boldcommerce.com/shopify/custom-pricing",
+      "screenshot": "shots/bold-subscriptions/step-2.webp",
+      "textFile": "data/captures/bold-subscriptions/page-2.txt",
+      "elapsedMs": 18474,
+      "clicks": 0,
+      "via": "nav: Bold Custom Pricing",
+      "headings": [
+        "h1: Deliver the right price to every customer",
+        "h2: Most pricing apps let you set one price and call it done.",
+        "h3: Pricing that rewards loyalty",
+        "h3: Volume discounts that compound",
+        "h3: Wholesale without a separate storefront",
+        "h3: Move customers up the ladder",
+        "h2: Price every customer the right way.",
+        "h3: Customer Tags",
+        "h3: Product Pricing Groups",
+        "h3: Quantity Breaks",
+        "h3: Detailed Pricing",
+        "h3: Auto-Tagging",
+        "h3: Shopify POS",
+        "h2: Native pricing. No hacks. No friction.",
+        "h2: Pricing isn't just a transaction. It's a retention tool.",
+        "h3: Loyalty tiers that upgrade automatically",
+        "h3: Subscription pricing integration",
+        "h3: Membership pricing integration",
+        "h3: Country-specific pricing",
+        "h2: Plans that scale with your customer groups.",
+        "h2: Common questions",
+        "h3: How does auto-tagging work?",
+        "h3: Can I offer both quantity breaks and customer-specific pricing?",
+        "h3: Does Custom Pricing work with Bold Subscriptions and Bold Memberships?",
+        "h3: Is there a limit on the number of pricing catalogs or groups I can have?",
+        "h3: Can I import pricing via CSV?",
+        "h3: Does Custom Pricing work with Shopify POS?",
+        "h3: Is there a free trial?",
+        "h2: Ready to deliver the right price to every customer?",
+        "h3: Products",
+        "h3: Company",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Install free on Shopify →",
+        "Start 14-day free trial",
+        "Is there a free trial?",
+        "Try Bold Custom Pricing Free →",
+        "Facebook f",
+        "Contact"
+      ],
+      "prices": [
+        "CT PAGE Protein Powder — Vanilla 2kg Retail price $89.99 Your VIP price $74.99 QUANTITY BREAK PRICING 1-4",
+        "— Vanilla 2kg Retail price $89.99 Your VIP price $74.99 QUANTITY BREAK PRICING 1-4 units $74.99 each 5-9",
+        "VIP price $74.99 QUANTITY BREAK PRICING 1-4 units $74.99 each 5-9 units $69.99 each 10+ units $64.99 each",
+        "ITY BREAK PRICING 1-4 units $74.99 each 5-9 units $69.99 each 10+ units $64.99 each VIP pricing active · M",
+        "units $74.99 each 5-9 units $69.99 each 10+ units $64.99 each VIP pricing active · Member since Jan 2024 A",
+        "ive · Member since Jan 2024 Automatically applied 67% HIGHER SPEND PER ORDER COMPARED TO NEW CUSTOMERS",
+        "HOPIFY CHECKOUT — VIP CUSTOMER Protein Powder × 5 $349.95 VIP tier pricing (–17%) −$59.95 Quantity break (5",
+        "MER Protein Powder × 5 $349.95 VIP tier pricing (–17%) −$59.95 Quantity break (5+ units) −$25.00 Shippi",
+        "otein Powder × 5 $349.95 VIP tier pricing (–17%) −$59.95 Quantity break (5+ units) −$25.00 Shipping Free T",
+        "pricing (–17%) −$59.95 Quantity break (5+ units) −$25.00 Shipping Free Total $265.00 Prices applied at log",
+        "tity break (5+ units) −$25.00 Shipping Free Total $265.00 Prices applied at login — no codes needed INCREAS",
+        "for 14 days. No credit card required. ESSENTIAL $29 /month 1 customer tag Unlimited Quantity Breaks Product",
+        "ols Start 14-day free trial MOST POPULAR STANDARD $69 /month 1–10 customer tags Everything in Essential Auto-t",
+        "on tier upgrade Start 14-day free trial COMPLETE $129 /month Unlimited customer tags Everything in Standard De"
+      ],
+      "description": "Retailers can offer Wholesale, B2B, Member Prices or VIP Price Levels on their stores. Quantity breaks, volume discounts, tiers, customer tagging + bulk prices.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "degular-display",
+            "body": "sharp-sans",
+            "distinct": [
+              "sharp-sans",
+              "degular-display"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#fafafa",
+            "#1d004d",
+            "#000a29"
+          ],
+          "accents": [
+            "#ff0088",
+            "#ff75ea"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "3.35544e+07px",
+          "buttonHeightPx": 40,
+          "images": 9,
+          "videos": 0,
+          "svgs": 69,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7750,
+          "domNodes": 774,
+          "domContentLoadedMs": 538,
+          "loadMs": 1736
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 7,
+          "badges": [
+            "Free",
+            "MOST POPULAR"
+          ],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [
+            "Volume discounts that compound",
+            "Whatever your pricing strategy, wholesale, VIP tiers, B2B accounts, or volume discounts, Bold is built to run it.",
+            "Start free for 14 days. No credit card required.",
+            "Discount by %, amount, fixed price",
+            "Start 14-day free trial",
+            "Start 14-day free trial"
+          ],
+          "links": 36
+        }
+      },
+      "mobileScreenshot": "shots/bold-subscriptions/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Recurring Orders and Subscriptions App for Shopify | Best Shopify Apps",
+      "url": "https://boldcommerce.com/shopify/subscriptions",
+      "screenshot": "shots/bold-subscriptions/step-3.webp",
+      "textFile": "data/captures/bold-subscriptions/page-3.txt",
+      "elapsedMs": 26848,
+      "clicks": 0,
+      "via": "nav: Bold Subscriptions",
+      "headings": [
+        "h1: Sell more to every subscriber",
+        "h2: Most subscription apps just process recurring billing.",
+        "h3: Subscription conversion rates",
+        "h3: Subscriber lifetime value",
+        "h3: Average order value",
+        "h3: Retention and churn recovery",
+        "h2: Offer subscriptions your way.",
+        "h3: Subscribe & Save MOST POPULAR",
+        "h3: Subscribe & Save",
+        "h3: Subscription Boxes",
+        "h3: Subscription Boxes",
+        "h3: Prepaid Subscriptions BOLD EXCLUSIVE",
+        "h3: Prepaid Subscriptions",
+        "h3: Pay-as-you-go",
+        "h3: Pay-as-you-go",
+        "h3: Build-a-Box INTEGRATION WITH EASY BUNDLE",
+        "h3: Build-a-Box",
+        "h3: Subscribers as Members",
+        "h3: Subscribers as Members",
+        "h2: Native checkout. No hacks. No friction.",
+        "h2: Give subscribers control. Reduce support tickets.",
+        "h2: Getting a subscriber is the start. Bold is built to maximize what happens next.",
+        "h3: Subscriber upsells & cross-sells",
+        "h3: Add-ons to every recurring order",
+        "h3: Dynamic discounts that reward loyalty",
+        "h3: Subscription bundles & build-a-box",
+        "h2: Most subscribers don't want to cancel. They just need a reason to stay.",
+        "h3: Flow 1",
+        "h3: Flow 2",
+        "h3: Retention response examples",
+        "h3: Also valuable: the data",
+        "h2: Stop losing subscribers to involuntary churn.",
+        "h2: Subscriptions aren't one-size-fits-all. Bold isn't either.",
+        "h2: Switching platforms shouldn't cost you a single subscriber.",
+        "h3: White-glove migration, free",
+        "h3: Zero downtime. Zero disruption.",
+        "h3: Support before, during, and after",
+        "h2: Plans that scale with your subscribers.",
+        "h2: See how Bold stacks up",
+        "h2: Common questions"
+      ],
+      "ctas": [
+        "Try free on Shopify →",
+        "30-day free trial",
+        "Talk to sales",
+        "Try Bold Subscriptions Free",
+        "Facebook f",
+        "Contact"
+      ],
+      "prices": [
+        "opify → Let's talk Bold Subscriptions — Dashboard $84.2k MRR ↑ 12.4% 2,841 ACTIVE SUBS ↑ 8.1% 94.2% RETEN",
+        "talk Bold Subscriptions — Dashboard $84.2k MRR ↑ 12.4% 2,841 ACTIVE SUBS ↑ 8.1% 94.2% RETENTION ↑ 3.2% R",
+        "Dashboard $84.2k MRR ↑ 12.4% 2,841 ACTIVE SUBS ↑ 8.1% 94.2% RETENTION ↑ 3.2% REVENUE — LAST 8 MONTHS ↑",
+        "board $84.2k MRR ↑ 12.4% 2,841 ACTIVE SUBS ↑ 8.1% 94.2% RETENTION ↑ 3.2% REVENUE — LAST 8 MONTHS ↑ +23% f",
+        "12.4% 2,841 ACTIVE SUBS ↑ 8.1% 94.2% RETENTION ↑ 3.2% REVENUE — LAST 8 MONTHS ↑ +23% from upsells $7.5B",
+        "94.2% RETENTION ↑ 3.2% REVENUE — LAST 8 MONTHS ↑ +23% from upsells $7.5B+ GMV PROCESSED 63M+ RECURRENCE",
+        "3.2% REVENUE — LAST 8 MONTHS ↑ +23% from upsells $7.5B+ GMV PROCESSED 63M+ RECURRENCES 41K+ BRANDS WHY",
+        "gh our other payment gateway — it had crept above 4% of revenue. Switching to Bold Subscriptions saved",
+        "OUT — SUBSCRIPTION ORDER Protein Powder — Monthly $54.99 Subscribe & Save discount (15%) −$8.25 Shipping F",
+        "owder — Monthly $54.99 Subscribe & Save discount (15%) −$8.25 Shipping Free Total today $46.74 Then $46",
+        "— Monthly $54.99 Subscribe & Save discount (15%) −$8.25 Shipping Free Total today $46.74 Then $46.74 ever",
+        "e discount (15%) −$8.25 Shipping Free Total today $46.74 Then $46.74 every month · Cancel anytime My Subsc",
+        "15%) −$8.25 Shipping Free Total today $46.74 Then $46.74 every month · Cancel anytime My Subscriptions Act",
+        "ng else We'd hate to lose you over price. Here's 10% off your next 3 orders, no commitment required.",
+        "vents 48 Auto-retried 48 Recovered on retry 1 31 (65%) Customer notified 17 Recovered via portal update",
+        "Cancelled after grace period 5 Revenue recovered $4,340 Manual work required $0 MEET REPETE Subscriptions",
+        "d 5 Revenue recovered $4,340 Manual work required $0 MEET REPETE Subscriptions are just one way to get",
+        "quired. Switch plans anytime as you grow. LAUNCH $24.99 /month +2% transaction fee Subscription Maximizers Custo",
+        "plans anytime as you grow. LAUNCH $24.99 /month +2% transaction fee Subscription Maximizers Customiza",
+        "ndard support 30-day free trial MOST POPULAR GROW $49.99 /month +1% transaction fee All Launch features, PLUS: Re",
+        "0-day free trial MOST POPULAR GROW $49.99 /month +1% transaction fee All Launch features, PLUS: Reduce",
+        "ransaction fee All Launch features, PLUS: Reduced 1% transaction fee Standard support 30-day free tria",
+        "tion fee Standard support 30-day free trial SCALE $74.99 /month +0.9% transaction fee All Grow features, PLUS: Re",
+        "rd support 30-day free trial SCALE $74.99 /month +0.9% transaction fee All Grow features, PLUS: Reduced",
+        "transaction fee All Grow features, PLUS: Reduced 0.9% transaction fee Standard support 30-day free tria"
+      ],
+      "description": "The Best Subscription and Recurring Payments App for Shopify Checkout. Upsells your ecommerce store's subscriptions shoppers at every subscriber touchpoint.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "degular-display",
+            "body": "sharp-sans",
+            "distinct": [
+              "sharp-sans",
+              "degular-display"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#fafafa",
+            "#1d004d",
+            "#000a29"
+          ],
+          "accents": [
+            "#ff0088",
+            "#ff75ea"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "3.35544e+07px",
+          "buttonHeightPx": 44,
+          "images": 45,
+          "videos": 0,
+          "svgs": 61,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 13760,
+          "domNodes": 1125,
+          "domContentLoadedMs": 1027,
+          "loadMs": 2181
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 8,
+          "badges": [
+            "MOST POPULAR",
+            "Free"
+          ],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [
+            "Subscribe & Save discount (15%)",
+            "Dynamic discounts that reward loyalty",
+            "Auto-apply discounts after a set number of orders. Your most loyal customers get rewarded — and have a stronger reason to stay subscribed.",
+            "10% off your next 3 orders",
+            "Offer a targeted discount",
+            "Results take time. Dynamic discounts that reward order milestones keep subscribers committed long enough to feel the difference."
+          ],
+          "links": 46
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "company",
+      "title": "Over 760,000 eCommerce Merchants Use The Apps Bold's Built for Shopify",
+      "url": "https://boldcommerce.com/about-bold",
+      "screenshot": "shots/bold-subscriptions/step-4.webp",
+      "textFile": "data/captures/bold-subscriptions/page-4.txt",
+      "elapsedMs": 32211,
+      "clicks": 0,
+      "via": "nav: About Us",
+      "headings": [
+        "h1: Meet Bold Commerce, The Repeat Commerce Company",
+        "h2: We see what single-store tools never can.",
+        "h2: Repeat commerce isn't a tactic. It's a strategy.",
+        "h3: Open-first by design.",
+        "h2: SIX apps. One mission.",
+        "h3: Bold Subscriptions",
+        "h3: Bold Upsell",
+        "h3: Bold Custom Pricing",
+        "h3: Bold Memberships",
+        "h3: Bold Discounts",
+        "h3: rePete",
+        "h2: Built in Winnipeg. Remote across North America.",
+        "h3: Winnipeg, Canada",
+        "h3: Founded 2012",
+        "h3: First Shopify front-end app developer",
+        "h3: Serving 180+ Countries",
+        "h3: Products",
+        "h3: Company",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Explore all apps",
+        "Facebook f",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Boasting the best repeat commerce app suite built for Shopify and over a decade of experience in online retailer Bold has the tech store owners are looking for.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "degular-display",
+            "body": "sharp-sans",
+            "distinct": [
+              "sharp-sans",
+              "degular-display"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 18,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#fafafa",
+            "#000a29",
+            "#ffffff",
+            "#0d042d"
+          ],
+          "accents": [
+            "#ff75ea",
+            "#000a29"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 4,
+          "videos": 0,
+          "svgs": 11,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4542,
+          "domNodes": 328,
+          "domContentLoadedMs": 853,
+          "loadMs": 1903
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Bold Discounts",
+            "Bold Discounts"
+          ],
+          "links": 32
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "resources",
+      "title": "Home | Bold Help Center",
+      "url": "https://support.boldcommerce.com/en/",
+      "screenshot": "shots/bold-subscriptions/step-5.webp",
+      "textFile": "data/captures/bold-subscriptions/page-5.txt",
+      "elapsedMs": 37722,
+      "clicks": 0,
+      "via": "nav: Support",
+      "headings": [
+        "h1: Need support? Explore options below or chat with Max instantly!"
+      ],
+      "ctas": [
+        "Demos"
+      ],
+      "prices": [],
+      "description": "Bold Help Center",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Poppins"
+            ]
+          },
+          "h1Px": 28,
+          "bodyPx": 16,
+          "bodyLineHeight": "25.6px",
+          "backgrounds": [
+            "#ffffff",
+            "#000a28",
+            "#580fb8",
+            "#00175b"
+          ],
+          "accents": [],
+          "textColor": "#1a1a1a",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 12,
+          "videos": 0,
+          "svgs": 12,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1550,
+          "domNodes": 387,
+          "domContentLoadedMs": 1462,
+          "loadMs": 1652
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "BOLD Discounts",
+            "Get help with BOLD Discounts"
+          ],
+          "links": 51
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Custom Pricing: Wholesale B2B - Wholesale B2B, VIP + Customer Group Pricing w/ Quantity Breaks | Shopify App S",
+      "url": "https://apps.shopify.com/customer-pricing?irclickid=&irgwc=1&partner=4177337&affpt=excluded&utm_channel=affiliates&utm_source=4177337-impact&utm_medium=cpa&iradid=1061744",
+      "screenshot": "shots/bold-subscriptions/step-6.webp",
+      "textFile": "data/captures/bold-subscriptions/page-6.txt",
+      "elapsedMs": 11268,
+      "clicks": 1,
+      "via": "click: \"Start 14-day free trial\"",
+      "headings": [
+        "h1: Custom Pricing: Wholesale B2B",
+        "h2: Featured images gallery",
+        "h2: One Store. Infinite Pricing Possibilities! Wholesale, B2B, VIP, Member, Quantity breaks, and more.",
+        "h2: Pricing",
+        "h3: $29 / month",
+        "h3: $69 / month",
+        "h3: $129 / month",
+        "h2: Reviews (534)",
+        "h2: Support",
+        "h3: Resources",
+        "h3: Developer",
+        "h3: Data access",
+        "h2: More apps like this",
+        "h2: Want to add an app?"
+      ],
+      "ctas": [
+        "Start for free",
+        "View demo store",
+        "Try Shopify free for 3 days"
+      ],
+      "prices": [
+        "r free Custom Pricing: Wholesale B2B Pricing From $29/month. Free trial available. Rating 4.4 (534) Developer",
+        "he plan that best fits your business. Essential $29 / month Great for simple VIP pricing or quantity breaks.",
+        "ually tag customers 14-day free trial Standard $69 / month Ideal for multiple wholesale price levels. Feat",
+        "o-tag notification) 14-day free trial Complete $129 / month Built for advanced wholesale / VIP programs. Fe"
+      ],
+      "description": "Shopify Merchants can offer Wholesale, B2B, Member Prices or VIP Price Levels on their stores with Bold's App. Quantity breaks, customer tagging + bulk pricing.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter var",
+            "body": "Inter var",
+            "distinct": [
+              "Inter var"
+            ]
+          },
+          "h1Px": 18,
+          "bodyPx": 16,
+          "bodyLineHeight": "20.3px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#fafaf9",
+            "#f5f5f4"
+          ],
+          "accents": [
+            "#4ade80"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 49,
+          "images": 38,
+          "videos": 0,
+          "svgs": 71,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4281,
+          "domNodes": 1297,
+          "domContentLoadedMs": 1529,
+          "loadMs": 3198
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 3,
+          "badges": [
+            "Free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "From $29/month. Free trial available.",
+            "Volume Discounts: Drive larger carts with tiered pricing for everyone or groups.",
+            "Bold Discounts",
+            "Volume discounts",
+            "Discount types",
+            "Volume discounts"
+          ],
+          "links": 83
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "select",
+            "label": "Change your language"
+          }
+        ],
+        "alternatives": [],
+        "submit": [],
+        "consent": [
+          "Resources Privacy policy FAQ Tutorial",
+          "This app needs access to the following data to work on your store. Learn why in the developer's privacy policy .",
+          "Terms of service"
+        ],
+        "pageHeightPx": 4281,
+        "passwordAsked": false
+      }
+    },
+    {
+      "n": 7,
+      "kind": "signup",
+      "title": "Custom Pricing: Wholesale B2B - Wholesale B2B, VIP + Customer Group Pricing w/ Quantity Breaks | Shopify App S",
+      "url": "https://apps.shopify.com/customer-pricing?irclickid=&irgwc=1&partner=4177337&affpt=excluded&utm_channel=affiliates&utm_source=4177337-impact&utm_medium=cpa&iradid=1061744",
+      "screenshot": "shots/bold-subscriptions/step-7.webp",
+      "textFile": "data/captures/bold-subscriptions/page-7.txt",
+      "elapsedMs": 16233,
+      "clicks": 2,
+      "via": "click: \"Is there a free trial?\"",
+      "headings": [
+        "h1: Custom Pricing: Wholesale B2B",
+        "h2: Featured images gallery",
+        "h2: One Store. Infinite Pricing Possibilities! Wholesale, B2B, VIP, Member, Quantity breaks, and more.",
+        "h2: Pricing",
+        "h3: $29 / month",
+        "h3: $69 / month",
+        "h3: $129 / month",
+        "h2: Reviews (534)",
+        "h2: Support",
+        "h3: Resources",
+        "h3: Developer",
+        "h3: Data access",
+        "h2: More apps like this",
+        "h2: Want to add an app?"
+      ],
+      "ctas": [
+        "Start for free",
+        "View demo store",
+        "Try Shopify free for 3 days"
+      ],
+      "prices": [
+        "r free Custom Pricing: Wholesale B2B Pricing From $29/month. Free trial available. Rating 4.4 (534) Developer",
+        "he plan that best fits your business. Essential $29 / month Great for simple VIP pricing or quantity breaks.",
+        "ually tag customers 14-day free trial Standard $69 / month Ideal for multiple wholesale price levels. Feat",
+        "o-tag notification) 14-day free trial Complete $129 / month Built for advanced wholesale / VIP programs. Fe"
+      ],
+      "description": "Shopify Merchants can offer Wholesale, B2B, Member Prices or VIP Price Levels on their stores with Bold's App. Quantity breaks, customer tagging + bulk pricing.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter var",
+            "body": "Inter var",
+            "distinct": [
+              "Inter var"
+            ]
+          },
+          "h1Px": 18,
+          "bodyPx": 16,
+          "bodyLineHeight": "20.3px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#fafaf9",
+            "#f5f5f4"
+          ],
+          "accents": [
+            "#4ade80"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 49,
+          "images": 38,
+          "videos": 0,
+          "svgs": 71,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4281,
+          "domNodes": 1297,
+          "domContentLoadedMs": 1529,
+          "loadMs": 3198
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 3,
+          "badges": [
+            "Free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "From $29/month. Free trial available.",
+            "Volume Discounts: Drive larger carts with tiered pricing for everyone or groups.",
+            "Bold Discounts",
+            "Volume discounts",
+            "Discount types",
+            "Volume discounts"
+          ],
+          "links": 83
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "select",
+            "label": "Change your language"
+          }
+        ],
+        "alternatives": [],
+        "submit": [],
+        "consent": [
+          "Resources Privacy policy FAQ Tutorial",
+          "This app needs access to the following data to work on your store. Learn why in the developer's privacy policy .",
+          "Terms of service"
+        ],
+        "pageHeightPx": 4281,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Support",
+      "href": "https://support.boldcommerce.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Let's talk",
+      "href": "https://boldcommerce.com/shopify/lets-talk",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Bold Subscriptions",
+      "href": "https://boldcommerce.com/shopify/subscriptions",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Bold Upsell",
+      "href": "https://boldcommerce.com/shopify/bold-upsell",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Bold Custom Pricing",
+      "href": "https://boldcommerce.com/shopify/custom-pricing",
+      "area": "footer",
+      "kind": "pricing"
+    },
+    {
+      "label": "Bold Discounts",
+      "href": "https://boldcommerce.com/shopify/bold-discounts",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "About Us",
+      "href": "https://boldcommerce.com/about-bold",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Careers",
+      "href": "https://boldcommerce.com/careers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Media Kit",
+      "href": "https://boldcommerce.com/media-kit",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Trust and Security",
+      "href": "https://trust.boldcommerce.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Newsroom",
+      "href": "https://boldcommerce.com/newsroom",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Blog",
+      "href": "https://boldcommerce.com/shopify/blog",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://boldcommerce.com/webinars",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Podcast Archive",
+      "href": "https://boldcommerce.com/episodes",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Documentation",
+      "href": "https://developer.boldcommerce.com/",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "js.hs-banner.com",
+      "js.hs-analytics.net",
+      "js.hsadspixel.net",
+      "bzrcdn.openai.com",
+      "cdn.vector.co",
+      "ws.zoominfo.com",
+      "connect.facebook.net",
+      "snap.licdn.com",
+      "static.hotjar.com",
+      "static.ads-twitter.com",
+      "www.google-analytics.com",
+      "www.redditstatic.com",
+      "boldcommerce.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://boldcommerce.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Bold reframes itself as 'The Repeat Commerce Company': six Shopify apps aimed at getting existing customers to return, order more often and spend more. The pitch is that the acquisition era is over.",
+        "keyPoints": [
+          "Homepage thesis: acquiring customers is harder and more expensive than ever, so grow the list you already have.",
+          "Three stated gaps: customers who never come back, buyers who don't order often enough, and buyers who don't spend what they could.",
+          "The About page claims Bold was the first app developer on the Shopify platform, founded in Winnipeg in 2012.",
+          "Every page is Shopify-specific; no other platform is offered."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Six apps are named on the About page; the home page, support centre and About page each list a different set.",
+        "keyPoints": [
+          "Home lists rePete, Subscriptions, Upsell and Custom Pricing as the headline apps, and Discounts, Bundles, VIP Pricing and Memberships in the strip above.",
+          "The support centre also lists Bundles, QuickBooks Sync and Xero Sync, so the real catalogue is wider than 'six'."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Bold Subscriptions",
+              "Recurring billing with subscribe & save, boxes, prepaid plans, dunning and a self-serve portal"
+            ],
+            [
+              "Bold Upsell",
+              "AI-powered upsells and cross-sells from cart to post-purchase"
+            ],
+            [
+              "Bold Custom Pricing",
+              "Wholesale, VIP and customer-specific pricing that applies at login"
+            ],
+            [
+              "Bold Memberships",
+              "Gated access, member pricing and benefits"
+            ],
+            [
+              "Bold Discounts",
+              "Flash sales and scheduled promotions that start and end automatically"
+            ],
+            [
+              "rePete",
+              "AI reorder agent that nudges customers back"
+            ]
+          ]
+        },
+        "gaps": [
+          "Upsell, Memberships, Discounts and rePete pages were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Custom Pricing has a clear three-plan table; Subscriptions shows a trial promise but no plan prices in the captured text.",
+        "keyPoints": [
+          "Custom Pricing: $29, $69 and $129 a month, with a 14-day free trial and no credit card required.",
+          "The Subscriptions pricing section says the trial is 30 days, not 14.",
+          "The signup click for the Subscriptions page landed on the Shopify App Store listing for Custom Pricing, which repeats the $29, $69 and $129 plans.",
+          "Migration offer: 3 months free when moving from another subscription platform; 1 month for upgrades from Bold V1."
+        ],
+        "table": {
+          "columns": [
+            "Plan (Custom Pricing)",
+            "Price",
+            "What changes"
+          ],
+          "rows": [
+            [
+              "Essential",
+              "$29 /month",
+              "1 customer tag, unlimited quantity breaks"
+            ],
+            [
+              "Standard",
+              "$69 /month",
+              "1–10 customer tags, auto-tag by country or history, auto-email on upgrade"
+            ],
+            [
+              "Complete",
+              "$129 /month",
+              "Unlimited tags, detailed pricing table, CSV imports, Shopify POS, expert setup"
+            ]
+          ]
+        },
+        "gaps": [
+          "Subscriptions plan prices were not in the page text.",
+          "Upsell, Memberships and Discounts prices not seen."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Bold packages Custom Pricing as a good-better-best ladder with 'MOST POPULAR' on the middle plan, and sells merchants pricing, subscription and promotion tools rather than catalogue tools.",
+        "keyPoints": [
+          "The middle Standard plan carries the 'MOST POPULAR' badge; Complete is gated by tags, CSV and POS, so the upgrade trigger is operational scale.",
+          "Subscriptions also badges Subscribe & Save 'MOST POPULAR' and Prepaid Subscriptions 'BOLD EXCLUSIVE'.",
+          "Merchant tools: quantity breaks, VIP tiers that auto-upgrade, subscription discounts, add-ons and portal upsells, flash sales.",
+          "Cross-sell between its own apps: Custom Pricing hooks into Subscriptions and Memberships for subscriber and member pricing.",
+          "Not shown: catalogue, collections, search or recommendation tooling."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A Shopify app suite, not a platform of its own. The public evidence is integration claims and a documentation link, not an API reference.",
+        "keyPoints": [
+          "Apps run inside Shopify Checkout and work with Shopify POS on the Complete plan.",
+          "About page: built 'open-first' with Klaviyo, Gorgias, Zapier and Shopify Flow named.",
+          "Support site shows article counts per app (398 for Subscriptions, 143 for Custom Pricing, 114 for Upsell).",
+          "Page headers show Cloudflare and Google Tag Manager; no generator detected."
+        ],
+        "gaps": [
+          "No API reference or developer docs were opened; a Documentation link exists in the nav."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A confident marketing site with a large display typeface, deep navy and purple with a hot-pink accent, and product-mock UI panels instead of screenshots.",
+        "keyPoints": [
+          "Home h1 is 72px in degular-display/sharp-sans with body at 16px; pricing body drops to 14px.",
+          "Accents #29006b and #ff0088 on the home page; pricing adds #ff75ea.",
+          "Pricing buttons are fully rounded pill shapes; home buttons reported no radius.",
+          "Merchant design control: the pages claim an 'on-brand' checkout and customer portal, but no theme or styling tools were shown."
+        ],
+        "gaps": [
+          "Screenshots were not viewed; observations come from measured signals only."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "A founder-era story (2012, first Shopify front-end app developer, Winnipeg) updated to a repeat-commerce strategy. Scale numbers differ from page to page.",
+        "keyPoints": [
+          "Pricing page: 'Join 150,000+ Shopify merchants'. Subscriptions page: 41K+ brands. About page: 'hundreds of thousands of merchants'.",
+          "Subscriptions page proof strip: $7.5B+ GMV processed and 63M+ recurrences.",
+          "About page: serves 180+ countries.",
+          "One named testimonial (Mash & Grape, specialty wine) carries the Subscriptions page."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The Subscriptions page's 'Try free on Shopify' button could not be clicked in the capture, so the surveyed signup is the 'Start 14-day free trial' button on the Custom Pricing page. It opened the Shopify App Store listing for Custom Pricing, not an account form, showing $29, $69 and $129 plans, a 4.4 rating from 534 reviews and an Install button. Nothing was entered and the Shopify install and billing steps were not reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names three repeat-purchase gaps; each app page states its job.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Dashboard and checkout mock-ups are shown, but they are illustrations, not a live demo.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Custom Pricing plans are fully listed; Subscriptions plan prices are not in the page text and the trial length differs.",
+      "step": 3
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Six apps named, but home, About and support list different sets.",
+      "step": 4
+    },
+    "platform_depth": {
+      "score": 2,
+      "evidence": "Integration names and support docs; no API reference was reached.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Install flow not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "Signup is an app-store listing with an Install button; the Subscriptions CTA did not click through.",
+      "step": 6
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "One named testimonial and large aggregate numbers that differ by page.",
+      "step": 3
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Sell more to every subscriber' and 'Deliver the right price to every customer' read in seconds.",
+      "step": 3
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "'The only' and 'highest-converting' claims have no source; the 67% stat is in an unsourced mock-up.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Standard superlatives and a most-popular badge.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Two CTAs per page (Let's talk, Try free) and the trial CTA leads to a different app.",
+      "step": 6
+    },
+    "company_narrative": {
+      "score": 2,
+      "evidence": "Merchant counts differ across pages (150,000+, 41K+, hundreds of thousands) and trial length differs (14 vs 30 days).",
+      "step": 4
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three-tier ladder with a badge and clear gating features on Custom Pricing.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Cross-app links (pricing to subscriptions to memberships) but catalogue lists disagree.",
+      "step": 4
+    },
+    "merchant_merch_tools": {
+      "score": 4,
+      "evidence": "Quantity breaks, VIP tiers, subscribe & save, add-ons, flash sales and scheduled campaigns.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshots viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "No screenshots viewed.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "No styling tools seen.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A focused Shopify-only repeat-commerce suite with a clear pricing ladder on one app and mismatched numbers across pages. It sells breadth of tools more than evidence.",
+    "pros": [
+      "Custom Pricing plans are listed with the gating features beside each price.",
+      "Each app page leads with the metric it moves (conversion, LTV, AOV, churn).",
+      "Free migration with a 3-month free offer lowers switching cost."
+    ],
+    "cons": [
+      "Trial length is 14 days on Custom Pricing and 30 days on Subscriptions.",
+      "Merchant counts differ: 150,000+, 41K+ and 'hundreds of thousands'.",
+      "Subscriptions plan prices are absent from the page text.",
+      "'The only' and 'highest-converting' superlatives are unsourced."
+    ],
+    "howItSells": "Positions repeat purchase as the answer to expensive acquisition, then sells a stack of apps that each claim to move one revenue metric, with a migration offer to remove the switching objection.",
+    "copy": [
+      "Show the gating feature beside each plan price.",
+      "Lead each app page with the metric it moves.",
+      "Offer free migration with a quantified incentive."
+    ],
+    "avoid": [
+      "'The only' claims with no named comparison.",
+      "Different trial lengths on adjacent pages.",
+      "Several merchant counts for the same company."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "Subscriptions plan prices.",
+      "What the Shopify install and billing step asks for.",
+      "Upsell, Memberships, Discounts and rePete pages.",
+      "Mobile behaviour."
+    ],
+    "hypothesis": {
+      "statement": "Showing one consistent trial length and a merchant count beside the Subscriptions CTA will raise trial starts from the Subscriptions page.",
+      "metric": "Trial-start rate from the Subscriptions page",
+      "guardrail": "Trial-to-paid conversion and support tickets about billing",
+      "decisionRule": "Ship if trial starts rise by a pre-agreed margin over two weeks and trial-to-paid does not fall."
+    }
+  },
+  "claims": [
+    {
+      "text": "The only Shopify subscriptions app built to upsell at every touchpoint from first click to renewal.",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "The highest-converting subscriptions app on Shopify, built to upsell at every subscriber touchpoint.",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    },
+    {
+      "text": "Start free for 14 days. No credit card required.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Bold offers white-glove migration from any subscription platform — free, with zero downtime, handled by our in-house team.",
+      "verdict": "plausible",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "install path"
+}

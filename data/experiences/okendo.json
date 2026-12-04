@@ -1,0 +1,897 @@
+{
+  "id": "okendo",
+  "name": "Okendo",
+  "category": "reviews-loyalty",
+  "url": "https://okendo.io",
+  "flow": "site survey",
+  "capturedAt": "2026-12-04",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Okendo | Reviews, Loyalty & Superfans for Shopify Marketing",
+      "url": "https://okendo.io/",
+      "screenshot": "shots/okendo/step-1.webp",
+      "textFile": "data/captures/okendo/page-1.txt",
+      "elapsedMs": 7166,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: The Superfan marketing platform",
+        "h2: Fuel your fandom",
+        "h2: The choice of 20,000+ Shopify brands",
+        "h3: Avi Jhingan",
+        "h3: Taylor Pozen",
+        "h3: Gaelin Reall",
+        "h3: Gabby René",
+        "h3: Kristian Burnard",
+        "h3: Darren Yuen",
+        "h3: Caela Castillo",
+        "h3: Ryan Groh",
+        "h3: Megan Aburas",
+        "h3: Heather Earl",
+        "h2: Explore the latest updates",
+        "h2: Where all-in-one meets best-in-class",
+        "h3: Reviews",
+        "h3: Loyalty",
+        "h3: Quizzes",
+        "h3: Referrals",
+        "h3: Surveys",
+        "h2: The brands with the fans",
+        "h3: Doubled Repeat Purchases with Okendo Loyalty",
+        "h3: Outgrew Smile and Drove $21M+ with Okendo Loyalty",
+        "h3: Switched from Yotpo and Grew Conversions 79%",
+        "h3: Increased Checkouts by 4.4x with Personalized Quizzes",
+        "h3: Built an App-First Loyalty Program that Drives 17% of Sales",
+        "h3: Helps Shoppers Decide Faster with AI-Powered Reviews",
+        "h3: Grew AOV by Helping Shoppers Buy with Confidence",
+        "h2: Build your Superfans",
+        "h2: How Baseball Lifestyle 101 Gets First-Time Buyers to Come Back"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Learn more",
+        "Contract buyout",
+        "Contact us"
+      ],
+      "prices": [
+        "ue. Loyalty members repeat purchase 2x as often 9.8% review generation rate Reviews drive 2.7× higher",
+        "customer photos & videos collected in 12 months 60% of revenue from loyalty members 16% increase in",
+        "n 12 months 60% of revenue from loyalty members 16% increase in AOV Loyalty members repeat purchase",
+        "AOV Loyalty members repeat purchase 2x as often 9.8% review generation rate Reviews drive 2.7× higher",
+        "n 12 months 60% of revenue from loyalty members 16% increase in AOV PLATFORM Fuel your fandom The",
+        "experience, and we’re seeing great results with a 17% conversion rate lift and 25x ROI so far.” Julia",
+        "view actions Honestly, the results blew us away. 23% of our orders turn into a review, and 30% of thos",
+        "s away. 23% of our orders turn into a review, and 30% of those come with photos or videos. K-beauty sho",
+        "eviews come in Proven to lift conversion rates by 25% and add-to-cart rates by 12% on average Respond",
+        "conversion rates by 25% and add-to-cart rates by 12% on average Respond to every review, at scale AI",
+        "r sit amet Official Google partner driving up to 20%+ higher search click-through rates Turn reviews a",
+        "t’s had a positive impact on our revenue, with an 18% conversion rate.” Ula Bozek, Founder Every step",
+        "setup only takes minutes. We’ve seen 17x ROI and 9% conversion rate in just one month of launching th",
+        "ore Doubled Repeat Purchases with Okendo Loyalty 117% increase in repeat purchases 9.07% increase in",
+        "endo Loyalty 117% increase in repeat purchases 9.07% increase in AOV Read the case study Outgrew Smi",
+        "AOV Read the case study Outgrew Smile and Drove $21M+ with Okendo Loyalty $21.1M incremental revenu",
+        "utgrew Smile and Drove $21M+ with Okendo Loyalty $21.1M incremental revenue generated 880% ROI 33%",
+        "o Loyalty $21.1M incremental revenue generated 880% ROI 33% attributed revenue Read the case stud",
+        "$21.1M incremental revenue generated 880% ROI 33% attributed revenue Read the case study Switched",
+        "se study Switched from Yotpo and Grew Conversions 79% 16% increase in AOV 27x ROI 79% increase in",
+        "udy Switched from Yotpo and Grew Conversions 79% 16% increase in AOV 27x ROI 79% increase in conv",
+        "Conversions 79% 16% increase in AOV 27x ROI 79% increase in conversion rate Read the case study",
+        "ased Checkouts by 4.4x with Personalized Quizzes 436% increase in conversion rate for shoppers who eng",
+        "rsion rate for shoppers who engage with the quiz 44% increase in AOV for quiz shoppers compared to si",
+        "dy Built an App-First Loyalty Program that Drives 17% of Sales 2.3x repeat purchase rate for enrolled"
+      ],
+      "description": "The Shopify marketing platform that turns customers into Superfans. Reviews, Loyalty, Referrals, Surveys and Quizzes, unified in one place.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "IBM Plex Sans",
+            "body": "IBM Plex Sans",
+            "distinct": [
+              "IBM Plex Sans"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 18,
+          "bodyLineHeight": "33px",
+          "backgrounds": [
+            "#000000",
+            "#1a1a1a",
+            "#0d0d0d",
+            "#0f0d10"
+          ],
+          "accents": [
+            "#00eab6",
+            "#66f2d3"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 77,
+          "images": 212,
+          "videos": 7,
+          "svgs": 97,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12364,
+          "domNodes": 2220,
+          "domContentLoadedMs": 1555,
+          "loadMs": 6082
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Redeem points for discounts, free products, store credit and more",
+            "Reduce discount stacking and protect your brand’s premium positioning",
+            "Reward loyalty with exclusive member perks, no points or discount currency",
+            "Protect margins by removing the cost of a standing discount",
+            "Ideal for premium brands, or those with low discount tolerance",
+            "Create memorable moments without a standing discount"
+          ],
+          "links": 106
+        }
+      },
+      "mobileScreenshot": "shots/okendo/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Okendo Pricing: Platform Bundles and Products",
+      "url": "https://okendo.io/pricing/",
+      "screenshot": "shots/okendo/step-2.webp",
+      "textFile": "data/captures/okendo/page-2.txt",
+      "elapsedMs": 15428,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Get the #1 commerce marketing toolkit in one unified platform.",
+        "h2: TRUSTED BY 18,000+ OF SHOPIFY’S FASTEST GROWING BRANDS",
+        "h2: FAQs by product",
+        "h3: Most common reviews questions",
+        "h3: Product questions",
+        "h3: Billing questions"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Contract buyout",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "From $19/month. Bundle and save up to 40%. Get the best commerce growth toolkit. Built for Shopify. Go-live fast with hands-on support.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "IBM Plex Sans",
+            "body": "IBM Plex Sans",
+            "distinct": [
+              "IBM Plex Sans"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 18,
+          "bodyLineHeight": "33px",
+          "backgrounds": [
+            "#000000",
+            "#222222",
+            "#1f1e20"
+          ],
+          "accents": [
+            "#00eab6"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 164,
+          "videos": 0,
+          "svgs": 860,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4801,
+          "domNodes": 4551,
+          "domContentLoadedMs": 1651,
+          "loadMs": 2042
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 69
+        }
+      },
+      "mobileScreenshot": "shots/okendo/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Okendo Quizzes - Okendo",
+      "url": "https://okendo.io/quizzes/",
+      "screenshot": "shots/okendo/step-3.webp",
+      "textFile": "data/captures/okendo/page-3.txt",
+      "elapsedMs": 24218,
+      "clicks": 0,
+      "via": "nav: Quizzes Match shoppers with products they love",
+      "headings": [
+        "h1: Inspire shoppers with personalized product recommendations",
+        "h2: Create engaging and on-brand product quizzes",
+        "h2: Turn quiz results into more sales",
+        "h2: Maximize conversions with customer insights",
+        "h2: Designed for every kind of shopping experience",
+        "h2: AI-generated quizzes",
+        "h2: Conditional logic",
+        "h2: Points logic",
+        "h2: Advanced quiz styling",
+        "h2: More ways to build the perfect quiz",
+        "h2: Profile questions",
+        "h2: Rewards",
+        "h2: Variant matching",
+        "h2: Question types",
+        "h2: Live quiz previews",
+        "h2: Email & SMS",
+        "h1: Turn quiz data into smarter decisions",
+        "h1: Real brands seeing real results with Okendo Quizzes",
+        "h2: How Bloom Nutrition Increased Conversion by 436% with Personalized Quizzes",
+        "h2: How Lectric eBikes Turned Guided Selling Into a High-Conversion Funnel with Okendo Quizzes",
+        "h2: Why Dimple Color Switched to Okendo from Octane AI: A Consolidated Tech Stack for Reviews & Quizzes",
+        "h2: Ready to build your first quiz?"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Contract buyout",
+        "Contact us"
+      ],
+      "prices": [
+        "d we've seen an incredible, immediate impact of a 17% conversion rate and 25x ROI.” Mike Woodland, VP",
+        "nue. How Bloom Nutrition Increased Conversion by 436% with Personalized Quizzes Read the case study 44",
+        "6% with Personalized Quizzes Read the case study 44% increase in AOV for quiz shoppers compared to si",
+        "n AOV for quiz shoppers compared to site average 436% increase in conversion rate for shoppers who eng",
+        ".5 percentage point increase in conversion rate 50% increase in AOV Why Dimple Color Switched to Ok",
+        "Stack for Reviews & Quizzes Read the case study 100% increase in conversion rate 25% increase in AO",
+        "he case study 100% increase in conversion rate 25% increase in AOV Ready to build your first quiz?"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "IBM Plex Sans",
+            "body": "IBM Plex Sans",
+            "distinct": [
+              "IBM Plex Sans"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 18,
+          "bodyLineHeight": "33px",
+          "backgrounds": [
+            "#000000",
+            "#0d0d0d",
+            "#1a1a1a",
+            "#262626"
+          ],
+          "accents": [
+            "#00eab6"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 59,
+          "images": 176,
+          "videos": 1,
+          "svgs": 43,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11196,
+          "domNodes": 1175,
+          "domContentLoadedMs": 399,
+          "loadMs": 1658
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Reward completions with discounts or perks that drive purchases",
+            "Motivate completions with discounts that shoppers can redeem right away."
+          ],
+          "links": 66
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Okendo Technical Reference",
+      "url": "https://docs.okendo.io/",
+      "screenshot": "shots/okendo/step-4.webp",
+      "textFile": "data/captures/okendo/page-4.txt",
+      "elapsedMs": 28990,
+      "clicks": 0,
+      "via": "nav: Read docs",
+      "headings": [
+        "h1: Okendo Technical Reference",
+        "h2: Getting started",
+        "h3: On Site",
+        "h3: On-Site Widgets",
+        "h3: Javascript API",
+        "h3: Storefront REST API",
+        "h3: Metafields",
+        "h3: Advanced Widget Installs",
+        "h3: Shopify Hydrogen Support",
+        "h3: Merchant API — Quick Start",
+        "h3: Loyalty Storefront API",
+        "h3: Loyalty Storefront API (Customer Authed)",
+        "h3: Webhooks",
+        "h3: Getting Started",
+        "h3: Topics",
+        "h2: Support"
+      ],
+      "ctas": [
+        "Merchant API — Quick Start",
+        "Getting Started"
+      ],
+      "prices": [],
+      "description": "Learn about integrating Okendo with your custom technology stack.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "IBM Plex Sans",
+            "body": "IBM Plex Sans",
+            "distinct": [
+              "IBM Plex Sans"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 16,
+          "bodyLineHeight": "26.4px",
+          "backgrounds": [
+            "#ffffff",
+            "#303846",
+            "#f5f5fa"
+          ],
+          "accents": [],
+          "textColor": "#1c1e21",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 1,
+          "videos": 0,
+          "svgs": 6,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1221,
+          "domNodes": 236,
+          "domContentLoadedMs": 932,
+          "loadMs": 1108
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 18
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Shopify Loyalty Program App: Points, Rewards, VIP Tiers | Okendo",
+      "url": "https://okendo.io/shopify-loyalty/",
+      "screenshot": "shots/okendo/step-5.webp",
+      "textFile": "data/captures/okendo/page-5.txt",
+      "elapsedMs": 35290,
+      "clicks": 0,
+      "via": "nav: Loyalty Points & rewards for repeat purchases",
+      "headings": [
+        "h1: Loyalty for the brands of tomorrow",
+        "h1: The complete loyalty solution",
+        "h1: Discover how Okendo creates loyalty programs that perform",
+        "h1: Big fans, big rewards",
+        "h2: Points",
+        "h2: Perks",
+        "h2: Store Credit",
+        "h2: Achievements",
+        "h2: Discounts",
+        "h2: Product Redeemables",
+        "h2: Custom",
+        "h1: VIP Tiers",
+        "h2: Paid Memberships",
+        "h2: Perk Galleries",
+        "h1: Maximize engagement with loyalty at every touchpoint",
+        "h1: Talk loyalty to me",
+        "h2: Transactional",
+        "h2: Nudges",
+        "h2: Dynamic Blocks",
+        "h2: Custom",
+        "h1: Points, patterns and program performance",
+        "h2: How much revenue did my loyalty program generate last month?",
+        "h1: Hands-on help",
+        "h1: Enterprise ready",
+        "h2: Hydrogen Support",
+        "h2: Shopify POS Integration",
+        "h2: Developer Toolkit",
+        "h2: Data Security",
+        "h1: Plug in. Power up.",
+        "h2: Trusted by Shopify’s fastest growing merchants",
+        "h2: Fuel your fandom"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Contract buyout",
+        "Contact us"
+      ],
+      "prices": [
+        "Points Available to Redeem Next Reward Available 80% to next Tier Dynamic Blocks Embed real-time loya"
+      ],
+      "description": "The most advanced Loyalty solution for modern Shopify brands featuring points, perks, store credit, VIP tiers and paid memberships.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "IBM Plex Sans",
+            "body": "IBM Plex Sans",
+            "distinct": [
+              "IBM Plex Sans"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 20,
+          "bodyLineHeight": "33px",
+          "backgrounds": [
+            "#000000",
+            "#0d0d0d",
+            "#1a1a1a",
+            "#333333"
+          ],
+          "accents": [
+            "#00eab6"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 75,
+          "images": 285,
+          "videos": 1,
+          "svgs": 64,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 24557,
+          "domNodes": 1708,
+          "domContentLoadedMs": 1037,
+          "loadMs": 3653
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Invite customers to earn points for completing high-value actions. Then allow points to be exchanged for discounts."
+          ],
+          "links": 96
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Reviews Social proof that converts",
+      "href": "https://okendo.io/shopify-reviews/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Loyalty Points & rewards for repeat purchases",
+      "href": "https://okendo.io/shopify-loyalty/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Quizzes Match shoppers with products they love",
+      "href": "https://okendo.io/quizzes/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Surveys Insights for better customer experiences",
+      "href": "https://okendo.io/surveys/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Referrals Turn customers into brand advocates",
+      "href": "https://okendo.io/referrals/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Book a demo",
+      "href": "https://okendo.io/book-a-demo/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Blog Articles and guides to help you grow",
+      "href": "https://okendo.io/resources/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://okendo.io/pricing-20250815/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Book a demo",
+      "href": "https://okendo.io/book-a-demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Loyalty Points & rewards for repeat purchases",
+      "href": "https://okendo.io/early-product-interest/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Okendo Platform",
+      "href": "https://okendo.io/platform/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Get inspired",
+      "href": "https://okendo.io/inspiration/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "See customer growth",
+      "href": "https://okendo.io/customer-stories/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "See what’s new",
+      "href": "https://okendo.io/quarterly-releases/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Explore the series",
+      "href": "https://okendo.io/loyalty-with-okendo/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Check out the Hub",
+      "href": "https://okendo.io/loyalty-hub/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Watch now",
+      "href": "https://okendo.io/resources/webinars/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Learn now",
+      "href": "https://support.okendo.io/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Read docs",
+      "href": "https://docs.okendo.io/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Watch the latest",
+      "href": "https://okendo.io/security/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://okendo.io/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Contract buyout",
+      "href": "https://okendo.io/pages/buyout/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Loyalty",
+      "href": "https://okendo.io/loyalty/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Guides",
+      "href": "https://okendo.io/resources/guides/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Changelog",
+      "href": "https://okendo.io/product-releases/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Okendo vs Yotpo",
+      "href": "https://okendo.io/competitors/okendo-vs-yotpo/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Okendo vs LoyaltyLion",
+      "href": "https://okendo.io/competitors/okendo-vs-loyaltylion/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Okendo vs Rivo",
+      "href": "https://okendo.io/competitors/okendo-vs-rivo/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Okendo vs Smile",
+      "href": "https://okendo.io/competitors/okendo-vs-smile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Okendo vs JudgeMe",
+      "href": "https://okendo.io/competitors/okendo-vs-judgeme/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Okendo vs Octane",
+      "href": "https://okendo.io/competitors/okendo-vs-octane/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Okendo vs Reviews.io",
+      "href": "https://okendo.io/competitors/okendo-vs-reviews-io/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Okendo vs Stamped",
+      "href": "https://okendo.io/competitors/okendo-vs-stamped/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Partner program",
+      "href": "https://okendo.io/partners/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Partner directory",
+      "href": "https://get-connected.okendo.io/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Become an agency partner",
+      "href": "https://okendo.io/become-a-partner/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Become a tech partner",
+      "href": "https://okendo.io/become-a-technology-partner/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Google",
+      "href": "https://get-connected.okendo.io/integrations/google",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Klaviyo",
+      "href": "https://get-connected.okendo.io/integrations/klaviyo",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Meta",
+      "href": "https://get-connected.okendo.io/integrations/meta-pixel",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Attentive",
+      "href": "https://get-connected.okendo.io/integrations/attentive-mobile",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Bazaarvoice",
+      "href": "https://get-connected.okendo.io/integrations/bazaarvoice",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Integrations directory",
+      "href": "https://get-connected.okendo.io/integrations",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "About",
+      "href": "https://okendo.io/about/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "GDPR",
+      "href": "https://okendo.io/gdpr-faq/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Help center",
+      "href": "https://support.okendo.io/en/",
+      "area": "footer",
+      "kind": "resources"
+    }
+  ],
+  "stack": {
+    "generator": "performance-lab 3.1.0; plugins: ",
+    "scriptHosts": [
+      "okendo.io",
+      "cdn.jsdelivr.net",
+      "unpkg.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": "WP Engine"
+  },
+  "sources": [
+    "https://okendo.io"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Okendo calls itself 'The Superfan marketing platform': reviews, loyalty, surveys, referrals and quizzes for Shopify brands in one platform.",
+        "keyPoints": [
+          "Home h1: 'The Superfan marketing platform'.",
+          "Claims it is the choice of 20,000+ Shopify brands on the home page; the pricing page says 18,000+.",
+          "Home stats: 2x repeat purchase for loyalty members, 9.8% review generation rate, 27x platform ROI."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Pricing is hidden behind a volume selector and 'Speak to sales'; the meta description advertises a price the page text does not show.",
+        "keyPoints": [
+          "Meta description: 'From $19/month' and 'Bundle and save up to 40%'.",
+          "The Platform bundle shows 'Custom pricing' and 'Up to 3,500 orders/month'; Platform Scale is also custom, with a fixed annual price.",
+          "The visitor must enter monthly order volume to see a price."
+        ],
+        "gaps": [
+          "Per-product prices were not in the captured text."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Okendo sells a bundle-and-save ladder and gives merchants quizzes and loyalty tools.",
+        "keyPoints": [
+          "Pricing is organised as Platform, Bundles and Products.",
+          "Merchant tools: Quizzes with conditional logic, AI-generated quizzes and quiz-driven recommendations; loyalty with points, perks, store credit, achievements and discounts."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A public technical reference with on-site widgets, a JavaScript API, a Storefront REST API, metafields, Hydrogen support, a Merchant API and webhooks.",
+        "keyPoints": [
+          "Docs are readable logged out at docs.okendo.io.",
+          "The front end is WordPress hosted on WP Engine."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup button was found in the lite survey. The visible actions are 'Book a demo' and 'Speak to sales', so the evaluated path is sales-led. No form was reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Each product page names a job: reviews, loyalty, quizzes.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Meta description says from $19/month, but the page shows 'Custom pricing' and 'Speak to sales'.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public technical reference with REST and JavaScript APIs, webhooks, Hydrogen support.",
+      "step": 4
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Brand count differs: 20,000+ on home, 18,000+ on pricing.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 4,
+      "evidence": "Quizzes with recommendation logic and loyalty tools are core products.",
+      "step": 3
+    }
+  },
+  "read": {
+    "summary": "A broad Shopify retention suite with real developer documentation and a sales-gated price. The page copy and the search snippet disagree on cost.",
+    "pros": [
+      "Docs cover widgets, REST API, webhooks and Hydrogen publicly.",
+      "Quizzes page ties recommendation rules to rewards."
+    ],
+    "cons": [
+      "The $19/month snippet is not on the pricing page.",
+      "Brand count differs between home and pricing."
+    ],
+    "howItSells": "Sells fandom and proof: customer photos, ROI figures and many named testimonials.",
+    "copy": [
+      "Document the API publicly."
+    ],
+    "avoid": [
+      "An advertised price the page does not show."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Per-product prices.",
+      "Signup path."
+    ]
+  },
+  "claims": [
+    {
+      "text": "Get the #1 commerce marketing toolkit in one unified platform.",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Reviews drive 2.7× higher conversion",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "get started path"
+}

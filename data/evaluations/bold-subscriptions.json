@@ -1,0 +1,341 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Bold reframes itself as 'The Repeat Commerce Company': six Shopify apps aimed at getting existing customers to return, order more often and spend more. The pitch is that the acquisition era is over.",
+        "keyPoints": [
+          "Homepage thesis: acquiring customers is harder and more expensive than ever, so grow the list you already have.",
+          "Three stated gaps: customers who never come back, buyers who don't order often enough, and buyers who don't spend what they could.",
+          "The About page claims Bold was the first app developer on the Shopify platform, founded in Winnipeg in 2012.",
+          "Every page is Shopify-specific; no other platform is offered."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Six apps are named on the About page; the home page, support centre and About page each list a different set.",
+        "keyPoints": [
+          "Home lists rePete, Subscriptions, Upsell and Custom Pricing as the headline apps, and Discounts, Bundles, VIP Pricing and Memberships in the strip above.",
+          "The support centre also lists Bundles, QuickBooks Sync and Xero Sync, so the real catalogue is wider than 'six'."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Bold Subscriptions",
+              "Recurring billing with subscribe & save, boxes, prepaid plans, dunning and a self-serve portal"
+            ],
+            [
+              "Bold Upsell",
+              "AI-powered upsells and cross-sells from cart to post-purchase"
+            ],
+            [
+              "Bold Custom Pricing",
+              "Wholesale, VIP and customer-specific pricing that applies at login"
+            ],
+            [
+              "Bold Memberships",
+              "Gated access, member pricing and benefits"
+            ],
+            [
+              "Bold Discounts",
+              "Flash sales and scheduled promotions that start and end automatically"
+            ],
+            [
+              "rePete",
+              "AI reorder agent that nudges customers back"
+            ]
+          ]
+        },
+        "gaps": [
+          "Upsell, Memberships, Discounts and rePete pages were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Custom Pricing has a clear three-plan table; Subscriptions shows a trial promise but no plan prices in the captured text.",
+        "keyPoints": [
+          "Custom Pricing: $29, $69 and $129 a month, with a 14-day free trial and no credit card required.",
+          "The Subscriptions pricing section says the trial is 30 days, not 14.",
+          "The signup click for the Subscriptions page landed on the Shopify App Store listing for Custom Pricing, which repeats the $29, $69 and $129 plans.",
+          "Migration offer: 3 months free when moving from another subscription platform; 1 month for upgrades from Bold V1."
+        ],
+        "table": {
+          "columns": [
+            "Plan (Custom Pricing)",
+            "Price",
+            "What changes"
+          ],
+          "rows": [
+            [
+              "Essential",
+              "$29 /month",
+              "1 customer tag, unlimited quantity breaks"
+            ],
+            [
+              "Standard",
+              "$69 /month",
+              "1\u201310 customer tags, auto-tag by country or history, auto-email on upgrade"
+            ],
+            [
+              "Complete",
+              "$129 /month",
+              "Unlimited tags, detailed pricing table, CSV imports, Shopify POS, expert setup"
+            ]
+          ]
+        },
+        "gaps": [
+          "Subscriptions plan prices were not in the page text.",
+          "Upsell, Memberships and Discounts prices not seen."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Bold packages Custom Pricing as a good-better-best ladder with 'MOST POPULAR' on the middle plan, and sells merchants pricing, subscription and promotion tools rather than catalogue tools.",
+        "keyPoints": [
+          "The middle Standard plan carries the 'MOST POPULAR' badge; Complete is gated by tags, CSV and POS, so the upgrade trigger is operational scale.",
+          "Subscriptions also badges Subscribe & Save 'MOST POPULAR' and Prepaid Subscriptions 'BOLD EXCLUSIVE'.",
+          "Merchant tools: quantity breaks, VIP tiers that auto-upgrade, subscription discounts, add-ons and portal upsells, flash sales.",
+          "Cross-sell between its own apps: Custom Pricing hooks into Subscriptions and Memberships for subscriber and member pricing.",
+          "Not shown: catalogue, collections, search or recommendation tooling."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A Shopify app suite, not a platform of its own. The public evidence is integration claims and a documentation link, not an API reference.",
+        "keyPoints": [
+          "Apps run inside Shopify Checkout and work with Shopify POS on the Complete plan.",
+          "About page: built 'open-first' with Klaviyo, Gorgias, Zapier and Shopify Flow named.",
+          "Support site shows article counts per app (398 for Subscriptions, 143 for Custom Pricing, 114 for Upsell).",
+          "Page headers show Cloudflare and Google Tag Manager; no generator detected."
+        ],
+        "gaps": [
+          "No API reference or developer docs were opened; a Documentation link exists in the nav."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A confident marketing site with a large display typeface, deep navy and purple with a hot-pink accent, and product-mock UI panels instead of screenshots.",
+        "keyPoints": [
+          "Home h1 is 72px in degular-display/sharp-sans with body at 16px; pricing body drops to 14px.",
+          "Accents #29006b and #ff0088 on the home page; pricing adds #ff75ea.",
+          "Pricing buttons are fully rounded pill shapes; home buttons reported no radius.",
+          "Merchant design control: the pages claim an 'on-brand' checkout and customer portal, but no theme or styling tools were shown."
+        ],
+        "gaps": [
+          "Screenshots were not viewed; observations come from measured signals only."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "A founder-era story (2012, first Shopify front-end app developer, Winnipeg) updated to a repeat-commerce strategy. Scale numbers differ from page to page.",
+        "keyPoints": [
+          "Pricing page: 'Join 150,000+ Shopify merchants'. Subscriptions page: 41K+ brands. About page: 'hundreds of thousands of merchants'.",
+          "Subscriptions page proof strip: $7.5B+ GMV processed and 63M+ recurrences.",
+          "About page: serves 180+ countries.",
+          "One named testimonial (Mash & Grape, specialty wine) carries the Subscriptions page."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The Subscriptions page's 'Try free on Shopify' button could not be clicked in the capture, so the surveyed signup is the 'Start 14-day free trial' button on the Custom Pricing page. It opened the Shopify App Store listing for Custom Pricing, not an account form, showing $29, $69 and $129 plans, a 4.4 rating from 534 reviews and an Install button. Nothing was entered and the Shopify install and billing steps were not reached.",
+  "signupEnd": {
+    "state": "landing",
+    "clicks": 2,
+    "url": "https://apps.shopify.com/customer-pricing",
+    "fields": [],
+    "alternatives": [],
+    "consent": []
+  },
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names three repeat-purchase gaps; each app page states its job.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Dashboard and checkout mock-ups are shown, but they are illustrations, not a live demo.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Custom Pricing plans are fully listed; Subscriptions plan prices are not in the page text and the trial length differs.",
+      "step": 3
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Six apps named, but home, About and support list different sets.",
+      "step": 4
+    },
+    "platform_depth": {
+      "score": 2,
+      "evidence": "Integration names and support docs; no API reference was reached.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Install flow not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "Signup is an app-store listing with an Install button; the Subscriptions CTA did not click through.",
+      "step": 6
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "One named testimonial and large aggregate numbers that differ by page.",
+      "step": 3
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Sell more to every subscriber' and 'Deliver the right price to every customer' read in seconds.",
+      "step": 3
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "'The only' and 'highest-converting' claims have no source; the 67% stat is in an unsourced mock-up.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Standard superlatives and a most-popular badge.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Two CTAs per page (Let's talk, Try free) and the trial CTA leads to a different app.",
+      "step": 6
+    },
+    "company_narrative": {
+      "score": 2,
+      "evidence": "Merchant counts differ across pages (150,000+, 41K+, hundreds of thousands) and trial length differs (14 vs 30 days).",
+      "step": 4
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three-tier ladder with a badge and clear gating features on Custom Pricing.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Cross-app links (pricing to subscriptions to memberships) but catalogue lists disagree.",
+      "step": 4
+    },
+    "merchant_merch_tools": {
+      "score": 4,
+      "evidence": "Quantity breaks, VIP tiers, subscribe & save, add-ons, flash sales and scheduled campaigns.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshots viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "No screenshots viewed.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "No styling tools seen.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A focused Shopify-only repeat-commerce suite with a clear pricing ladder on one app and mismatched numbers across pages. It sells breadth of tools more than evidence.",
+    "pros": [
+      "Custom Pricing plans are listed with the gating features beside each price.",
+      "Each app page leads with the metric it moves (conversion, LTV, AOV, churn).",
+      "Free migration with a 3-month free offer lowers switching cost."
+    ],
+    "cons": [
+      "Trial length is 14 days on Custom Pricing and 30 days on Subscriptions.",
+      "Merchant counts differ: 150,000+, 41K+ and 'hundreds of thousands'.",
+      "Subscriptions plan prices are absent from the page text.",
+      "'The only' and 'highest-converting' superlatives are unsourced."
+    ],
+    "howItSells": "Positions repeat purchase as the answer to expensive acquisition, then sells a stack of apps that each claim to move one revenue metric, with a migration offer to remove the switching objection.",
+    "copy": [
+      "Show the gating feature beside each plan price.",
+      "Lead each app page with the metric it moves.",
+      "Offer free migration with a quantified incentive."
+    ],
+    "avoid": [
+      "'The only' claims with no named comparison.",
+      "Different trial lengths on adjacent pages.",
+      "Several merchant counts for the same company."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "Subscriptions plan prices.",
+      "What the Shopify install and billing step asks for.",
+      "Upsell, Memberships, Discounts and rePete pages.",
+      "Mobile behaviour."
+    ],
+    "hypothesis": {
+      "statement": "Showing one consistent trial length and a merchant count beside the Subscriptions CTA will raise trial starts from the Subscriptions page.",
+      "metric": "Trial-start rate from the Subscriptions page",
+      "guardrail": "Trial-to-paid conversion and support tickets about billing",
+      "decisionRule": "Ship if trial starts rise by a pre-agreed margin over two weeks and trial-to-paid does not fall."
+    }
+  },
+  "claims": [
+    {
+      "text": "The only Shopify subscriptions app built to upsell at every touchpoint from first click to renewal.",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "The highest-converting subscriptions app on Shopify, built to upsell at every subscriber touchpoint.",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    },
+    {
+      "text": "Start free for 14 days. No credit card required.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Bold offers white-glove migration from any subscription platform \u2014 free, with zero downtime, handled by our in-house team.",
+      "verdict": "plausible",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ]
+}

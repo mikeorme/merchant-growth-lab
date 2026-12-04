@@ -1,0 +1,116 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Okendo calls itself 'The Superfan marketing platform': reviews, loyalty, surveys, referrals and quizzes for Shopify brands in one platform.",
+        "keyPoints": [
+          "Home h1: 'The Superfan marketing platform'.",
+          "Claims it is the choice of 20,000+ Shopify brands on the home page; the pricing page says 18,000+.",
+          "Home stats: 2x repeat purchase for loyalty members, 9.8% review generation rate, 27x platform ROI."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Pricing is hidden behind a volume selector and 'Speak to sales'; the meta description advertises a price the page text does not show.",
+        "keyPoints": [
+          "Meta description: 'From $19/month' and 'Bundle and save up to 40%'.",
+          "The Platform bundle shows 'Custom pricing' and 'Up to 3,500 orders/month'; Platform Scale is also custom, with a fixed annual price.",
+          "The visitor must enter monthly order volume to see a price."
+        ],
+        "gaps": [
+          "Per-product prices were not in the captured text."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Okendo sells a bundle-and-save ladder and gives merchants quizzes and loyalty tools.",
+        "keyPoints": [
+          "Pricing is organised as Platform, Bundles and Products.",
+          "Merchant tools: Quizzes with conditional logic, AI-generated quizzes and quiz-driven recommendations; loyalty with points, perks, store credit, achievements and discounts."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A public technical reference with on-site widgets, a JavaScript API, a Storefront REST API, metafields, Hydrogen support, a Merchant API and webhooks.",
+        "keyPoints": [
+          "Docs are readable logged out at docs.okendo.io.",
+          "The front end is WordPress hosted on WP Engine."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup button was found in the lite survey. The visible actions are 'Book a demo' and 'Speak to sales', so the evaluated path is sales-led. No form was reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Each product page names a job: reviews, loyalty, quizzes.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Meta description says from $19/month, but the page shows 'Custom pricing' and 'Speak to sales'.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public technical reference with REST and JavaScript APIs, webhooks, Hydrogen support.",
+      "step": 4
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Brand count differs: 20,000+ on home, 18,000+ on pricing.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 4,
+      "evidence": "Quizzes with recommendation logic and loyalty tools are core products.",
+      "step": 3
+    }
+  },
+  "read": {
+    "summary": "A broad Shopify retention suite with real developer documentation and a sales-gated price. The page copy and the search snippet disagree on cost.",
+    "pros": [
+      "Docs cover widgets, REST API, webhooks and Hydrogen publicly.",
+      "Quizzes page ties recommendation rules to rewards."
+    ],
+    "cons": [
+      "The $19/month snippet is not on the pricing page.",
+      "Brand count differs between home and pricing."
+    ],
+    "howItSells": "Sells fandom and proof: customer photos, ROI figures and many named testimonials.",
+    "copy": [
+      "Document the API publicly."
+    ],
+    "avoid": [
+      "An advertised price the page does not show."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Per-product prices.",
+      "Signup path."
+    ]
+  },
+  "claims": [
+    {
+      "text": "Get the #1 commerce marketing toolkit in one unified platform.",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Reviews drive 2.7\u00d7 higher conversion",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}
