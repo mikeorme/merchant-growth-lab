@@ -1,0 +1,590 @@
+{
+  "id": "seal-subscriptions",
+  "name": "Seal Subscriptions",
+  "category": "subscription-commerce",
+  "url": "https://www.sealsubscriptions.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-05",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Seal Subscriptions | Subscription app for Shopify",
+      "url": "https://www.sealsubscriptions.com/",
+      "screenshot": "shots/seal-subscriptions/step-1.webp",
+      "textFile": "data/captures/seal-subscriptions/page-1.txt",
+      "elapsedMs": 4638,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Seal Subscriptions Subscription app for Shopify",
+        "h2: Unlock the potential of predictable recurring revenue and skyrocket your business growth with Seal Subscriptions - the ultimate subscription solution for discovering new opportunities.",
+        "h2: Charge customers automatically, control cancellations, automate discounts and more!",
+        "h2: Boost revenue, customer lifetime value, reduce ad campaign costs and more",
+        "h2: Join 40,000+ happy merchants using Seal Subscriptions app!",
+        "h2: Our expert development team is there for you",
+        "h3: We are a European team with over 7 years of experience with Shopify apps. We know how to avoid the most typical e-commerce pitfalls and put your shop on the path to success."
+      ],
+      "ctas": [],
+      "prices": [
+        "ler app. www.postix.club 40,000+ Happy Customers 350% Bigger Retention 8+ years Building Shopify Apps $",
+        "% Bigger Retention 8+ years Building Shopify Apps $100 billion Renewals Processed Our expert development"
+      ],
+      "description": "Boost your revenue with Seal Subscriptions, the Shopify Subscriptions app, which allows you to start accepting subscriptions for FREE! Install the Shopify Subscriptions app now!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Barlow",
+            "body": "Barlow",
+            "distinct": [
+              "Barlow",
+              "Arial"
+            ]
+          },
+          "h1Px": 88,
+          "bodyPx": 18,
+          "bodyLineHeight": "normal",
+          "backgrounds": [
+            "#f4f5fa",
+            "#2835a4",
+            "#0a53c0",
+            "#ffffff"
+          ],
+          "accents": [
+            "#0a53c0"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 26,
+          "videos": 0,
+          "svgs": 42,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4769,
+          "domNodes": 603,
+          "domContentLoadedMs": 439,
+          "loadMs": 726
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Charge customers automatically, control cancellations, automate discounts and more!"
+          ],
+          "links": 27
+        }
+      },
+      "mobileScreenshot": "shots/seal-subscriptions/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing | Seal Subscriptions",
+      "url": "https://www.sealsubscriptions.com/pricing",
+      "screenshot": "shots/seal-subscriptions/step-2.webp",
+      "textFile": "data/captures/seal-subscriptions/page-2.txt",
+      "elapsedMs": 10041,
+      "clicks": 0,
+      "via": "nav: PRICING",
+      "headings": [
+        "h1: Try out our premium plans with a 30-day free trial"
+      ],
+      "ctas": [],
+      "prices": [
+        "feel free to reach out to our support team. FREE $0 MONTHLY 0% transaction fee 50 total subscriptions",
+        "to reach out to our support team. FREE $0 MONTHLY 0% transaction fee 50 total subscriptions Subscripti",
+        "ML Automated product swaps Regular support LEGEND $24.95 MONTHLY 0% transaction fee 500 total subscription",
+        "oduct swaps Regular support LEGEND $24.95 MONTHLY 0% transaction fee 500 total subscriptions Cancellat",
+        "t prices Fixed schedules Priority support LEADER $89.95 MONTHLY 0% transaction fee 2000 total subscriptio",
+        "schedules Priority support LEADER $89.95 MONTHLY 0% transaction fee 2000 total subscriptions Custom e",
+        "of stock subscriptions Priority support MEGA STAR $199 MONTHLY 0% transaction fee 50000 total subscripti",
+        "criptions Priority support MEGA STAR $199 MONTHLY 0% transaction fee 50000 total subscriptions Dedicat",
+        "89.95 USD 199 USD 399 USD Yearly price (SAVE 20%) 0 USD 57.12 USD 95.52 USD 239.52 USD 863.52 USD",
+        "30-day 30-day 30-day 30-day 30-day 30-day 0% transaction fee Support Regular and prepaid pla"
+      ],
+      "description": "We believe in fair pricing, which is why we don't charge any transaction fees. To achieve this, our developers have optimized our code to perfection, enabling our cloud servers to handle millions of requests at a fraction of the cost while incorporating numerous features into the app.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Barlow",
+            "body": "Barlow",
+            "distinct": [
+              "Barlow"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 18,
+          "bodyLineHeight": "normal",
+          "backgrounds": [
+            "#f4f5fa",
+            "#2835a4",
+            "#0a53c0",
+            "#dfe1f2"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 339,
+          "videos": 0,
+          "svgs": 12,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4699,
+          "domNodes": 1376,
+          "domContentLoadedMs": 345,
+          "loadMs": 485
+        },
+        "merch": {
+          "planCards": 5,
+          "priceElements": 4,
+          "badges": [
+            "FREE"
+          ],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [
+            "Apply discounts on product swaps",
+            "Loyalty discounts",
+            "Free trial on subscriptions"
+          ],
+          "links": 20
+        }
+      },
+      "mobileScreenshot": "shots/seal-subscriptions/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Features | Seal Subscriptions",
+      "url": "https://www.sealsubscriptions.com/features",
+      "screenshot": "shots/seal-subscriptions/step-3.webp",
+      "textFile": "data/captures/seal-subscriptions/page-3.txt",
+      "elapsedMs": 16834,
+      "clicks": 0,
+      "via": "nav: FEATURES",
+      "headings": [
+        "h1: Automatically charge customers",
+        "h2: Auto-charging subscriptions are the next big thing in e-commerce, as it allows you to increase your earnings with constant recurring revenue.",
+        "h1: Offer subscription discounts",
+        "h2: Seal Subscriptions app allows you to offer subscription discounts, including tiered discounts, loyalty discounts and more!",
+        "h1: Most popular features",
+        "h2: Automatically charge customers",
+        "h2: Create subscriptions manually",
+        "h2: Integration with Bundler",
+        "h2: Integration with other apps",
+        "h2: Recurring invoices",
+        "h2: Extensive analytics",
+        "h2: Payment calendar",
+        "h2: Send emails from your own domain",
+        "h2: Subscription discounts",
+        "h2: Quick Checkout Wizard",
+        "h2: Fixed schedules",
+        "h2: Set cancellation requirements",
+        "h2: Cancellation flow",
+        "h2: Inventory control",
+        "h2: Inventory forecast"
+      ],
+      "ctas": [],
+      "prices": [],
+      "description": "Seal Subscriptions comes with many great feature such as automatically charging customers, creating subscriptions manually, recurring invoices and many more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Barlow",
+            "body": "Barlow",
+            "distinct": [
+              "Barlow",
+              "Arial"
+            ]
+          },
+          "h1Px": 62,
+          "bodyPx": 21,
+          "bodyLineHeight": "normal",
+          "backgrounds": [
+            "#f4f5fa",
+            "#2835a4",
+            "#0a53c0",
+            "#ffffff"
+          ],
+          "accents": [
+            "#0a53c0"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 11,
+          "videos": 0,
+          "svgs": 34,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3684,
+          "domNodes": 531,
+          "domContentLoadedMs": 341,
+          "loadMs": 582
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Seal Subscriptions app allows you to offer subscription discounts, including tiered discounts, loyalty discounts and more!",
+            "Offer subscription discounts with bundle discounts together.",
+            "Subscription discounts",
+            "Set subscription discounts in your Shopify store in our easy to use system."
+          ],
+          "links": 22
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Partners | Seal Subscriptions",
+      "url": "https://www.sealsubscriptions.com/partners",
+      "screenshot": "shots/seal-subscriptions/step-4.webp",
+      "textFile": "data/captures/seal-subscriptions/page-4.txt",
+      "elapsedMs": 21680,
+      "clicks": 0,
+      "via": "nav: PARTNERS",
+      "headings": [
+        "h1: We work with our partners to bring you the best solutions",
+        "h2: Seal Subscriptions collaborates with many great companies to provide solutions to subscription-based businesses, enabling them to transform and accelerate their business.",
+        "h1: Payment Solutions for High-Risk Industries",
+        "h1: Recover Payments",
+        "h1: Our partners"
+      ],
+      "ctas": [],
+      "prices": [
+        "re to read more Recover Payments Recover at least 50% of your monthly lost revenue, reduce churn and im",
+        "Buster boosts subscription retention and recovers 50%+ failed payments with expert strategies."
+      ],
+      "description": "Seal Subscriptions collaborates with many great companies to provide solutions to subscription-based businesses, enabling them to transform and accelerate their business.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Barlow",
+            "body": "Barlow",
+            "distinct": [
+              "Barlow",
+              "Arial"
+            ]
+          },
+          "h1Px": 62,
+          "bodyPx": 18,
+          "bodyLineHeight": "normal",
+          "backgrounds": [
+            "#f4f5fa",
+            "#2835a4",
+            "#0a53c0",
+            "#ffffff"
+          ],
+          "accents": [
+            "#0a53c0"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 44,
+          "videos": 0,
+          "svgs": 5,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4734,
+          "domNodes": 652,
+          "domContentLoadedMs": 326,
+          "loadMs": 621
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Offer bundle discounts & volume discounts to boost sales",
+            "Your rewards & discounts, sealed with loyalty."
+          ],
+          "links": 88
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "FEATURES",
+      "href": "https://www.sealsubscriptions.com/features",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "FAQ",
+      "href": "https://www.sealsubscriptions.com/frequently-asked-questions",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "TUTORIALS",
+      "href": "https://www.sealsubscriptions.com/tutorials",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Food subscriptions",
+      "href": "https://www.sealsubscriptions.com/article/how-to-set-up-food-store-subscriptions-in-shopify",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Coffee shop subscriptions",
+      "href": "https://www.sealsubscriptions.com/article/coffee-shop-subscriptions-in-shopify",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Downloadable software membership",
+      "href": "https://www.sealsubscriptions.com/article/guide-on-how-to-setup-a-subscription-app-for-downloadable-software-membership-shop-in-shopify-2024",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Membership subscriptions",
+      "href": "https://www.sealsubscriptions.com/article/membership-subscription",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Subscription editingEdit customer subscriptions",
+      "href": "https://www.sealsubscriptions.com/article/editing-subscriptions",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Widget designFeel and look of your widget",
+      "href": "https://www.sealsubscriptions.com/article/how-to-change-the-design-of-the-subscription-widget-in-seal-subscriptions",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Subscription boxesSet up subscription boxes",
+      "href": "https://www.sealsubscriptions.com/article/how-to-offer-your-customers-a-subscription-box",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "More guidesSee all tutorials",
+      "href": "https://www.sealsubscriptions.com/articles",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "PARTNERS",
+      "href": "https://www.sealsubscriptions.com/partners",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "TESTIMONIALS",
+      "href": "https://www.sealsubscriptions.com/testimonials",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "PRICING",
+      "href": "https://www.sealsubscriptions.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.sealsubscriptions.com/article",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "List Of FAQ",
+      "href": "https://www.sealsubscriptions.com/articles/frequently-asked-questions-list",
+      "area": "footer",
+      "kind": "resources"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "www.googletagmanager.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.sealsubscriptions.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Seal Subscriptions is a Shopify-only subscription app sold on recurring revenue and a no-transaction-fee promise.",
+        "keyPoints": [
+          "Home h1: 'Subscription app for Shopify', with a Built for Shopify badge.",
+          "Claims 40,000+ merchants and 2,700+ reviews.",
+          "Pricing page says it charges no transaction fees."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Seven monthly plans from a free tier to a high-volume tier, each capped by total subscriptions, with a 30-day trial and a yearly discount.",
+        "keyPoints": [
+          "Free is $0 for 50 total subscriptions; Legend is $24.95; Leader is $89.95; Mega Star is $199.",
+          "Yearly billing is labelled SAVE 20%.",
+          "Every plan lists 0% transaction fee."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Monthly",
+            "Max subscriptions"
+          ],
+          "rows": [
+            [
+              "Free",
+              "$0",
+              "50"
+            ],
+            [
+              "Supersale",
+              "5.95 USD",
+              "100"
+            ],
+            [
+              "Rising Star",
+              "9.95 USD",
+              "250"
+            ],
+            [
+              "Legend",
+              "$24.95",
+              "500"
+            ],
+            [
+              "Leader",
+              "$89.95",
+              "2000"
+            ],
+            [
+              "Mega Star",
+              "$199",
+              "50000"
+            ],
+            [
+              "Superstar",
+              "399 USD",
+              "150000"
+            ]
+          ]
+        },
+        "gaps": [
+          "Enterprise pricing is by contacting support."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Seal merchandises its own offer as a subscriber-count ladder with playful plan names; for merchants it supplies subscription discounts rather than catalogue tools.",
+        "keyPoints": [
+          "Plans scale by subscription cap, not by feature set alone.",
+          "Merchant tools: tiered and loyalty discounts, free trial on subscriptions, product swaps, upsells on the top plan.",
+          "No catalogue, search or recommendation tooling."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The home page carries an 'Install the App' button, and the signup click was not usable in the capture. The lite survey therefore did not reach the Shopify install screen or any form.",
+  "scores": {
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Seven plans with prices, caps and a yearly price are published; enterprise is contact-only.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Plans scale on subscription cap with a 30-day trial and 20% yearly saving.",
+      "step": 2
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "40,000+ merchants and 350% Bigger Retention are unsourced; 350% has no baseline.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 2,
+      "evidence": "Partners page lists integrations; API and webhooks only appear as a top-plan feature.",
+      "step": 4
+    }
+  },
+  "read": {
+    "summary": "A cheap, transparent subscription-app rate card with a no-transaction-fee message. Proof figures are unsourced and the trial grid has gaps.",
+    "pros": [
+      "All seven plan prices and caps are published.",
+      "0% transaction fee is repeated on every plan."
+    ],
+    "cons": [
+      "350% Bigger Retention has no stated baseline or source.",
+      "The pricing grid shows seven plans while the plan cards show five."
+    ],
+    "howItSells": "Sells low price, no transaction fee and a large merchant count.",
+    "copy": [
+      "State the cap next to each price."
+    ],
+    "avoid": [
+      "Retention percentages with no baseline."
+    ],
+    "tactics": [
+      "social_proof",
+      "pricing"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Install flow.",
+      "Design control for merchants."
+    ],
+    "hypothesis": {
+      "statement": "Adding a baseline and source to the 350% Bigger Retention claim will raise install starts.",
+      "metric": "Install-button click rate on home",
+      "guardrail": "Uninstall rate within 30 days",
+      "decisionRule": "Ship if click rate rises over two weeks and the uninstall rate does not."
+    }
+  },
+  "claims": [
+    {
+      "text": "Join 40,000+ happy merchants using Seal Subscriptions app!",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "we don't charge any transaction fees",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "install path"
+}

@@ -1,0 +1,108 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Adyen sells itself to global enterprises as one platform for payments, data and financial products, backed by banking licences.",
+    "keyPoints": [
+     "Home h1: 'Fintech built for the long run'.",
+     "Stated uptime: 99.999% historical platform uptime.",
+     "Industry pages for retail, travel and hospitality, and digital media."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Pay per transaction with a fixed processing fee plus a payment-method fee; no setup or monthly fees.",
+    "keyPoints": [
+     "Processing fee shown as $0.13.",
+     "Card fees are 'Defined by card used' or Interchange++ plus 0.60%.",
+     "Other Adyen products are priced separately."
+    ],
+    "gaps": [
+     "Prices for non-payment products were not on the page."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "Public API Explorer with online, in-person, management, foreign exchange and platform APIs.",
+    "keyPoints": [
+     "Authentication through API credentials; versioning is documented.",
+     "Platforms APIs cover marketplaces and card issuing."
+    ]
+   }
+  ]
+ },
+ "signupPath": "No signup call to action was found; the home page shows 'Talk to our team' and the accept-payments page shows 'Get started'. The lite survey did not click either, so no form was reached.",
+ "signupEnd": "Buttons seen: 'Talk to our team' and 'Get started'. Neither was followed; the destination and data requested were not reached.",
+ "scores": {
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Fixed fee, method fee model, interchange++ explanation and no setup or monthly fees are published; other products are not.",
+   "step": 2
+  },
+  "platform_depth": {
+   "score": 4,
+   "evidence": "API Explorer lists several API families, authentication and versioning logged out.",
+   "step": 4
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "Named stories with specific figures (L'Occitane, Meta), but the uptime claim is unsourced.",
+   "step": 1
+  },
+  "offer_packaging": {
+   "score": 3,
+   "evidence": "Pay per transaction with a sales lane; no tiers on the page.",
+   "step": 2
+  }
+ },
+ "read": {
+  "summary": "An enterprise payments pitch with a public rate model and open API docs. Pricing is a formula rather than a price.",
+  "pros": [
+   "No setup or monthly fees is stated plainly.",
+   "API Explorer is readable without login."
+  ],
+  "cons": [
+   "Card fees depend on the card used, so a total cost cannot be computed from the page.",
+   "99.999% uptime has no source on the page."
+  ],
+  "howItSells": "Sells reliability, one integration and scale.",
+  "copy": [
+   "Explain fees with a worked example."
+  ],
+  "avoid": [
+   "Unsourced uptime."
+  ],
+  "tactics": [
+   "authority"
+  ],
+  "confidence": "low",
+  "unknowns": [
+   "Signup or sales form contents.",
+   "Pricing for non-payment products."
+  ],
+  "hypothesis": {
+   "statement": "Adding a worked fee example next to the Interchange++ explanation will raise sales-contact starts from the pricing page.",
+   "metric": "Pricing-page contact click rate",
+   "guardrail": "Sales qualification rate",
+   "decisionRule": "Ship if contact clicks rise over two weeks and qualification holds."
+  }
+ },
+ "claims": [
+  {
+   "text": "99.999% historical platform uptime.",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "Pay per transaction, with no setup or monthly fees.",
+   "verdict": "plausible",
+   "step": 2,
+   "evidenceStep": 2
+  }
+ ]
+}

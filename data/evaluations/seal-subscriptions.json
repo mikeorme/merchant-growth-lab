@@ -1,0 +1,154 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Seal Subscriptions is a Shopify-only subscription app sold on recurring revenue and a no-transaction-fee promise.",
+    "keyPoints": [
+     "Home h1: 'Subscription app for Shopify', with a Built for Shopify badge.",
+     "Claims 40,000+ merchants and 2,700+ reviews.",
+     "Pricing page says it charges no transaction fees."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Seven monthly plans from a free tier to a high-volume tier, each capped by total subscriptions, with a 30-day trial and a yearly discount.",
+    "keyPoints": [
+     "Free is $0 for 50 total subscriptions; Legend is $24.95; Leader is $89.95; Mega Star is $199.",
+     "Yearly billing is labelled SAVE 20%.",
+     "Every plan lists 0% transaction fee."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Monthly",
+      "Max subscriptions"
+     ],
+     "rows": [
+      [
+       "Free",
+       "$0",
+       "50"
+      ],
+      [
+       "Supersale",
+       "5.95 USD",
+       "100"
+      ],
+      [
+       "Rising Star",
+       "9.95 USD",
+       "250"
+      ],
+      [
+       "Legend",
+       "$24.95",
+       "500"
+      ],
+      [
+       "Leader",
+       "$89.95",
+       "2000"
+      ],
+      [
+       "Mega Star",
+       "$199",
+       "50000"
+      ],
+      [
+       "Superstar",
+       "399 USD",
+       "150000"
+      ]
+     ]
+    },
+    "gaps": [
+     "Enterprise pricing is by contacting support."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "Seal merchandises its own offer as a subscriber-count ladder with playful plan names; for merchants it supplies subscription discounts rather than catalogue tools.",
+    "keyPoints": [
+     "Plans scale by subscription cap, not by feature set alone.",
+     "Merchant tools: tiered and loyalty discounts, free trial on subscriptions, product swaps, upsells on the top plan.",
+     "No catalogue, search or recommendation tooling."
+    ]
+   }
+  ]
+ },
+ "signupPath": "The home page carries an 'Install the App' button, and the signup click was not usable in the capture. The lite survey therefore did not reach the Shopify install screen or any form.",
+ "signupEnd": "Button: 'Install the App'. The click was not completed, so the destination, requested data and any consent line were not reached.",
+ "scores": {
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Seven plans with prices, caps and a yearly price are published; enterprise is contact-only.",
+   "step": 2
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Plans scale on subscription cap with a 30-day trial and 20% yearly saving.",
+   "step": 2
+  },
+  "proof_quality": {
+   "score": 2,
+   "evidence": "40,000+ merchants and 350% Bigger Retention are unsourced; 350% has no baseline.",
+   "step": 1
+  },
+  "platform_depth": {
+   "score": 2,
+   "evidence": "Partners page lists integrations; API and webhooks only appear as a top-plan feature.",
+   "step": 4
+  }
+ },
+ "read": {
+  "summary": "A cheap, transparent subscription-app rate card with a no-transaction-fee message. Proof figures are unsourced and the trial grid has gaps.",
+  "pros": [
+   "All seven plan prices and caps are published.",
+   "0% transaction fee is repeated on every plan."
+  ],
+  "cons": [
+   "350% Bigger Retention has no stated baseline or source.",
+   "The pricing grid shows seven plans while the plan cards show five."
+  ],
+  "howItSells": "Sells low price, no transaction fee and a large merchant count.",
+  "copy": [
+   "State the cap next to each price."
+  ],
+  "avoid": [
+   "Retention percentages with no baseline."
+  ],
+  "tactics": [
+   "social_proof",
+   "pricing"
+  ],
+  "confidence": "low",
+  "unknowns": [
+   "Install flow.",
+   "Design control for merchants."
+  ],
+  "hypothesis": {
+   "statement": "Adding a baseline and source to the 350% Bigger Retention claim will raise install starts.",
+   "metric": "Install-button click rate on home",
+   "guardrail": "Uninstall rate within 30 days",
+   "decisionRule": "Ship if click rate rises over two weeks and the uninstall rate does not."
+  }
+ },
+ "claims": [
+  {
+   "text": "Join 40,000+ happy merchants using Seal Subscriptions app!",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "we don't charge any transaction fees",
+   "verdict": "plausible",
+   "step": 2,
+   "evidenceStep": 2
+  }
+ ]
+}

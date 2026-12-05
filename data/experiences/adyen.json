@@ -1,0 +1,657 @@
+{
+  "id": "adyen",
+  "name": "Adyen",
+  "category": "payments-checkout",
+  "url": "https://www.adyen.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-05",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Adyen: Fintech platform for enterprises - Adyen",
+      "url": "https://www.adyen.com/",
+      "screenshot": "shots/adyen/step-1.webp",
+      "textFile": "data/captures/adyen/page-1.txt",
+      "elapsedMs": 8470,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Fintech built for the long run",
+        "h2: Run your business with confidence. Adyen delivers the control, reliability, and expertise global enterprises depend on.",
+        "h3: Value Proposition Gallery",
+        "h2: Control every aspect of your money. Offer financial products to your customers. All from the same, centralized stack.",
+        "h3: Move money across your entire business",
+        "h3: Launch payments and financial products under your brand",
+        "h2: Different industries. One standard. Businesses across sectors trust Adyen to keep money moving.",
+        "h3: Retail",
+        "h3: Travel and hospitality",
+        "h3: Digital media and content",
+        "h3: SaaS platforms and marketplaces",
+        "h3: Food and beverage",
+        "h3: Financial services",
+        "h2: Global scale. Local expertise. Powered by trillions of euros in transaction data.",
+        "h2: When certainty matters, Adyen’s the platform of choice",
+        "h2: If you’re building for scale, there’s no alternative",
+        "h2: Cookie Policy"
+      ],
+      "ctas": [
+        "Contact us Contact us",
+        "Talk to our team Talk to our team",
+        "Explore Intelligent Money Movement",
+        "Explore Embedded Finance",
+        "Contact"
+      ],
+      "prices": [
+        "banking licenses. Enterprise-grade reliability 99.999% historical platform uptime. One platform Paymen",
+        "of euros in transaction data. PROCESSED ANNUALLY €1,400,000,000,009 UPTIME 99.999% CURRENCIES 150+ LOCAL PAYMENT",
+        ". PROCESSED ANNUALLY €1,400,000,000,009 UPTIME 99.999% CURRENCIES 150+ LOCAL PAYMENT METHODS 200+ G",
+        "ty optimized payments and increased conversion by 10% STORY L'Occitane consolidated 40 systems into o",
+        "dated 40 systems into one. Reconciliation dropped 20%. STORY Meta delivers secure payments at global"
+      ],
+      "description": "Run payments, manage your data, and offer financial products in one platform. Adyen is purpose-built for the world's leading businesses.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Adyen",
+            "body": "Adyen",
+            "distinct": [
+              "Adyen"
+            ]
+          },
+          "h1Px": 32,
+          "bodyPx": 16,
+          "bodyLineHeight": "26px",
+          "backgrounds": [
+            "#001222",
+            "#ffffff",
+            "#f6f5f4",
+            "#00d16a"
+          ],
+          "accents": [
+            "#00d16a",
+            "#001122"
+          ],
+          "textColor": null,
+          "buttonRadius": "6px",
+          "buttonHeightPx": 48,
+          "images": 10,
+          "videos": 11,
+          "svgs": 61,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12248,
+          "domNodes": 1608,
+          "domContentLoadedMs": 1009,
+          "loadMs": 0
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 40
+        }
+      },
+      "mobileScreenshot": "shots/adyen/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing for supported payment methods - Adyen",
+      "url": "https://www.adyen.com/pricing",
+      "screenshot": "shots/adyen/step-2.webp",
+      "textFile": "data/captures/adyen/page-2.txt",
+      "elapsedMs": 20790,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Pricing",
+        "h2: Frequently asked questions",
+        "h3: What is interchange++?",
+        "h3: Do you have set up fees and/or monthly fees?",
+        "h3: Do you support multi-currency transactions?",
+        "h3: Can you link multiple bank accounts?",
+        "h3: Are there certain types of businesses you cannot work with?",
+        "h3: Is custom pricing available?",
+        "h2: Any questions?",
+        "h2: Cookie Policy"
+      ],
+      "ctas": [
+        "Contact us Contact us",
+        "Bancontact",
+        "Contact"
+      ],
+      "prices": [
+        "e priced separately. Get in touch Processing fee $0.13 Payment method fee 3.95% Payment method fee Defin",
+        "in touch Processing fee $0.13 Payment method fee 3.95% Payment method fee Defined by card used Payment m",
+        "ed by card used Payment method fee Interchange+ + 0.60% Payment method fee € 0.22 No setup fee Pay per t",
+        "ethod fee Interchange+ + 0.60% Payment method fee € 0.22 No setup fee Pay per transaction, with no setup",
+        "ee Payment method fee 7-Eleven Malaysia Malaysia $0.13 + 4% Accel United States $0.13 + Interchange+",
+        "t method fee 7-Eleven Malaysia Malaysia $0.13 + 4% Accel United States $0.13 + Interchange+ + 0.60",
+        "laysia Malaysia $0.13 + 4% Accel United States $0.13 + Interchange+ + 0.60% ACH Direct Debit United S",
+        "+ 4% Accel United States $0.13 + Interchange+ + 0.60% ACH Direct Debit United States $0.13 + $ 0.27 A",
+        "erchange+ + 0.60% ACH Direct Debit United States $0.13 + $ 0.27 Affirm Canada, United Kingdom, United S",
+        "+ 0.60% ACH Direct Debit United States $0.13 + $ 0.27 Affirm Canada, United Kingdom, United States $0.",
+        ".27 Affirm Canada, United Kingdom, United States $0.13 + More information Afterpay & Clearpay Australia",
+        "nada, United Kingdom, New Zealand, United States $0.13 + More information Alipay United Arab Emirates,",
+        "Germany, Czech Republic, Canada, Italy, Malaysia $0.13 + 3% Alipay+ United Arab Emirates, Australia, Be",
+        "Czech Republic, Canada, Italy, Malaysia $0.13 + 3% Alipay+ United Arab Emirates, Australia, Belgium,",
+        "Germany, Czech Republic, Canada, Italy, Malaysia $0.13 + More information AlipayHK Hong Kong SAR, China",
+        "+ More information AlipayHK Hong Kong SAR, China $0.13 + 3% Alma Belgium, Italy, Netherlands, Spain, Po",
+        "formation AlipayHK Hong Kong SAR, China $0.13 + 3% Alma Belgium, Italy, Netherlands, Spain, Portugal",
+        "Netherlands, Spain, Portugal, Luxembourg, France $0.13 + More information Amazon Pay (no longer availab",
+        "erlands, Ireland, United Kingdom, Austria, Spain $0.13 + More information American Express (AMEX) Unite",
+        "Germany, Czech Republic, Canada, Italy, Malaysia $0.13 + More information Apple Pay Global $0.13 + De",
+        "ysia $0.13 + More information Apple Pay Global $0.13 + Defined by card used Atome Malaysia, Singapore",
+        "+ Defined by card used Atome Malaysia, Singapore $0.13 + 5% BACS Direct Debit United Kingdom $0.13 +",
+        "by card used Atome Malaysia, Singapore $0.13 + 5% BACS Direct Debit United Kingdom $0.13 + £ 0.55",
+        "re $0.13 + 5% BACS Direct Debit United Kingdom $0.13 + £ 0.55 Bancontact Belgium $0.13 + Interchang",
+        "+ 5% BACS Direct Debit United Kingdom $0.13 + £ 0.55 Bancontact Belgium $0.13 + Interchange+ + 0.60%"
+      ],
+      "description": "Discover our transparent pricing with no setup fees and pay per transaction for all supported payment methods.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Adyen",
+            "body": "Adyen",
+            "distinct": [
+              "Adyen"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 17,
+          "bodyLineHeight": "30.7032px",
+          "backgrounds": [
+            "#ffffff",
+            "#f4f5f6",
+            "#d2dae1",
+            "#000000"
+          ],
+          "accents": [
+            "#001222",
+            "#001122"
+          ],
+          "textColor": "#001222",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 48,
+          "images": 116,
+          "videos": 0,
+          "svgs": 290,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 13362,
+          "domNodes": 4767,
+          "domContentLoadedMs": 783,
+          "loadMs": 0
+        },
+        "merch": {
+          "planCards": 5,
+          "priceElements": 116,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 141
+        }
+      },
+      "mobileScreenshot": "shots/adyen/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Accept payments online and in person - Adyen",
+      "url": "https://www.adyen.com/accept-payments",
+      "screenshot": "shots/adyen/step-3.webp",
+      "textFile": "data/captures/adyen/page-3.txt",
+      "elapsedMs": 29906,
+      "clicks": 0,
+      "via": "nav: Unified Payments",
+      "headings": [
+        "h1: Accept any payment, anywhere",
+        "h3: ONLINE PAYMENTS",
+        "h3: IN-PERSON PAYMENTS",
+        "h3: PAYMENT METHODS",
+        "h3: ADYEN UPLIFT",
+        "h3: ADYEN GIVING",
+        "h3: One platform, infinite possibilities",
+        "h3: Unrivaled performance",
+        "h3: Real-time insights, global scale",
+        "h3: Future-proofed operational efficiency",
+        "h2: Dig deeper into payments",
+        "h2: Payment processing for every industry",
+        "h3: Retail",
+        "h3: Travel & Hospitality",
+        "h3: Marketplaces",
+        "h3: Digital goods",
+        "h2: One platform. Global, unified payments.",
+        "h2: Frequently Asked Questions",
+        "h3: How do I accept payments online with Adyen?",
+        "h3: Can I receive credit card payments through my website?",
+        "h3: Is Adyen a payment gateway or processor?",
+        "h3: Does Adyen offer recurring payments?",
+        "h3: In which countries can I take payments with Adyen?",
+        "h2: Cookie Policy"
+      ],
+      "ctas": [
+        "Contact us Contact us",
+        "Get started Get started",
+        "Contact"
+      ],
+      "prices": [
+        "Optimize your payment strategy Adyen processed $43bn on BFCM in 2025. Here’s what leading retailers"
+      ],
+      "description": "Accept payments online and in person with Adyen. 200+ global payment methods, one simple integration.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Adyen",
+            "body": "Adyen",
+            "distinct": [
+              "Adyen",
+              "AdyenMono"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "21.44px",
+          "backgrounds": [
+            "#ffffff",
+            "#001222",
+            "#00d16a",
+            "#000000"
+          ],
+          "accents": [
+            "#001122",
+            "#00d16a"
+          ],
+          "textColor": "#001222",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 48,
+          "images": 22,
+          "videos": 0,
+          "svgs": 51,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8419,
+          "domNodes": 1496,
+          "domContentLoadedMs": 710,
+          "loadMs": 0
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 39
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Home | Adyen API Explorer",
+      "url": "https://docs.adyen.com/api-explorer/",
+      "screenshot": "shots/adyen/step-4.webp",
+      "textFile": "data/captures/adyen/page-4.txt",
+      "elapsedMs": 35537,
+      "clicks": 0,
+      "via": "nav: API Explorer",
+      "headings": [
+        "h2: ONLINE PAYMENTS",
+        "h2: IN-PERSON PAYMENTS",
+        "h2: MANAGEMENT",
+        "h2: FOREIGN EXCHANGE",
+        "h2: PLATFORMS AND FINANCIAL PRODUCTS",
+        "h2: CLASSIC PAYMENTS",
+        "h2: CLASSIC PLATFORMS",
+        "h1: Welcome to Adyen's API Explorer",
+        "h2: Authentication",
+        "h2: Versioning",
+        "h2: Response handling",
+        "h2: Payments",
+        "h3: ONLINE PAYMENTS",
+        "h3: IN-PERSON PAYMENTS",
+        "h2: Platforms and financial products",
+        "h3: PLATFORMS AND ISSUING",
+        "h3: CLASSIC PLATFORMS",
+        "h2: Cookie Policy"
+      ],
+      "ctas": [
+        "get started with Adyen",
+        "Learn more"
+      ],
+      "prices": [],
+      "description": "The Adyen API makes it easy to accept hundreds of payment methods globally. Use the Adyen API Explorer to send test requests and learn about the API.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Fakt",
+            "body": "Fakt",
+            "distinct": [
+              "Fakt",
+              "Arial"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 14,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#ffffff",
+            "#0066ff",
+            "#f3f6f9"
+          ],
+          "accents": [
+            "#001122",
+            "#0066ff"
+          ],
+          "textColor": "#00112c",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 215,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 964,
+          "domNodes": 6408,
+          "domContentLoadedMs": 1527,
+          "loadMs": 1528
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 37
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Pricing",
+      "href": "https://www.adyen.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Contact usContact us",
+      "href": "https://www.adyen.com/contact/sales",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Press & media",
+      "href": "https://www.adyen.com/press-and-media",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Careers",
+      "href": "https://careers.adyen.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Partner with us",
+      "href": "https://www.adyen.com/partners",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Contact",
+      "href": "https://www.adyen.com/contact",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Unified Payments",
+      "href": "https://www.adyen.com/accept-payments",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Risk management",
+      "href": "https://www.adyen.com/uplift/protect",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Authentication",
+      "href": "https://www.adyen.com/uplift/authenticate",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Issuing",
+      "href": "https://www.adyen.com/issuing",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Documentation",
+      "href": "https://docs.adyen.com/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Academy",
+      "href": "https://help.adyen.com/academy",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Knowledge Hub",
+      "href": "https://www.adyen.com/knowledge-hub",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Newsletter",
+      "href": "https://www.adyen.com/newsletter",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Infrastructure",
+      "href": "https://www.adyen.com/infrastructure",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Licenses",
+      "href": "https://www.adyen.com/licenses",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Responsible disclosure policy",
+      "href": "https://www.adyen.com/policies-and-disclaimer/responsible-disclosure",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Disclaimer",
+      "href": "https://www.adyen.com/policies-and-disclaimer/disclaimer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "The Adyen Index",
+      "href": "https://www.adyen.com/index-reports",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "The Latest",
+      "href": "https://www.adyen.com/the-latest",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "API Explorer",
+      "href": "https://docs.adyen.com/api-explorer",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Developer Resources",
+      "href": "https://developers.adyen.com/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Adyen Help",
+      "href": "https://help.adyen.com/",
+      "area": "header",
+      "kind": "resources"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "munchkin.marketo.net",
+      "hm.baidu.com",
+      "www.clarity.ms",
+      "www.googletagmanager.com",
+      "cdn3.optimizely.com",
+      "sgtm.adyen.com",
+      "cdn.dreamdata.cloud",
+      "www.redditstatic.com",
+      "static.ads-twitter.com",
+      "bat.bing.com",
+      "connect.facebook.net",
+      "scripts.clarity.ms",
+      "unpkg.com",
+      "cdn.cookielaw.org"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "Netlify",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.adyen.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Adyen sells itself to global enterprises as one platform for payments, data and financial products, backed by banking licences.",
+        "keyPoints": [
+          "Home h1: 'Fintech built for the long run'.",
+          "Stated uptime: 99.999% historical platform uptime.",
+          "Industry pages for retail, travel and hospitality, and digital media."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Pay per transaction with a fixed processing fee plus a payment-method fee; no setup or monthly fees.",
+        "keyPoints": [
+          "Processing fee shown as $0.13.",
+          "Card fees are 'Defined by card used' or Interchange++ plus 0.60%.",
+          "Other Adyen products are priced separately."
+        ],
+        "gaps": [
+          "Prices for non-payment products were not on the page."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Public API Explorer with online, in-person, management, foreign exchange and platform APIs.",
+        "keyPoints": [
+          "Authentication through API credentials; versioning is documented.",
+          "Platforms APIs cover marketplaces and card issuing."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup call to action was found; the home page shows 'Talk to our team' and the accept-payments page shows 'Get started'. The lite survey did not click either, so no form was reached.",
+  "scores": {
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Fixed fee, method fee model, interchange++ explanation and no setup or monthly fees are published; other products are not.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "API Explorer lists several API families, authentication and versioning logged out.",
+      "step": 4
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Named stories with specific figures (L'Occitane, Meta), but the uptime claim is unsourced.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Pay per transaction with a sales lane; no tiers on the page.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "An enterprise payments pitch with a public rate model and open API docs. Pricing is a formula rather than a price.",
+    "pros": [
+      "No setup or monthly fees is stated plainly.",
+      "API Explorer is readable without login."
+    ],
+    "cons": [
+      "Card fees depend on the card used, so a total cost cannot be computed from the page.",
+      "99.999% uptime has no source on the page."
+    ],
+    "howItSells": "Sells reliability, one integration and scale.",
+    "copy": [
+      "Explain fees with a worked example."
+    ],
+    "avoid": [
+      "Unsourced uptime."
+    ],
+    "tactics": [
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Signup or sales form contents.",
+      "Pricing for non-payment products."
+    ],
+    "hypothesis": {
+      "statement": "Adding a worked fee example next to the Interchange++ explanation will raise sales-contact starts from the pricing page.",
+      "metric": "Pricing-page contact click rate",
+      "guardrail": "Sales qualification rate",
+      "decisionRule": "Ship if contact clicks rise over two weeks and qualification holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "99.999% historical platform uptime.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Pay per transaction, with no setup or monthly fees.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "contact/pricing path for new merchant"
+}

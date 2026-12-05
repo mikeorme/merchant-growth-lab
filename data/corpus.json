@@ -364,10 +364,11 @@
       "url": "https://www.faire.com/brand",
       "flow": "site survey",
       "priority": 27,
-      "status": "backlog",
+      "status": "blocked",
       "urlVerified": "ok",
       "finalUrl": "https://www.faire.com/pagenotfound",
-      "focus": "apply as brand"
+      "focus": "apply as brand",
+      "blockedReason": "Cloudflare bot verification on all captures"
     },
     {
       "id": "godaddy",
@@ -376,14 +377,15 @@
       "url": "https://www.godaddy.com",
       "flow": "site survey",
       "priority": 28,
-      "status": "backlog",
+      "status": "blocked",
       "urlVerified": "http-403",
       "finalUrl": "https://www.godaddy.com/",
       "focus": "builder start to published site; getting started flow; hardware purchase path",
       "mergedFrom": [
         "godaddy-airo",
         "poynt-godaddy-smart-terminal"
-      ]
+      ],
+      "blockedReason": "Akamai Access Denied on home"
     },
     {
       "id": "adyen",
@@ -392,7 +394,7 @@
       "url": "https://www.adyen.com",
       "flow": "site survey",
       "priority": 29,
-      "status": "backlog",
+      "status": "evaluated",
       "urlVerified": "ok",
       "finalUrl": "https://www.adyen.com/",
       "focus": "contact/pricing path for new merchant"
@@ -404,7 +406,7 @@
       "url": "https://www.sealsubscriptions.com",
       "flow": "site survey",
       "priority": 30,
-      "status": "backlog",
+      "status": "evaluated",
       "urlVerified": "ok",
       "finalUrl": "https://www.sealsubscriptions.com/",
       "focus": "install path"
