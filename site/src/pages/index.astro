@@ -1,31 +1,28 @@
 ---
 import Base from '../layouts/Base.astro';
-import ExperienceView from '../components/ExperienceView.astro';
-import { allBriefs, expById, base, accession } from '../lib/data';
-const brief = allBriefs[0];
-const exp = brief ? expById(brief.featured) : undefined;
+import { patterns, siteName, allBriefs, base } from '../lib/data';
+const [lead, ...rest] = patterns;
+const latest = allBriefs[0];
+const seen = (p: (typeof patterns)[number]) => p.examples.map((e) => siteName(e.siteId)).join(', ');
 ---
-<Base title="Today" rail="Today's specimen">
-  {!brief || !exp ? (
-    <>
-      <h1>No plates yet.</h1>
-      <p class="lead">Today's brief files at 5:00 a.m. Mountain. Until then the <a href={base('archive/')}>catalogue</a> lists what is queued.</p>
-    </>
-  ) : (
-    <>
-      <p class="label">Brief for <span class="num">{brief.date}</span></p>
-      <h1 class="brief-title">{brief.headline}</h1>
-      {brief.oneLiner && <p class="lead">{brief.oneLiner}</p>}
-      {brief.batch.filter((b) => expById(b)).length > 0 && (
-        <p class="mute">Also filed today:
-          {brief.batch.filter((b) => expById(b)).map((b, i) => <>{i ? ', ' : ' '}<a href={base(`experience/${b}/`)}>{expById(b)?.name ?? b}</a> <span class="num">({accession(b)})</span></>)}.
-        </p>
-      )}
-      {brief.newFromNews && brief.newFromNews.length > 0 && (
-        <p class="mute">Added to the queue from the news: {brief.newFromNews.map((n) => n.name).join(', ')}.</p>
-      )}
-      <hr style="border:0;border-top:2px solid var(--rule-strong);margin:32px 0 0" />
-      <ExperienceView exp={exp} questions={brief.questionsForReader} level={2} />
-    </>
-  )}
+<Base title="Playbook" rail="Playbook">
+  <h1 class="pattern-title">{lead.title}</h1>
+  <p class="lead">{lead.cost}</p>
+  <dl class="move">
+    <dt>Try</dt><dd>{lead.move.change}</dd>
+    <dt>Measure</dt><dd>{lead.move.metric}</dd>
+    <dt>Watch</dt><dd>{lead.move.guardrail}</dd>
+  </dl>
+  <p><a class="btn" href={base(`patterns/${lead.id}/`)}>See who does this and who doesn't</a></p>
+
+  <h2 class="more">More moves worth testing</h2>
+  <ol class="pattern-list">
+    {rest.map((p) => (
+      <li>
+        <a class="pl-title" href={base(`patterns/${p.id}/`)}>{p.title}</a>
+        <p class="pl-seen">{seen(p)}</p>
+      </li>
+    ))}
+  </ol>
+  {latest && <p class="mute"><a href={base(`briefs/${latest.date}/`)}>Latest site breakdown: {siteName(latest.featured)}</a></p>}
 </Base>

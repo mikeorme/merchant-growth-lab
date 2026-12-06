@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+import { patterns, siteName, stepShot, base } from '../../lib/data';
+export function getStaticPaths() { return patterns.map((p) => ({ params: { id: p.id }, props: { p } })); }
+const { p } = Astro.props;
+const all = [...p.examples.map((e) => ({ ...e, works: false })), { ...p.works, works: true }];
+---
+<Base title={p.title} rail="Playbook">
+  <p class="label"><a href={base('')}>All moves</a></p>
+  <h1 class="pattern-title">{p.title}</h1>
+  <p class="lead">{p.cost}</p>
+
+  <h2 class="more">What to test</h2>
+  <dl class="move">
+    <dt>Try</dt><dd>{p.move.change}</dd>
+    <dt>Measure</dt><dd>{p.move.metric}</dd>
+    <dt>Watch</dt><dd>{p.move.guardrail}</dd>
+    <dt>Decide</dt><dd>{p.move.decision}</dd>
+  </dl>
+
+  <h2 class="more">Where it shows up</h2>
+  {all.map((e) => {
+    const shot = stepShot(e.siteId, e.step);
+    return (
+      <article class="ex">
+        <div>
+          <p class="ex-name"><a href={base(`experience/${e.siteId}/`)}>{siteName(e.siteId)}</a>{e.works && <span class="label"> · a better version</span>}</p>
+          <p class="ex-note">{e.note}</p>
+          <blockquote class="ex-quote">{e.quote}</blockquote>
+        </div>
+        {shot && <a href={base(`experience/${e.siteId}/`)}><img class="ex-shot" src={shot} alt={`${siteName(e.siteId)} page showing: ${e.quote}`} loading="lazy" /></a>}
+      </article>
+    );
+  })}
+</Base>

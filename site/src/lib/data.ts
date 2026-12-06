@@ -1,5 +1,6 @@
 import rubric from '../../../data/rubric.json';
 import corpus from '../../../data/corpus.json';
+import patternsFile from '../../../data/patterns.json';
 
 export type Step = {
   n: number; title: string; url: string; screenshot: string; mobileScreenshot?: string;
@@ -41,3 +42,13 @@ export const overall = (e: Experience) => {
 };
 export const base = (p = '') => (import.meta.env.BASE_URL.replace(/\/$/, '') + '/' + p.replace(/^\//, ''));
 export const stale = (e: Experience) => (Date.now() - new Date(e.capturedAt).getTime()) / 86400000 > 180;
+
+export type PatternExample = { siteId: string; step: number; quote: string; note: string };
+export type Pattern = {
+  id: string; title: string; cost: string;
+  move: { change: string; metric: string; guardrail: string; decision: string };
+  examples: PatternExample[]; works: PatternExample;
+};
+export const patterns = patternsFile.patterns as Pattern[];
+export const siteName = (id: string) => expById(id)?.name ?? id;
+export const stepShot = (id: string, n: number) => { const s = expById(id)?.steps.find((x) => x.n === n); return s ? base(s.screenshot) : null; };

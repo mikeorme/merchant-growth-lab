@@ -14,6 +14,7 @@ const has = (corpus, tok) => new RegExp('(?<![\\d.])' + tok.replace(/[.*+?^${}()
 let bad = 0;
 const fail = (m) => { console.error('FAIL', m); bad++; };
 const ids = new Set();
+const siteText = {}; // id -> { pageText, corpusText }, used to check patterns against captured pages
 
 for (const f of fs.existsSync(path.join(root, 'data/experiences')) ? fs.readdirSync(path.join(root, 'data/experiences')) : []) {
   if (!f.endsWith('.json')) continue;
@@ -39,6 +40,7 @@ for (const f of fs.existsSync(path.join(root, 'data/experiences')) ? fs.readdirS
   const stripC = (t) => t.toLowerCase().replace(/(\d),(?=\d{3})/g, '$1').replace(/([$€£])\s+(?=\d)/g, '$1'); // sites often split a price across lines: '$' then '17'
   const corpusText = stripC(Object.values(pageText).join(' ') + ' ' + JSON.stringify((d.steps ?? []).map((st) => st.signals ?? {})) + ' ' + JSON.stringify(d.navMap ?? []));
   const specifics = (t) => stripC(t).match(/[$€£]\d[\d]*(?:\.\d+)?[kmb]?\b|\d+(?:\.\d+)?(?:%|¢)|\d+\.\d+|\b\d{3,}\b|#[0-9a-f]{6}/g) ?? [];
+  siteText[d.id] = { pageText, corpusText, norm, specifics };
   for (const sec of d.dossier?.sections ?? []) {
     const strings = [sec.summary, ...sec.keyPoints, ...(sec.table ? sec.table.rows.flat() : []), ...(sec.gaps ?? [])];
     for (const str of strings) for (const tok of specifics(str)) if (!has(corpusText, tok)) fail(`${f}: dossier ${sec.id} cites "${tok}", not found in captured text or signals: "${str.slice(0, 70)}"`);
@@ -56,6 +58,34 @@ for (const f of fs.existsSync(path.join(root, 'data/briefs')) ? fs.readdirSync(p
   const d = readJson(path.join(root, 'data/briefs', f));
   if (!vBrief(d)) fail(`${f}: ${ajv.errorsText(vBrief.errors)}`);
   if (!ids.has(d.featured)) fail(`${f}: featured ${d.featured} has no experience file`);
+}
+
+// Patterns (data/patterns.json): the homepage's findings. Every example quote must appear verbatim on its cited page,
+// every figure in a note must appear in that site's captured text, and the visible copy must not describe how the lab works.
+const patternsPath = path.join(root, 'data/patterns.json');
+if (fs.existsSync(patternsPath)) {
+  const pats = readJson(patternsPath).patterns ?? [];
+  const banned = [/\bsurvey(ed|s)?\b/i, /\bcaptur(e|ed|es)\b/i, /\bscrap/i, /\bdata ?set\b/i, /\brubric\b/i, /\bour (data|research|analysis)\b/i, /\bwe (analy[sz]ed|surveyed|captured)\b/i, /\blite\b/i, /—/];
+  const seenPat = new Set();
+  for (const pt of pats) {
+    const where = `patterns.json ${pt.id}`;
+    if (seenPat.has(pt.id)) fail(`${where}: duplicate id`); seenPat.add(pt.id);
+    for (const k of ['title', 'cost']) if (!pt[k] || pt[k].length < 20) fail(`${where}: ${k} missing or too short`);
+    for (const k of ['change', 'metric', 'guardrail', 'decision']) if (!pt.move?.[k] || pt.move[k].length < 20) fail(`${where}: move.${k} missing or too short`);
+    if (pt.title.split(/\s+/).length > 18) fail(`${where}: title over 18 words`);
+    if ((pt.examples ?? []).length < 3) fail(`${where}: needs at least 3 examples`);
+    const visible = [pt.title, pt.cost, ...Object.values(pt.move ?? {}), ...[...(pt.examples ?? []), pt.works].filter(Boolean).map((e) => e.note)];
+    for (const str of visible) for (const re of banned) if (re.test(str)) fail(`${where}: wording "${str.slice(0, 50)}..." matches ${re}`);
+    for (const [kind, ex] of [...(pt.examples ?? []).map((e) => ['example', e]), ['works', pt.works]]) {
+      if (!ex) { fail(`${where}: missing works example`); continue; }
+      const st = siteText[ex.siteId];
+      if (!st) { fail(`${where}: ${kind} site ${ex.siteId} has no experience file`); continue; }
+      if (st.pageText[ex.step] === undefined) { fail(`${where}: ${kind} ${ex.siteId} has no page ${ex.step}`); continue; }
+      if (!st.pageText[ex.step].includes(st.norm(ex.quote))) fail(`${where}: ${kind} quote not found verbatim on ${ex.siteId} page ${ex.step}: "${ex.quote.slice(0, 60)}"`);
+      for (const tok of st.specifics(ex.note)) if (!has(st.corpusText, tok)) fail(`${where}: ${kind} note for ${ex.siteId} cites "${tok}", not found in that site's captured text`);
+    }
+  }
+  console.log(`patterns ${pats.length}`);
 }
 const corpus = readJson(path.join(root, 'data/corpus.json'));
 const seen = new Set();
