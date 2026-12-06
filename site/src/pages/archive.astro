@@ -21,15 +21,16 @@ const rows = corpus.items.map((c) => {
 
   <div class="tablewrap">
   <table id="cat">
-    <thead><tr><th>No.</th><th></th><th>Site</th><th>Category</th><th>Status</th><th>Lab mean</th><th>Compare</th></tr></thead>
+    <thead><tr><th>No.</th><th><span class="visually-hidden">Screenshot</span></th><th>Site</th><th>Category</th><th>Status</th><th>Captured</th><th>Lab mean</th><th>Compare</th></tr></thead>
     <tbody>
       {rows.map(({ c, e, acc, ov }) => (
         <tr data-cat={c.category} data-status={c.status} data-id={c.id} data-q={c.name.toLowerCase()} class={e ? '' : 'backlog'}>
           <td class="numc">{acc}</td>
           <td>{e?.steps[0] ? <img class="thumb" src={base(e.steps[0].screenshot)} width="72" height="45" alt="" loading="lazy" /> : null}</td>
           <td>{e ? <a href={base(`experience/${c.id}/`)}>{c.name}</a> : c.name}{e && stale(e) ? <span class="label"> · stale</span> : null}</td>
-          <td class="label">{c.category.replace(/-/g, ' ')}</td>
-          <td class="label">{c.status === 'evaluated' ? 'Examined' : c.status === 'blocked' ? 'Blocked' : c.status === 'backlog' ? 'Queued' : c.status}</td>
+          <td><span class="label">{c.category.replace(/-/g, ' ')}</span></td>
+          <td><span class="label">{c.status === 'evaluated' ? 'Examined' : c.status === 'blocked' ? 'Blocked' : c.status === 'backlog' ? 'Queued' : c.status}</span></td>
+          <td class="numc">{e?.capturedAt ? <time datetime={e.capturedAt.slice(0, 10)}>{e.capturedAt.slice(0, 10)}</time> : ''}</td>
           <td class="numc">{ov ? ov.mean.toFixed(1) : e ? 'n/t' : ''}</td>
           <td>{e ? <input class="cmp-check" type="checkbox" value={c.id} aria-label={`Compare ${c.name}`} /> : null}</td>
         </tr>
