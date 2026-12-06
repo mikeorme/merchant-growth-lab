@@ -1,0 +1,1855 @@
+{
+  "id": "adroll",
+  "name": "AdRoll",
+  "category": "ads-management",
+  "url": "https://www.adroll.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-06",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://app.adroll.com/profile/signup?package_code=AR_ADS_ONLY&_gl=1*qxe62y*_up*MQ..*_ga*NzgwNjU4NTM3LjE3OTY1NTkzMDU.*_ga_Z6V9VWD6DL*czE3OTY1NTkzMDQkbzEkZzAkdDE3OTY1NTkzMDQkajYwJGwwJGgyNjk2Mjg4OTM.",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "First Name"
+      },
+      {
+        "type": "text",
+        "label": "Last Name"
+      },
+      {
+        "type": "email",
+        "label": "Your Email"
+      },
+      {
+        "type": "text",
+        "label": "www.yourcompany.com"
+      },
+      {
+        "type": "password",
+        "label": "Password"
+      }
+    ],
+    "alternatives": [],
+    "submit": [
+      "SIGN UP"
+    ],
+    "consent": [
+      "Personalized, privacy-first advertising solutions designed to grow your business and simplify your marketing.",
+      "Terms of Service Privacy Notice Adjust Ad Preferences © 2026 NextRoll, Inc."
+    ],
+    "pageHeightPx": 931,
+    "passwordAsked": true
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Multichannel Advertising & Account-Based Marketing Platform | AdRoll",
+      "url": "https://www.adroll.com/",
+      "screenshot": "shots/adroll/step-1.webp",
+      "textFile": "data/captures/adroll/page-1.txt",
+      "elapsedMs": 6609,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Your audience is everywhere. Your ads can be, too.",
+        "h2: Trusted by 110,000+ brands around the world",
+        "h2: Advertising solutions for retailers, software providers, and everyone in between",
+        "h3: AdRoll",
+        "h3: AdRoll ABM formerly RollWorks",
+        "h2: Simplify and consolidate your multichannel ad strategy into one dashboard and turn your existing team, budget, and data into a consistent conversion engine.",
+        "h3: Built for connectivity",
+        "h3: Powered by 17+ years of machine learning",
+        "h3: Multichannel consolidation",
+        "h2: Our customers meet crush their goals",
+        "h2: Keep rolling with the latest in digital advertising",
+        "h3: State of Digital Advertising Report",
+        "h3: The Contextual Ad Targeting Guide",
+        "h3: CTV That Performs: Unlocking Smarter Targeting with AdRoll + Experian",
+        "h3: AI for Ad Optimization: The Future is Agentic, But the Present is Powerful",
+        "h2: Ads made for your audience. A platform made for your team.",
+        "h3: Why AdRoll?",
+        "h3: Company",
+        "h3: Products",
+        "h3: Industries",
+        "h3: Pricing",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Get Started",
+        "Request a Demo",
+        "Learn More",
+        "Buyer Insights",
+        "Getting Started"
+      ],
+      "prices": [],
+      "description": "Run multichannel ad campaigns in one dashboard, powered by 17+ years of machine learning. Upgrade your advertising today.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Family Medium",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans Bold",
+              "Open Sans",
+              "Family Medium",
+              "Family",
+              "Open Sans Medium"
+            ]
+          },
+          "h1Px": 44,
+          "bodyPx": 16,
+          "bodyLineHeight": "21.671px",
+          "backgrounds": [
+            "#ffffff",
+            "#1b4b65",
+            "#000000",
+            "#efe5dc"
+          ],
+          "accents": [
+            "#5ea9d4",
+            "#f7c94a"
+          ],
+          "textColor": "#3c4858",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 48,
+          "images": 31,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5584,
+          "domNodes": 632,
+          "domContentLoadedMs": 1282,
+          "loadMs": 3837
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Discount Profit Margin Calculator"
+          ],
+          "links": 103
+        }
+      },
+      "mobileScreenshot": "shots/adroll/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing | AdRoll",
+      "url": "https://www.adroll.com/pricing",
+      "screenshot": "shots/adroll/step-2.webp",
+      "textFile": "data/captures/adroll/page-2.txt",
+      "elapsedMs": 12567,
+      "clicks": 0,
+      "via": "nav: Pricing & Packaging",
+      "headings": [
+        "h1: AdRoll Product Packages",
+        "h2: Advanced Package",
+        "h2: Add-ons (included with Advanced Package)",
+        "h2: Compare Plans",
+        "h2: Compare Plans",
+        "h2: Frequently asked questions",
+        "h3: Why AdRoll?",
+        "h3: Company",
+        "h3: Products",
+        "h3: Industries",
+        "h3: Pricing",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Get Started",
+        "Sign Up",
+        "Contact Sales",
+        "Buyer Insights",
+        "Getting Started",
+        "Learn More"
+      ],
+      "prices": [],
+      "description": "Every marketing team is unique. That’s why AdRoll offers pricing based on varying levels of service to support your advertising strategy.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Family Medium",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans Bold",
+              "Open Sans",
+              "Family Medium",
+              "Family",
+              "Open Sans Medium"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 14,
+          "bodyLineHeight": "21.671px",
+          "backgrounds": [
+            "#ffffff",
+            "#dce2ec",
+            "#1b4b65",
+            "#000000"
+          ],
+          "accents": [
+            "#5ea9d4",
+            "#f7c94a"
+          ],
+          "textColor": "#3c4858",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 48,
+          "images": 16,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3217,
+          "domNodes": 1580,
+          "domContentLoadedMs": 909,
+          "loadMs": 1531
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Discount Profit Margin Calculator"
+          ],
+          "links": 89
+        }
+      },
+      "mobileScreenshot": "shots/adroll/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Connected Advertising Ecosystem to Unlock Your Data | AdRoll",
+      "url": "https://www.adroll.com/connected-advertising-ecosystem",
+      "screenshot": "shots/adroll/step-3.webp",
+      "textFile": "data/captures/adroll/page-3.txt",
+      "elapsedMs": 19784,
+      "clicks": 0,
+      "via": "nav: Connected Ecosystem",
+      "headings": [
+        "h1: Multi-channel marketing that plays well with others.",
+        "h2: Keep your tech stack lean and your marketing team efficient",
+        "h2: Frequently asked questions",
+        "h2: Upgrade your marketing stack with fully connected, AI-powered advertising",
+        "h3: Why AdRoll?",
+        "h3: Company",
+        "h3: Products",
+        "h3: Industries",
+        "h3: Pricing",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Get Started",
+        "Request a Demo",
+        "Buyer Insights",
+        "Getting Started",
+        "Learn More"
+      ],
+      "prices": [],
+      "description": "AdRoll streamlines your workflows by seamlessly integrating our advertising and ABM platforms with 80+ systems and offering public APIs for custom integrations.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Family Medium",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans Bold",
+              "Open Sans",
+              "Family Medium",
+              "Family",
+              "Open Sans Medium"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "21.671px",
+          "backgrounds": [
+            "#ffffff",
+            "#1b4b65",
+            "#000000",
+            "#efe5dc"
+          ],
+          "accents": [
+            "#5ea9d4",
+            "#f7c94a"
+          ],
+          "textColor": "#3c4858",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 48,
+          "images": 17,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3368,
+          "domNodes": 554,
+          "domContentLoadedMs": 588,
+          "loadMs": 1299
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Discount Profit Margin Calculator"
+          ],
+          "links": 85
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Multichannel Advertising Platform for Brands & Agencies | AdRoll",
+      "url": "https://www.adroll.com/digital-advertising-platform",
+      "screenshot": "shots/adroll/step-4.webp",
+      "textFile": "data/captures/adroll/page-4.txt",
+      "elapsedMs": 25072,
+      "clicks": 0,
+      "via": "nav: Learn more",
+      "headings": [
+        "h1: Connected advertising that cuts through the noise.",
+        "h2: See AdRoll in action",
+        "h2: Full-funnel. Multi-channel. AI-powered.",
+        "h3: Connect with ideal customers and boost lifetime value",
+        "h3: Show up — and show out — across high-impact channels",
+        "h3: Prove your return on investment",
+        "h3: Choose from flexible packages that grow with you",
+        "h2: Find, engage, and convert your best customers",
+        "h2: Learn more about programmatic advertising with AdRoll",
+        "h3: What is Programmatic Advertising?",
+        "h3: How to Leverage Customer Data Unification for Cross-Channel Campaigns",
+        "h3: Getting Started with AdRoll",
+        "h2: Frequently asked questions",
+        "h2: We help customers generate $165 billion in sales every year",
+        "h3: Why AdRoll?",
+        "h3: Company",
+        "h3: Products",
+        "h3: Industries",
+        "h3: Pricing",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Get Started",
+        "Request a Demo",
+        "Explore Solutions",
+        "Buyer Insights",
+        "Getting Started",
+        "Learn More"
+      ],
+      "prices": [
+        "advertising platform? We help customers generate $165 billion in sales every year Ready to get in on t"
+      ],
+      "description": "AdRoll helps brands connect with customers and drive conversions through its AI-powered, full-funnel, multichannel programmatic advertising platform.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Family Medium",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans Bold",
+              "Open Sans",
+              "Family Medium",
+              "Family",
+              "Open Sans Medium"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "21.671px",
+          "backgrounds": [
+            "#ffffff",
+            "#1b4b65",
+            "#000000",
+            "#efe5dc"
+          ],
+          "accents": [
+            "#f7c94a",
+            "#5ea9d4"
+          ],
+          "textColor": "#3c4858",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 48,
+          "images": 25,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5788,
+          "domNodes": 622,
+          "domContentLoadedMs": 627,
+          "loadMs": 1502
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Discount Profit Margin Calculator"
+          ],
+          "links": 88
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "customers",
+      "title": "AdRoll Customer Stories | AdRoll",
+      "url": "https://www.adroll.com/customers",
+      "screenshot": "shots/adroll/step-5.webp",
+      "textFile": "data/captures/adroll/page-5.txt",
+      "elapsedMs": 35391,
+      "clicks": 0,
+      "via": "nav: Customer Stories",
+      "headings": [
+        "h1: More than 110,000 brands have trusted AdRoll to help them grow.",
+        "h2: Ready to get growing?",
+        "h3: Why AdRoll?",
+        "h3: Company",
+        "h3: Products",
+        "h3: Industries",
+        "h3: Pricing",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Get Started",
+        "Request a Demo",
+        "Buyer Insights",
+        "Getting Started",
+        "Learn More"
+      ],
+      "prices": [],
+      "description": "Discover how AdRoll saves time and grows revenue for over 140,000 brands across the globe.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Family Medium",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans Bold",
+              "Open Sans",
+              "Family Medium",
+              "Open Sans Medium"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 14,
+          "bodyLineHeight": "21.671px",
+          "backgrounds": [
+            "#ffffff",
+            "#1b4b65",
+            "#000000",
+            "#efe5dc"
+          ],
+          "accents": [
+            "#5ea9d4",
+            "#f7c94a"
+          ],
+          "textColor": "#3c4858",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 48,
+          "images": 15,
+          "videos": 0,
+          "svgs": 12,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2353,
+          "domNodes": 550,
+          "domContentLoadedMs": 763,
+          "loadMs": 1422
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Discount Profit Margin Calculator"
+          ],
+          "links": 82
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "company",
+      "title": "Multiple Channels, Full Funnel, One Integrated Platform | AdRoll",
+      "url": "https://www.adroll.com/why-adroll",
+      "screenshot": "shots/adroll/step-6.webp",
+      "textFile": "data/captures/adroll/page-6.txt",
+      "elapsedMs": 40454,
+      "clicks": 0,
+      "via": "nav: About Us",
+      "headings": [
+        "h1: One platform. Real results. Every stage of the funnel.",
+        "h2: Excellent brand experiences fuel exceptional ROI",
+        "h3: Creating a connected ecosystem",
+        "h3: Advertising efficiently and precisely with AI",
+        "h3: Providing support when it’s needed and autonomy when it’s not",
+        "h3: Building a privacy-forward advertising future",
+        "h2: Ads made for your audience. A platform made for your team.",
+        "h3: Why AdRoll?",
+        "h3: Company",
+        "h3: Products",
+        "h3: Industries",
+        "h3: Pricing",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Get Started",
+        "Request a Demo",
+        "Learn More",
+        "Buyer Insights",
+        "Getting Started"
+      ],
+      "prices": [],
+      "description": "Data + AI + Services, AdRoll empowers both B2C & B2B brands to reach and engage with customers across funnel stages.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Family Medium",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans Bold",
+              "Open Sans",
+              "Family Medium",
+              "Family",
+              "Open Sans Medium"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "21.671px",
+          "backgrounds": [
+            "#ffffff",
+            "#1b4b65",
+            "#000000",
+            "#efe5dc"
+          ],
+          "accents": [
+            "#5ea9d4",
+            "#f7c94a"
+          ],
+          "textColor": "#3c4858",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 48,
+          "images": 26,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3975,
+          "domNodes": 632,
+          "domContentLoadedMs": 775,
+          "loadMs": 2110
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Discount Profit Margin Calculator"
+          ],
+          "links": 88
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "resources",
+      "title": "Marketing Resource Library | AdRoll",
+      "url": "https://www.adroll.com/resources",
+      "screenshot": "shots/adroll/step-7.webp",
+      "textFile": "data/captures/adroll/page-7.txt",
+      "elapsedMs": 45969,
+      "clicks": 0,
+      "via": "nav: Resource Library",
+      "headings": [
+        "h1: The marketing resource library for growing your brand.",
+        "h3: How to Target & Measure Digital Out-of-Home in 2026",
+        "h2: Featured Resources",
+        "h2: The Connected TV Starter Guide for Advertisers",
+        "h2: TL;DR of GTM: 2026’s Must-Have Pocket Guide of Terms",
+        "h2: Going Global with Account-Based Advertising: Overcoming Data Challenges to Reach Real Decision-Makers",
+        "h2: Explore More Resources",
+        "h2: Case Studies",
+        "h2: Cruise Guru",
+        "h2: FinHive Solutions",
+        "h2: A Crypto Trading Brand",
+        "h2: Guides & Reports",
+        "h2: Holiday 2026 Advertising Checklist",
+        "h2: How High-Performing Teams Turn Content Syndication Leads into Pipeline",
+        "h2: The 2026 Holiday Advertising Guide",
+        "h2: Webinars",
+        "h2: How to Use ABM to Turn Target Accounts Into Pipeline a Panel With AdRoll and Kalungi",
+        "h2: Level Up & Win With Retargeting",
+        "h2: AdRoll Expert Sessions: CTV for Performance Marketers",
+        "h2: Knowledge Center Articles",
+        "h2: Click-through Rate (CTR)",
+        "h2: Prospecting",
+        "h2: Retargeting",
+        "h2: Read the Latest on the AdRoll blog",
+        "h2: AdRoll and AdRoll ABM Earn 183 Badges in G2’s Winter 2027 Reports",
+        "h2: Why Marketing Silos Cost Retailers More Than Their Tech Stack",
+        "h2: The Four Stages of Personalization Maturity, and Where Most Retailers Get Stuck",
+        "h2: Ready to get growing?",
+        "h3: Why AdRoll?",
+        "h3: Company",
+        "h3: Products",
+        "h3: Industries",
+        "h3: Pricing",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Get Started",
+        "Request a Demo",
+        "Buyer Insights",
+        "Getting Started",
+        "Learn More"
+      ],
+      "prices": [
+        "aturity, and Where Most Retailers Get Stuck Only 6% of retailers have reached advanced personalizatio"
+      ],
+      "description": "Access marketing resources like retargeting guides, industry reports, webinars, and client case studies to improve your marketing campaigns. Learn more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Family Medium",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans Bold",
+              "Open Sans",
+              "Family Medium",
+              "Open Sans Medium"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 13,
+          "bodyLineHeight": "21.671px",
+          "backgrounds": [
+            "#ffffff",
+            "#1b4b65",
+            "#000000",
+            "#f5f7f9"
+          ],
+          "accents": [
+            "#5ea9d4",
+            "#f7c94a"
+          ],
+          "textColor": "#3c4858",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 48,
+          "images": 26,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5345,
+          "domNodes": 764,
+          "domContentLoadedMs": 986,
+          "loadMs": 1899
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Discount Profit Margin Calculator"
+          ],
+          "links": 126
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "product",
+      "title": "Account-Based Marketing Platform for Precise B2B Targeting | AdRoll",
+      "url": "https://www.adroll.com/account-based-marketing-platform",
+      "screenshot": "shots/adroll/step-8.webp",
+      "textFile": "data/captures/adroll/page-8.txt",
+      "elapsedMs": 50902,
+      "clicks": 0,
+      "via": "nav: Learn more",
+      "headings": [
+        "h1: The account-based marketing platform built to scale.",
+        "h2: Trusted by top B2B brands",
+        "h2: See AdRoll ABM in action",
+        "h2: Get laser-focused on your best opportunities with AdRoll ABM (formerly RollWorks)",
+        "h3: Deep insights to predict the buyer journey",
+        "h3: Unmatched advertising expertise",
+        "h3: Full-funnel ABM, without the fine print",
+        "h3: Designed for lean teams that aim high",
+        "h2: Find accounts that are 4X more likely to convert",
+        "h2: Frequently asked questions",
+        "h2: Ready to fast track account-based revenue?",
+        "h3: Why AdRoll?",
+        "h3: Company",
+        "h3: Products",
+        "h3: Industries",
+        "h3: Pricing",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Get Started",
+        "Request a Demo",
+        "Explore Solutions",
+        "Buyer Insights",
+        "Getting Started",
+        "Learn More"
+      ],
+      "prices": [
+        "illed with the ROI from AdRoll ABM. We’ve reached 93% of our priority SAM accounts through AdRoll ABM’s"
+      ],
+      "description": "AdRoll ABM helps B2B brands scale with data-driven insights, multi-channel ad campaigns, and AI-powered automation to reach high-intent accounts.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Family Medium",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans Bold",
+              "Open Sans",
+              "Family Medium",
+              "Family",
+              "Open Sans Medium"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "21.671px",
+          "backgrounds": [
+            "#ffffff",
+            "#1b4b65",
+            "#000000",
+            "#efe5dc"
+          ],
+          "accents": [
+            "#f7c94a",
+            "#5ea9d4"
+          ],
+          "textColor": "#3c4858",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 48,
+          "images": 27,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5347,
+          "domNodes": 611,
+          "domContentLoadedMs": 431,
+          "loadMs": 1120
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Discount Profit Margin Calculator"
+          ],
+          "links": 85
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "solutions",
+      "title": "Cross-Channel Orchestration Between Social and Web | AdRoll",
+      "url": "https://www.adroll.com/solutions/social-web-orchestration",
+      "screenshot": "shots/adroll/step-9.webp",
+      "textFile": "data/captures/adroll/page-9.txt",
+      "elapsedMs": 61927,
+      "clicks": 0,
+      "via": "nav: Social Media",
+      "headings": [
+        "h1: Expand your reach to billions of social media users.",
+        "h3: Jump over walled gardens into connected social",
+        "h3: Launch, manage, and measure cross-channel campaigns — from one place",
+        "h2: Additional social media advertising resources",
+        "h3: 5 Retargeting Strategies for Social Media",
+        "h3: Social Media Retargeting: A Checklist for Getting Started",
+        "h3: Best Social Media for Advertising Your Business",
+        "h3: Social Media Advertising: Definition, Types, and Benefits",
+        "h2: Frequently asked questions",
+        "h2: Streamline your way to higher ROAS",
+        "h3: Why AdRoll?",
+        "h3: Company",
+        "h3: Products",
+        "h3: Industries",
+        "h3: Pricing",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Get Started",
+        "Request a Demo",
+        "Learn More",
+        "Buyer Insights",
+        "Getting Started"
+      ],
+      "prices": [],
+      "description": "AdRoll unifies social and web campaigns. Target your audiences across social and web channels from one platform, with AI-powered optimization for better results.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Family Medium",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans Bold",
+              "Open Sans",
+              "Family Medium",
+              "Family",
+              "Open Sans Medium"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "21.671px",
+          "backgrounds": [
+            "#ffffff",
+            "#1b4b65",
+            "#000000",
+            "#efe5dc"
+          ],
+          "accents": [
+            "#5ea9d4",
+            "#f7c94a"
+          ],
+          "textColor": "#3c4858",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 48,
+          "images": 20,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3930,
+          "domNodes": 583,
+          "domContentLoadedMs": 723,
+          "loadMs": 1221
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Discount Profit Margin Calculator"
+          ],
+          "links": 91
+        }
+      }
+    },
+    {
+      "n": 10,
+      "kind": "product",
+      "title": "Account-based Marketing and Advertising Solution | AdRoll",
+      "url": "https://www.adroll.com/solutions/account-based-marketing",
+      "screenshot": "shots/adroll/step-10.webp",
+      "textFile": "data/captures/adroll/page-10.txt",
+      "elapsedMs": 67140,
+      "clicks": 0,
+      "via": "nav: ABM",
+      "headings": [
+        "h1: Generate pipeline and grow revenue with AdRoll ABM.",
+        "h2: Zero in on the right accounts, at the right time",
+        "h2: Powerful features to secure the next big win",
+        "h3: Uncover buyer insights",
+        "h3: Take data-driven action",
+        "h3: Execute multi-touch plays",
+        "h3: Drive and measure reliable ROI",
+        "h2: See account-based results in action",
+        "h3: Snowflake drives 75% increase in SDR-booked meetings, 3X meeting rate",
+        "h3: PitchBook cuts CPC by 37.9%, accelerates sales cycle by 14.9%",
+        "h3: Total Expert achieves 93% account reach, 100% closed-won deals attribution",
+        "h3: Additional ABM resources",
+        "h2: Frequently asked questions",
+        "h2: AdRoll ABM delivers 5X more ROI than other ABM platforms",
+        "h3: Why AdRoll?",
+        "h3: Company",
+        "h3: Products",
+        "h3: Industries",
+        "h3: Pricing",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Get Started",
+        "Request a Demo",
+        "Learn More",
+        "Buyer Insights",
+        "Getting Started"
+      ],
+      "prices": [
+        "unnel — and prove ABM works Create an average of 16% more opportunities, tracking performance all the",
+        "account-based results in action Snowflake drives 75% increase in SDR-booked meetings, 3X meeting rate",
+        "rate Read the Case Study PitchBook cuts CPC by 37.9%, accelerates sales cycle by 14.9% Read the Case",
+        "ook cuts CPC by 37.9%, accelerates sales cycle by 14.9% Read the Case Study Total Expert achieves 93% a",
+        "14.9% Read the Case Study Total Expert achieves 93% account reach, 100% closed-won deals attribution",
+        "e Study Total Expert achieves 93% account reach, 100% closed-won deals attribution Read the Case Study"
+      ],
+      "description": "AdRoll ABM: Precision B2B targeting meets multi-channel advertising. Drive pipeline & revenue with intelligent campaigns that reach the right buyers, every time.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Family Medium",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans Bold",
+              "Open Sans",
+              "Family Medium",
+              "Family",
+              "Open Sans Medium"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "21.671px",
+          "backgrounds": [
+            "#ffffff",
+            "#1b4b65",
+            "#000000",
+            "#efe5dc"
+          ],
+          "accents": [
+            "#5ea9d4",
+            "#f7c94a"
+          ],
+          "textColor": "#3c4858",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 48,
+          "images": 28,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5994,
+          "domNodes": 668,
+          "domContentLoadedMs": 599,
+          "loadMs": 1548
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Discount Profit Margin Calculator"
+          ],
+          "links": 95
+        }
+      }
+    },
+    {
+      "n": 11,
+      "kind": "product",
+      "title": "Attribution Solution for Cross-Channel Advertising | AdRoll",
+      "url": "https://www.adroll.com/features/cross-channel-attribution",
+      "screenshot": "shots/adroll/step-11.webp",
+      "textFile": "data/captures/adroll/page-11.txt",
+      "elapsedMs": 72039,
+      "clicks": 0,
+      "via": "nav: Cross-Channel Attribution",
+      "headings": [
+        "h1: Get more from your marketing spend.",
+        "h2: Easily understand what’s working and inform smart changes across your entire marketing strategy.",
+        "h2: Additional marketing attribution resources",
+        "h3: What is Marketing Attribution?",
+        "h3: A Guide to Cross-Channel Marketing Strategy and Campaign Management",
+        "h3: Cross-Channel Attribution Overview",
+        "h2: Engage your audiences, drive conversions, optimize performance, and repeat",
+        "h3: Why AdRoll?",
+        "h3: Company",
+        "h3: Products",
+        "h3: Industries",
+        "h3: Pricing",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Get Started",
+        "Request a Demo",
+        "Buyer Insights",
+        "Getting Started",
+        "Learn More"
+      ],
+      "prices": [],
+      "description": "AdRoll cross-channel attribution visualizes customer conversion paths so you can make smart budgeting decisions and optimize ROI across-channels.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Family Medium",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans Bold",
+              "Open Sans",
+              "Family Medium",
+              "Family",
+              "Open Sans Medium"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "21.671px",
+          "backgrounds": [
+            "#ffffff",
+            "#1b4b65",
+            "#000000",
+            "#efe5dc"
+          ],
+          "accents": [
+            "#5ea9d4",
+            "#f7c94a"
+          ],
+          "textColor": "#3c4858",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 48,
+          "images": 50,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4108,
+          "domNodes": 636,
+          "domContentLoadedMs": 628,
+          "loadMs": 1633
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Discount Profit Margin Calculator"
+          ],
+          "links": 87
+        }
+      }
+    },
+    {
+      "n": 12,
+      "kind": "signup",
+      "title": "AdRoll - Sign Up",
+      "url": "https://app.adroll.com/profile/signup?package_code=AR_ADS_ONLY&_gl=1*qxe62y*_up*MQ..*_ga*NzgwNjU4NTM3LjE3OTY1NTkzMDU.*_ga_Z6V9VWD6DL*czE3OTY1NTkzMDQkbzEkZzAkdDE3OTY1NTkzMDQkajYwJGwwJGgyNjk2Mjg4OTM.",
+      "screenshot": "shots/adroll/step-12.webp",
+      "textFile": "data/captures/adroll/page-12.txt",
+      "elapsedMs": 5642,
+      "clicks": 1,
+      "via": "click: \"Get Started\"",
+      "headings": [
+        "h1: Smarter ads. Stronger results. All powered by AI you can trust."
+      ],
+      "ctas": [
+        "SIGN UP",
+        "Learn More"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Work Sans",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans",
+              "Work Sans",
+              "Helvetica Neue"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 12,
+          "bodyLineHeight": "22px",
+          "backgrounds": [
+            "#f4f6f9",
+            "#ffffff",
+            "#000000",
+            "#80c5eb"
+          ],
+          "accents": [
+            "#80c5eb"
+          ],
+          "textColor": "#3c4858",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 46,
+          "images": 6,
+          "videos": 0,
+          "svgs": 3,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 931,
+          "domNodes": 200,
+          "domContentLoadedMs": 1371,
+          "loadMs": 2847
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 10
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "First Name"
+          },
+          {
+            "type": "text",
+            "label": "Last Name"
+          },
+          {
+            "type": "email",
+            "label": "Your Email"
+          },
+          {
+            "type": "text",
+            "label": "www.yourcompany.com"
+          },
+          {
+            "type": "password",
+            "label": "Password"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "SIGN UP"
+        ],
+        "consent": [
+          "Personalized, privacy-first advertising solutions designed to grow your business and simplify your marketing.",
+          "Terms of Service Privacy Notice Adjust Ad Preferences © 2026 NextRoll, Inc."
+        ],
+        "pageHeightPx": 931,
+        "passwordAsked": true
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "About Us",
+      "href": "https://www.adroll.com/why-adroll",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Connected Ecosystem",
+      "href": "https://www.adroll.com/connected-advertising-ecosystem",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Artificial Intelligence",
+      "href": "https://www.adroll.com/artificial-intelligence",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Learn more",
+      "href": "https://www.adroll.com/digital-advertising-platform",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Learn more",
+      "href": "https://www.adroll.com/account-based-marketing-platform",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Advertising",
+      "href": "https://www.adroll.com/solutions/cross-channel-advertising",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "ABM",
+      "href": "https://www.adroll.com/solutions/account-based-marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Social Media",
+      "href": "https://www.adroll.com/solutions/social-web-orchestration",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Ecommerce",
+      "href": "https://www.adroll.com/solutions/ecommerce",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Cross-Channel Attribution",
+      "href": "https://www.adroll.com/features/cross-channel-attribution",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "ChatGPT Ads",
+      "href": "https://www.adroll.com/features/chatgpt-ads",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Connected TV",
+      "href": "https://www.adroll.com/features/connected-tv-ads",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Digital Out-of-Home",
+      "href": "https://www.adroll.com/features/digital-out-of-home-advertising",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Display",
+      "href": "https://www.adroll.com/features/display-advertising-platform",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Mobile",
+      "href": "https://www.adroll.com/features/mobile-advertising",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Native",
+      "href": "https://www.adroll.com/features/native-advertising-platform",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Social",
+      "href": "https://www.adroll.com/features/social-media-advertising-platform",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Video",
+      "href": "https://www.adroll.com/features/video-advertising-platform",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Brand Awareness Campaigns",
+      "href": "https://www.adroll.com/features/brand-awareness",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Retargeting Campaigns",
+      "href": "https://www.adroll.com/features/retargeting",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "GTM Orchestration",
+      "href": "https://www.adroll.com/features/go-to-market-orchestration",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Buyer Insights",
+      "href": "https://www.adroll.com/features/buyer-intent-insights",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Media",
+      "href": "https://www.adroll.com/features/quality-advertising-inventory",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Analytics & Reporting",
+      "href": "https://www.adroll.com/features/analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Audiences",
+      "href": "https://www.adroll.com/features/audience-and-segmentation",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI Assistant",
+      "href": "https://www.adroll.com/features/ai-assistant",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Retail",
+      "href": "https://www.adroll.com/solutions/retail",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "B2B",
+      "href": "https://www.adroll.com/solutions/b2b",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Hospitality",
+      "href": "https://www.adroll.com/solutions/hospitality",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Finance",
+      "href": "https://www.adroll.com/solutions/finance",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "D2C",
+      "href": "https://www.adroll.com/solutions/d2c",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Nonprofit",
+      "href": "https://www.adroll.com/solutions/non-profit",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://www.adroll.com/agency",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing & Packaging",
+      "href": "https://www.adroll.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Managed Services",
+      "href": "https://www.adroll.com/managed-services",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Self-Service",
+      "href": "https://www.adroll.com/self-service",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Resource Library",
+      "href": "https://www.adroll.com/resources",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Digital Advertising Knowledge Center",
+      "href": "https://www.adroll.com/digital-advertising",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "State of Digital Advertising Report",
+      "href": "https://www.adroll.com/state-of-digital-advertising-report",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Customer Stories",
+      "href": "https://www.adroll.com/customers",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.adroll.com/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Events",
+      "href": "https://www.adroll.com/events",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "News",
+      "href": "https://www.adroll.com/about/news",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "ROAS Calculator",
+      "href": "https://www.adroll.com/return-on-ad-spend-calculator",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "UTM Link Builder",
+      "href": "https://www.adroll.com/campaign-utm-url-builder",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Discount Profit Margin Calculator",
+      "href": "https://www.adroll.com/discount-calculator",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Multichannel Advertising Playbook",
+      "href": "https://www.adroll.com/multi-channel-advertising-playbook",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Getting Started",
+      "href": "https://help.adroll.com/hc/en-us/articles/360037601172-Getting-Started-Guide",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://help.adroll.com/hc/en-us",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Get Started",
+      "href": "https://app.adroll.com/profile/signup?package_code=AR_ADS_ONLY",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Partnerships",
+      "href": "https://partners.adroll.com/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Agency Partnerships",
+      "href": "https://solutions.adroll.com/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Digital Advertising Newsletter",
+      "href": "https://www.adroll.com/digital-advertising-minute",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Opt Out",
+      "href": "https://app.adroll.com/optout",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "cdn.drda.io",
+      "cdn.madkudu.com",
+      "cdn.heapanalytics.com",
+      "cdn.segment.com",
+      "js-na2.hubspot.com",
+      "js-na2.hscollectedforms.net",
+      "js-na2.hs-analytics.net",
+      "js-na2.hs-banner.com",
+      "js-na2.usemessages.com",
+      "b2bjsstore.s3.us-west-2.amazonaws.com",
+      "snap.licdn.com",
+      "connect.facebook.net",
+      "s.adroll.com",
+      "www.googletagmanager.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer",
+      "Segment analytics"
+    ],
+    "server": "nginx",
+    "poweredBy": "Statamic"
+  },
+  "sources": [
+    "https://www.adroll.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "AdRoll sells multichannel advertising from one dashboard, to retailers, software providers and B2B teams alike. It splits the line in two: AdRoll for general advertisers and AdRoll ABM (formerly RollWorks) for B2B.",
+        "keyPoints": [
+          "Home promise: display, native, video, mobile, social, connected TV, digital out-of-home and ChatGPT ads from one platform.",
+          "Scale claim repeated on home, customers and signup: trusted by 110,000+ brands.",
+          "Solutions pages are organised by industry: ecommerce, retail, B2B, hospitality, finance, D2C, nonprofit.",
+          "The about page frames the pitch as one platform across every stage of the funnel."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Two products and a set of channel and feature pages. The channel list is the real catalogue: seven media types plus attribution and ABM.",
+        "keyPoints": [
+          "AdRoll: create, manage and optimise campaigns across channels from one dashboard.",
+          "AdRoll ABM: account-based advertising, go-to-market orchestration and revenue reporting for B2B teams.",
+          "Cross-channel attribution is sold as an add-on, not as a separate product."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "AdRoll",
+              "Multichannel ads across display, native, video, mobile, social, connected TV and out-of-home"
+            ],
+            [
+              "AdRoll ABM",
+              "Account-based marketing for B2B revenue teams"
+            ],
+            [
+              "Cross-channel attribution",
+              "Compares platform-reported and deduplicated pixel-tracked results"
+            ],
+            [
+              "Social ads",
+              "Coordinates budgets across the open web and four social platforms"
+            ]
+          ]
+        },
+        "gaps": [
+          "Individual channel pages (display, CTV, DOOH, ChatGPT Ads) were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price is published. The pricing page shows three packages with no figures, and every route past self-service goes through sales.",
+        "keyPoints": [
+          "Self-service Ads: pay-as-you-go advertising with a Sign Up button.",
+          "Managed services Ads: pay-as-you-go with managed services for qualifying ad spend; Contact Sales.",
+          "Advanced Package: full platform, free ad credits and guaranteed services in exchange for a year's commitment; Contact Sales.",
+          "Attribution and social ads are add-ons on self-service and included in the Advanced Package."
+        ],
+        "table": {
+          "columns": [
+            "Package",
+            "How it is sold"
+          ],
+          "rows": [
+            [
+              "Self-service Ads",
+              "Pay as you go; attribution and social ads as add-ons"
+            ],
+            [
+              "Managed services Ads",
+              "Pay as you go; managed services with qualifying ad spend"
+            ],
+            [
+              "Advanced Package",
+              "Annual commitment; full platform, free ad credits, guaranteed services"
+            ]
+          ]
+        },
+        "gaps": [
+          "No fee, minimum spend or credit amount is stated anywhere in the surveyed pages."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "AdRoll merchandises its own offer as a ladder from pay-as-you-go to an annual commitment, with monthly ad credits as the carrot. For merchants it supplies ad audiences and dynamic ads built from the store, not catalogue tools.",
+        "keyPoints": [
+          "The pricing page lists monthly recurring ad credits as a feature of the top package only.",
+          "Social ads and attribution are shown as add-ons on self-service, which sets up the upsell to the Advanced Package.",
+          "Store integrations listed: Shopify, WooCommerce, Wix and BigCommerce, plus Klaviyo audiences.",
+          "Merchant-facing tools: dynamic ads, ecommerce store segments, AI lookalike targeting, marketing automation recipes.",
+          "Not shown: catalogue, collections, product search or on-site recommendations."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A marketing-led integration story rather than a developer product. The site claims many integrations and public APIs, but no API reference was reached.",
+        "keyPoints": [
+          "Eight public APIs are mentioned on the connected ecosystem page; no reference was in the surveyed pages.",
+          "Reporting APIs are listed as a feature in the comparison table.",
+          "Site runs on Statamic behind nginx, with Segment and Google Tag Manager.",
+          "Integrations span media, analytics, CRM, ecommerce and automation; HubSpot, Klaviyo, Google Analytics and Shopify are named."
+        ],
+        "gaps": [
+          "No developer documentation, rate limits or SDKs were read.",
+          "Integration count differs between pages (see company)."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "Measured values only; no screenshot was viewed. One typeface, a blue and yellow accent pair and pill-shaped buttons are consistent from home to pricing.",
+        "keyPoints": [
+          "Font: Open Sans on home and pricing.",
+          "Accents #5ea9d4 and #f7c94a on both pages; dark teal #1b4b65 as a background.",
+          "Buttons have a 32px radius and 48px height on both pages.",
+          "Home headline is 44px and pricing headline 48px; body text is 16px on home and 14px on pricing.",
+          "Merchants get no brand or theme controls in what was surveyed; creative services are sold as part of managed packages."
+        ],
+        "gaps": [
+          "Mobile and docs design were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "A confident scale story with integration and customer counts that do not match between pages.",
+        "keyPoints": [
+          "110,000+ brands is the headline trust number on home, customers and signup.",
+          "The connected ecosystem page says 70+ marketing platforms; the about page says over 80.",
+          "The about page says teams use an average of 30+ tools and sells consolidation as the answer.",
+          "Customer proof on the ABM page is specific: Snowflake and PitchBook with named outcomes."
+        ],
+        "gaps": [
+          "No leadership, funding or location detail was read."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Get Started' on the customers page leads to app.adroll.com/profile/signup?package_code=AR_ADS_ONLY, a real signup form for the self-service Ads package. It asks for a business type, company and country, and shows a consent line that agrees to NextRoll's Terms of Service and acknowledges its Privacy Notice. A Sign In link is offered for existing accounts. Nothing was entered, so what happens after signup was not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job: reach audiences across channels from one platform; solutions pages split by industry.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Channel and feature pages describe capability, but no product screens or demo were read; the account is behind signup.",
+      "step": 4
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Three packages with no prices, minimums or credit amounts; two of three end in Contact Sales.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Two products and a clear channel list; ABM is separated from the main platform.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Eight public APIs and reporting APIs are mentioned, and many integrations are listed, but no reference or docs were reached.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Capture stops at the signup form; first-campaign time was not observed.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click from the customers page to a short form with business type, company and country.",
+      "step": 12
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "110,000+ brands and named case studies, but the integration count conflicts between pages.",
+      "step": 6
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Home first loaded as an error page on one capture; not assessed as a state.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not tested.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Home headline and subhead list the channels and the one-dashboard promise in a few lines.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "ABM page gives named outcomes (Snowflake, PitchBook) but the headline $165 billion in sales claim has no source.",
+      "step": 4
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "No countdowns or scarcity on surveyed pages; the Advanced Package term (a year) is stated.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Request a Demo dominates every page, while the self-service Sign Up exists only on the pricing page and via Get Started.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "One-platform story holds across pages, but 70+ and 80+ integrations are stated for the same thing.",
+      "step": 6
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Three clear packages and add-ons, but no figures, so the buyer cannot compare cost.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Self-service to managed to annual commitment ladder, with credits and add-ons as upsell levers.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Dynamic ads, store segments and four store integrations; no catalogue or recommendation tooling.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshot viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": 4,
+      "evidence": "Same typeface, accents and button shape and size on home and pricing; only headline and body sizes differ.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "No brand or theme tooling surveyed.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A well-organised ad platform with a clear package ladder but no published price. The pitch leans on scale numbers, and the integration count changes by page.",
+    "pros": [
+      "Package ladder from pay-as-you-go to a one-year commitment is easy to read.",
+      "Channel list on home says what is sold in one sentence.",
+      "Signup is short and goes straight to a real form.",
+      "Design basics are consistent between home and pricing."
+    ],
+    "cons": [
+      "No price, minimum spend or credit amount anywhere.",
+      "The integration count is 70+ on one page and over 80 on another.",
+      "The $165 billion sales claim has no source.",
+      "No developer documentation was reachable from the nav."
+    ],
+    "howItSells": "Sells consolidation: one dashboard in place of the 30+ tools a team uses, backed by a 110,000+ brands number and, for B2B, named case-study outcomes. Request a Demo is the main call to action.",
+    "copy": [
+      "State the commitment term next to the premium package.",
+      "Show the free-credit mechanic as a package feature."
+    ],
+    "avoid": [
+      "Quoting two different integration counts for the same claim.",
+      "Packages with no figures at all."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder",
+      "authority"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What the monthly ad credit is worth.",
+      "Whether the eight public APIs are documented.",
+      "Mobile experience.",
+      "What happens after account creation."
+    ],
+    "hypothesis": {
+      "statement": "Showing a minimum monthly spend or credit amount on the Advanced Package card will raise qualified demo requests from self-service visitors.",
+      "metric": "Qualified demo requests per pricing-page visitor",
+      "guardrail": "Self-service signup rate",
+      "decisionRule": "Ship if qualified requests rise over a two-week test and self-service signups fall by no more than a pre-agreed margin."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A readable ladder with credits and add-ons as upsell levers; the missing piece is any number.",
+        "pros": [
+          "Add-ons on self-service are included in the top package.",
+          "Four store integrations make ecommerce set-up plausible."
+        ],
+        "cons": [
+          "No prices to anchor the ladder.",
+          "No catalogue or recommendation tools."
+        ]
+      },
+      "design": {
+        "summary": "Consistent on measured values; judged without viewing a screenshot.",
+        "pros": [
+          "Same font, accents and button shape on both pages."
+        ],
+        "cons": [
+          "Body size drops from 16px to 14px on pricing."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Integrate with 70+ leading marketing platforms",
+      "verdict": "plausible",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "AdRoll integrates with over 80 of the industry’s leading CRM, orchestration, and measurement platforms",
+      "verdict": "plausible",
+      "step": 6,
+      "evidenceStep": null
+    },
+    {
+      "text": "Our automation builder is the only tool on the market that coordinates cross-channel ad campaigns from one platform.",
+      "verdict": "unsupported",
+      "step": 9,
+      "evidenceStep": null
+    },
+    {
+      "text": "Create an average of 16% more opportunities",
+      "verdict": "unsupported",
+      "step": 10,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

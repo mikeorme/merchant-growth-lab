@@ -1,0 +1,348 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "AdRoll sells multichannel advertising from one dashboard, to retailers, software providers and B2B teams alike. It splits the line in two: AdRoll for general advertisers and AdRoll ABM (formerly RollWorks) for B2B.",
+        "keyPoints": [
+          "Home promise: display, native, video, mobile, social, connected TV, digital out-of-home and ChatGPT ads from one platform.",
+          "Scale claim repeated on home, customers and signup: trusted by 110,000+ brands.",
+          "Solutions pages are organised by industry: ecommerce, retail, B2B, hospitality, finance, D2C, nonprofit.",
+          "The about page frames the pitch as one platform across every stage of the funnel."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Two products and a set of channel and feature pages. The channel list is the real catalogue: seven media types plus attribution and ABM.",
+        "keyPoints": [
+          "AdRoll: create, manage and optimise campaigns across channels from one dashboard.",
+          "AdRoll ABM: account-based advertising, go-to-market orchestration and revenue reporting for B2B teams.",
+          "Cross-channel attribution is sold as an add-on, not as a separate product."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "AdRoll",
+              "Multichannel ads across display, native, video, mobile, social, connected TV and out-of-home"
+            ],
+            [
+              "AdRoll ABM",
+              "Account-based marketing for B2B revenue teams"
+            ],
+            [
+              "Cross-channel attribution",
+              "Compares platform-reported and deduplicated pixel-tracked results"
+            ],
+            [
+              "Social ads",
+              "Coordinates budgets across the open web and four social platforms"
+            ]
+          ]
+        },
+        "gaps": [
+          "Individual channel pages (display, CTV, DOOH, ChatGPT Ads) were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price is published. The pricing page shows three packages with no figures, and every route past self-service goes through sales.",
+        "keyPoints": [
+          "Self-service Ads: pay-as-you-go advertising with a Sign Up button.",
+          "Managed services Ads: pay-as-you-go with managed services for qualifying ad spend; Contact Sales.",
+          "Advanced Package: full platform, free ad credits and guaranteed services in exchange for a year's commitment; Contact Sales.",
+          "Attribution and social ads are add-ons on self-service and included in the Advanced Package."
+        ],
+        "table": {
+          "columns": [
+            "Package",
+            "How it is sold"
+          ],
+          "rows": [
+            [
+              "Self-service Ads",
+              "Pay as you go; attribution and social ads as add-ons"
+            ],
+            [
+              "Managed services Ads",
+              "Pay as you go; managed services with qualifying ad spend"
+            ],
+            [
+              "Advanced Package",
+              "Annual commitment; full platform, free ad credits, guaranteed services"
+            ]
+          ]
+        },
+        "gaps": [
+          "No fee, minimum spend or credit amount is stated anywhere in the surveyed pages."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "AdRoll merchandises its own offer as a ladder from pay-as-you-go to an annual commitment, with monthly ad credits as the carrot. For merchants it supplies ad audiences and dynamic ads built from the store, not catalogue tools.",
+        "keyPoints": [
+          "The pricing page lists monthly recurring ad credits as a feature of the top package only.",
+          "Social ads and attribution are shown as add-ons on self-service, which sets up the upsell to the Advanced Package.",
+          "Store integrations listed: Shopify, WooCommerce, Wix and BigCommerce, plus Klaviyo audiences.",
+          "Merchant-facing tools: dynamic ads, ecommerce store segments, AI lookalike targeting, marketing automation recipes.",
+          "Not shown: catalogue, collections, product search or on-site recommendations."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A marketing-led integration story rather than a developer product. The site claims many integrations and public APIs, but no API reference was reached.",
+        "keyPoints": [
+          "Eight public APIs are mentioned on the connected ecosystem page; no reference was in the surveyed pages.",
+          "Reporting APIs are listed as a feature in the comparison table.",
+          "Site runs on Statamic behind nginx, with Segment and Google Tag Manager.",
+          "Integrations span media, analytics, CRM, ecommerce and automation; HubSpot, Klaviyo, Google Analytics and Shopify are named."
+        ],
+        "gaps": [
+          "No developer documentation, rate limits or SDKs were read.",
+          "Integration count differs between pages (see company)."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "Measured values only; no screenshot was viewed. One typeface, a blue and yellow accent pair and pill-shaped buttons are consistent from home to pricing.",
+        "keyPoints": [
+          "Font: Open Sans on home and pricing.",
+          "Accents #5ea9d4 and #f7c94a on both pages; dark teal #1b4b65 as a background.",
+          "Buttons have a 32px radius and 48px height on both pages.",
+          "Home headline is 44px and pricing headline 48px; body text is 16px on home and 14px on pricing.",
+          "Merchants get no brand or theme controls in what was surveyed; creative services are sold as part of managed packages."
+        ],
+        "gaps": [
+          "Mobile and docs design were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "A confident scale story with integration and customer counts that do not match between pages.",
+        "keyPoints": [
+          "110,000+ brands is the headline trust number on home, customers and signup.",
+          "The connected ecosystem page says 70+ marketing platforms; the about page says over 80.",
+          "The about page says teams use an average of 30+ tools and sells consolidation as the answer.",
+          "Customer proof on the ABM page is specific: Snowflake and PitchBook with named outcomes."
+        ],
+        "gaps": [
+          "No leadership, funding or location detail was read."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Get Started' on the customers page leads to app.adroll.com/profile/signup?package_code=AR_ADS_ONLY, a real signup form for the self-service Ads package. It asks for a business type, company and country, and shows a consent line that agrees to NextRoll's Terms of Service and acknowledges its Privacy Notice. A Sign In link is offered for existing accounts. Nothing was entered, so what happens after signup was not seen.",
+  "signupEnd": "Button 'Get Started' led to the AdRoll signup form (package AR_ADS_ONLY). Asks: business type, company, country, plus the terms and privacy consent line. Not reached: account creation, billing, or first campaign.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job: reach audiences across channels from one platform; solutions pages split by industry.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Channel and feature pages describe capability, but no product screens or demo were read; the account is behind signup.",
+      "step": 4
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Three packages with no prices, minimums or credit amounts; two of three end in Contact Sales.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Two products and a clear channel list; ABM is separated from the main platform.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Eight public APIs and reporting APIs are mentioned, and many integrations are listed, but no reference or docs were reached.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Capture stops at the signup form; first-campaign time was not observed.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click from the customers page to a short form with business type, company and country.",
+      "step": 12
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "110,000+ brands and named case studies, but the integration count conflicts between pages.",
+      "step": 6
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Home first loaded as an error page on one capture; not assessed as a state.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not tested.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Home headline and subhead list the channels and the one-dashboard promise in a few lines.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "ABM page gives named outcomes (Snowflake, PitchBook) but the headline $165 billion in sales claim has no source.",
+      "step": 4
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "No countdowns or scarcity on surveyed pages; the Advanced Package term (a year) is stated.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Request a Demo dominates every page, while the self-service Sign Up exists only on the pricing page and via Get Started.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "One-platform story holds across pages, but 70+ and 80+ integrations are stated for the same thing.",
+      "step": 6
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Three clear packages and add-ons, but no figures, so the buyer cannot compare cost.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Self-service to managed to annual commitment ladder, with credits and add-ons as upsell levers.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Dynamic ads, store segments and four store integrations; no catalogue or recommendation tooling.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshot viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": 4,
+      "evidence": "Same typeface, accents and button shape and size on home and pricing; only headline and body sizes differ.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "No brand or theme tooling surveyed.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A well-organised ad platform with a clear package ladder but no published price. The pitch leans on scale numbers, and the integration count changes by page.",
+    "pros": [
+      "Package ladder from pay-as-you-go to a one-year commitment is easy to read.",
+      "Channel list on home says what is sold in one sentence.",
+      "Signup is short and goes straight to a real form.",
+      "Design basics are consistent between home and pricing."
+    ],
+    "cons": [
+      "No price, minimum spend or credit amount anywhere.",
+      "The integration count is 70+ on one page and over 80 on another.",
+      "The $165 billion sales claim has no source.",
+      "No developer documentation was reachable from the nav."
+    ],
+    "howItSells": "Sells consolidation: one dashboard in place of the 30+ tools a team uses, backed by a 110,000+ brands number and, for B2B, named case-study outcomes. Request a Demo is the main call to action.",
+    "copy": [
+      "State the commitment term next to the premium package.",
+      "Show the free-credit mechanic as a package feature."
+    ],
+    "avoid": [
+      "Quoting two different integration counts for the same claim.",
+      "Packages with no figures at all."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder",
+      "authority"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What the monthly ad credit is worth.",
+      "Whether the eight public APIs are documented.",
+      "Mobile experience.",
+      "What happens after account creation."
+    ],
+    "hypothesis": {
+      "statement": "Showing a minimum monthly spend or credit amount on the Advanced Package card will raise qualified demo requests from self-service visitors.",
+      "metric": "Qualified demo requests per pricing-page visitor",
+      "guardrail": "Self-service signup rate",
+      "decisionRule": "Ship if qualified requests rise over a two-week test and self-service signups fall by no more than a pre-agreed margin."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A readable ladder with credits and add-ons as upsell levers; the missing piece is any number.",
+        "pros": [
+          "Add-ons on self-service are included in the top package.",
+          "Four store integrations make ecommerce set-up plausible."
+        ],
+        "cons": [
+          "No prices to anchor the ladder.",
+          "No catalogue or recommendation tools."
+        ]
+      },
+      "design": {
+        "summary": "Consistent on measured values; judged without viewing a screenshot.",
+        "pros": [
+          "Same font, accents and button shape on both pages."
+        ],
+        "cons": [
+          "Body size drops from 16px to 14px on pricing."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Integrate with 70+ leading marketing platforms",
+      "verdict": "plausible",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "AdRoll integrates with over 80 of the industry’s leading CRM, orchestration, and measurement platforms",
+      "verdict": "plausible",
+      "step": 6,
+      "evidenceStep": null
+    },
+    {
+      "text": "Our automation builder is the only tool on the market that coordinates cross-channel ad campaigns from one platform.",
+      "verdict": "unsupported",
+      "step": 9,
+      "evidenceStep": null
+    },
+    {
+      "text": "Create an average of 16% more opportunities",
+      "verdict": "unsupported",
+      "step": 10,
+      "evidenceStep": null
+    }
+  ]
+}
