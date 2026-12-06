@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { patterns, siteName, base } from '../lib/data';
+import { patterns, base } from '../lib/data';
 ---
 <Base title="Playbook" rail="Playbook">
   <section class="hero">
@@ -16,10 +16,6 @@ import { patterns, siteName, base } from '../lib/data';
       <a class="block" href={base(`patterns/${p.id}/`)}>
         <span class="label">{p.area}</span>
         <h2>{p.title}</h2>
-        <p>{p.blurb}</p>
-        <p class="block-try"><b>Test:</b> {p.move.change}</p>
-        <p class="block-seen">{p.examples.map((e) => siteName(e.siteId)).join(' · ')}</p>
-        <span class="block-go">See the evidence</span>
       </a>
     ))}
   </section>
