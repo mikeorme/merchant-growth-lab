@@ -24,7 +24,7 @@ const all = [...p.examples.map((e) => ({ ...e, works: false })), { ...p.works, w
     return (
       <article class="ex">
         <div>
-          <p class="ex-name"><a href={base(`experience/${e.siteId}/`)}>{siteName(e.siteId)}</a>{e.works && <span class="label"> · a better version</span>}</p>
+          <p class="ex-name"><a href={base(`experience/${e.siteId}/`)}>{siteName(e.siteId)}</a>{e.works && <span class="label"> · does this better</span>}</p>
           <p class="ex-note">{e.note}</p>
           <blockquote class="ex-quote">{e.quote}</blockquote>
         </div>

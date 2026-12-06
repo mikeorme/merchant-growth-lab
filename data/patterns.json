@@ -4,20 +4,20 @@
   "patterns": [
     {
       "id": "start-without-a-call",
-      "title": "Let a small buyer start without talking to anyone",
-      "cost": "A merchant who is ready to pay and gets handed a demo request has to wait for a reply, and I'd expect many of them to open a competitor's pricing page in the meantime. Buying a low-cost monthly tool rarely justifies a half-hour call, so the form often decides the sale before anyone has made an offer.",
+      "title": "Let small buyers sign up without talking to a salesperson",
+      "cost": "Buyers who are ready to pay can start right away, so you keep the ones who would have left while they waited for a call back. A half-hour sales call is a lot to ask for a low-cost monthly tool, and a request form gives a buyer time to look at a competitor.",
       "move": {
-        "change": "Give the lowest plan a self-serve start that creates an account from an email address alone, and keep the demo path for the larger plans.",
-        "metric": "The share of pricing-page visitors who reach a working account, and the share of those who finish setup within seven days.",
-        "guardrail": "Qualified pipeline and deal size on the larger plans, and the quality of the sales calls that remain.",
-        "decision": "Keep it if self-serve accounts add more paying customers than the demo requests they replace, and the larger-plan pipeline holds."
+        "change": "On your cheapest plan, let people create an account with just an email address, and keep the demo request for your larger plans.",
+        "metric": "How many pricing-page visitors become paying customers.",
+        "guardrail": "Whether larger-plan customers keep signing up, and whether the sales calls you still take go as well as before.",
+        "decision": "Keep it if you gain more paying customers than you lose demo requests, and larger-plan sales stay about the same."
       },
       "examples": [
         {
           "siteId": "smile-io",
           "step": 1,
           "quote": "Book a demo",
-          "note": "Every call to action on the home page and every plan on the pricing page leads to a booking form, with the promise of 30 minutes with a loyalty strategist."
+          "note": "Every button on the home page and every plan on the pricing page leads to a booking form, with the promise of 30 minutes with a loyalty strategist."
         },
         {
           "siteId": "skio",
@@ -29,52 +29,52 @@
           "siteId": "recharge",
           "step": 2,
           "quote": "TRY FOR FREE",
-          "note": "The Starter plan at $149/mo carries this button, but it opens a request form with seven fields instead of an account."
+          "note": "The Starter plan at $149/mo has a button reading \"TRY FOR FREE\", but it opens a request form with seven fields instead of an account."
         },
         {
           "siteId": "lightspeed",
           "step": 7,
           "quote": "Find the plan that's right for you and try it for free today",
-          "note": "The pricing tiers on the same page end in Contact sales, so the free trial in the headline is not what the buttons offer."
+          "note": "The headline promises a free trial, but the pricing tiers on the same page end in Contact sales."
         }
       ],
       "works": {
         "siteId": "wix",
         "step": 1,
         "quote": "Start for free. No credit card required.",
-        "note": "The button opens one screen that offers Google, Facebook, Apple or an email address, and nothing else is asked first."
+        "note": "The button opens one screen that offers Google, Facebook, Apple or an email address, and asks for nothing else first."
       },
       "area": "Signup",
-      "blurb": "A merchant who is ready to pay and gets handed a demo request waits for a reply, and many will look at a competitor while they wait."
+      "blurb": "Buyers who are ready to pay can start right away instead of waiting for a reply."
     },
     {
       "id": "price-after-the-discount",
-      "title": "Show the price a customer pays after the discount, next to the discount",
-      "cost": "A customer who signs up for the discounted number and then meets the full price on the first invoice, or when a credit runs out, feels misled even when the terms were on the page. The company hears about it through support tickets that begin with \"I was told,\" then through refunds, and later through customers who read everything it publishes with more suspicion.",
+      "title": "Show the full price next to the discount",
+      "cost": "Customers who see the full price next to the discount know what they will pay, so fewer are surprised by the first bill and fewer write in to complain or ask for a refund. The trade is that some visitors may start fewer signups once they see the full price, so the test is whether the support savings outweigh that.",
       "move": {
-        "change": "Put the first-year price and the regular price on the same line of the pricing card and in the signup step, and say how much a credit requires in spend.",
-        "metric": "Trial-to-paid conversion and billing-related support tickets in the first 60 days.",
-        "guardrail": "The rate at which pricing-page visitors start a signup.",
-        "decision": "Keep it if billing tickets fall and signups hold. If signups fall by more than the support cost saved, show the regular price one step later instead of removing it."
+        "change": "On the pricing card and in the signup step, put the first-year price and the regular price on the same line, and say how much you must spend to earn any credit.",
+        "metric": "Billing support tickets and refund requests in a customer's first 60 days.",
+        "guardrail": "How many pricing-page visitors start signing up.",
+        "decision": "Keep it if tickets and refunds fall and signups stay about the same. If you lose more in signups than you save in support, show the regular price one step later in signup instead of dropping it."
       },
       "examples": [
         {
           "siteId": "bigcommerce",
           "step": 2,
           "quote": "Save 50% on your first year",
-          "note": "The Scale card shows $199.50 a month for that first year, and a footnote further down puts the regular annual rate at $299 a month."
+          "note": "The Scale card shows $199.50 a month for the first year. The regular price when billed annually, $299 a month, appears only in the details further down."
         },
         {
           "siteId": "google-ads",
           "step": 1,
           "quote": "Choose an offer to earn up to $1500 in ad credit",
-          "note": "The $1500 credit needs $3000 of spend in the first 60 days, which is stated lower on the page."
+          "note": "To earn the credit you must spend $3000 in the first 60 days, which the page states only further down."
         },
         {
           "siteId": "omnisend",
           "step": 2,
           "quote": "Pay 3 months upfront (save 30%)",
-          "note": "The prices shown on the pricing page are the discounted prepay figures, and monthly billing begins after the three months."
+          "note": "The prices on the pricing page are the discounted figures for paying three months upfront, and monthly billing begins after those three months."
         },
         {
           "siteId": "postscript",
@@ -86,73 +86,73 @@
       "works": {
         "siteId": "square",
         "step": 2,
-        "quote": "Only pay when you take a payment.",
-        "note": "Square's plan table puts the monthly price and both card rates side by side, so the full cost can be read in one place."
+        "quote": "Tap, dip, or swipe 2.6% + 15¢ Online 3.3% + 30¢",
+        "note": "Square's plan table puts the monthly price and the card-processing rates side by side, so you can read the full cost in one place."
       },
       "area": "Pricing",
-      "blurb": "A buyer who meets the full price on the first invoice feels misled, even when the terms were on the page."
+      "blurb": "Customers know what they will pay, so fewer are surprised by their first bill."
     },
     {
       "id": "say-what-small-costs",
-      "title": "If you tell a small advertiser to start small, say what a first campaign costs",
-      "cost": "A small business owner can't decide whether to try an ad product without knowing the cheapest way in, so a page that says any budget will do and never shows a figure leaves them to guess or to leave. For a first-time advertiser the unknown cost is the main risk, and it is something the page could settle in one line.",
+      "title": "Tell small advertisers what a first campaign costs",
+      "cost": "A first-time advertiser's biggest worry is how much they could end up spending. One line on the pricing page can settle it, and more of them will launch a first campaign. A page that says any budget will do but never shows a dollar figure leaves them to guess, or to go elsewhere.",
       "move": {
-        "change": "State a minimum and a typical first-campaign spend on the pricing page, with a plain example of what that spend buys.",
-        "metric": "The share of visitors who launch a first campaign within 14 days of viewing pricing.",
-        "guardrail": "Average spend per new advertiser over the first 90 days.",
-        "decision": "Keep it if more first campaigns launch without lowering 90-day spend. If spend drops, raise the stated typical figure instead of hiding it."
+        "change": "On the pricing page, show the minimum you can spend and what a typical first campaign costs, with a plain example of what that money buys.",
+        "metric": "How many new accounts launch a campaign within 14 days of signing up.",
+        "guardrail": "How much each new advertiser spends over their first 90 days.",
+        "decision": "Keep it if more first campaigns launch and 90-day spend does not fall. If spend falls, show a higher typical figure instead of removing it."
       },
       "examples": [
         {
           "siteId": "linkedin-ads",
           "step": 1,
           "quote": "Start with any budget and stop your LinkedIn ads at any time.",
-          "note": "I found no dollar amount on LinkedIn's ads pages, including the pricing page that explains how the auction bills."
+          "note": "LinkedIn's ads pages show no dollar amount, including the pricing page that explains how you are charged."
         },
         {
           "siteId": "nextdoor-ads",
           "step": 2,
           "quote": "you will be billed monthly and can cancel at anytime",
-          "note": "The Opportunity Alerts page explains billing in detail, and I found no dollar amount on it."
+          "note": "Nextdoor's Opportunity Alerts page describes how billing works but shows no dollar amount."
         },
         {
           "siteId": "google-ads",
           "step": 1,
           "quote": "Choose an offer to earn up to $1500 in ad credit and jumpstart your first campaign.",
-          "note": "The offer is stated in dollars of credit and required spend, but I found no typical first-campaign cost on the page."
+          "note": "The offer is stated in dollars of credit and required spend, but the page gives no typical cost for a first campaign."
         }
       ],
       "works": {
         "siteId": "microsoft-advertising",
         "step": 1,
         "quote": "No minimum fee",
-        "note": "This is the closest in this group: it answers the first question a small advertiser has, although it still gives no typical cost."
+        "note": "Of these four, this page comes closest: \"No minimum fee\" tells a small advertiser they can start with any amount, though it still gives no typical first-campaign cost."
       },
       "area": "Ad products",
-      "blurb": "A small advertiser can't decide to try a product without knowing the cheapest way in."
+      "blurb": "A small advertiser can decide to try you because the cheapest way in is on the page."
     },
     {
       "id": "one-named-result",
-      "title": "Replace the biggest unsourced number with one customer result that has a baseline",
-      "cost": "Proof numbers that have no starting point, or that change from page to page, teach a skeptical buyer to discount all of them. One named result with a before, an after and a period is something a small buyer can check and picture in their own shop.",
+      "title": "Lead with one customer result that shows where they started",
+      "cost": "A buyer can check one real customer result and picture it in their own shop, which a big number with no starting point never allows. Numbers that change from page to page make a doubtful buyer distrust all of them.",
       "move": {
-        "change": "Replace the largest headline statistic on the home page with one customer result that names the brand, the starting figure, the new figure and the period.",
-        "metric": "Home-page-to-signup conversion and the share of visitors who reach the pricing page.",
-        "guardrail": "Bounce rate on the home page.",
-        "decision": "Run it against the original number for two weeks and keep it if signup conversion holds or rises."
+        "change": "Replace the biggest statistic on your home page with one customer result that names the company, the starting figure and the new figure.",
+        "metric": "How many home-page visitors click through to your pricing page.",
+        "guardrail": "How many home-page visitors sign up.",
+        "decision": "Run it against the original number and keep it if clicks to pricing rise and signups do not fall."
       },
       "examples": [
         {
           "siteId": "seal-subscriptions",
           "step": 1,
           "quote": "350% Bigger Retention",
-          "note": "The page gives no starting figure and no period for the 350%."
+          "note": "The page gives no starting figure for the 350%."
         },
         {
           "siteId": "bold-subscriptions",
           "step": 2,
           "quote": "Join 150,000+ Shopify merchants using Bold",
-          "note": "The home page says hundreds of thousands of merchants and another page says 41K+ brands, so a buyer can't tell which count is current."
+          "note": "The home page says hundreds of thousands of merchants, another page says \"150,000+\" merchants and a third says 41K+ brands, so a buyer cannot tell which count is current."
         },
         {
           "siteId": "lightspeed",
@@ -165,10 +165,10 @@
         "siteId": "loop-subscriptions",
         "step": 7,
         "quote": "OSEA Malibu cut churn in half, from 10% to 5%",
-        "note": "It names the brand, the starting figure, the new figure and what changed, all in one line."
+        "note": "It names the brand, the starting figure and the new figure in one line."
       },
       "area": "Proof",
-      "blurb": "Numbers with no starting point teach a skeptical buyer to discount every number on the page."
+      "blurb": "A buyer can check one real result and picture it in their own shop."
     }
   ]
 }
