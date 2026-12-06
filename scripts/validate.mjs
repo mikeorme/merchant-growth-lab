@@ -70,11 +70,11 @@ if (fs.existsSync(patternsPath)) {
   for (const pt of pats) {
     const where = `patterns.json ${pt.id}`;
     if (seenPat.has(pt.id)) fail(`${where}: duplicate id`); seenPat.add(pt.id);
-    for (const k of ['title', 'cost']) if (!pt[k] || pt[k].length < 20) fail(`${where}: ${k} missing or too short`);
+    for (const k of ['title', 'cost', 'blurb', 'area']) if (!pt[k] || pt[k].length < (k === 'area' ? 3 : 20)) fail(`${where}: ${k} missing or too short`);
     for (const k of ['change', 'metric', 'guardrail', 'decision']) if (!pt.move?.[k] || pt.move[k].length < 20) fail(`${where}: move.${k} missing or too short`);
     if (pt.title.split(/\s+/).length > 18) fail(`${where}: title over 18 words`);
     if ((pt.examples ?? []).length < 3) fail(`${where}: needs at least 3 examples`);
-    const visible = [pt.title, pt.cost, ...Object.values(pt.move ?? {}), ...[...(pt.examples ?? []), pt.works].filter(Boolean).map((e) => e.note)];
+    const visible = [pt.title, pt.cost, pt.blurb, ...Object.values(pt.move ?? {}), ...[...(pt.examples ?? []), pt.works].filter(Boolean).map((e) => e.note)];
     for (const str of visible) for (const re of banned) if (re.test(str)) fail(`${where}: wording "${str.slice(0, 50)}..." matches ${re}`);
     for (const [kind, ex] of [...(pt.examples ?? []).map((e) => ['example', e]), ['works', pt.works]]) {
       if (!ex) { fail(`${where}: missing works example`); continue; }

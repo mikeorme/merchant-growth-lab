@@ -45,7 +45,7 @@ export const stale = (e: Experience) => (Date.now() - new Date(e.capturedAt).get
 
 export type PatternExample = { siteId: string; step: number; quote: string; note: string };
 export type Pattern = {
-  id: string; title: string; cost: string;
+  id: string; title: string; cost: string; blurb: string; area: string;
   move: { change: string; metric: string; guardrail: string; decision: string };
   examples: PatternExample[]; works: PatternExample;
 };
