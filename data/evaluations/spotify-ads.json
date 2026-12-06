@@ -1,0 +1,123 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Spotify Ads leads with a small-advertiser promise, 'Start small. Learn fast. Scale what works.', then fills the page with brand-scale attention and reach statistics.",
+        "keyPoints": [
+          "Reach: 788m+ monthly active users.",
+          "Attention claims: 2X more ad attention, 90% incremental sales when adding video and display to audio, 44% lower cost per action.",
+          "Formats: audio, video, podcast, display and carousel ads, with multi-format ad sets that split budget automatically."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No pricing page and no figures on cost or minimum budget in the captured pages.",
+        "keyPoints": [
+          "The custom route is a 'Let's talk' form segmented by visitor type (brand, agency, creator, educational institution)."
+        ],
+        "gaps": [
+          "Minimum spend and billing model for Ads Manager were not found."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "The 'Spotify for Developers' link goes to the music API site, not to ads tooling, and that site opens with a notice about restricted developer access.",
+        "keyPoints": [
+          "Developer home banner: 'Update on Developer Access and Platform Security'.",
+          "The ads-side technical surface is the Ad Analytics help center, with three account types.",
+          "The marketing site runs on Next.js."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A dark site (#111111 background) with the Spotify green accent, its own typeface and pill buttons, consistent with the consumer app.",
+        "keyPoints": [
+          "Font: Spotify Mix Text; h1 64px, body 20px.",
+          "Pill buttons, radius 50px."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No sign-up page was captured. Home offers 'Advertise with us', 'Start now' and a 'Let's talk' form; the lite survey did not reach an account form for Ads Manager.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 3,
+      "evidence": "The h1 speaks to small advertisers, but the industry pages (entertainment, automotive, financial services) speak to brands.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "No price, minimum or billing model in any captured page.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Home stats are footnoted; the entertainment page cites a named campaign with a 96.6% completion rate.",
+      "step": 4
+    },
+    "company_narrative": {
+      "score": 2,
+      "evidence": "The 2026 home page still promotes the '2024 Podcast Trends Tour' and 'Culture Next 2024'.",
+      "step": 1
+    },
+    "visual_craft": {
+      "score": 4,
+      "evidence": "Measured dark palette, custom typeface and pill buttons consistent with the product brand; no screenshot viewed.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "A small-advertiser headline on a brand-advertiser site: big attention stats, industry pages for large verticals, no price and stale 2024 content.",
+    "pros": [
+      "Multi-format ad sets that allocate budget automatically suit a small advertiser.",
+      "Stats are footnoted."
+    ],
+    "cons": [
+      "'Start small' with no minimum budget or price anywhere.",
+      "Home promotes 2024 reports in late 2026.",
+      "The developer link goes to the music API, which is itself restricting access."
+    ],
+    "howItSells": "Sells attention and culture: listening moments, fandom and big reach numbers, with a sales form for anyone larger.",
+    "copy": [
+      "Let the platform split budget across formats for small spenders."
+    ],
+    "avoid": [
+      "A 'start small' headline with no starting price.",
+      "Dated reports on the home page."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Ads Manager minimum budget and billing.",
+      "The sign-up form."
+    ],
+    "hypothesis": {
+      "statement": "Adding a stated minimum budget under 'Start small. Learn fast. Scale what works.' will raise 'Start now' clicks from first-time advertisers.",
+      "metric": "Home to Ads Manager sign-up start rate",
+      "guardrail": "First-campaign launch rate",
+      "decisionRule": "Ship if sign-up starts rise by a pre-agreed margin over two weeks and launch rate holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Spotify ads are remembered more frequently and more favorably than other platforms.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "lower cost per action",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

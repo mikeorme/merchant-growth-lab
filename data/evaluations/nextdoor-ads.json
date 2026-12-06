@@ -1,0 +1,135 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Nextdoor sells neighbourhood-level reach to local businesses and national brands, with trust in neighbours' recommendations as the core argument.",
+        "keyPoints": [
+          "Home stats: 1 in 3 U.S. households active; over 90% of neighbors are the household decision maker; 11 countries and 340k+ neighborhoods.",
+          "4.1 million businesses have claimed a page.",
+          "Industry pages lean on home services, professional services and real estate."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Three ways in: a free Business Page, self-serve ads in Nextdoor Ads Manager, and a new Opportunity Alerts subscription for trades.",
+        "keyPoints": [],
+        "table": {
+          "columns": ["Product", "What it does"],
+          "rows": [
+            ["Business Page and Business Post", "Free profile and posts where neighbors leave recommendations and Faves"],
+            ["Nextdoor Ads Manager", "Image, video and generative-AI ads with demographic, interest, behavior and intent targeting"],
+            ["Opportunity Alerts", "SMS or email alerts for neighbor job requests within a 20 mile radius, up to 3 service categories"],
+            ["Developer Portal", "API access to advertise, share content and display public posts, by application"]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price is shown for anything. Opportunity Alerts has a three-step setup ending in 'Pay and finish' and a billing FAQ, but never states the monthly fee.",
+        "keyPoints": [
+          "Opportunity Alerts is billed monthly from the sign-up date and can be cancelled at any time.",
+          "A testimonial says two to four jobs a month 'more than pays for itself', with no price to compare it to."
+        ],
+        "gaps": [
+          "No ads pricing, minimum budget or Opportunity Alerts fee in the captured text."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A gated developer portal with three offerings: ads management at scale, content sharing and display of public content. Access requires an application.",
+        "keyPoints": [
+          "Partner results quoted: Pawboost referral traffic over 20%, GoFundMe sharing up over 45%.",
+          "The marketing site is built on HubSpot."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Get started' on home opens ads.nextdoor.com, a real account form headed 'Advertise on Nextdoor' asking first name, last name, email address and password, with a 'Next' button. The consent line binds the user to the Advertiser Terms of Service and Privacy Policy and asks for a warranty if acting on someone else's behalf. No Google or other sign-in alternative was shown. Nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 5,
+      "evidence": "Opportunity Alerts names a precise job for trades (find homeowners hiring now) with radius and category settings.",
+      "step": 2
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "A paid subscription with a billing FAQ and a 'Pay and finish' step, but no fee anywhere on the page.",
+      "step": 2
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click from home to a four-field account form.",
+      "step": 4
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Home stats are footnoted to sources, but several are 2022 and 2023 surveys; testimonials are first names only.",
+      "step": 1
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Many named small trades testimonials and footnoted audience data.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free page, then a flat monthly alerts subscription, then auction ads: a ladder fit for small local businesses.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "The clearest small-business job of this batch, with the weakest price disclosure: Opportunity Alerts explains billing dates in detail and omits the bill.",
+    "pros": [
+      "Opportunity Alerts is a concrete, small-business-sized product with a simple three-step setup.",
+      "Home stats carry footnotes.",
+      "Sign-up is one click and four fields."
+    ],
+    "cons": [
+      "No price for Opportunity Alerts despite a billing FAQ.",
+      "Several stats rest on 2022 and 2023 surveys.",
+      "The home page's animated counters render as digit strips in text, so the trust stats are unreadable to scrapers and possibly screen readers."
+    ],
+    "howItSells": "Sells local trust: neighbors' recommendations, household decision-makers and tradespeople saying it pays for itself.",
+    "copy": [
+      "Package a flat subscription for trades next to auction ads."
+    ],
+    "avoid": [
+      "A billing FAQ that never states the price."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority",
+      "risk_reversal"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "The Opportunity Alerts monthly fee.",
+      "Minimum ad budget."
+    ],
+    "hypothesis": {
+      "statement": "Showing the Opportunity Alerts monthly price on the product page will raise completed subscriptions from 'Get Started' clicks.",
+      "metric": "Get Started to paid subscription rate",
+      "guardrail": "30-day cancellation rate",
+      "decisionRule": "Ship if paid conversion rises by a pre-agreed margin over four weeks and cancellations hold."
+    }
+  },
+  "claims": [
+    {
+      "text": "Over 90% of Nextdoor neighbors are the household decision maker",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "We've been booking two to four jobs a month, which more than pays for itself.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ]
+}

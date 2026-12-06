@@ -1,0 +1,121 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "LinkedIn sells access to decision-makers 'on the world's largest professional network', targeted by job title, function and industry. It is a B2B pitch, with a Small Businesses entry in the nav.",
+        "keyPoints": [
+          "Audience claim: over 1 billion active professionals.",
+          "Goals named: leads, brand awareness, event registrations.",
+          "Ad types in nav: Sponsored Content, Sponsored Messaging, Dynamic Ads, Text Ads, plus Lead Generation and Boosting."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A pricing page with no prices. It explains the auction and objective-based billable events, then links out to a chart for which goal is charged on which event.",
+        "keyPoints": [
+          "Cost depends on the bid and 'the desirability of your target audience'.",
+          "Example given: the Website Visit objective is charged only on clicks.",
+          "The page warns LinkedIn may run tests that 'may affect your use of our marketing products, including pricing or performance'.",
+          "Home promises 'Start with any budget'; no minimum or typical cost is stated anywhere captured."
+        ],
+        "gaps": [
+          "The billable-events chart is off-page and was not captured."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "The 'Partners' page is the platform story: a marketplace of certified partners for planning, execution and measurement, not an API reference.",
+        "keyPoints": [
+          "Partner stats: 1 in 3 advertisers use partners to manage ads; 58% of leads are automated by a partner solution.",
+          "No developer docs link was in the captured nav."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No sign-up page was captured. 'Create ad' and 'Set up my campaign' both open in a new tab, which the lite survey did not follow; a 'Chat now' specialist prompt sits on the pricing page. No form was reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Clear job: reach professional decision-makers by job title, function and industry for leads or awareness.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "The pricing page explains the auction and billable events but gives no figures and defers the event chart to another page.",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "The partners page leads with '100%' of top brands using partners with no source; the pricing caveat about tests is disclosed.",
+      "step": 4
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "Partner percentages and a 'top 5%' ROAS quote are unsourced; the Marketing Academy stat cites LinkedIn internal data.",
+      "step": 4
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Ad formats are described in text; Campaign Manager itself is not shown logged out in the captured pages.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "A clear B2B targeting pitch with a pricing page that teaches how the auction works and never says what anything costs.",
+    "pros": [
+      "Targeting by job title, function and industry is a specific, distinctive job.",
+      "The pricing page explains billable events in plain words with an example."
+    ],
+    "cons": [
+      "'Start with any budget' on home, but no minimum or typical cost on the pricing page.",
+      "Partner stats such as '100%' of top brands carry no source.",
+      "Primary CTAs open new tabs, so the path from interest to account is out of view."
+    ],
+    "howItSells": "Sells the audience (professionals, decision-makers) and education: a Marketing Academy, a blog and certified partners do the persuading.",
+    "copy": [
+      "Explain billable events with one worked example."
+    ],
+    "avoid": [
+      "A page titled 'How much do LinkedIn ads cost?' that never gives a number."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Minimum daily budget and typical cost per click.",
+      "What Campaign Manager sign-up asks."
+    ],
+    "hypothesis": {
+      "statement": "Adding a stated minimum daily budget and a typical cost range to the pricing page will raise 'Set up my campaign' clicks from small businesses.",
+      "metric": "Pricing-page to campaign-setup click rate for small-business visitors",
+      "guardrail": "First-campaign launch rate within 7 days",
+      "decisionRule": "Ship if click rate rises by a pre-agreed margin over two weeks and launch rate holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Over 1 billion active professionals are on LinkedIn.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "of top brands grow their marketing with partners",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    },
+    {
+      "text": "Start with any budget and stop your LinkedIn ads at any time.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

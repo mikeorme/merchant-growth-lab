@@ -1,0 +1,120 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "A short, generic home page: 'Grow your business with Microsoft Advertising' by reaching people 'as they search, browse, and shop'. The distinctive angles are Copilot for ad creation and free companion tools.",
+        "keyPoints": [
+          "Campaign types listed: Performance Max, Search, Display, Video & CTV, Shopping campaigns.",
+          "Copilot is pitched for generating ad images and text.",
+          "Free Microsoft products are cross-sold: Bing Places for Business, Bing Webmaster Tools, Microsoft Clarity."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No prices. The cost pitch is four short lines: no minimum fee, only pay for clicks, budget by the day, control your own budget.",
+        "keyPoints": [
+          "'Only pay for clicks' sits on the same page as Video & CTV campaigns and a testimonial about CPS (cost per sale) campaigns, which are not click-billed.",
+          "A free consultation is offered to new and existing advertisers."
+        ],
+        "gaps": [
+          "No pricing or bidding page was in the captured nav."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "The developer link opens a real documentation hub on Microsoft Learn, covering the Bing Ads API, a Content API for product catalogues, lodging feeds and scripts.",
+        "keyPoints": [
+          "Bing Ads API docs include OAuth, account hierarchy, campaigns, reports, a sandbox and client libraries.",
+          "The Content API covers products, catalogues and price and availability updates, which is the merchant-feed side of Shopping campaigns.",
+          "Microsoft Advertising Scripts support single- and multi-account access."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Create your account' opens a 'Join the Microsoft Advertising Platform' page with two options: 'Sign up with Microsoft' and 'Sign up with Google', plus a sign-in link. 'Sign up with Microsoft' leads to the standard Microsoft sign-in screen with a 'No account? Create one!' link. There is no advertiser-specific form before identity; nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 3,
+      "evidence": "Names campaign types and 'search, browse, and shop', but no segment or goal is spoken to directly.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Only 'No minimum fee' and 'Only pay for clicks'; no rates, bidding explanation or pricing page.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public API docs with OAuth, sandbox, client libraries, a catalogue Content API and scripts.",
+      "step": 2
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "Two clicks from home to an identity provider; Microsoft or Google accounts accepted.",
+      "step": 3
+    },
+    "company_narrative": {
+      "score": 2,
+      "evidence": "'We're transforming so you can grow' and 'newly transformed ecosystem' say nothing specific about what changed.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "One named testimonial (The Watches of Switzerland Group) with no figures.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "Thin marketing over a deep, public developer stack. The cost pitch says clicks only while the page itself sells video and cost-per-sale campaigns.",
+    "pros": [
+      "Developer docs, including a catalogue API, are public and organised.",
+      "Sign-up accepts a Google account, lowering the bar for non-Microsoft users.",
+      "Free companion tools (Clarity, Webmaster Tools, Bing Places) give a reason to sign up without spending."
+    ],
+    "cons": [
+      "'Only pay for clicks' conflicts with Video & CTV and the CPS testimonial on the same page.",
+      "The transformation copy has no content.",
+      "No pricing, audience-size or results figures anywhere on home."
+    ],
+    "howItSells": "Low-commitment cost language (no minimum, daily budget) plus AI help with creative, backed by free Microsoft tools.",
+    "copy": [
+      "Offer sign-up with a rival identity provider when your audience lives there."
+    ],
+    "avoid": [
+      "A billing promise the product line-up on the same page contradicts."
+    ],
+    "tactics": [
+      "risk_reversal",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What the account setup asks after identity.",
+      "Any published reach or cost figures."
+    ],
+    "hypothesis": {
+      "statement": "Replacing 'Only pay for clicks' with a short per-format billing line will cut early support contacts about unexpected charges.",
+      "metric": "Billing-related support contacts in the first 30 days per new advertiser",
+      "guardrail": "Home-to-signup click rate",
+      "decisionRule": "Ship if billing contacts fall by a pre-agreed margin and signup clicks hold over four weeks."
+    }
+  },
+  "claims": [
+    {
+      "text": "No minimum fee",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Only pay for clicks",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

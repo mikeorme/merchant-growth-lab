@@ -1,0 +1,142 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Google Ads pitches reach across Search and YouTube to win customers 'from discovery to decision', aimed squarely at first-time advertisers with a sign-up credit offer above the fold.",
+        "keyPoints": [
+          "Home h1: 'Win customers from discovery to decision'.",
+          "Goals are framed as four tabs: Lead Generation, Sales, Brand Awareness and App Promotion.",
+          "The first line on the page is the new-advertiser credit offer, before the headline itself."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No rate card; cost is whatever the advertiser spends. The only figures on the page are three spend-to-unlock credit offers for new advertisers.",
+        "keyPoints": [
+          "The banner says 'earn up to $1500 in ad credit'; the top offer needs $3000 of spend in the first 60 days to unlock.",
+          "Credit is applied only after sign-up and payment setup.",
+          "A 'Cost' item sits in the nav but was not captured."
+        ],
+        "table": {
+          "columns": ["Offer", "Credit", "Spend required in first 60 days"],
+          "rows": [
+            ["Offer A", "$500", "$500"],
+            ["Offer B", "$1000", "$1500"],
+            ["Offer C", "$1500", "$3000"]
+          ]
+        },
+        "gaps": [
+          "The Cost page and any bidding or minimum-spend explanation were not captured."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Google merchandises its own entry offer as a three-option picker, which nudges a new advertiser to choose a spend level before they have opened an account.",
+        "keyPoints": [
+          "Offer A is preselected, so the smallest commitment is the default.",
+          "Each larger credit requires proportionally more spend, a classic spend-to-unlock ladder.",
+          "Adjacent free tools (Analytics, Tag Manager, Business Profile, Merchant Center) are pulled in as data sources for the AI to learn from."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "The nav links a Google Ads API and Ads Scripts, but the 'Google Developers site' link lands on the generic Gemini developer home, not ads documentation.",
+        "keyPoints": [
+          "Platform links listed: Google Partners, Google Developers site, Google Ads Scripts, Google Ads API.",
+          "The captured developer page leads with 'Build with Gemini' and says nothing about advertising."
+        ],
+        "gaps": [
+          "The Ads API and Scripts pages themselves were not captured."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The home page offers 'Start now' and 'Start now to claim'; the lite survey did not capture the destination of either. The nav link to Google Analytics went straight to a Google sign-in screen (email or phone, with a 'Create account' link), while the Analytics marketing page linked elsewhere says 'Create your free account'. No ads account form was reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home splits the job into four goals (leads, sales, awareness, app promotion) and speaks to local shops and global brands.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "The only figures are the credit offers; how spend becomes cost is not on the captured page.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Three credit tiers ($500, $1000, $1500) tied to 60-day spend form a deliberate entry ladder with the smallest preselected.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "'Start now', 'Start now to claim', 'Get started' and 'Chat with Google Ads' all compete on one page; the Analytics nav link drops the visitor into a sign-in screen.",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "The banner leads with 'up to $1500' while the conditions ($3000 spend in 60 days) sit further down; terms are mentioned but not shown.",
+      "step": 1
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "One named customer (Branch Basics) with a 'tripled' revenue quote and a results-may-vary note.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "A self-serve acquisition page built around a spend-to-unlock credit. It is clear about goals and vague about cost, and the developer link goes to Gemini rather than ads docs.",
+    "pros": [
+      "The credit offer table states credit and required spend side by side.",
+      "Goals are split into four plain choices."
+    ],
+    "cons": [
+      "'Up to $1500' in the banner hides a $3000 spend requirement until further down the page.",
+      "The Analytics nav link opens a sign-in screen, not a product page.",
+      "The developer link lands on a Gemini page unrelated to ads."
+    ],
+    "howItSells": "Sells reach (Google plus YouTube) and lowers the first step with ad credit; AI and connected data are the promise for better results.",
+    "copy": [
+      "State the spend required next to each credit amount."
+    ],
+    "avoid": [
+      "A headline credit figure whose condition is not in the same line.",
+      "Nav links that land on a login wall."
+    ],
+    "tactics": [
+      "anchoring",
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What the Cost page says about bids and minimums.",
+      "Where 'Start now' leads and what the account form asks."
+    ],
+    "hypothesis": {
+      "statement": "Putting the spend requirement in the banner next to 'up to $1500' will raise the share of sign-ups that complete payment setup.",
+      "metric": "Payment-setup completion rate among new advertisers who chose an offer",
+      "guardrail": "Banner click-through to sign-up",
+      "decisionRule": "Ship if payment-setup completion rises by a pre-agreed margin over two weeks and click-through falls by less than an agreed amount."
+    }
+  },
+  "claims": [
+    {
+      "text": "We tripled our sales revenue from Google Ads using Performance Max.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Unparalleled reach – only on Google and YouTube",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

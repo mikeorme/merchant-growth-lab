@@ -1,0 +1,678 @@
+{
+  "id": "spotify-ads",
+  "name": "Spotify Ads",
+  "category": "ads-management",
+  "url": "https://ads.spotify.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-06",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Start now"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Spotify Advertising",
+      "url": "https://ads.spotify.com/en-US/",
+      "screenshot": "shots/spotify-ads/step-1.webp",
+      "textFile": "data/captures/spotify-ads/page-1.txt",
+      "elapsedMs": 7751,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Start small. Learn fast. Scale what works.",
+        "h2: The numbers don't lie",
+        "h3: more ad attention",
+        "h3: most home-screened app",
+        "h3: 788m+ monthly",
+        "h3: active users",
+        "h3: incremental sales",
+        "h3: lower cost per action",
+        "h2: Tell your story through sight and sound",
+        "h2: Video Ads",
+        "h2: Make your campaigns resonate",
+        "h3: It's good to have goals",
+        "h3: Find your people",
+        "h3: Success is measurable",
+        "h2: Get news & trends now",
+        "h3: Create impactful campaigns with Spotify Ads Manager",
+        "h3: Take the 2024 Podcast Trends Tour",
+        "h3: Spotify Performs: Raise the curtain on better ad performance",
+        "h3: How fandom drives performance on Spotify",
+        "h3: Culture Next 2024: Explore Gen Z Trends",
+        "h3: Travel brand Contiki charts a new course with an audio video ad campaign",
+        "h2: Get your ads",
+        "h2: Looking for something a little more custom? Let's talk."
+      ],
+      "ctas": [
+        "Start now",
+        "Learn more",
+        "Change country"
+      ],
+      "prices": [
+        "o pirate metal, there's something for everyone.³ 90% incremental sales When adding video and display",
+        "isplay ads to audio campaigns. Better together.⁴ 44% lower cost per action When you add Spotify to yo"
+      ],
+      "description": "We make it easy for millions of fans to engage with your business wherever they are, to drive measurable results. Start advertising on Spotify today with Spotify Ads Manager.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Spotify Mix Text",
+            "body": "Spotify Mix Text",
+            "distinct": [
+              "Spotify Mix Text"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 20,
+          "bodyLineHeight": "32px",
+          "backgrounds": [
+            "#111111",
+            "#222222",
+            "#212121",
+            "#ffc862"
+          ],
+          "accents": [
+            "#1ed760"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "50px",
+          "buttonHeightPx": 40,
+          "images": 7,
+          "videos": 1,
+          "svgs": 48,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8273,
+          "domNodes": 1289,
+          "domContentLoadedMs": 700,
+          "loadMs": 1814
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 60
+        }
+      },
+      "mobileScreenshot": "shots/spotify-ads/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "Ad Analytics Help Center",
+      "url": "https://help.adanalytics.spotify.com/",
+      "screenshot": "shots/spotify-ads/step-2.webp",
+      "textFile": "data/captures/spotify-ads/page-2.txt",
+      "elapsedMs": 12868,
+      "clicks": 0,
+      "via": "nav: Analytics help center",
+      "headings": [
+        "h3: About",
+        "h3: Getting Started",
+        "h3: Support",
+        "h3: Campaigns",
+        "h3: Understanding Performance",
+        "h3: Account and Campaign Access"
+      ],
+      "ctas": [],
+      "prices": [],
+      "description": "Ad Analytics Help Center",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "helvetica",
+            "distinct": [
+              "helvetica"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "22.4px",
+          "backgrounds": [
+            "#ffffff",
+            "#cdf564",
+            "#000000",
+            "#494a52"
+          ],
+          "accents": [
+            "#cdf564"
+          ],
+          "textColor": "#33475b",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 6,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1383,
+          "domNodes": 187,
+          "domContentLoadedMs": 368,
+          "loadMs": 992
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 20
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Home | Spotify for Developers",
+      "url": "https://developer.spotify.com/",
+      "screenshot": "shots/spotify-ads/step-3.webp",
+      "textFile": "data/captures/spotify-ads/page-3.txt",
+      "elapsedMs": 17480,
+      "clicks": 0,
+      "via": "nav: Spotify for Developers",
+      "headings": [
+        "h1: Build with Spotify’s 100 million songs,",
+        "h2: Code tutorial",
+        "h2: Footer",
+        "h3: DOCUMENTATION",
+        "h3: GUIDELINES",
+        "h3: COMMUNITY",
+        "h3: LEGAL"
+      ],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "SpotifyMixUITitle",
+            "body": "SpotifyMixUI",
+            "distinct": [
+              "SpotifyMixUI",
+              "SpotifyMixUITitle"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 14,
+          "bodyLineHeight": "normal",
+          "backgrounds": [
+            "#ffffff",
+            "#400073",
+            "#290148",
+            "#1e073c"
+          ],
+          "accents": [],
+          "textColor": "#939393",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 4,
+          "videos": 0,
+          "svgs": 63,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2290,
+          "domNodes": 885,
+          "domContentLoadedMs": 379,
+          "loadMs": 643
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 22
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "Entertainment Advertising on Spotify | Promote What's Next",
+      "url": "https://ads.spotify.com/en-US/industries/entertainment-marketing/",
+      "screenshot": "shots/spotify-ads/step-4.webp",
+      "textFile": "data/captures/spotify-ads/page-4.txt",
+      "elapsedMs": 23417,
+      "clicks": 0,
+      "via": "nav: Entertainment ads",
+      "headings": [
+        "h1: The stage is set. Your audience is already here.",
+        "h2: 250M monthly movie fans on Spotify globally",
+        "h3: +111%",
+        "h3: +21pts",
+        "h2: Be there for the buildup. Stay for what comes next.",
+        "h2: Some stories deserve more than one format.",
+        "h2: Heart Starts Pounding podcast wins new listeners with audio and video ads",
+        "h2: How Disney reaches their audience on Spotify",
+        "h2: Keep the story going on Spotify.",
+        "h2: Get your ads",
+        "h2: Further reading",
+        "h3: Universal Pictures unleashes the power of 3D audio to promote Jurassic World: Dominion",
+        "h3: Why streaming audio should star in your next Entertainment campaign",
+        "h3: Show’s not over yet: How pop culture pervades podcasts & playlists on Spotify",
+        "h2: Looking for something a little more custom? Let's talk."
+      ],
+      "ctas": [
+        "Start now",
+        "Download the playbook",
+        "Change country"
+      ],
+      "prices": [
+        "the content they love long before opening night. 98% of ad-supported Spotify users subscribe to paid",
+        "services, and most subscribe to more than one.² +111% Y/Y growth in TV & Film podcast listening on Spo",
+        "V & Film podcast listening on Spotify, alongside +518% growth in video podcast viewing.³ +21pts averag",
+        "that include podcasts see tune-in lift of up to +42%. Spotify also extends your reach beyond other ch",
+        "nd other channels: entertainment advertisers see +27% incremental unique weekly reach on top of TV and",
+        "incremental unique weekly reach on top of TV and +22% on top of social and digital platforms.⁶ Heart S",
+        "act: Together, the audio and video ads achieved a 96.6% completion rate. Listeners who converted went on"
+      ],
+      "description": "Reach entertainment audiences on Spotify with audio, video, and podcast ads. Drive awareness for new releases, live events, tours, and streaming launches across the platform fans already love.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Spotify Mix Text",
+            "body": "Spotify Mix Text",
+            "distinct": [
+              "Spotify Mix Text"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 20,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#111111",
+            "#222222",
+            "#212121",
+            "#1ed760"
+          ],
+          "accents": [
+            "#1ed760"
+          ],
+          "textColor": "#1ed760",
+          "buttonRadius": "50px",
+          "buttonHeightPx": 40,
+          "images": 5,
+          "videos": 0,
+          "svgs": 35,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9139,
+          "domNodes": 1197,
+          "domContentLoadedMs": 623,
+          "loadMs": 1517
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 65
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Spotify Advertising",
+      "href": "https://ads.spotify.com/en-US/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Overview",
+      "href": "https://ads.spotify.com/en-US/get-started/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Overview",
+      "href": "https://ads.spotify.com/en-US/ad-formats/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Audio ads",
+      "href": "https://ads.spotify.com/en-US/ad-formats/audio-ads/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Video ads",
+      "href": "https://ads.spotify.com/en-US/ad-formats/video-ads/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Podcast ads",
+      "href": "https://ads.spotify.com/en-US/ad-formats/podcast-ads/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Display ads",
+      "href": "https://ads.spotify.com/en-US/ad-formats/display-ads/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Carousel ads",
+      "href": "https://ads.spotify.com/en-US/ad-formats/carousel-ads/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Creative best practices",
+      "href": "https://ads.spotify.com/en-US/best-practices-guide/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Overview",
+      "href": "https://ads.spotify.com/en-US/goals/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Ad measurement",
+      "href": "https://ads.spotify.com/en-US/goals/ad-measurement/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Audience targeting",
+      "href": "https://ads.spotify.com/en-US/goals/audience-targeting/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Overview",
+      "href": "https://ads.spotify.com/en-US/industries/",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Entertainment ads",
+      "href": "https://ads.spotify.com/en-US/industries/entertainment-marketing/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Retail ads",
+      "href": "https://ads.spotify.com/en-US/industries/retail-marketing/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Automotive ads",
+      "href": "https://ads.spotify.com/en-US/industries/automotive-marketing/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Financial services ads",
+      "href": "https://ads.spotify.com/en-US/industries/financial-services-marketing/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Tech & telecom ads",
+      "href": "https://ads.spotify.com/en-US/industries/tech-and-telecom-marketing/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://ads.spotify.com/en-US/industries/agencies/",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Overview",
+      "href": "https://ads.spotify.com/en-US/news-and-inspiration/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Blog & news",
+      "href": "https://ads.spotify.com/en-US/news-and-insights/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Success stories",
+      "href": "https://ads.spotify.com/en-US/inspiration/",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "Trends",
+      "href": "https://ads.spotify.com/en-US/trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Ad specs",
+      "href": "https://ads.spotify.com/en-US/ad-specs/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Analytics help center",
+      "href": "https://help.adanalytics.spotify.com/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "About",
+      "href": "https://www.spotify.com/about-us/contact/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "For the Record",
+      "href": "https://newsroom.spotify.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Spotify for Creators",
+      "href": "https://podcasters.spotify.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Spotify for Artists",
+      "href": "https://artists.spotify.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Spotify for Developers",
+      "href": "https://developer.spotify.com/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Advertising Academy",
+      "href": "https://advertisingacademy.byspotify.com/student/catalog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Partner directory",
+      "href": "https://ads.spotify.com/en-US/partners/partner-directory/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Spotify Ad Exchange",
+      "href": "https://ads.spotify.com/en-US/programmatic-advertising/spotify-ad-exchange/",
+      "area": "header",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "pixel.byspotify.com",
+      "t.contentsquare.net",
+      "cdn.pdst.fm",
+      "www.google-analytics.com",
+      "www.gstatic.com",
+      "cdn-0.d41.co",
+      "cdn.cookielaw.org",
+      "ads.spotify.com",
+      "vff4471.d41.co",
+      "static.hotjar.com",
+      "googleads.g.doubleclick.net",
+      "www.google.com",
+      "ipinfo.io"
+    ],
+    "signals": [
+      "Next.js",
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "envoy",
+    "poweredBy": "Next.js"
+  },
+  "sources": [
+    "https://ads.spotify.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Spotify Ads leads with a small-advertiser promise, 'Start small. Learn fast. Scale what works.', then fills the page with brand-scale attention and reach statistics.",
+        "keyPoints": [
+          "Reach: 788m+ monthly active users.",
+          "Attention claims: 2X more ad attention, 90% incremental sales when adding video and display to audio, 44% lower cost per action.",
+          "Formats: audio, video, podcast, display and carousel ads, with multi-format ad sets that split budget automatically."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No pricing page and no figures on cost or minimum budget in the captured pages.",
+        "keyPoints": [
+          "The custom route is a 'Let's talk' form segmented by visitor type (brand, agency, creator, educational institution)."
+        ],
+        "gaps": [
+          "Minimum spend and billing model for Ads Manager were not found."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "The 'Spotify for Developers' link goes to the music API site, not to ads tooling, and that site opens with a notice about restricted developer access.",
+        "keyPoints": [
+          "Developer home banner: 'Update on Developer Access and Platform Security'.",
+          "The ads-side technical surface is the Ad Analytics help center, with three account types.",
+          "The marketing site runs on Next.js."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A dark site (#111111 background) with the Spotify green accent, its own typeface and pill buttons, consistent with the consumer app.",
+        "keyPoints": [
+          "Font: Spotify Mix Text; h1 64px, body 20px.",
+          "Pill buttons, radius 50px."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No sign-up page was captured. Home offers 'Advertise with us', 'Start now' and a 'Let's talk' form; the lite survey did not reach an account form for Ads Manager.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 3,
+      "evidence": "The h1 speaks to small advertisers, but the industry pages (entertainment, automotive, financial services) speak to brands.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "No price, minimum or billing model in any captured page.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Home stats are footnoted; the entertainment page cites a named campaign with a 96.6% completion rate.",
+      "step": 4
+    },
+    "company_narrative": {
+      "score": 2,
+      "evidence": "The 2026 home page still promotes the '2024 Podcast Trends Tour' and 'Culture Next 2024'.",
+      "step": 1
+    },
+    "visual_craft": {
+      "score": 4,
+      "evidence": "Measured dark palette, custom typeface and pill buttons consistent with the product brand; no screenshot viewed.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "A small-advertiser headline on a brand-advertiser site: big attention stats, industry pages for large verticals, no price and stale 2024 content.",
+    "pros": [
+      "Multi-format ad sets that allocate budget automatically suit a small advertiser.",
+      "Stats are footnoted."
+    ],
+    "cons": [
+      "'Start small' with no minimum budget or price anywhere.",
+      "Home promotes 2024 reports in late 2026.",
+      "The developer link goes to the music API, which is itself restricting access."
+    ],
+    "howItSells": "Sells attention and culture: listening moments, fandom and big reach numbers, with a sales form for anyone larger.",
+    "copy": [
+      "Let the platform split budget across formats for small spenders."
+    ],
+    "avoid": [
+      "A 'start small' headline with no starting price.",
+      "Dated reports on the home page."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Ads Manager minimum budget and billing.",
+      "The sign-up form."
+    ],
+    "hypothesis": {
+      "statement": "Adding a stated minimum budget under 'Start small. Learn fast. Scale what works.' will raise 'Start now' clicks from first-time advertisers.",
+      "metric": "Home to Ads Manager sign-up start rate",
+      "guardrail": "First-campaign launch rate",
+      "decisionRule": "Ship if sign-up starts rise by a pre-agreed margin over two weeks and launch rate holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Spotify ads are remembered more frequently and more favorably than other platforms.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "lower cost per action",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

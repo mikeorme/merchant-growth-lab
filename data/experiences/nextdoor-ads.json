@@ -1,0 +1,695 @@
+{
+  "id": "nextdoor-ads",
+  "name": "Nextdoor Ads",
+  "category": "ads-management",
+  "url": "https://business.nextdoor.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-06",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://ads.nextdoor.com/v2/signup?utm_version=2&utm_medium=owned&utm_source=nd-business&utm_campaign=AMER_US_2023_alwayson_content_nam___nam-purchase&hsCtaTracking=23722141-38bd-466c-8bc3-65ee915b4f0e%7C048a688e-bd84-4a7f-9135-ed1656781c5a",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "First Name"
+      },
+      {
+        "type": "text",
+        "label": "Last Name"
+      },
+      {
+        "type": "text",
+        "label": "Email address"
+      },
+      {
+        "type": "password",
+        "label": "Password"
+      }
+    ],
+    "alternatives": [],
+    "submit": [
+      "Next"
+    ],
+    "consent": [],
+    "pageHeightPx": 920,
+    "passwordAsked": true
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Nextdoor Business Marketing | Nextdoor",
+      "url": "https://business.nextdoor.com/en-us/",
+      "screenshot": "shots/nextdoor-ads/step-1.webp",
+      "textFile": "data/captures/nextdoor-ads/page-1.txt",
+      "elapsedMs": 5233,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Welcome to the Nextdoor Business Center",
+        "h2: Real people",
+        "h2: Real intent",
+        "h2: Neighborhoods everywhere",
+        "h2: Why Nextdoor? Real people. Real results.",
+        "h2: 0 1 2 3 4 5 6 0 2 4 7 9 1 3 6 8 0 2 5 7 9 1 4 6 8 0 3 5 7 9 2 4 6 8 1 3 5 %",
+        "h2: 0 1 2 3 4 5 6 7 8 0 3 6 8 1 4 7 9 2 5 8 0 3 6 9 1 4 7 0 2 5 8 1 3 6 9 2 4 7 0 %",
+        "h2: 0 1 2 3 4 5 6 0 2 4 7 9 1 3 6 8 0 2 5 7 9 1 4 6 8 0 3 5 7 9 2 4 6 8 1 3 5 %",
+        "h2: Be part of the neighborhood with personalized ads",
+        "h2: Ad products built for your business goals",
+        "h2: With powerful targeting options",
+        "h2: Resources for Small Business",
+        "h2: Nextdoor",
+        "h2: Neighbors",
+        "h2: Partners",
+        "h2: Industries",
+        "h2: Legal"
+      ],
+      "ctas": [
+        "Getting Started",
+        "Get started",
+        "Explore the Nextdoor Ads Manager"
+      ],
+      "prices": [
+        "eholds are active on Nextdoor1 Real intent Over 90% of Nextdoor neighbors are the household decision",
+        "9 1 3 6 8 0 2 5 7 9 1 4 6 8 0 3 5 7 9 2 4 6 8 1 3 5 % of Nextdoor neighbors trust their neighbors (23%",
+        "5 % of Nextdoor neighbors trust their neighbors (23% more than the US average)4 0 1 2 3 4 5 6 7 8 0 3",
+        "1 4 7 9 2 5 8 0 3 6 9 1 4 7 0 2 5 8 1 3 6 9 2 4 7 0 % shared a business recommendation on Nextdoor5 0",
+        "9 1 3 6 8 0 2 5 7 9 1 4 6 8 0 3 5 7 9 2 4 6 8 1 3 5 % have used Nextdoor to find a service or to get r",
+        "sinesses8 that have claimed a page. The results: 79% of neighbors were influenced by a recommendation",
+        "extdoor Neighbors consider Nextdoor ads relevant, 21% more than the competitor average. 11 More than 1",
+        "oduct or service on Nextdoor in the last 30 days, 5% more than the competitor average.12 Ad products"
+      ],
+      "description": "Nextdoor is the leading marketing platform for local businesses & national brands driving action through connection with measurable outcomes. Explore business marketing today.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Saans",
+            "body": "Saans",
+            "distinct": [
+              "Saans"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.2px",
+          "backgrounds": [
+            "#f0f2f5",
+            "#232f46",
+            "#ffffff",
+            "#1b8751"
+          ],
+          "accents": [
+            "#232f46",
+            "#1b8751"
+          ],
+          "textColor": "#232f46",
+          "buttonRadius": "50px",
+          "buttonHeightPx": 53,
+          "images": 36,
+          "videos": 0,
+          "svgs": 5,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5302,
+          "domNodes": 856,
+          "domContentLoadedMs": 775,
+          "loadMs": 1875
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 47
+        }
+      },
+      "mobileScreenshot": "shots/nextdoor-ads/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "Opportunity Alerts for Small Businesses | Real-Time Local Leads | Nextdoor",
+      "url": "https://business.nextdoor.com/en-us/small-business/product/opportunity-alerts",
+      "screenshot": "shots/nextdoor-ads/step-2.webp",
+      "textFile": "data/captures/nextdoor-ads/page-2.txt",
+      "elapsedMs": 11859,
+      "clicks": 0,
+      "via": "nav: Opportunity Alerts",
+      "headings": [
+        "h1: Win the job with real-time alerts",
+        "h3: Why get Opportunity Alerts?",
+        "h3: Real neighbors. Real needs. Real work.",
+        "h3: Be the first to learn about potential new jobs",
+        "h3: No scrolling needed with automatic alerts",
+        "h2: Get started with Opportunity Alerts in a few simple steps",
+        "h2: What pros say about Opportunity Alerts",
+        "h2: Why businesses love Nextdoor",
+        "h2: How does billing work?",
+        "h2: How can I reply to neighbor requests?",
+        "h2: Frequently Asked Questions",
+        "h2: Join your neighborhood on Nextdoor",
+        "h2: Nextdoor",
+        "h2: Neighbors",
+        "h2: Partners",
+        "h2: Industries",
+        "h2: Legal"
+      ],
+      "ctas": [
+        "Getting Started",
+        "Get Started",
+        "Claim your free business page",
+        "Get started"
+      ],
+      "prices": [
+        "Advertise Now Win the job with real-time alerts 67% of Nextdoor neighbors will use Nextdoor to find t",
+        "me grow my business exponentially and about 50 to 60% of my customers are through Nextdoor. Bill Evans"
+      ],
+      "description": "Get real-time SMS or email alerts when neighbors nearby ask for services like plumbing, HVAC, painting, cleaning, and more. Respond faster and win more local jobs with Nextdoor Opportunity Alerts.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Saans",
+            "body": "Saans",
+            "distinct": [
+              "Saans",
+              "Lato",
+              "Modern_Pictograms_Pro"
+            ]
+          },
+          "h1Px": 70,
+          "bodyPx": 18,
+          "bodyLineHeight": "34px",
+          "backgrounds": [
+            "#ffffff",
+            "#f0f2f5",
+            "#232f46",
+            "#efefef"
+          ],
+          "accents": [
+            "#1b8751",
+            "#232f46"
+          ],
+          "textColor": "#232f46",
+          "buttonRadius": "50px",
+          "buttonHeightPx": 53,
+          "images": 14,
+          "videos": 0,
+          "svgs": 9,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6804,
+          "domNodes": 1061,
+          "domContentLoadedMs": 629,
+          "loadMs": 954
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 56
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Nextdoor for Developers: APIs, Documentation, & Tutorials",
+      "url": "https://developer.nextdoor.com/?utm_version=2&utm_medium=owned&utm_source=nd-business&utm_campaign=AMER_US_2023_alwayson_NA_developer",
+      "screenshot": "shots/nextdoor-ads/step-3.webp",
+      "textFile": "data/captures/nextdoor-ads/page-3.txt",
+      "elapsedMs": 16732,
+      "clicks": 0,
+      "via": "nav: Developer Portal",
+      "headings": [],
+      "ctas": [
+        "Learn more",
+        "Contact Us"
+      ],
+      "prices": [
+        ". Referral traffic from Nextdoor grew to make up >20% of Pawboost traffic. GoFundMe integrated the Sha",
+        "and donor pages. Increased sharing campaigns by >45% once Nextdoor was added as an option on share she"
+      ],
+      "description": "Unlock the power of Nextdoor's developer resources and documentation to create engaging local and community apps. Because if it's happening in your neighborhood, it's on Nextdoor, these tools will help you build stronger connections and gain clearer insights into advertising performance.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Twemoji Country Flags",
+            "distinct": [
+              "Twemoji Country Flags",
+              "Arial"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 15,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#f5f5f5",
+            "#add9b8",
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#757575",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 28,
+          "videos": 0,
+          "svgs": 1,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 424,
+          "domContentLoadedMs": 859,
+          "loadMs": 1088
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 21
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "signup",
+      "title": "Nextdoor Ads Manager",
+      "url": "https://ads.nextdoor.com/v2/signup?utm_version=2&utm_medium=owned&utm_source=nd-business&utm_campaign=AMER_US_2023_alwayson_content_nam___nam-purchase&hsCtaTracking=23722141-38bd-466c-8bc3-65ee915b4f0e%7C048a688e-bd84-4a7f-9135-ed1656781c5a",
+      "screenshot": "shots/nextdoor-ads/step-4.webp",
+      "textFile": "data/captures/nextdoor-ads/page-4.txt",
+      "elapsedMs": 10204,
+      "clicks": 1,
+      "via": "click: \"Get started\"",
+      "headings": [
+        "h1: Advertise on Nextdoor"
+      ],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Saans",
+            "body": "-apple-system",
+            "distinct": [
+              "-apple-system",
+              "Saans"
+            ]
+          },
+          "h1Px": 28,
+          "bodyPx": 16,
+          "bodyLineHeight": "normal",
+          "backgrounds": [
+            "#ffffff",
+            "#232f46"
+          ],
+          "accents": [],
+          "textColor": "#000000",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 3,
+          "videos": 0,
+          "svgs": 1,
+          "stickyHeader": false,
+          "colorSchemeMeta": "light",
+          "pageHeightPx": 920,
+          "domNodes": 233,
+          "domContentLoadedMs": 498,
+          "loadMs": 498
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 5
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "First Name"
+          },
+          {
+            "type": "text",
+            "label": "Last Name"
+          },
+          {
+            "type": "text",
+            "label": "Email address"
+          },
+          {
+            "type": "password",
+            "label": "Password"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "Next"
+        ],
+        "consent": [],
+        "pageHeightPx": 920,
+        "passwordAsked": true
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Why Nextdoor?",
+      "href": "https://business.nextdoor.com/en-us/getting-started/why-nextdoor?hsLang=en-us",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Create a Business Page",
+      "href": "https://business.nextdoor.com/en-us/getting-started/business-page?hsLang=en-us",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Business Post",
+      "href": "https://business.nextdoor.com/en-us/getting-started/business-post?hsLang=en-us",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Faves",
+      "href": "https://business.nextdoor.com/en-us/small-business/faves?hsLang=en-us",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "2026 Fave Awards",
+      "href": "https://business.nextdoor.com/en-us/small-business/fave-awards?hsLang=en-us",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Success Stories",
+      "href": "https://business.nextdoor.com/en-us/resources/success-stories?hsLang=en-us",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Opportunity Alerts",
+      "href": "https://business.nextdoor.com/en-us/small-business/product/opportunity-alerts?hsLang=en-us",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Create an Ad",
+      "href": "https://nextdoor.com/create-business?utm_version=2&utm_medium=owned&utm_source=nd-business&utm_campaign=AMER_USA_2022_alwayson_content_smb_NA_NA_pageclaim&utm_content=bnd-pp-818&utm_subID=NA&hsCtaTracking=9f686d80-2967-4113-91c7-8d115bdc401f%7Cc6641ed7-6a9d-4691-82ab-6e23a864938d",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Nextdoor Ads Manager",
+      "href": "https://business.nextdoor.com/en-us/advertise-with-nam-2026?hsLang=en-us",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Neighborhood Intelligence",
+      "href": "https://business.nextdoor.com/en-us/neighborhood-intelligence?hsLang=en-us",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "How to Start",
+      "href": "https://business.nextdoor.com/en-us/nam/getting-started?hsLang=en-us",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Creative Specs",
+      "href": "https://business.nextdoor.com/en-us/nam/nextdoor-ads-manager/creative-specs?hsLang=en-us",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Brand Safety",
+      "href": "https://business.nextdoor.com/en-us/resources/brand-safety?hsLang=en-us",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Advertising Policy",
+      "href": "https://business.nextdoor.com/en-us/nam/nextdoor-ads-manager/ad-policy?hsLang=en-us",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Developer Portal",
+      "href": "https://developer.nextdoor.com/?utm_version=2&utm_medium=owned&utm_source=nd-business&utm_campaign=AMER_US_2023_alwayson_NA_developer",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Small Business",
+      "href": "https://business.nextdoor.com/en-us/small-business?hsLang=en-us",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Public Agencies",
+      "href": "https://business.nextdoor.com/en-us/public-agency?hsLang=en-us",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Brands",
+      "href": "https://business.nextdoor.com/en/en-us/enterprise?hsLang=en-us",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Sign up",
+      "href": "https://ads.nextdoor.com/v2/signup?utm_version=2&utm_medium=owned&utm_source=nd-business&utm_campaign=AMER_US_2023_alwayson_content_nam___nam-purchase",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Blogs",
+      "href": "https://business.nextdoor.com/en-us/blog?hsLang=en-us",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Trends & Vertical Insights",
+      "href": "https://business.nextdoor.com/en-us/enterprise/insights/vertical-trends?hsLang=en-us",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Home and Garden",
+      "href": "https://business.nextdoor.com/en-us/resources/industry/home-garden?hsLang=en-us",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Professional Services",
+      "href": "https://business.nextdoor.com/en-us/resources/industry/professional-services?hsLang=en-us",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Real Estate",
+      "href": "https://business.nextdoor.com/en-us/resources/industry/real-estate?hsLang=en-us",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "All Industries",
+      "href": "https://business.nextdoor.com/en-us/resources/industry?hsLang=en-us",
+      "area": "header",
+      "kind": "solutions"
+    }
+  ],
+  "stack": {
+    "generator": "HubSpot",
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "snap.licdn.com",
+      "js.hs-analytics.net",
+      "js.hsadspixel.net",
+      "js.hs-banner.com",
+      "business.nextdoor.com",
+      "googleads.g.doubleclick.net",
+      "cdn.jsdelivr.net"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://business.nextdoor.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Nextdoor sells neighbourhood-level reach to local businesses and national brands, with trust in neighbours' recommendations as the core argument.",
+        "keyPoints": [
+          "Home stats: 1 in 3 U.S. households active; over 90% of neighbors are the household decision maker; 11 countries and 340k+ neighborhoods.",
+          "4.1 million businesses have claimed a page.",
+          "Industry pages lean on home services, professional services and real estate."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Three ways in: a free Business Page, self-serve ads in Nextdoor Ads Manager, and a new Opportunity Alerts subscription for trades.",
+        "keyPoints": [],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Business Page and Business Post",
+              "Free profile and posts where neighbors leave recommendations and Faves"
+            ],
+            [
+              "Nextdoor Ads Manager",
+              "Image, video and generative-AI ads with demographic, interest, behavior and intent targeting"
+            ],
+            [
+              "Opportunity Alerts",
+              "SMS or email alerts for neighbor job requests within a 20 mile radius, up to 3 service categories"
+            ],
+            [
+              "Developer Portal",
+              "API access to advertise, share content and display public posts, by application"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price is shown for anything. Opportunity Alerts has a three-step setup ending in 'Pay and finish' and a billing FAQ, but never states the monthly fee.",
+        "keyPoints": [
+          "Opportunity Alerts is billed monthly from the sign-up date and can be cancelled at any time.",
+          "A testimonial says two to four jobs a month 'more than pays for itself', with no price to compare it to."
+        ],
+        "gaps": [
+          "No ads pricing, minimum budget or Opportunity Alerts fee in the captured text."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A gated developer portal with three offerings: ads management at scale, content sharing and display of public content. Access requires an application.",
+        "keyPoints": [
+          "Partner results quoted: Pawboost referral traffic over 20%, GoFundMe sharing up over 45%.",
+          "The marketing site is built on HubSpot."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Get started' on home opens ads.nextdoor.com, a real account form headed 'Advertise on Nextdoor' asking first name, last name, email address and password, with a 'Next' button. The consent line binds the user to the Advertiser Terms of Service and Privacy Policy and asks for a warranty if acting on someone else's behalf. No Google or other sign-in alternative was shown. Nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 5,
+      "evidence": "Opportunity Alerts names a precise job for trades (find homeowners hiring now) with radius and category settings.",
+      "step": 2
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "A paid subscription with a billing FAQ and a 'Pay and finish' step, but no fee anywhere on the page.",
+      "step": 2
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click from home to a four-field account form.",
+      "step": 4
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Home stats are footnoted to sources, but several are 2022 and 2023 surveys; testimonials are first names only.",
+      "step": 1
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Many named small trades testimonials and footnoted audience data.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free page, then a flat monthly alerts subscription, then auction ads: a ladder fit for small local businesses.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "The clearest small-business job of this batch, with the weakest price disclosure: Opportunity Alerts explains billing dates in detail and omits the bill.",
+    "pros": [
+      "Opportunity Alerts is a concrete, small-business-sized product with a simple three-step setup.",
+      "Home stats carry footnotes.",
+      "Sign-up is one click and four fields."
+    ],
+    "cons": [
+      "No price for Opportunity Alerts despite a billing FAQ.",
+      "Several stats rest on 2022 and 2023 surveys.",
+      "The home page's animated counters render as digit strips in text, so the trust stats are unreadable to scrapers and possibly screen readers."
+    ],
+    "howItSells": "Sells local trust: neighbors' recommendations, household decision-makers and tradespeople saying it pays for itself.",
+    "copy": [
+      "Package a flat subscription for trades next to auction ads."
+    ],
+    "avoid": [
+      "A billing FAQ that never states the price."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority",
+      "risk_reversal"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "The Opportunity Alerts monthly fee.",
+      "Minimum ad budget."
+    ],
+    "hypothesis": {
+      "statement": "Showing the Opportunity Alerts monthly price on the product page will raise completed subscriptions from 'Get Started' clicks.",
+      "metric": "Get Started to paid subscription rate",
+      "guardrail": "30-day cancellation rate",
+      "decisionRule": "Ship if paid conversion rises by a pre-agreed margin over four weeks and cancellations hold."
+    }
+  },
+  "claims": [
+    {
+      "text": "Over 90% of Nextdoor neighbors are the household decision maker",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "We've been booking two to four jobs a month, which more than pays for itself.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

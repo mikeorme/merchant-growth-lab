@@ -1,0 +1,507 @@
+{
+  "id": "microsoft-advertising",
+  "name": "Microsoft Advertising",
+  "category": "ads-management",
+  "url": "https://ads.microsoft.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-06",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=5e68f16e-b58b-4a8e-b33c-4f737f1c7ace&response_type=code%20id_token&scope=openid%20profile&state=OpenIdConnect.AuthenticationProperties%3DabP5ntkVHCpbcbbER4snPRgL6hor-XtLeTFNmAqYLESNl56kGGix-_Tp_-K-K1Zh4duQju-YT4RZIcpQ4_3fTLex7p6voKYVB-5o4zXYIBGeHf_RUsGnMGF7zXbxH9vFVXkLtzScimKmkWvB2m2QZCeuQUpNZL6D0B_Z7NaWCYHYBpVetpgUBUAvXTRIhsUqS62QlcwmrVmO5on5oAgUy2s3rOKPLGYk_OCZlum6dk42tpxyYOXwffAT-K9u-xotqxF5eMVs1X20OFnmH8EKzgqzmuTm7WmV2JBv9qJZfV8_KZSoMWps8h9AJqTvdD7TfYCn0NhIgL1neqrYToCHRn1j2Ek&response_mode=form_post&nonce=639321220473397819.ZWNlNGE0ZWYtMGRkZi00MWMwLWEyZmYtM2VmNTY5Yjg2Y2I3Y2VhYTQ3ZDEtNzk4Yi00ZmY3LWJiM2QtODU2MjhiMzk2MzVh&prompt=select_account&lc=1033&uaid=3ceb385efe25454babf80652e6b92f2b&redirect_uri=https%3A%2F%2Fads.microsoft.com%2FLogin%2FMsa&x-client-SKU=ID_NET472&x-client-ver=8.14.0.0&sso_reload=true",
+    "clicks": 2,
+    "from": "home",
+    "fields": [
+      {
+        "type": "email",
+        "label": "Enter your email, phone, or Skype."
+      },
+      {
+        "type": "password",
+        "label": "passwd"
+      }
+    ],
+    "alternatives": [],
+    "submit": [
+      "Next"
+    ],
+    "consent": [
+      "Sign in No account? Create one! Can’t access your account? Sign-in options Terms of use Privacy & cookies ...",
+      "Sign in No account? Create one! Can’t access your account? Sign-in options Terms of use Privacy & cookies ...",
+      "Sign in No account? Create one! Can’t access your account? Sign-in options Terms of use Privacy & cookies ..."
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": true
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Start using search ads, display ads, online video and more | Microsoft Advertising",
+      "url": "https://ads.microsoft.com/",
+      "screenshot": "shots/microsoft-advertising/step-1.webp",
+      "textFile": "data/captures/microsoft-advertising/page-1.txt",
+      "elapsedMs": 5490,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Grow your business with Microsoft Advertising",
+        "h2: Powerful solutions for better results",
+        "h3: Maximize your return on investment",
+        "h2: BENEFITS",
+        "h3: We’re transforming so you can grow",
+        "h3: Revolutionize your ad creation experience with Copilot",
+        "h3: Keep costs in check",
+        "h2: “Launching CPS campaigns during the peak period drove incremental revenue at a very favorable ROI. This was a welcome boost to our online performance during a very competitive period.”",
+        "h2: MICROSOFT PRODUCTS",
+        "h3: Expand your reach and start building with these Microsoft products",
+        "h2: Unlock new growth possibilities"
+      ],
+      "ctas": [
+        "Sign up",
+        "Free consultation",
+        "Learn more"
+      ],
+      "prices": [],
+      "description": "Advertise on Microsoft’s extensive network to reach audiences across search, display, and video. Use AI-driven tools to maximize ROI, engage users on Bing, MSN, and more. Connect with customers through effective pay-per-click campaigns.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Segoe UI",
+            "body": "Segoe UI",
+            "distinct": [
+              "Segoe UI",
+              "Arial"
+            ]
+          },
+          "h1Px": 54,
+          "bodyPx": 16,
+          "bodyLineHeight": "29.1667px",
+          "backgrounds": [
+            "#ffffff",
+            "#e1effa",
+            "#e5e5e5",
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#000000",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 18,
+          "videos": 1,
+          "svgs": 0,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5042,
+          "domNodes": 522,
+          "domContentLoadedMs": 810,
+          "loadMs": 1558
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 21
+        }
+      },
+      "mobileScreenshot": "shots/microsoft-advertising/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "platform",
+      "title": "Microsoft Advertising - Microsoft Advertising API | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/advertising/",
+      "screenshot": "shots/microsoft-advertising/step-2.webp",
+      "textFile": "data/captures/microsoft-advertising/page-2.txt",
+      "elapsedMs": 11065,
+      "clicks": 0,
+      "via": "nav: Developers",
+      "headings": [
+        "h1: Microsoft Advertising",
+        "h3: Bing Ads API",
+        "h3: Content API",
+        "h3: Lodging Campaigns",
+        "h3: Microsoft Advertising Scripts",
+        "h3: Buying and Selling Platforms",
+        "h3: LiveRamp MAP Clean Room"
+      ],
+      "ctas": [
+        "Free Account",
+        "Get started"
+      ],
+      "prices": [],
+      "description": "Official product, developer, and other documentation for Microsoft Advertising",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Segoe UI",
+            "body": "Segoe UI",
+            "distinct": [
+              "Segoe UI"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 16,
+          "bodyLineHeight": "42px",
+          "backgrounds": [
+            "#ffffff",
+            "#0078d4",
+            "#e8e6df",
+            "#fafafa"
+          ],
+          "accents": [
+            "#0f6cbd"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 4,
+          "videos": 0,
+          "svgs": 6,
+          "stickyHeader": false,
+          "colorSchemeMeta": "light dark",
+          "pageHeightPx": 1173,
+          "domNodes": 850,
+          "domContentLoadedMs": 735,
+          "loadMs": 1394
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 56
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "signup",
+      "title": "Microsoft Advertising",
+      "url": "https://ui.ads.microsoft.com/campaign/pmaxlitelanding/signup?mcas=0&newLandingPage=1&s_cid=acq-main_landing-src_default&s_int=en_us_acsignup_producthp",
+      "screenshot": "shots/microsoft-advertising/step-3.webp",
+      "textFile": "data/captures/microsoft-advertising/page-3.txt",
+      "elapsedMs": 3541,
+      "clicks": 1,
+      "via": "click: \"Create your account\"",
+      "headings": [],
+      "ctas": [
+        "Sign up with Microsoft",
+        "Sign up with Google"
+      ],
+      "prices": [],
+      "description": "Discover what's possible with Microsoft Advertising, Explore how you can connect with millions of searchers not using Google.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Segoe UI",
+            "distinct": [
+              "Segoe UI"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#ffffff"
+          ],
+          "accents": [],
+          "textColor": "#323130",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 42,
+          "images": 3,
+          "videos": 0,
+          "svgs": 1,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 208,
+          "domContentLoadedMs": 554,
+          "loadMs": 863
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 0
+        }
+      },
+      "form": {
+        "fields": [],
+        "alternatives": [
+          "Sign up with Microsoft",
+          "Sign up with Google"
+        ],
+        "submit": [
+          "Sign up with Microsoft",
+          "Sign up with Google"
+        ],
+        "consent": [],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    },
+    {
+      "n": 4,
+      "kind": "signup",
+      "title": "Sign in to your account",
+      "url": "https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=5e68f16e-b58b-4a8e-b33c-4f737f1c7ace&response_type=code%20id_token&scope=openid%20profile&state=OpenIdConnect.AuthenticationProperties%3DabP5ntkVHCpbcbbER4snPRgL6hor-XtLeTFNmAqYLESNl56kGGix-_Tp_-K-K1Zh4duQju-YT4RZIcpQ4_3fTLex7p6voKYVB-5o4zXYIBGeHf_RUsGnMGF7zXbxH9vFVXkLtzScimKmkWvB2m2QZCeuQUpNZL6D0B_Z7NaWCYHYBpVetpgUBUAvXTRIhsUqS62QlcwmrVmO5on5oAgUy2s3rOKPLGYk_OCZlum6dk42tpxyYOXwffAT-K9u-xotqxF5eMVs1X20OFnmH8EKzgqzmuTm7WmV2JBv9qJZfV8_KZSoMWps8h9AJqTvdD7TfYCn0NhIgL1neqrYToCHRn1j2Ek&response_mode=form_post&nonce=639321220473397819.ZWNlNGE0ZWYtMGRkZi00MWMwLWEyZmYtM2VmNTY5Yjg2Y2I3Y2VhYTQ3ZDEtNzk4Yi00ZmY3LWJiM2QtODU2MjhiMzk2MzVh&prompt=select_account&lc=1033&uaid=3ceb385efe25454babf80652e6b92f2b&redirect_uri=https%3A%2F%2Fads.microsoft.com%2FLogin%2FMsa&x-client-SKU=ID_NET472&x-client-ver=8.14.0.0&sso_reload=true",
+      "screenshot": "shots/microsoft-advertising/step-4.webp",
+      "textFile": "data/captures/microsoft-advertising/page-4.txt",
+      "elapsedMs": 7529,
+      "clicks": 2,
+      "via": "click: \"Sign up with Microsoft\"",
+      "headings": [],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Segoe UI Webfont",
+            "distinct": [
+              "Segoe UI Webfont"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 15,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#f2f2f2",
+            "#ffffff",
+            "#0067b8"
+          ],
+          "accents": [],
+          "textColor": "#1b1b1b",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 117,
+          "domContentLoadedMs": 365,
+          "loadMs": 542
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 5
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "email",
+            "label": "Enter your email, phone, or Skype."
+          },
+          {
+            "type": "password",
+            "label": "passwd"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "Next"
+        ],
+        "consent": [
+          "Sign in No account? Create one! Can’t access your account? Sign-in options Terms of use Privacy & cookies ...",
+          "Sign in No account? Create one! Can’t access your account? Sign-in options Terms of use Privacy & cookies ...",
+          "Sign in No account? Create one! Can’t access your account? Sign-in options Terms of use Privacy & cookies ..."
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": true
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Create your account",
+      "href": "https://ui.ads.microsoft.com/campaign/pmaxlitelanding/signup?s_cid=acq-main_landing-src_default&s_int=en_us_acsignup_producthp&mcas=0&newLandingPage=1",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Advertise",
+      "href": "http://go.microsoft.com/fwlink/?LinkId=258668",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Developers",
+      "href": "https://go.microsoft.com/fwlink/?linkid=2333449",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Support",
+      "href": "http://go.microsoft.com/fwlink/?LinkId=258669",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "http://go.microsoft.com/fwlink/?LinkId=395064",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Feedback",
+      "href": "http://go.microsoft.com/fwlink/?LinkId=517018",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "bat.bing.com",
+      "msalaunchstatic-ekhbh9hsfwhscvax.b02.azurefd.net",
+      "adsuxprodfd-awb5gsddabddbqgv.z01.azurefd.net",
+      "wcpstatic.microsoft.com"
+    ],
+    "signals": [],
+    "server": null,
+    "poweredBy": "ASP.NET"
+  },
+  "sources": [
+    "https://ads.microsoft.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "A short, generic home page: 'Grow your business with Microsoft Advertising' by reaching people 'as they search, browse, and shop'. The distinctive angles are Copilot for ad creation and free companion tools.",
+        "keyPoints": [
+          "Campaign types listed: Performance Max, Search, Display, Video & CTV, Shopping campaigns.",
+          "Copilot is pitched for generating ad images and text.",
+          "Free Microsoft products are cross-sold: Bing Places for Business, Bing Webmaster Tools, Microsoft Clarity."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No prices. The cost pitch is four short lines: no minimum fee, only pay for clicks, budget by the day, control your own budget.",
+        "keyPoints": [
+          "'Only pay for clicks' sits on the same page as Video & CTV campaigns and a testimonial about CPS (cost per sale) campaigns, which are not click-billed.",
+          "A free consultation is offered to new and existing advertisers."
+        ],
+        "gaps": [
+          "No pricing or bidding page was in the captured nav."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "The developer link opens a real documentation hub on Microsoft Learn, covering the Bing Ads API, a Content API for product catalogues, lodging feeds and scripts.",
+        "keyPoints": [
+          "Bing Ads API docs include OAuth, account hierarchy, campaigns, reports, a sandbox and client libraries.",
+          "The Content API covers products, catalogues and price and availability updates, which is the merchant-feed side of Shopping campaigns.",
+          "Microsoft Advertising Scripts support single- and multi-account access."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Create your account' opens a 'Join the Microsoft Advertising Platform' page with two options: 'Sign up with Microsoft' and 'Sign up with Google', plus a sign-in link. 'Sign up with Microsoft' leads to the standard Microsoft sign-in screen with a 'No account? Create one!' link. There is no advertiser-specific form before identity; nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 3,
+      "evidence": "Names campaign types and 'search, browse, and shop', but no segment or goal is spoken to directly.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Only 'No minimum fee' and 'Only pay for clicks'; no rates, bidding explanation or pricing page.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public API docs with OAuth, sandbox, client libraries, a catalogue Content API and scripts.",
+      "step": 2
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "Two clicks from home to an identity provider; Microsoft or Google accounts accepted.",
+      "step": 3
+    },
+    "company_narrative": {
+      "score": 2,
+      "evidence": "'We're transforming so you can grow' and 'newly transformed ecosystem' say nothing specific about what changed.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "One named testimonial (The Watches of Switzerland Group) with no figures.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "Thin marketing over a deep, public developer stack. The cost pitch says clicks only while the page itself sells video and cost-per-sale campaigns.",
+    "pros": [
+      "Developer docs, including a catalogue API, are public and organised.",
+      "Sign-up accepts a Google account, lowering the bar for non-Microsoft users.",
+      "Free companion tools (Clarity, Webmaster Tools, Bing Places) give a reason to sign up without spending."
+    ],
+    "cons": [
+      "'Only pay for clicks' conflicts with Video & CTV and the CPS testimonial on the same page.",
+      "The transformation copy has no content.",
+      "No pricing, audience-size or results figures anywhere on home."
+    ],
+    "howItSells": "Low-commitment cost language (no minimum, daily budget) plus AI help with creative, backed by free Microsoft tools.",
+    "copy": [
+      "Offer sign-up with a rival identity provider when your audience lives there."
+    ],
+    "avoid": [
+      "A billing promise the product line-up on the same page contradicts."
+    ],
+    "tactics": [
+      "risk_reversal",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What the account setup asks after identity.",
+      "Any published reach or cost figures."
+    ],
+    "hypothesis": {
+      "statement": "Replacing 'Only pay for clicks' with a short per-format billing line will cut early support contacts about unexpected charges.",
+      "metric": "Billing-related support contacts in the first 30 days per new advertiser",
+      "guardrail": "Home-to-signup click rate",
+      "decisionRule": "Ship if billing contacts fall by a pre-agreed margin and signup clicks hold over four weeks."
+    }
+  },
+  "claims": [
+    {
+      "text": "No minimum fee",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Only pay for clicks",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

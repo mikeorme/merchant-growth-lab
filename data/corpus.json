@@ -1291,10 +1291,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 101,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.facebook.com/business/ads"
+      "finalUrl": "https://www.facebook.com/business/ads",
+      "blockedReason": "lite capture reached only 1 page (home) on two attempts"
     },
     {
       "id": "google-ads",
@@ -1304,7 +1305,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 102,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://business.google.com/us/google-ads/"
@@ -1317,10 +1318,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 103,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://ads.tiktok.com/business/en-US?tt4b_lang_redirect=1"
+      "finalUrl": "https://ads.tiktok.com/business/en-US?tt4b_lang_redirect=1",
+      "blockedReason": "lite capture reached only 1 page (home), no signup CTA, on two attempts"
     },
     {
       "id": "microsoft-advertising",
@@ -1330,7 +1332,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 104,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://ads.microsoft.com/"
@@ -1343,10 +1345,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 105,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://forbusiness.snapchat.com/"
+      "finalUrl": "https://forbusiness.snapchat.com/",
+      "blockedReason": "lite capture reached only 3 pages on two attempts"
     },
     {
       "id": "reddit-ads",
@@ -1356,10 +1359,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 106,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.business.reddit.com/"
+      "finalUrl": "https://www.business.reddit.com/",
+      "blockedReason": "lite capture reached only 1 page (home) on two attempts"
     },
     {
       "id": "linkedin-ads",
@@ -1369,7 +1373,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 107,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://business.linkedin.com/advertise/ads"
@@ -1382,10 +1386,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 108,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://advertising.amazon.com/ar-ae"
+      "finalUrl": "https://advertising.amazon.com/ar-ae",
+      "blockedReason": "lite capture reached only 3 pages, no signup CTA, on two attempts"
     },
     {
       "id": "nextdoor-ads",
@@ -1395,7 +1400,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 109,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://business.nextdoor.com/en-us/"
@@ -1408,7 +1413,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 110,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://ads.spotify.com/en-US/"

@@ -1,0 +1,139 @@
+URL: https://developers.google.com/
+TITLE: Google for Developers | Build with Gemini
+DESCRIPTION: From AI and Cloud to Mobile and Web: Explore developer resources and community events to help you build with Gemini.
+
+Skip to main content
+Build with  Gemini
+
+Unlock AI models to build innovative apps and transform development workflows with tools across platforms.
+
+pen_spark
+START BUILDING WITH GEMINI
+expand_content
+
+The fastest path from prompt to production app with Gemini.
+
+code
+DEVELOP WITH AGENTS
+expand_content
+
+Experience our agent-first platform built for the next era of how you build, work, and automate.
+
+automatic_cluster
+DEPLOY ON SCALABLE INFRASTRUCTURE
+expand_content
+
+Build and scale your apps without needing to manage the infrastructure with Google Cloud Run.
+
+android
+CREATE ANDROID APPS
+expand_content
+
+Build high-quality Android apps faster with Gemini in Android Studio.
+
+sort_spark
+BUILD APPS AND AGENTS WITH GEMINI MODELS
+expand_content
+
+Develop next-generation apps and agents by integrating Google's most advanced reasoning and generative models and agent-first APIs.
+
+web
+DEVELOP WEB AI FEATURES
+expand_content
+
+Discover how your web applications can perform AI tasks with browser-managed AI models and APIs.
+
+stacks
+BUILD ENTERPRISE AGENTS
+expand_content
+
+Build, scale, govern, and optimize enterprise agents.
+
+GEMINI API
+Integrate Gemini directly into your apps
+
+Unleash the full potential of your applications by integrating Gemini's long context window and native multimodal reasoning to process massive codebases, complex media, and real-time agentic workflows with a single API.
+
+View documentation
+PYTHON
+JAVASCRIPT
+GO
+JAVA
+REST
+from google import genai
+
+client = genai.Client()
+
+response = client.models.generate_content(
+  model="gemini-3.5-flash",
+  contents="Explain how AI works in a few words",
+)
+
+print(response.text)
+News & Announcements
+GOOGLE PLAY
+Tools for discovery and engagement on Google Play
+remove
+
+Discover new features available now to help you connect and engage with the right users.
+
+LEARN MORE
+GOOGLE PLAY
+New quality requirements on Google Play
+add
+
+Raising the quality bar: Prepare for new Play standards in memory, code, and onboarding.
+
+LEARN MORE
+AI AGENTS
+Treat agent prompts like software artifacts
+add
+
+Use build-time validation and modular architectures to make your agents production-ready.
+
+LEARN MORE
+ANTIGRAVITY CLI
+Gemini CLI Transitions to Antigravity CLI
+add
+
+Discover the new Antigravity CLI and migrate by June 18
+
+LEARN MORE
+View all news
+Community & Events
+GOOGLE MAPS
+
+Google Maps Platform Developer Community Day - San Francisco
+
+Join Google developers and Earth experts for live hands-on labs and workshops to build real-world AI, Earth, and location agents.
+
+Nov 9
+GOOGLE CLOUD
+
+Cloud Technical Series | Labs: OnAir Edition
+
+This free, two-day online event is packed with live, instructor-led hands-on labs designed to equip IT decision makers, practitioners, and developers with practical cloud skills.
+
+December 2-3
+GOOGLE CLOUD
+
+Cloud OnAir: Cloud Run Edition
+
+In this deep-dive session, you will discover how to execute LLM agent-generated code safely without compromising security or application workflows.
+
+December 9
+View all events
+Build and manage in one place
+
+Access specialized AI workspaces, learn from 700+ hands-on codelabs, and manage projects from a centralized Builders Hub as you move from prototype to production.
+
+Join the program
+Info
+Chat
+API
+Page info
+bug_report
+fullscreen
+close
+
+No additional info available on this page.
