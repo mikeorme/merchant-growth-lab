@@ -1,0 +1,36 @@
+{
+  "number": 3,
+  "date": "2026-12-07",
+  "subject": "Your list grew. So did the bill.",
+  "preheader": "Email tools handle a blown limit very differently, and only some of them ask you first.",
+  "title": "What happens to your bill when you outgrow your email plan",
+  "headerPrompt": "A six-cup muffin tin with every cup filled, and a seventh muffin resting on top of an old mechanical taxi meter that stands right beside the tin, with a long blank paper receipt curling out of the meter across the table.",
+  "anecdote": "Say you've hired a caterer for forty guests and forty-six turn up. One kind of caterer quietly feeds the extra six and adds them to your invoice, another stops serving when the fortieth plate goes out, and a third finds you by the coat rack to ask what you'd like to do (and what it'll cost).\n\nNone of them is cheating you, but you'd want to know which one you'd hired before the doorbell started ringing. Email software has the same problem, because a good month can push you past the size of the plan you bought.",
+  "anecdoteFacts": [],
+  "bluf": "When your contact list or sending volume outgrows your plan, Klaviyo, Mailchimp and Omnisend each describe a different thing happening next, from a plan that moves up to an upgrade you have to approve. Find out which rule you're on before your next big campaign, and if you sell software with limits, say yours next to the price.",
+  "exhibits": [
+    {
+      "labId": "klaviyo",
+      "step": 9,
+      "quote": "If your active profiles exceed your tier, the account moves to a compliant plan at the next billing cycle.",
+      "what": "Klaviyo bills by the people you can reach, and going over your tier moves you to a bigger plan without waiting for you to choose one. You can turn on a setting that moves the plan back down after you clean your list, which helps, although you have to know it's there."
+    },
+    {
+      "labId": "mailchimp",
+      "step": 2,
+      "quote": "Overages apply if contact or email send limit is exceeded.",
+      "what": "Mailchimp puts that line in the small print under its paid plans, so going over means extra charges, and the price of those charges isn't in the sentence. The free plan does the opposite and pauses your sending, which protects your wallet right up until the morning you needed that campaign to go out."
+    },
+    {
+      "labId": "omnisend",
+      "step": 2,
+      "quote": "You’ll always be asked to confirm an account upgrade before it happens.",
+      "what": "Omnisend's answer covers email sending limits on its Free and Standard plans, where it offers you an upgrade and waits for a yes. It's the caterer by the coat rack, and I think it's the version a small business owner would pick if anyone asked."
+    }
+  ],
+  "bill": "The buyer pays either with a bigger charge they didn't plan for or with a send that stalls at a bad moment. The company that bills automatically keeps its revenue tidy, but my guess is that it also collects the angrier support tickets, and some of those customers start pricing a move after the second surprise.",
+  "keep": "Ask before an upgrade, and show the new monthly price in the same message.",
+  "bury": "Telling people that extra charges apply without telling them, right there, how much those charges are.",
+  "mondayMove": "Write one sentence that says what happens at your plan limit and what it costs, then put it under the price. Watch billing tickets and plan downgrades for a month, and roll it back if paid signups fall.",
+  "prognosis": "I expect \"we'll ask first\" to show up as a selling point on more pricing pages, since it's an easy promise to understand and an awkward one for a competitor to argue against."
+}
