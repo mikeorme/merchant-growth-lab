@@ -1,0 +1,39 @@
+{
+ "dossier": {"sections": [
+  {"id": "positioning", "title": "Positioning", "summary": "AdEspresso sells small businesses, ecommerce stores and agencies an easier way to create and split-test Facebook and Instagram ads.", "keyPoints": ["Homepage headline: 'Pinpoint Your Ideal Client'.", "Organised as Create, Manage, Analyze and Collaborate, with training under Learn.", "The signup page adds Google to the channel list, while the plans name Facebook and Instagram."]},
+  {"id": "offerings", "title": "Products and offerings", "summary": "The software plus two pay-per-use expert services.", "keyPoints": ["Ad charges are still billed by Facebook; AdEspresso charges only for the software."], "table": {"columns": ["Product", "What it does"], "rows": [["Ad platform", "Campaign creation, split testing, triggers and reports"], ["Campaign Review", "A video of tips on your campaign, $27 each"], ["One-on-one Coaching", "A live hour with a marketer, $197 each"]]}},
+  {"id": "pricing", "title": "Pricing", "summary": "Three monthly plans with a 14-day trial. The entry plan is limited by ad spend and the others are not.", "keyPoints": ["Starter caps ad spend at $1,000 a month.", "White-label reports and up to 15 seats arrive on Plus.", "Enterprise adds monthly live training and API access."], "table": {"columns": ["Plan", "Per month", "Ad spend"], "rows": [["Starter", "$49", "$1,000/month limit"], ["Plus", "$99", "Unlimited"], ["Enterprise", "from $259", "Unlimited"]]}},
+  {"id": "merchandising", "title": "Merchandising", "summary": "A spend cap moves growing advertisers up a plan, and one-off services sell expert help without a subscription upgrade.", "keyPoints": ["The same trial is offered on all three plans.", "Services are priced per item beside the software.", "The pricing FAQ answers how ad spend is billed."]},
+  {"id": "design", "title": "Design", "summary": "A plain, older marketing site in navy with green buttons.", "keyPoints": ["Source Sans Pro throughout.", "Green #5cb85c buttons with 6px corners.", "Judged from measured styles only; no screenshots were viewed."]},
+  {"id": "company", "title": "Company presentation", "summary": "Proof is mainly a user count and customer quotes.", "keyPoints": ["Claims 150,000+ advertisers on the signup page."], "gaps": ["No company page was surveyed."]}
+ ]},
+ "signupPath": "'Start Your Free Trial Now!' opens adespresso.com/join, a two-step account form. Step 1 asks for email, password, first and last name, company and country. The page says the trial lasts until Dec 21, 2026 and that $49 monthly plus tax is charged afterwards. Nothing was entered, so step 2 ('Confirm your trial') was not seen.",
+ "scores": {
+  "jtbd_fit": {"score": 4, "evidence": "Names the job of finding the right audience through split testing.", "step": 1},
+  "pricing_transparency": {"score": 5, "evidence": "All plan prices, the spend cap, service prices and the post-trial charge are public.", "step": 2},
+  "product_breadth": {"score": 3, "evidence": "Software plus review and coaching services.", "step": 3},
+  "friction": {"score": 3, "evidence": "One click to a form, but several fields and a second step.", "step": 4},
+  "trust": {"score": 3, "evidence": "Exact trial end date and charge are stated; user count is unsourced.", "step": 4},
+  "value_prop_clarity": {"score": 3, "evidence": "The headline is about clients; the ad tool is explained in the line under it.", "step": 1},
+  "persuasion_integrity": {"score": 4, "evidence": "Says what will be charged and when, before the account is created.", "step": 4},
+  "offer_packaging": {"score": 4, "evidence": "Three plans with a clear spend and team ladder.", "step": 2},
+  "offer_architecture": {"score": 4, "evidence": "Spend cap, trial and per-item services.", "step": 3},
+  "cta_logic": {"score": 4, "evidence": "Free trial is the single primary action.", "step": 1}
+ },
+ "read": {
+  "summary": "A small-advertiser tool that is unusually clear about money: the signup page gives the trial end date and the first charge, and the FAQ separates the software fee from ad spend.",
+  "pros": ["Exact trial end date and first charge on the signup page.", "Explains that Facebook bills the ads separately.", "Expert help can be bought one item at a time."],
+  "cons": ["The signup form asks for name, company and country up front.", "Channel lists differ between the plans and the signup page."],
+  "howItSells": "Offers a free trial from the homepage, sells plans by spend and team size, and adds paid expert help for people who are stuck.",
+  "copy": ["Print the trial end date and the first charge above the signup button.", "Sell a single expert review as a small one-off purchase."],
+  "avoid": ["Asking for company details before the buyer has seen the product."],
+  "tactics": ["social_proof", "commitment_ladder", "risk_reversal"],
+  "confidence": "low",
+  "unknowns": ["Whether step 2 asks for a card.", "Whether the product is still actively developed."],
+  "hypothesis": {"statement": "Asking only for email and password on step 1 will raise trial starts.", "metric": "Share of signup-page visitors who finish both steps", "guardrail": "Trial-to-paid conversion", "decisionRule": "Keep it if trial starts rise and paid conversion holds."}
+ },
+ "claims": [
+  {"text": "Join 150,000+ advertisers and drive results", "verdict": "unsupported", "step": 4, "evidenceStep": null},
+  {"text": "Your 14-day trial is 100% free", "verdict": "plausible", "step": 4, "evidenceStep": 2}
+ ]
+}

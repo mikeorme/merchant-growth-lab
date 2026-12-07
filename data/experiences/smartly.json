@@ -1,0 +1,763 @@
+{
+  "id": "smartly",
+  "name": "Smartly",
+  "category": "ads-management",
+  "url": "https://www.smartly.io",
+  "flow": "site survey",
+  "capturedAt": "2026-12-07",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Smartly | AI Advertising Platform",
+      "url": "https://www.smartly.io/",
+      "screenshot": "shots/smartly/step-1.webp",
+      "textFile": "data/captures/smartly/page-1.txt",
+      "elapsedMs": 6126,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: The Future Doesn’t Wait.",
+        "h2: Feel in control again.",
+        "h2: Less fragmentation. More orchestration",
+        "h3: Build, personalize, and scale creative across every platform in one-third of the time.",
+        "h3: Launch, manage, and update campaigns auto-magically and stop guessing where to put your money.",
+        "h3: See across your entire ad world in one view and make better decisions faster.",
+        "h2: This is the future of advertising.",
+        "h3: Intelligent Creative. Only at Smartly.",
+        "h2: Creative That Works Harder Than You Do.",
+        "h2: Ads Built to Perform, Powered by AI.",
+        "h2: Smarter Ads. Better Results. Faster.",
+        "h2: This could be you.",
+        "h2: Honestly, we’d rather just show you."
+      ],
+      "ctas": [
+        "Learn more",
+        "Get a Demo Get a Demo",
+        "Ebooks & Reports"
+      ],
+      "prices": [
+        "how it works See how it works This could be you. 28% Lower CPA 2x Subscriptions 28% decrease in retarg",
+        "This could be you. 28% Lower CPA 2x Subscriptions 28% decrease in retargeting frequency 10.5% Decrease",
+        "bscriptions 28% decrease in retargeting frequency 10.5% Decrease in overall CPA Transform how you work an"
+      ],
+      "description": "Smartly powers better ai advertising. Fuel better cross platform advertising performance with ai marketing tool, Smartly. Launch, manage, and update campaigns",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Oswald",
+            "body": "Oswald",
+            "distinct": [
+              "Public Sans",
+              "Oswald",
+              "Helvetica"
+            ]
+          },
+          "h1Px": 240,
+          "bodyPx": 18,
+          "bodyLineHeight": "86.4px",
+          "backgrounds": [
+            "#6c16e3",
+            "#ffffff",
+            "#650be2",
+            "#4f4f4f"
+          ],
+          "accents": [
+            "#df39e0",
+            "#650be2"
+          ],
+          "textColor": "#c7e6ff",
+          "buttonRadius": "16px",
+          "buttonHeightPx": 41,
+          "images": 86,
+          "videos": 3,
+          "svgs": 30,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 16014,
+          "domNodes": 1270,
+          "domContentLoadedMs": 988,
+          "loadMs": 1711
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 62
+        }
+      },
+      "mobileScreenshot": "shots/smartly/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "Smartly Synapse | AI optimization layer",
+      "url": "https://www.smartly.io/product/synapse",
+      "screenshot": "shots/smartly/step-2.webp",
+      "textFile": "data/captures/smartly/page-2.txt",
+      "elapsedMs": 12297,
+      "clicks": 0,
+      "via": "nav: Learn moreLearn more",
+      "headings": [
+        "h1: A New Era of Intelligent Orchestration for Stronger Outcomes",
+        "h3: What is Smartly Synapse?",
+        "h2: How Synapse Turns Intent into Impact",
+        "h2: Here’s How It Works:",
+        "h3: Absolute control meets unprecedented autonomous power.",
+        "h2: What Makes Smartly Synapse Different?",
+        "h3: Cross-Channel By Design",
+        "h3: Driven by Decision Intelligence",
+        "h2: Honestly, we'd rather just show you."
+      ],
+      "ctas": [
+        "Get a Demo Get a Demo",
+        "Ebooks & Reports"
+      ],
+      "prices": [],
+      "description": "Everything you love about Smartly now powered by context-aware memory and autonomous agents for faster execution, continuous learning, & stronger campaign results.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Oswald",
+            "body": "Public Sans",
+            "distinct": [
+              "Public Sans",
+              "Oswald"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 18,
+          "bodyLineHeight": "23.4px",
+          "backgrounds": [
+            "#ffffff",
+            "#7a30d8",
+            "#650be2",
+            "#000000"
+          ],
+          "accents": [
+            "#df39e0"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "16px",
+          "buttonHeightPx": 41,
+          "images": 73,
+          "videos": 2,
+          "svgs": 28,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7144,
+          "domNodes": 1277,
+          "domContentLoadedMs": 328,
+          "loadMs": 689
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 47
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Smartly Advertising Platform | AI Advertising Platform",
+      "url": "https://www.smartly.io/platform-overview",
+      "screenshot": "shots/smartly/step-3.webp",
+      "textFile": "data/captures/smartly/page-3.txt",
+      "elapsedMs": 17791,
+      "clicks": 0,
+      "via": "nav: Explore the platformExplore the platform",
+      "headings": [
+        "h1: One Platform. Zero Chaos. All Powered by AI.",
+        "h2: As consumers evolve, marketers juggle.",
+        "h2: Finally, a platform that puts everything in your hands.",
+        "h3: AI-powered",
+        "h3: Hours back, every day",
+        "h2: Here’s how it works.",
+        "h3: Creative",
+        "h3: Media",
+        "h3: Intelligence",
+        "h2: Results your team can measure",
+        "h3: We play well with others",
+        "h2: Different industries. Same success story.",
+        "h3: We've got your back. Always.",
+        "h2: Honestly, we'd rather just show you."
+      ],
+      "ctas": [
+        "Get a Demo Get a Demo",
+        "Learn more Learn more",
+        "Ebooks & Reports"
+      ],
+      "prices": [
+        "lts your team can measure 42 min Saved Every Hour 38 % Decreased CPA + 13 % ROAS \"At Foot Locker, we are",
+        "sure 42 min Saved Every Hour 38 % Decreased CPA + 13 % ROAS \"At Foot Locker, we are continuously searchi"
+      ],
+      "description": "Smartly unified platform unifies creative, and media with AI that makes the work smarter and perform better. Your marketing stack just got smarter.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Oswald",
+            "body": "Public Sans",
+            "distinct": [
+              "Public Sans",
+              "Oswald",
+              "Helvetica"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 18,
+          "bodyLineHeight": "27px",
+          "backgrounds": [
+            "#ffffff",
+            "#650be2",
+            "#000000",
+            "#f4efff"
+          ],
+          "accents": [
+            "#df39e0"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "16px",
+          "buttonHeightPx": 41,
+          "images": 90,
+          "videos": 1,
+          "svgs": 46,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8774,
+          "domNodes": 1524,
+          "domContentLoadedMs": 215,
+          "loadMs": 658
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 61
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "AI marketing tool | Dynamic ads | Cross channel advertising",
+      "url": "https://www.smartly.io/all-features",
+      "screenshot": "shots/smartly/step-4.webp",
+      "textFile": "data/captures/smartly/page-4.txt",
+      "elapsedMs": 23024,
+      "clicks": 0,
+      "via": "nav: Features",
+      "headings": [
+        "h1: From concept to conversion, all in one place.",
+        "h2: Creative Predictive Potential",
+        "h2: Pick your power.",
+        "h3: AI Studio",
+        "h3: Automated Ads",
+        "h3: Brand Pulse",
+        "h3: Creative Insights",
+        "h3: Creative Predictive Potential",
+        "h3: Dynamic Creative Optimization",
+        "h3: Dynamic Product Ads",
+        "h3: Insights and Reporting Dashboard",
+        "h3: Optimization Triggers",
+        "h3: Predictive Budget Allocation",
+        "h3: Producer",
+        "h3: Unified Catalog Management",
+        "h3: Video and Image Templates",
+        "h2: One platform. Every kind of team.",
+        "h2: Honestly, we'd rather just show you."
+      ],
+      "ctas": [
+        "Get a Demo Get a Demo",
+        "Learn more Learn more",
+        "Ebooks & Reports"
+      ],
+      "prices": [],
+      "description": "AI marketing tools, dynamic ads, and cross channel advertising in one place. Dive deeper into Smartly's AI Advertising platform’s super smart features.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Oswald",
+            "body": "Public Sans",
+            "distinct": [
+              "Public Sans",
+              "Oswald",
+              "Helvetica"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 18,
+          "bodyLineHeight": "27px",
+          "backgrounds": [
+            "#ffffff",
+            "#650be2",
+            "#b649f5",
+            "#650ae2"
+          ],
+          "accents": [
+            "#df39e0"
+          ],
+          "textColor": "#616065",
+          "buttonRadius": "16px",
+          "buttonHeightPx": 41,
+          "images": 52,
+          "videos": 1,
+          "svgs": 39,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7020,
+          "domNodes": 1111,
+          "domContentLoadedMs": 158,
+          "loadMs": 460
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 78
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Explore the platformExplore the platform",
+      "href": "https://www.smartly.io/platform-overview",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Learn moreLearn more",
+      "href": "https://www.smartly.io/product/synapse",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "See all case studiesSee all case studies",
+      "href": "https://www.smartly.io/resource-categories/case-studies",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.smartly.io/resource-categories/blogs",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Ebooks & Reports",
+      "href": "https://www.smartly.io/resource-categories/ebooks-reports",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://www.smartly.io/resource-categories/webinars",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Explore All ResourcesExplore All Resources",
+      "href": "https://www.smartly.io/resources",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Download NowDownload Now",
+      "href": "https://www.smartly.io/agentic-ai-era-marketers-guide",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "About",
+      "href": "https://www.smartly.io/about-us",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.smartly.io/careers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Events",
+      "href": "https://www.smartly.io/events",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Newsroom",
+      "href": "https://www.smartly.io/newsroom",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Get a DemoGet a Demo",
+      "href": "https://www.smartly.io/get-demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "See Smartly CreativeSee Smartly Creative",
+      "href": "https://www.smartly.io/creative-suite",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "See Smartly MediaSee Smartly Media",
+      "href": "https://www.smartly.io/media-suite",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "See Smartly IntelligenceSee Smartly Intelligence",
+      "href": "https://www.smartly.io/intelligence-suite",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Features",
+      "href": "https://www.smartly.io/all-features",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Platforms",
+      "href": "https://www.smartly.io/platforms",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Services",
+      "href": "https://www.smartly.io/support-and-services",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Agency Teams",
+      "href": "https://www.smartly.io/solutions/agency-teams",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Performance Teams",
+      "href": "https://www.smartly.io/solutions/performance-teams",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Brand Teams",
+      "href": "https://www.smartly.io/solutions/brand-teams",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Creative Teams",
+      "href": "https://www.smartly.io/solutions/creative-teams",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Knowledge Base",
+      "href": "https://docs.smartly.io/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Partners",
+      "href": "https://www.smartly.io/partners",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Security",
+      "href": "https://www.smartly.io/security",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Samsung",
+      "href": "https://www.smartly.io/resources/samsung-increases-quality-traffic-and-uncovers-unique-ai-powered-insights-with-smartly-conversational-ads",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Spotify",
+      "href": "https://www.smartly.io/resources/spotify-scales-performance-with-ai-automation-across-30-campaigns",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Uber",
+      "href": "https://www.smartly.io/resources/uber-eats-managed-services",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Ralph Lauren",
+      "href": "https://www.smartly.io/resources/collaborative-success-revolutionizing-ralph-laurens-googles-pmax-ad-strategy",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Tripadvisor",
+      "href": "https://www.smartly.io/resources/tripadvisor-scales-video-effortlessly-and-cuts-costs-by-over-50-with-smartlys-cpv-templates",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "TUI",
+      "href": "https://www.smartly.io/resources/smartly-ai-enhances-ads-personalization-for-tui-and-delivers-15-more-purchases",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Nutrafol",
+      "href": "https://www.smartly.io/resources/nutrafol-drives-efficiency-with-brand-pulse-and-smartlys-ai-capabilities",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "ADVANCE",
+      "href": "https://www.smartly.io/events/advance-2026",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "ESG",
+      "href": "https://www.smartly.io/esg",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": "Webflow",
+    "scriptHosts": [
+      "cdn.bizible.com",
+      "j.6sc.co",
+      "analytics.tiktok.com",
+      "www.googletagmanager.com",
+      "cdn.ravm.tv",
+      "munchkin.marketo.net",
+      "tr.snapchat.com",
+      "www.redditstatic.com",
+      "d34r8q7sht0t9k.cloudfront.net",
+      "pixel.byspotify.com",
+      "c.amazon-adsystem.com",
+      "tag.demandbase.com",
+      "bat.bing.com",
+      "sc-static.net"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.smartly.io"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Smartly sells large brand and agency teams one platform for ad creative, media buying and measurement across channels. It is not aimed at small businesses.",
+        "keyPoints": [
+          "Homepage headline: 'The Future Doesn't Wait.'",
+          "The enemy named is fragmentation: too many platforms and point tools.",
+          "Solution pages are split by team: agency, performance, brand and creative.",
+          "Synapse is presented as an AI layer inside the existing platform, not a new product."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Three suites with a long named feature list under them.",
+        "keyPoints": [
+          "Deploys across social, display and CTV from one place."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Creative",
+              "AI Studio, templates and creative effectiveness forecasts"
+            ],
+            [
+              "Media",
+              "Automated ads, budget allocation and catalogue-driven product ads"
+            ],
+            [
+              "Intelligence",
+              "Cross-platform reporting and insights"
+            ],
+            [
+              "Synapse",
+              "AI orchestration across creative and media workflows"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price or pricing page was found; the route in is a demo.",
+        "keyPoints": [
+          "'Get a Demo' is the action on the pages read."
+        ],
+        "gaps": [
+          "Prices, contract terms and minimum spend."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Smartly packages by suite and by team. Merchants get catalogue management and dynamic product ads.",
+        "keyPoints": [
+          "The features page lists Unified Catalog Management and Dynamic Product Ads.",
+          "Each suite has its own 'See Smartly' link in the navigation."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A loud purple brand with very large condensed type.",
+        "keyPoints": [
+          "Oswald headline at 240px on the home page.",
+          "Purple #650be2 with pink #df39e0 accent.",
+          "Judged from measured styles only; no screenshots were viewed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Proof is an analyst ranking, big brand names and result figures.",
+        "keyPoints": [
+          "Banner: named a Leader in a 2026 Forrester creative advertising technology report.",
+          "The platform page reports time saved, lower cost per acquisition and higher return on ad spend."
+        ],
+        "gaps": [
+          "The About page was not surveyed."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup button was found on the surveyed pages. The path from interest to purchase is 'Get a Demo'; the demo form was not opened.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 3,
+      "evidence": "Names the job of keeping creative and media in step across platforms.",
+      "step": 3
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Features are listed and described; the product itself needs a demo.",
+      "step": 4
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "No pricing page or figure in the navigation or pages read.",
+      "step": 3
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Creative, media and intelligence suites.",
+      "step": 4
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Analyst ranking and a named customer quote.",
+      "step": 3
+    },
+    "value_prop_clarity": {
+      "score": 2,
+      "evidence": "The home headline does not say what the product is.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "Headline results give no customer or starting figure beside them.",
+      "step": 3
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "One consistent demo route and no self-serve path.",
+      "step": 3
+    }
+  },
+  "read": {
+    "summary": "An enterprise ad platform that sells relief from tool sprawl and asks for a demo. A small business learns neither the price nor whether it qualifies.",
+    "pros": [
+      "Names the buyer's problem in everyday terms.",
+      "Splits solution pages by the team doing the work."
+    ],
+    "cons": [
+      "The home headline does not name the product category.",
+      "No price or minimum spend.",
+      "Result figures arrive without context."
+    ],
+    "howItSells": "Describes the chaos of disconnected tools, presents one hub as the fix, backs it with an analyst ranking and routes to a demo.",
+    "copy": [
+      "Organise solution pages by the team that will use the product."
+    ],
+    "avoid": [
+      "A headline that could sit on any company's homepage.",
+      "Percentages with no named starting point."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Price.",
+      "Smallest customer it serves."
+    ],
+    "hypothesis": {
+      "statement": "Replacing the home headline with one that says it runs ad creative and media buying in one place will send more visitors to the platform page.",
+      "metric": "Home-to-platform click rate",
+      "guardrail": "Demo requests",
+      "decisionRule": "Keep it if clicks rise and demo requests do not fall."
+    }
+  },
+  "claims": [
+    {
+      "text": "Neither should your advertising.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Smartly named a Leader in the 2026 Forrester Creative Advertising Technology report.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

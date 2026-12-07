@@ -1,0 +1,39 @@
+{
+ "dossier": {"sections": [
+  {"id": "positioning", "title": "Positioning", "summary": "StackAdapt sells brands and agencies one AI platform for programmatic advertising and email, from planning to measurement.", "keyPoints": ["Headline: 'The AI platform for every stage of advertising'.", "Industry pages include B2B, political, healthcare, finance, travel and commerce.", "The partner page calls it the #1 demand-side platform."]},
+  {"id": "offerings", "title": "Products and offerings", "summary": "A demand-side platform with many channels, plus email, creative services and an API.", "keyPoints": ["Channels include connected TV, digital out-of-home, direct mail, audio, in-game and ChatGPT Ads."], "table": {"columns": ["Product", "What it does"], "rows": [["Marketing Platform", "Programmatic ads and email on shared customer data"], ["Connected TV", "Video ads on streaming TV"], ["Ivy Studio", "Listed as a platform product; page not opened"], ["Client Services and Creative Studio", "Help running and designing campaigns"]]}},
+  {"id": "pricing", "title": "Pricing", "summary": "No prices on the pages read. A 'Plans and Packages' page is linked from a homepage banner but was not surveyed.", "keyPoints": ["The signup page says marketers spending over $5K/month typically see the best results."], "gaps": ["Fees and package contents."]},
+  {"id": "merchandising", "title": "Merchandising", "summary": "Sign Up and Request a Demo sit side by side, with channel pages as separate entry points.", "keyPoints": ["Each channel has its own page with statistics and a guide download.", "A partner program sells the platform through other firms."]},
+  {"id": "design", "title": "Design", "summary": "Black and white pages with a blue accent, video and rounded buttons.", "keyPoints": ["Space Grotesk and Source Sans 3.", "Blue #0061ff accent and 64px button corners.", "Judged from measured styles only; no screenshots were viewed."]},
+  {"id": "company", "title": "Company presentation", "summary": "Proof is scale, review rankings and named case results.", "keyPoints": ["Claims 40,000+ brands and agencies worldwide.", "Popeyes UK case: ROAS +680%."], "gaps": ["The About page was not surveyed."]}
+ ]},
+ "signupPath": "'Sign Up' leads to a request form, not an instant account. It asks for first and last name, business email, phone (optional), company, job title, company size, country, annual programmatic budget and how you want to work together, plus a required marketing consent, with a Submit button. The page promises immediate access to the self-serve platform but also says access is limited to select regions and subject to approval. Nothing was submitted.",
+ "scores": {
+  "jtbd_fit": {"score": 4, "evidence": "Names the job of connecting planning, creative, channels and measurement.", "step": 1},
+  "capability_visible": {"score": 3, "evidence": "Channel and platform pages describe features; the product is behind approval.", "step": 2},
+  "pricing_transparency": {"score": 2, "evidence": "No prices read; only a spend guide of $5K a month.", "step": 5},
+  "product_breadth": {"score": 5, "evidence": "Many channels, email, services and an API.", "step": 1},
+  "friction": {"score": 2, "evidence": "Long form with budget and consent, then approval.", "step": 5},
+  "trust": {"score": 4, "evidence": "Named case studies with sources noted.", "step": 1},
+  "value_prop_clarity": {"score": 4, "evidence": "Headline says it is an advertising platform.", "step": 1},
+  "proof_quality": {"score": 3, "evidence": "Results are sourced to named cases but lack starting figures.", "step": 1},
+  "persuasion_integrity": {"score": 2, "evidence": "Promises immediate access above a form that is subject to approval.", "step": 5},
+  "cta_logic": {"score": 3, "evidence": "Sign Up and Request a Demo both end in a form.", "step": 5}
+ },
+ "read": {
+  "summary": "A broad programmatic platform that offers 'Sign Up' beside 'Request a Demo', though signing up is itself an application. It does give small buyers an honest spend guide.",
+  "pros": ["States the monthly spend at which results are typically best.", "Industry pages let buyers find their own case.", "Case figures name their source."],
+  "cons": ["'Immediate access' sits on a form that needs approval.", "Marketing consent is required to submit.", "No prices on the pages read."],
+  "howItSells": "Sells breadth and AI, proves it with rankings and case results, then qualifies buyers by budget in the signup form.",
+  "copy": ["Tell buyers the spend level your product works best at before they apply."],
+  "avoid": ["Calling an approval form 'Sign Up' and promising immediate access.", "Making marketing consent a condition of applying."],
+  "tactics": ["social_proof", "authority"],
+  "confidence": "low",
+  "unknowns": ["How long approval takes.", "What the Plans and Packages page shows."],
+  "hypothesis": {"statement": "Saying on the form how long approval takes will raise completed submissions.", "metric": "Form completion rate", "guardrail": "Share of applicants approved", "decisionRule": "Keep it if completions rise and approval share holds."}
+ },
+ "claims": [
+  {"text": "Trusted by 40,000+ brands and agencies worldwide", "verdict": "unsupported", "step": 1, "evidenceStep": null},
+  {"text": "Access available in select regions and subject to approval.", "verdict": "proven", "step": 5, "evidenceStep": 5}
+ ]
+}

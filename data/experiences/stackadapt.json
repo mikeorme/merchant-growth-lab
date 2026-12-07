@@ -1,0 +1,1172 @@
+{
+  "id": "stackadapt",
+  "name": "StackAdapt",
+  "category": "ads-management",
+  "url": "https://www.stackadapt.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-07",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://www.stackadapt.com/sign-up?sa_description_lp=nav_signup_btn",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "First Name*"
+      },
+      {
+        "type": "text",
+        "label": "Last Name*"
+      },
+      {
+        "type": "email",
+        "label": "Business Email*"
+      },
+      {
+        "type": "tel",
+        "label": "Phone Number"
+      },
+      {
+        "type": "text",
+        "label": "Company Name*"
+      },
+      {
+        "type": "text",
+        "label": "Job Title*"
+      },
+      {
+        "type": "text",
+        "label": "Company Size*"
+      },
+      {
+        "type": "text",
+        "label": "Company Country*"
+      },
+      {
+        "type": "text",
+        "label": "Annual Programmatic Budget*"
+      },
+      {
+        "type": "text",
+        "label": "How are you looking to work with us?*"
+      }
+    ],
+    "alternatives": [],
+    "submit": [
+      "Submit"
+    ],
+    "consent": [
+      "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply",
+      "Privacy Centre Legal Document Centre Trust Center Privacy Policy Your Privacy Choices Manage Cookie Settings AdChoices",
+      "Your Privacy Choices"
+    ],
+    "pageHeightPx": 2210,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "AI Advertising Platform | StackAdapt",
+      "url": "https://www.stackadapt.com/",
+      "screenshot": "shots/stackadapt/step-1.webp",
+      "textFile": "data/captures/stackadapt/page-1.txt",
+      "elapsedMs": 7592,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: The AI platform for every stage of advertising",
+        "h2: Trusted by 40,000+ brands and agencies worldwide",
+        "h2: Every decision shapes what comes next",
+        "h2: AI that understands your business",
+        "h3: Built on context",
+        "h3: Insights to action",
+        "h3: AI meets UI",
+        "h2: Everything you need to transform the way you grow",
+        "h3: Orchestrate Campaigns Across Channels",
+        "h3: Connect Paid and Owned Media",
+        "h3: See What Is Driving Growth",
+        "h3: Activate Your Data",
+        "h3: Integrate Your Marketing Ecosystem",
+        "h3: Built for Every Industry",
+        "h3: Ready to get started with StackAdapt?",
+        "h2: Built for the future of AI advertising",
+        "h3: AI proven at scale",
+        "h3: One connected intelligence layer",
+        "h3: AI-native foundation",
+        "h3: Seamless integrations",
+        "h2: And it works",
+        "h3: 63% 0 %",
+        "h3: 47% 0 %",
+        "h3: +680%",
+        "h3: +668%",
+        "h2: Explore how you can deliver results with StackAdapt",
+        "h3: Display",
+        "h3: ChatGPT Ads",
+        "h3: Email",
+        "h3: Direct Mail",
+        "h3: Video",
+        "h3: Audio",
+        "h3: Native",
+        "h3: In-Game",
+        "h2: Advertising, connected from end to end.",
+        "h3: Build Brand Awareness",
+        "h3: Generate Leads",
+        "h3: Acquire Customers",
+        "h3: Orchestrate Marketing",
+        "h2: Ready to move from insight to action?"
+      ],
+      "ctas": [
+        "Explore our Plans & Packages",
+        "Request a Demo",
+        "Sign Up",
+        "Explore Plans & Packages",
+        "Sign Up to Watch",
+        "Company and Contact Us",
+        "Facebook"
+      ],
+      "prices": [
+        "StackAdapt Data Hub, APIs, and MCP. And it works 63% 0 % of surveyed organizations consolidated their",
+        "kAdapt Data Hub, APIs, and MCP. And it works 63% 0 % of surveyed organizations consolidated their tec",
+        "ing StackAdapt Source: StackAdapt Client Survey 47% 0 % higher CTR from multi-channel vs single-chan",
+        "StackAdapt Source: StackAdapt Client Survey 47% 0 % higher CTR from multi-channel vs single-channel",
+        "unication Strategist | Havas People 1 / 3 ROAS +680% High-impact campaign performance Source: Popeye",
+        "performance Source: Popeyes UK case study CPC -80% Reduce wasted spend Source: Hong Kong Tourism c",
+        "urce: Hong Kong Tourism case study Conversions +668% Exceeded CPA goals and scaled performance Sourc"
+      ],
+      "description": "StackAdapt is the AI advertising platform that helps marketers orchestrate audiences, creative, channels, and measurement from one platform with AI built into every stage of advertising.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Space Grotesk",
+            "body": "Source Sans 3",
+            "distinct": [
+              "Source Sans 3",
+              "Space Grotesk"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 18,
+          "bodyLineHeight": "25.92px",
+          "backgrounds": [
+            "#000000",
+            "#ffffff",
+            "#f3f3f4",
+            "#f9f9f9"
+          ],
+          "accents": [
+            "#0061ff",
+            "#0c121a"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "64px",
+          "buttonHeightPx": 49,
+          "images": 79,
+          "videos": 9,
+          "svgs": 127,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10980,
+          "domNodes": 1797,
+          "domContentLoadedMs": 692,
+          "loadMs": 870
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 95
+        }
+      },
+      "mobileScreenshot": "shots/stackadapt/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "The AI-Powered Marketing Platform | StackAdapt",
+      "url": "https://www.stackadapt.com/platform",
+      "screenshot": "shots/stackadapt/step-2.webp",
+      "textFile": "data/captures/stackadapt/page-2.txt",
+      "elapsedMs": 15825,
+      "clicks": 0,
+      "via": "nav: StackAdapt Marketing Platform",
+      "headings": [
+        "h1: AI-powered marketing orchestration in one platform",
+        "h2: The integrated marketing platform enriched by complete customer data",
+        "h3: Remove Data Silos",
+        "h3: Connect Fragmented Channels",
+        "h3: Eliminate Reporting Gaps",
+        "h2: Programmatic advertising, made easy",
+        "h3: Flexible, intelligent targeting",
+        "h3: Real-time forecasting",
+        "h3: Dynamic ad creative",
+        "h2: One hub. Every advertising workflow.",
+        "h2: Hyper-personalized advertising and email marketing",
+        "h3: Email Builder",
+        "h3: Integrated Campaigns",
+        "h3: In-Depth Reporting",
+        "h2: Get more value from your customer data with the StackAdapt Data Hub",
+        "h2: Why the most exceptional marketers are switching to the fastest-growing, integrated marketing platform",
+        "h2: Read how StackAdapt clients drive successful campaigns",
+        "h2: Frequently asked questions",
+        "h3: How do I get started with StackAdapt?",
+        "h3: Does StackAdapt have a minimum spend requirement?",
+        "h3: Who uses StackAdapt?",
+        "h3: What makes StackAdapt an integrated marketing platform?",
+        "h3: How does StackAdapt pricing work?",
+        "h2: Drive full-funnel conversions with StackAdapt",
+        "h2: Maximize your advertising & marketing strategy with StackAdapt",
+        "h2: Request a demo"
+      ],
+      "ctas": [
+        "Request a Demo",
+        "Sign Up",
+        "Get Started",
+        "Learn More",
+        "request a demo today",
+        "Company and Contact Us",
+        "Facebook"
+      ],
+      "prices": [
+        "y Byers Director of Digital Marketing “We saw a 77% reduction in cost per click, driven by StackAdapt",
+        "Audiences | Conversion Popeyes increases ROAS by 680% with programmatic strategy Read the Case Study B"
+      ],
+      "description": "The future of adtech and martech is here. Activate 1st-party data, orchestrate connected customer journeys, and drive results across channels.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Space Grotesk",
+            "body": "Source Sans 3",
+            "distinct": [
+              "Source Sans 3",
+              "Space Grotesk"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 18,
+          "bodyLineHeight": "26px",
+          "backgrounds": [
+            "#000000",
+            "#ffffff",
+            "#0c121a",
+            "#f9f9f9"
+          ],
+          "accents": [
+            "#0061ff",
+            "#0c121a"
+          ],
+          "textColor": "#a6a8ab",
+          "buttonRadius": "64px",
+          "buttonHeightPx": 49,
+          "images": 38,
+          "videos": 4,
+          "svgs": 88,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11092,
+          "domNodes": 1366,
+          "domContentLoadedMs": 1926,
+          "loadMs": 2029
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 85
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Become a Partner | StackAdapt",
+      "url": "https://www.stackadapt.com/partner-program",
+      "screenshot": "shots/stackadapt/step-3.webp",
+      "textFile": "data/captures/stackadapt/page-3.txt",
+      "elapsedMs": 22861,
+      "clicks": 0,
+      "via": "nav: Partner Program",
+      "headings": [
+        "h1: Partner with the #1 demand-side platform to",
+        "h2: unlock innovation.",
+        "h2: build solutions.",
+        "h2: grow your brand.",
+        "h2: access new demand.",
+        "h2: Leaders in digital advertising, together",
+        "h3: Partner With Innovators",
+        "h3: Drive Brand Recognition",
+        "h3: Fuel New Revenue",
+        "h2: Cross-functional collaboration with StackAdapt",
+        "h3: Marketing and GTM",
+        "h3: Sales and Services",
+        "h3: Product",
+        "h3: Revenue Enablement",
+        "h2: StackAdapt recognized as a strong performer in the Forrester Wave™",
+        "h3: Sounding success that powered growth",
+        "h2: How StackAdapt partners with you",
+        "h2: We partner across industries",
+        "h2: StackAdapt partner program FAQs",
+        "h3: What types of partnerships does StackAdapt offer?",
+        "h3: Who typically partners with StackAdapt?",
+        "h3: How can I join the StackAdapt Partner Program?",
+        "h3: What support will I receive as a StackAdapt Partner?",
+        "h2: Become a StackAdapt partner today",
+        "h2: Maximize your advertising & marketing strategy",
+        "h2: Let’s connect"
+      ],
+      "ctas": [
+        "Request a Demo",
+        "Sign Up",
+        "Company and Contact Us",
+        "Facebook"
+      ],
+      "prices": [
+        "reach, Eko Health increased conversion revenue by 46% YoY while expanding its footprint among healthcar"
+      ],
+      "description": "As a StackAdapt partner, reach larger audiences, collaborate on co-marketing initiatives, and shape innovative marketing technologies.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Space Grotesk",
+            "body": "Source Sans 3",
+            "distinct": [
+              "Source Sans 3",
+              "Space Grotesk"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 18,
+          "bodyLineHeight": "26px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#0c121a",
+            "#f9f9f9"
+          ],
+          "accents": [
+            "#0061ff"
+          ],
+          "textColor": "#a6a8ab",
+          "buttonRadius": "64px",
+          "buttonHeightPx": 49,
+          "images": 52,
+          "videos": 0,
+          "svgs": 94,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8965,
+          "domNodes": 2068,
+          "domContentLoadedMs": 1462,
+          "loadMs": 1748
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [
+            "Annual Programmatic Budget*"
+          ],
+          "tables": 0,
+          "promos": [],
+          "links": 61
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "Top-Rated Connected TV Advertising Platform",
+      "url": "https://www.stackadapt.com/connected-tv-advertising",
+      "screenshot": "shots/stackadapt/step-4.webp",
+      "textFile": "data/captures/stackadapt/page-4.txt",
+      "elapsedMs": 31120,
+      "clicks": 0,
+      "via": "nav: Connected TV",
+      "headings": [
+        "h1: Reach your audience and drive performance with CTV advertising",
+        "h2: StackAdapt is voted the best CTV advertising platform",
+        "h2: What is connected TV advertising?",
+        "h2: Why CTV matters",
+        "h2: What makes CTV different from linear TV?",
+        "h3: Precise audience targeting",
+        "h3: Drive better Performance CTV",
+        "h3: More flexibility and control",
+        "h2: Why StackAdapt for CTV advertising?",
+        "h3: Drive results with Performance CTV",
+        "h3: Put your first-party data to work",
+        "h3: Access premium CTV inventory",
+        "h3: Turn campaign data into action",
+        "h2: Drive results beyond the TV screen",
+        "h3: Reach audiences with intent",
+        "h3: Optimize for business outcomes",
+        "h3: Connect CTV exposure to results",
+        "h2: Bring your CTV campaigns to life with StackAdapt",
+        "h3: Find the right inventory",
+        "h3: Access leading streaming publishers",
+        "h3: Activate your deals",
+        "h2: Get in the game with live sports advertising",
+        "h2: Build and target your audiences",
+        "h3: Use your own data",
+        "h3: Expand your audience strategy",
+        "h3: Target based on interest and intent",
+        "h3: Target based on content",
+        "h2: Manage how often viewers see your ads",
+        "h3: Reduce overexposure",
+        "h3: Target based on frequency",
+        "h3: Deliver messaging in the right order",
+        "h2: Retarget viewers across channels",
+        "h3: Display",
+        "h3: ChatGPT Ads",
+        "h3: Email",
+        "h3: Direct Mail",
+        "h3: Video",
+        "h3: Audio",
+        "h3: Native",
+        "h3: In-Game"
+      ],
+      "ctas": [
+        "Request a Demo",
+        "Sign Up",
+        "Explore Linear TV vs. CTV",
+        "Explore CTV Properties",
+        "Learn More About CTV Retargeting",
+        "Learn more about CTV measurement",
+        "Explore Our Plans and Packages",
+        "Sign Up to Access",
+        "Company and Contact Us",
+        "Facebook"
+      ],
+      "prices": [
+        "campaigns. See More Eye-Opening CTV Statistics 89.3% 8 0 1 2 3 4 5 6 7 8 9 . 0 1 2 3 4 5 6 7 8 9 % of",
+        "89.3% 8 0 1 2 3 4 5 6 7 8 9 . 0 1 2 3 4 5 6 7 8 9 % of US households own a CTV device. Source: EMAR",
+        "ds own a CTV device. Source: EMARKETER forecast 50% 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 % of TV",
+        "recast 50% 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 % of TV ads will run on streaming by 2030. Source",
+        "campaign performance and inform your next move. 31% 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 % of top",
+        "move. 31% 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 % of top-performing marketers invest in CTV, compa",
+        "performing marketers invest in CTV, compared with 25% of other marketers. Source: The State of Program",
+        "te of Programmatic Advertising 2026, StackAdapt +22% + 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 % YoY lead",
+        "apt +22% + 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 % YoY lead growth. CTV helped Scale Marketing exte",
+        "rectly to your campaigns with just a few clicks. 73% 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 % of cli",
+        "licks. 73% 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 % of clients say StackAdapt enables faster campaig",
+        "through conversions to evaluate campaign impact. 49% of conversions have a StackAdapt impression at t",
+        "Channel Attribution Analysis, January – May 2026 77% of clients agree that StackAdapt’s data helps th",
+        "in doing business?* 9.8 9.8 8.8 9.8 9.0 Targeting 95% 93% 90% 92% 88% Contextual Targeting 94% 90% 89%",
+        "oing business?* 9.8 9.8 8.8 9.8 9.0 Targeting 95% 93% 90% 92% 88% Contextual Targeting 94% 90% 89% 91%",
+        "business?* 9.8 9.8 8.8 9.8 9.0 Targeting 95% 93% 90% 92% 88% Contextual Targeting 94% 90% 89% 91% 84%",
+        "iness?* 9.8 9.8 8.8 9.8 9.0 Targeting 95% 93% 90% 92% 88% Contextual Targeting 94% 90% 89% 91% 84% Reac",
+        "s?* 9.8 9.8 8.8 9.8 9.0 Targeting 95% 93% 90% 92% 88% Contextual Targeting 94% 90% 89% 91% 84% Reach 93",
+        "argeting 95% 93% 90% 92% 88% Contextual Targeting 94% 90% 89% 91% 84% Reach 93% 94% 88% 95% 85% Frequen",
+        "ting 95% 93% 90% 92% 88% Contextual Targeting 94% 90% 89% 91% 84% Reach 93% 94% 88% 95% 85% Frequency C",
+        "95% 93% 90% 92% 88% Contextual Targeting 94% 90% 89% 91% 84% Reach 93% 94% 88% 95% 85% Frequency Cappi",
+        "93% 90% 92% 88% Contextual Targeting 94% 90% 89% 91% 84% Reach 93% 94% 88% 95% 85% Frequency Capping 9",
+        "90% 92% 88% Contextual Targeting 94% 90% 89% 91% 84% Reach 93% 94% 88% 95% 85% Frequency Capping 94% 8",
+        "8% Contextual Targeting 94% 90% 89% 91% 84% Reach 93% 94% 88% 95% 85% Frequency Capping 94% 86% 88% 91%",
+        "ontextual Targeting 94% 90% 89% 91% 84% Reach 93% 94% 88% 95% 85% Frequency Capping 94% 86% 88% 91% 86%"
+      ],
+      "description": "Reach audiences across streaming TV with StackAdapt's CTV advertising platform. Access leading publishers, target viewers, and launch campaigns with ease.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Space Grotesk",
+            "body": "Source Sans 3",
+            "distinct": [
+              "Source Sans 3",
+              "Space Grotesk"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 18,
+          "bodyLineHeight": "26px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#0c121a",
+            "#f9f9f9"
+          ],
+          "accents": [
+            "#0061ff",
+            "#0c121a"
+          ],
+          "textColor": "#a6a8ab",
+          "buttonRadius": "64px",
+          "buttonHeightPx": 49,
+          "images": 78,
+          "videos": 6,
+          "svgs": 121,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 20472,
+          "domNodes": 2486,
+          "domContentLoadedMs": 2401,
+          "loadMs": 2646
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 111
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "signup",
+      "title": "Sign Up | StackAdapt",
+      "url": "https://www.stackadapt.com/sign-up?sa_description_lp=nav_signup_btn",
+      "screenshot": "shots/stackadapt/step-5.webp",
+      "textFile": "data/captures/stackadapt/page-5.txt",
+      "elapsedMs": 4243,
+      "clicks": 1,
+      "via": "click: \"Sign Up\"",
+      "headings": [
+        "h1: Get started with StackAdapt today"
+      ],
+      "ctas": [
+        "Request a Demo",
+        "Sign Up",
+        "Company and Contact Us"
+      ],
+      "prices": [
+        "r team? Request a Demo *Marketers spending over $5K/month typically see the best results in StackAda"
+      ],
+      "description": "Sign up for StackAdapt’s self-serve advertising platform. Launch, manage, and optimize campaigns across multiple channels in one place.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Space Grotesk",
+            "body": "Source Sans 3",
+            "distinct": [
+              "Source Sans 3",
+              "Space Grotesk"
+            ]
+          },
+          "h1Px": 44,
+          "bodyPx": 18,
+          "bodyLineHeight": "26px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#f9f9f9",
+            "#0061ff"
+          ],
+          "accents": [
+            "#0061ff"
+          ],
+          "textColor": "#a6a8ab",
+          "buttonRadius": "64px",
+          "buttonHeightPx": 49,
+          "images": 10,
+          "videos": 0,
+          "svgs": 59,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2210,
+          "domNodes": 1527,
+          "domContentLoadedMs": 869,
+          "loadMs": 1102
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [
+            "Annual Programmatic Budget*"
+          ],
+          "tables": 0,
+          "promos": [],
+          "links": 57
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "First Name*"
+          },
+          {
+            "type": "text",
+            "label": "Last Name*"
+          },
+          {
+            "type": "email",
+            "label": "Business Email*"
+          },
+          {
+            "type": "tel",
+            "label": "Phone Number"
+          },
+          {
+            "type": "text",
+            "label": "Company Name*"
+          },
+          {
+            "type": "text",
+            "label": "Job Title*"
+          },
+          {
+            "type": "text",
+            "label": "Company Size*"
+          },
+          {
+            "type": "text",
+            "label": "Company Country*"
+          },
+          {
+            "type": "text",
+            "label": "Annual Programmatic Budget*"
+          },
+          {
+            "type": "text",
+            "label": "How are you looking to work with us?*"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "Submit"
+        ],
+        "consent": [
+          "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply",
+          "Privacy Centre Legal Document Centre Trust Center Privacy Policy Your Privacy Choices Manage Cookie Settings AdChoices",
+          "Your Privacy Choices"
+        ],
+        "pageHeightPx": 2210,
+        "passwordAsked": false
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Plans & Packages",
+      "href": "https://www.stackadapt.com/plans-and-packages",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "StackAdapt Marketing Platform",
+      "href": "https://www.stackadapt.com/platform",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Ivy Studio™",
+      "href": "https://www.stackadapt.com/ivy-studio",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Partner Program",
+      "href": "https://www.stackadapt.com/partner-program",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Connected TV",
+      "href": "https://www.stackadapt.com/connected-tv-advertising",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Digital Out-of-Home",
+      "href": "https://www.stackadapt.com/digital-out-of-home-advertising",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Email",
+      "href": "https://www.stackadapt.com/email",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Direct Mail",
+      "href": "https://www.stackadapt.com/programmatic-direct-mail-advertising",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Audio",
+      "href": "https://www.stackadapt.com/programmatic-audio-advertising",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Video",
+      "href": "https://www.stackadapt.com/video-advertising",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Native",
+      "href": "https://www.stackadapt.com/native-advertising",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Display",
+      "href": "https://www.stackadapt.com/display-advertising",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "In-Game",
+      "href": "https://www.stackadapt.com/in-game-advertising",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": ".st0 { fill: #fff; } ChatGPT Ads",
+      "href": "https://www.stackadapt.com/chatgpt-ads",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Cross-Channel Attribution",
+      "href": "https://www.stackadapt.com/our-solutions/cross-channel-attribution",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Find the Right Solution",
+      "href": "https://www.stackadapt.com/our-solutions",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Creative Studio",
+      "href": "https://www.stackadapt.com/our-solutions/creative-studio",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Client Services",
+      "href": "https://www.stackadapt.com/our-solutions/client-services",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "StackAdapt API",
+      "href": "https://www.stackadapt.com/enterprise-api-solution",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "B2B",
+      "href": "https://www.stackadapt.com/industry-solutions/b2b",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Political",
+      "href": "https://www.stackadapt.com/industry-solutions/political",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Commerce",
+      "href": "https://www.stackadapt.com/industry-solutions/commerce",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Travel",
+      "href": "https://www.stackadapt.com/industry-solutions/travel",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Healthcare",
+      "href": "https://www.stackadapt.com/industry-solutions/healthcare",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Finance",
+      "href": "https://www.stackadapt.com/industry-solutions/finance",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Regulated",
+      "href": "https://www.stackadapt.com/industry-solutions/regulated",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "See All Industries",
+      "href": "https://www.stackadapt.com/industry-solutions",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Conversion 2027",
+      "href": "https://www.stackadapt.com/events/conversion",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "About Us",
+      "href": "https://www.stackadapt.com/company",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Best DSP",
+      "href": "https://www.stackadapt.com/best-demand-side-platform-dsp",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Events",
+      "href": "https://www.stackadapt.com/events",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "StackAdapt News",
+      "href": "https://www.stackadapt.com/news",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Media Archives",
+      "href": "https://www.stackadapt.com/news/archive",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Media Kit",
+      "href": "https://www.stackadapt.com/news/media-kit",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "StackAdapt Careers",
+      "href": "https://www.stackadapt.com/careers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Request a Demo",
+      "href": "https://www.stackadapt.com/get-started",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Sign Up",
+      "href": "https://www.stackadapt.com/sign-up",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "The State of Programmatic Advertising",
+      "href": "https://www.stackadapt.com/resources/programmatic-advertising-trends",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.stackadapt.com/resources/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Guides and Reports",
+      "href": "https://www.stackadapt.com/resources/downloads",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Podcast",
+      "href": "https://www.stackadapt.com/resources/podcast",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://www.stackadapt.com/resources/webinars",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "StackAdapt Academy",
+      "href": "https://www.stackadapt.com/academy",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "See All Resources",
+      "href": "https://www.stackadapt.com/resources",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Latest Case Studies",
+      "href": "https://www.stackadapt.com/case-studies",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "See All Case Studies",
+      "href": "https://www.stackadapt.com/case-studies/archive",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Request a Demo",
+      "href": "https://www.stackadapt.com/get-started?sa_description_lp=nav_demo_btn",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Sign Up",
+      "href": "https://www.stackadapt.com/sign-up?sa_description_lp=nav_signup_btn",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Engineering Blog",
+      "href": "https://stackadapt.tech/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Trust Center",
+      "href": "https://www.stackadapt.com/trust-and-security-center",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "snap.licdn.com",
+      "connect.facebook.net",
+      "bat.bing.net",
+      "bat.bing.com",
+      "cdn.claydar.com",
+      "js-na3.hsadspixel.net",
+      "js-na3.hs-analytics.net",
+      "js-na3.hs-banner.com",
+      "js-na3.hubspot.com",
+      "www.googletagmanager.com",
+      "tags.srv.stackadapt.com",
+      "www.redditstatic.com",
+      "web.cmp.usercentrics.eu",
+      "script.crazyegg.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "StackAdapt",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.stackadapt.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "StackAdapt sells brands and agencies one AI platform for programmatic advertising and email, from planning to measurement.",
+        "keyPoints": [
+          "Headline: 'The AI platform for every stage of advertising'.",
+          "Industry pages include B2B, political, healthcare, finance, travel and commerce.",
+          "The partner page calls it the #1 demand-side platform."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A demand-side platform with many channels, plus email, creative services and an API.",
+        "keyPoints": [
+          "Channels include connected TV, digital out-of-home, direct mail, audio, in-game and ChatGPT Ads."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Marketing Platform",
+              "Programmatic ads and email on shared customer data"
+            ],
+            [
+              "Connected TV",
+              "Video ads on streaming TV"
+            ],
+            [
+              "Ivy Studio",
+              "Listed as a platform product; page not opened"
+            ],
+            [
+              "Client Services and Creative Studio",
+              "Help running and designing campaigns"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No prices on the pages read. A 'Plans and Packages' page is linked from a homepage banner but was not surveyed.",
+        "keyPoints": [
+          "The signup page says marketers spending over $5K/month typically see the best results."
+        ],
+        "gaps": [
+          "Fees and package contents."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Sign Up and Request a Demo sit side by side, with channel pages as separate entry points.",
+        "keyPoints": [
+          "Each channel has its own page with statistics and a guide download.",
+          "A partner program sells the platform through other firms."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "Black and white pages with a blue accent, video and rounded buttons.",
+        "keyPoints": [
+          "Space Grotesk and Source Sans 3.",
+          "Blue #0061ff accent and 64px button corners.",
+          "Judged from measured styles only; no screenshots were viewed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Proof is scale, review rankings and named case results.",
+        "keyPoints": [
+          "Claims 40,000+ brands and agencies worldwide.",
+          "Popeyes UK case: ROAS +680%."
+        ],
+        "gaps": [
+          "The About page was not surveyed."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Sign Up' leads to a request form, not an instant account. It asks for first and last name, business email, phone (optional), company, job title, company size, country, annual programmatic budget and how you want to work together, plus a required marketing consent, with a Submit button. The page promises immediate access to the self-serve platform but also says access is limited to select regions and subject to approval. Nothing was submitted.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Names the job of connecting planning, creative, channels and measurement.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Channel and platform pages describe features; the product is behind approval.",
+      "step": 2
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "No prices read; only a spend guide of $5K a month.",
+      "step": 5
+    },
+    "product_breadth": {
+      "score": 5,
+      "evidence": "Many channels, email, services and an API.",
+      "step": 1
+    },
+    "friction": {
+      "score": 2,
+      "evidence": "Long form with budget and consent, then approval.",
+      "step": 5
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Named case studies with sources noted.",
+      "step": 1
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Headline says it is an advertising platform.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Results are sourced to named cases but lack starting figures.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 2,
+      "evidence": "Promises immediate access above a form that is subject to approval.",
+      "step": 5
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Sign Up and Request a Demo both end in a form.",
+      "step": 5
+    }
+  },
+  "read": {
+    "summary": "A broad programmatic platform that offers 'Sign Up' beside 'Request a Demo', though signing up is itself an application. It does give small buyers an honest spend guide.",
+    "pros": [
+      "States the monthly spend at which results are typically best.",
+      "Industry pages let buyers find their own case.",
+      "Case figures name their source."
+    ],
+    "cons": [
+      "'Immediate access' sits on a form that needs approval.",
+      "Marketing consent is required to submit.",
+      "No prices on the pages read."
+    ],
+    "howItSells": "Sells breadth and AI, proves it with rankings and case results, then qualifies buyers by budget in the signup form.",
+    "copy": [
+      "Tell buyers the spend level your product works best at before they apply."
+    ],
+    "avoid": [
+      "Calling an approval form 'Sign Up' and promising immediate access.",
+      "Making marketing consent a condition of applying."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "How long approval takes.",
+      "What the Plans and Packages page shows."
+    ],
+    "hypothesis": {
+      "statement": "Saying on the form how long approval takes will raise completed submissions.",
+      "metric": "Form completion rate",
+      "guardrail": "Share of applicants approved",
+      "decisionRule": "Keep it if completions rise and approval share holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Trusted by 40,000+ brands and agencies worldwide",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Access available in select regions and subject to approval.",
+      "verdict": "proven",
+      "step": 5,
+      "evidenceStep": 5
+    }
+  ],
+  "focus": "whole-site survey"
+}

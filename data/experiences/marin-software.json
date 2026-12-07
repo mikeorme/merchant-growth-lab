@@ -1,0 +1,692 @@
+{
+  "id": "marin-software",
+  "name": "Marin Software",
+  "category": "ads-management",
+  "url": "https://www.marinsoftware.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-07",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Home - Marin Has Been Acquired by Zax Capital",
+      "url": "https://www.marinsoftware.com/",
+      "screenshot": "shots/marin-software/step-1.webp",
+      "textFile": "data/captures/marin-software/page-1.txt",
+      "elapsedMs": 9090,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Marin Software enters its AI-first era with Zax Capital"
+      ],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Zilla Slab",
+            "body": "Helvetica",
+            "distinct": [
+              "Open Sans",
+              "Zilla Slab"
+            ]
+          },
+          "h1Px": 54,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#f1f5f9",
+            "#e7e9ec"
+          ],
+          "accents": [],
+          "textColor": "#202233",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 13,
+          "videos": 0,
+          "svgs": 7,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 990,
+          "domNodes": 416,
+          "domContentLoadedMs": 1616,
+          "loadMs": 2442
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 2
+        }
+      },
+      "mobileScreenshot": "shots/marin-software/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing",
+      "url": "https://www.marinsoftware.com/pricing",
+      "screenshot": "shots/marin-software/step-2.webp",
+      "textFile": "data/captures/marin-software/page-2.txt",
+      "elapsedMs": 15106,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Compare plans & features",
+        "h3: Pricing",
+        "h3: Aggregate",
+        "h3: Share",
+        "h3: Optimize & Automate",
+        "h3: Is a platform worth it?",
+        "h2: Marin is designed to unify data for performance marketers."
+      ],
+      "ctas": [
+        "Contact Us"
+      ],
+      "prices": [
+        "kfill 90 days 365 days 365 days Price Starting at $500/mo Starting at $1000/mo Starting at $2000/mo Connect",
+        "ys 365 days Price Starting at $500/mo Starting at $1000/mo Starting at $2000/mo Connect Ascend One Aggregate",
+        "rting at $500/mo Starting at $1000/mo Starting at $2000/mo Connect Ascend One Aggregate Sources Connect Asce"
+      ],
+      "description": "Whether you're looking for unification of your performance marketing ecosystem, intelligence to optimize and meet your goals, or AI and automation to multiply your advertising efforts, Marin has a solution for you.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Zilla Slab",
+            "body": "Helvetica",
+            "distinct": [
+              "Open Sans",
+              "Zilla Slab",
+              "Opensans"
+            ]
+          },
+          "h1Px": 62,
+          "bodyPx": 18,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#b7dae8",
+            "#f9f9f9",
+            "#41b6e6"
+          ],
+          "accents": [
+            "#41b6e6",
+            "#f4d052"
+          ],
+          "textColor": "#202233",
+          "buttonRadius": "40px",
+          "buttonHeightPx": 34,
+          "images": 86,
+          "videos": 0,
+          "svgs": 15,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6067,
+          "domNodes": 1768,
+          "domContentLoadedMs": 257,
+          "loadMs": 534
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [
+            "Monthly digital marketing spend"
+          ],
+          "tables": 0,
+          "promos": [],
+          "links": 97
+        }
+      },
+      "mobileScreenshot": "shots/marin-software/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Marin Software",
+      "url": "https://www.marinsoftware.com/old-home-2",
+      "screenshot": "shots/marin-software/step-3.webp",
+      "textFile": "data/captures/marin-software/page-3.txt",
+      "elapsedMs": 22474,
+      "clicks": 0,
+      "via": "nav: Webflow Homepage",
+      "headings": [
+        "h1: Optimize + automate your PPC programs across ad platforms",
+        "h2: Sell more with the platform that unifies the fragmented world of performance marketing",
+        "h2: Everything you need to take your performance marketing to the next level, whether you're a brand or an agency",
+        "h2: Managed Services",
+        "h2: Advisor - Your AI Teamate",
+        "h2: Resources to Raise the Bar on your Performance Marketing:",
+        "h3: 5 Levels of Marketing Maturity",
+        "h3: Where does your program rank?",
+        "h3: Which tools should you consider?",
+        "h3: Is a platform worth it?",
+        "h2: Level up your performance marketing..."
+      ],
+      "ctas": [
+        "Learn More",
+        "Contact Us"
+      ],
+      "prices": [
+        "ctor Integrated Media | Nautilus Inc. Case Study 388% Over ROAS Goal Everything you need to take your p",
+        "that has helped some of our clients achieve over +150% revenue growth! We’ll showcase our bid capabilit",
+        "uest a Demo Monthly digital marketing spend Up to $10k $10k to $50k $50k to $100k $100k to $500k $500k",
+        "a Demo Monthly digital marketing spend Up to $10k $10k to $50k $50k to $100k $100k to $500k $500k to $1",
+        "onthly digital marketing spend Up to $10k $10k to $50k $50k to $100k $100k to $500k $500k to $1M $1M to",
+        "y digital marketing spend Up to $10k $10k to $50k $50k to $100k $100k to $500k $500k to $1M $1M to $10M",
+        "l marketing spend Up to $10k $10k to $50k $50k to $100k $100k to $500k $500k to $1M $1M to $10M Over $10",
+        "eting spend Up to $10k $10k to $50k $50k to $100k $100k to $500k $500k to $1M $1M to $10M Over $10M Wher",
+        "nd Up to $10k $10k to $50k $50k to $100k $100k to $500k $500k to $1M $1M to $10M Over $10M Where is your",
+        "to $10k $10k to $50k $50k to $100k $100k to $500k $500k to $1M $1M to $10M Over $10M Where is your compa",
+        "10k to $50k $50k to $100k $100k to $500k $500k to $1M $1M to $10M Over $10M Where is your company base",
+        "to $50k $50k to $100k $100k to $500k $500k to $1M $1M to $10M Over $10M Where is your company based? U",
+        "$50k to $100k $100k to $500k $500k to $1M $1M to $10M Over $10M Where is your company based? United St",
+        "100k $100k to $500k $500k to $1M $1M to $10M Over $10M Where is your company based? United States Canad"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Zilla Slab",
+            "body": "Helvetica",
+            "distinct": [
+              "Open Sans",
+              "Zilla Slab"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#f9f9f9",
+            "#1c1c1f",
+            "#202233"
+          ],
+          "accents": [
+            "#202233",
+            "#f4d052"
+          ],
+          "textColor": "#202233",
+          "buttonRadius": "9px",
+          "buttonHeightPx": 220,
+          "images": 72,
+          "videos": 0,
+          "svgs": 26,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7631,
+          "domNodes": 2725,
+          "domContentLoadedMs": 161,
+          "loadMs": 329
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [
+            "Monthly digital marketing spend"
+          ],
+          "tables": 0,
+          "promos": [],
+          "links": 62
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Integrations",
+      "url": "https://www.marinsoftware.com/integrations",
+      "screenshot": "shots/marin-software/step-4.webp",
+      "textFile": "data/captures/marin-software/page-4.txt",
+      "elapsedMs": 27798,
+      "clicks": 0,
+      "via": "nav: Integration",
+      "headings": [
+        "h1: Integrations"
+      ],
+      "ctas": [
+        "ExploreAds",
+        "Facebook Ads",
+        "Contact Us"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Zilla Slab",
+            "body": "Helvetica",
+            "distinct": [
+              "Open Sans",
+              "Zilla Slab"
+            ]
+          },
+          "h1Px": 62,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#f9f9f9",
+            "#b7dae8",
+            "#41b6e6"
+          ],
+          "accents": [
+            "#343750",
+            "#f4d052"
+          ],
+          "textColor": "#202233",
+          "buttonRadius": "40px",
+          "buttonHeightPx": 34,
+          "images": 125,
+          "videos": 0,
+          "svgs": 16,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9231,
+          "domNodes": 2674,
+          "domContentLoadedMs": 100,
+          "loadMs": 218
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 143
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Webflow Homepage",
+      "href": "https://www.marinsoftware.com/old-home-2",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Webflow Homepage",
+      "href": "https://www.marinsoftware.com/old-home",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product TourSee the product or request a demo!",
+      "href": "https://www.marinsoftware.com/marinone-product-tour",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Free TrialTry Marin Free for 30 days",
+      "href": "https://www.marinsoftware.com/marinone-free-trial",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Maximize results across ad platformsAscend",
+      "href": "https://www.marinsoftware.com/lp/ascend",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Automate and manage ad platforms at scaleOne",
+      "href": "https://www.marinsoftware.com/lp/marinone-tour",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Paid Social",
+      "href": "https://www.marinsoftware.com/lp/social-ads",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Retail Media",
+      "href": "https://www.marinsoftware.com/lp/retail-media-brands",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "App Advertising",
+      "href": "https://www.marinsoftware.com/lp/app-advertising",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "App Advertising",
+      "href": "https://www.marinsoftware.com/solutions/app-advertising",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Integration",
+      "href": "https://www.marinsoftware.com/integrations",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Capability",
+      "href": "https://www.marinsoftware.com/solutions/capabilities",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://www.marinsoftware.com/case-studies",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "White Papers",
+      "href": "https://www.marinsoftware.com/white-papers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://www.marinsoftware.com/webinars",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Press Releases",
+      "href": "https://www.marinsoftware.com/press-releases",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.marinsoftware.com/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Learn",
+      "href": "https://www.marinsoftware.com/learn",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://www.marinsoftware.com/contact-us",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.marinsoftware.com/about-us/careers",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Team",
+      "href": "https://www.marinsoftware.com/about-us/leadership",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Is a platform worth it?ROI Calculator",
+      "href": "https://www.marinsoftware.com/solutions/roi-calculator",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.marinsoftware.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Learn more",
+      "href": "https://www.marinsoftware.com/lp/media-mix-audit",
+      "area": "header",
+      "kind": "resources"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "munchkin.marketo.net",
+      "connect.facebook.net",
+      "www.googletagmanager.com",
+      "scripts.clarity.ms",
+      "www.clarity.ms",
+      "bat.bing.com",
+      "ajax.googleapis.com",
+      "app.optibase.io",
+      "cmp.osano.com",
+      "cdn.jetboost.io",
+      "extend.vimeocdn.com",
+      "www.g2crowd.com",
+      "cdn.mouseflow.com",
+      "d3e54v103j8qbb.cloudfront.net"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.marinsoftware.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Marin's homepage is now a short announcement that Zax Capital has acquired it and that an AI-first product is coming. The older product pages, aimed at brands and agencies, are still live behind it.",
+        "keyPoints": [
+          "Homepage headline: 'Marin Software enters its AI-first era with Zax Capital'.",
+          "It promises early access invites rather than offering a product to try.",
+          "A navigation item labelled 'Webflow Homepage' leads to an older homepage about optimizing PPC across ad platforms."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Cross-channel reporting, bidding and budget automation, sold with managed services.",
+        "keyPoints": [
+          "Covers search, social, retail and display publishers."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Connect",
+              "Pulls ad data together for reporting"
+            ],
+            [
+              "Ascend",
+              "Adds optimization and forecasting"
+            ],
+            [
+              "One",
+              "Adds campaign management and automation"
+            ],
+            [
+              "Managed Services",
+              "Marin staff run campaigns"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three plans with public starting prices. Only the cheapest is month-to-month.",
+        "keyPoints": [
+          "Connect allows 5 data sources; the others are unlimited.",
+          "Some items carry a one-time setup fee.",
+          "The navigation offers a 30-day free trial."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Starting price",
+            "Term"
+          ],
+          "rows": [
+            [
+              "Connect",
+              "$500/mo",
+              "Month-to-Month"
+            ],
+            [
+              "Ascend",
+              "$1000/mo",
+              "12 months"
+            ],
+            [
+              "One",
+              "$2000/mo",
+              "12 months"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The cheap plan shows the paid optimization features as view-only previews, so users can see what the next plan would do.",
+        "keyPoints": [
+          "Bidding, budget pacing and forecasting appear as Preview on Connect.",
+          "Data retention rises from 24 months to 48 months up the ladder."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A sparse new homepage in front of a fuller older site.",
+        "keyPoints": [
+          "Zilla Slab headlines.",
+          "The pricing page uses blue #41b6e6 and yellow #f4d052.",
+          "Judged from measured styles only; no screenshots were viewed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "The company story is the acquisition. Customer proof remains on older pages.",
+        "keyPoints": [
+          "A case study figure of 388% over ROAS goal appears on the older homepage."
+        ],
+        "gaps": [
+          "Team and press pages were not surveyed."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The navigation offers 'Try Marin Free for 30 days' and a product tour or demo, but the capture could not click a signup button, so no form was seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 3,
+      "evidence": "The older homepage names optimizing and automating PPC across platforms.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Starting prices, terms and a feature table are public.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Reporting, optimization, automation and managed services.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Long integrations directory; no API reference surveyed.",
+      "step": 4
+    },
+    "value_prop_clarity": {
+      "score": 2,
+      "evidence": "The current homepage announces an acquisition and does not say what can be bought today.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 2,
+      "evidence": "New announcement and older product pages tell different stages of the story.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three plans compared feature by feature.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "View-only previews on the entry plan lead to the next.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 2,
+      "evidence": "The homepage text offers no trial or demo action.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "A company between owners: the front page announces what is next, while a detailed price table for the existing plans sits one click away.",
+    "pros": [
+      "Publishes starting prices in a category that often does not.",
+      "Previews of locked features show buyers what an upgrade does."
+    ],
+    "cons": [
+      "The homepage gives a buyer nothing to do.",
+      "An old homepage is exposed in the navigation under an internal name."
+    ],
+    "howItSells": "Currently sells the future: an acquisition and coming AI. The older pages sell plans, managed services and case results.",
+    "copy": [
+      "Show locked features as view-only previews on the entry plan."
+    ],
+    "avoid": [
+      "Replacing the homepage with an announcement that drops the way to buy."
+    ],
+    "tactics": [
+      "authority",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Whether the listed plans are still sold.",
+      "What the trial signup asks for."
+    ],
+    "hypothesis": {
+      "statement": "Adding the product summary and trial button below the announcement will recover signups.",
+      "metric": "Trial requests from the homepage",
+      "guardrail": "Early access signups",
+      "decisionRule": "Keep it if trial requests rise."
+    }
+  },
+  "claims": [
+    {
+      "text": "that has helped some of our clients achieve over +150% revenue growth",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "Marin Software enters its AI-first era with Zax Capital",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

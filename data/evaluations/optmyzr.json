@@ -1,0 +1,41 @@
+{
+ "dossier": {"sections": [
+  {"id": "positioning", "title": "Positioning", "summary": "Optmyzr sells agencies and in-house marketers safeguards and automation for pay-per-click accounts, framed as staying in control while ad platforms automate.", "keyPoints": ["Headline: 'Worry-free account management for the AI and automation era of PPC.'", "The automation page compares its safeguards to insurance.", "Covers Google, Performance Max and Microsoft Ads, with Shopping, Amazon and social tools."]},
+  {"id": "offerings", "title": "Products and offerings", "summary": "A PPC toolkit grouped around monitoring, optimizing, reporting and automating.", "keyPoints": ["A public updates page logs releases by month."], "table": {"columns": ["Product", "What it does"], "rows": [["Rule Engine", "Custom strategies and automations"], ["Budget tools", "Pacing, monitoring and alerts"], ["Campaign Automator", "Builds campaigns at scale"], ["Sidekick and MCP", "AI assistant and connection to outside AI tools"]]}},
+  {"id": "pricing", "title": "Pricing", "summary": "Spend-based plans with a 14-day trial and no card. The headline 'starting at $209 a month' is the annual-billing price; the card shows $299 struck through beside it.", "keyPoints": ["The visitor picks monthly ad spend before reading prices.", "Annual prepayment is stated as a 30% discount.", "Amazon Ads tools are offered separately."], "table": {"columns": ["Plan", "Monthly", "Per month, annual"], "rows": [["Essentials (up to 25 accounts)", "$299", "$209"], ["Premium", "$389", "$272"], ["Enterprise", "Let's Talk", "Let's Talk"]]}, "gaps": ["Prices at higher spend settings were not read."]},
+  {"id": "merchandising", "title": "Merchandising", "summary": "A modest step from Essentials to Premium buys unlimited accounts, shopping tools, social ads and onboarding.", "keyPoints": ["Each card offers both a trial and a demo.", "A full comparison table follows the cards.", "Enterprise has no price and routes to a conversation."]},
+  {"id": "design", "title": "Design", "summary": "Light, teal-accented pages with a sticky header and consistent buttons.", "keyPoints": ["DM Sans and Inter with a 63px headline.", "Teal #05747a accent and 12px button corners on home and pricing.", "Judged from measured styles only; no screenshots were viewed."]},
+  {"id": "company", "title": "Company presentation", "summary": "Heavy on practitioner testimonials and usage totals.", "keyPoints": ["The home page reports totals for ad spend managed through the tool.", "Publishes a Google Ads benchmark report and runs a monthly PPC webcast."], "gaps": ["The team and about pages were not surveyed."]}
+ ]},
+ "signupPath": "'Start Trial' appears on the home and pricing pages with 'No credit card required' and a 14-day term, next to a demo option. This lite survey did not open the signup form.",
+ "scores": {
+  "jtbd_fit": {"score": 4, "evidence": "Names the job of guarding accounts against platform automation mistakes.", "step": 5},
+  "capability_visible": {"score": 4, "evidence": "Plan comparison, automation page and release log are public.", "step": 3},
+  "pricing_transparency": {"score": 4, "evidence": "Two plans priced for monthly and annual; Enterprise is not.", "step": 2},
+  "product_breadth": {"score": 4, "evidence": "Monitoring, optimization, reporting, automation and multiple ad channels.", "step": 2},
+  "platform_depth": {"score": 3, "evidence": "MCP connection on Premium and custom API on request for Enterprise.", "step": 2},
+  "trust": {"score": 4, "evidence": "Named testimonials and specific case figures.", "step": 1},
+  "value_prop_clarity": {"score": 4, "evidence": "Headline names PPC account management.", "step": 1},
+  "proof_quality": {"score": 3, "evidence": "Case percentages are attributed but lack starting figures.", "step": 1},
+  "offer_packaging": {"score": 4, "evidence": "Clear tiers with a comparison table.", "step": 2},
+  "offer_architecture": {"score": 4, "evidence": "Spend selector, annual discount and add-on channel tools.", "step": 2},
+  "cta_logic": {"score": 4, "evidence": "Trial leads and demo follows throughout.", "step": 2},
+  "system_coherence": {"score": 4, "evidence": "Same typefaces, accent and button shape on home and pricing.", "step": 2}
+ },
+ "read": {
+  "summary": "A specialist PPC tool that sells protection from the ad platforms' own automation, with public tiered pricing and a card-free trial.",
+  "pros": ["Turns a fear, automated spend going wrong, into the reason to buy.", "Shows the monthly price beside the annual one.", "Public release log shows the product is moving."],
+  "cons": ["The headline 'starting at' figure needs annual prepayment.", "Case percentages have no starting figures."],
+  "howItSells": "Warns that automation can make costly mistakes, offers safeguards, proves it with practitioner quotes and opens a card-free trial.",
+  "copy": ["Sell your tool as the safety check on a bigger platform's automation.", "Publish a dated release log."],
+  "avoid": ["A 'starting at' headline that does not say it assumes annual billing."],
+  "tactics": ["loss_aversion", "social_proof", "risk_reversal", "anchoring"],
+  "confidence": "low",
+  "unknowns": ["What the trial signup asks for.", "How price changes across spend levels."],
+  "hypothesis": {"statement": "Adding 'billed annually' to the pricing headline will reduce monthly-billing surprise without lowering trials.", "metric": "Billing questions per new account", "guardrail": "Trial starts from pricing", "decisionRule": "Keep it if trials hold."}
+ },
+ "claims": [
+  {"text": "Pick a plan, connect your ad accounts", "verdict": "plausible", "step": 2, "evidenceStep": 2},
+  {"text": "Worry-free account management for the AI and automation era of PPC.", "verdict": "unsupported", "step": 1, "evidenceStep": null}
+ ]
+}

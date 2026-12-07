@@ -1,0 +1,37 @@
+{
+ "dossier": {"sections": [
+  {"id": "positioning", "title": "Positioning", "summary": "Smartly sells large brand and agency teams one platform for ad creative, media buying and measurement across channels. It is not aimed at small businesses.", "keyPoints": ["Homepage headline: 'The Future Doesn't Wait.'", "The enemy named is fragmentation: too many platforms and point tools.", "Solution pages are split by team: agency, performance, brand and creative.", "Synapse is presented as an AI layer inside the existing platform, not a new product."]},
+  {"id": "offerings", "title": "Products and offerings", "summary": "Three suites with a long named feature list under them.", "keyPoints": ["Deploys across social, display and CTV from one place."], "table": {"columns": ["Product", "What it does"], "rows": [["Creative", "AI Studio, templates and creative effectiveness forecasts"], ["Media", "Automated ads, budget allocation and catalogue-driven product ads"], ["Intelligence", "Cross-platform reporting and insights"], ["Synapse", "AI orchestration across creative and media workflows"]]}},
+  {"id": "pricing", "title": "Pricing", "summary": "No price or pricing page was found; the route in is a demo.", "keyPoints": ["'Get a Demo' is the action on the pages read."], "gaps": ["Prices, contract terms and minimum spend."]},
+  {"id": "merchandising", "title": "Merchandising", "summary": "Smartly packages by suite and by team. Merchants get catalogue management and dynamic product ads.", "keyPoints": ["The features page lists Unified Catalog Management and Dynamic Product Ads.", "Each suite has its own 'See Smartly' link in the navigation."]},
+  {"id": "design", "title": "Design", "summary": "A loud purple brand with very large condensed type.", "keyPoints": ["Oswald headline at 240px on the home page.", "Purple #650be2 with pink #df39e0 accent.", "Judged from measured styles only; no screenshots were viewed."]},
+  {"id": "company", "title": "Company presentation", "summary": "Proof is an analyst ranking, big brand names and result figures.", "keyPoints": ["Banner: named a Leader in a 2026 Forrester creative advertising technology report.", "The platform page reports time saved, lower cost per acquisition and higher return on ad spend."], "gaps": ["The About page was not surveyed."]}
+ ]},
+ "signupPath": "No signup button was found on the surveyed pages. The path from interest to purchase is 'Get a Demo'; the demo form was not opened.",
+ "scores": {
+  "jtbd_fit": {"score": 3, "evidence": "Names the job of keeping creative and media in step across platforms.", "step": 3},
+  "capability_visible": {"score": 3, "evidence": "Features are listed and described; the product itself needs a demo.", "step": 4},
+  "pricing_transparency": {"score": 1, "evidence": "No pricing page or figure in the navigation or pages read.", "step": 3},
+  "product_breadth": {"score": 4, "evidence": "Creative, media and intelligence suites.", "step": 4},
+  "trust": {"score": 3, "evidence": "Analyst ranking and a named customer quote.", "step": 3},
+  "value_prop_clarity": {"score": 2, "evidence": "The home headline does not say what the product is.", "step": 1},
+  "proof_quality": {"score": 2, "evidence": "Headline results give no customer or starting figure beside them.", "step": 3},
+  "cta_logic": {"score": 3, "evidence": "One consistent demo route and no self-serve path.", "step": 3}
+ },
+ "read": {
+  "summary": "An enterprise ad platform that sells relief from tool sprawl and asks for a demo. A small business learns neither the price nor whether it qualifies.",
+  "pros": ["Names the buyer's problem in everyday terms.", "Splits solution pages by the team doing the work."],
+  "cons": ["The home headline does not name the product category.", "No price or minimum spend.", "Result figures arrive without context."],
+  "howItSells": "Describes the chaos of disconnected tools, presents one hub as the fix, backs it with an analyst ranking and routes to a demo.",
+  "copy": ["Organise solution pages by the team that will use the product."],
+  "avoid": ["A headline that could sit on any company's homepage.", "Percentages with no named starting point."],
+  "tactics": ["authority", "social_proof"],
+  "confidence": "low",
+  "unknowns": ["Price.", "Smallest customer it serves."],
+  "hypothesis": {"statement": "Replacing the home headline with one that says it runs ad creative and media buying in one place will send more visitors to the platform page.", "metric": "Home-to-platform click rate", "guardrail": "Demo requests", "decisionRule": "Keep it if clicks rise and demo requests do not fall."}
+ },
+ "claims": [
+  {"text": "Neither should your advertising.", "verdict": "unsupported", "step": 1, "evidenceStep": null},
+  {"text": "Smartly named a Leader in the 2026 Forrester Creative Advertising Technology report.", "verdict": "plausible", "step": 1, "evidenceStep": null}
+ ]
+}

@@ -1,0 +1,154 @@
+URL: https://bir.ch/routines
+TITLE: Birch Routines: Scheduled AI Agent for Meta, TikTok & Snapchat Ads | Birch (formerly Revealbot)
+DESCRIPTION: Set up an AI task once and Birch runs it on schedule: performance reviews, creative fatigue checks, rules audits and ad launches from Google Sheets, with your OK.
+
+Set up your peak-season rules from Claude or ChatGPT.
+
+Copy the prompts →
+(opens in a new tab)
+
+Birch AI · Routines
+
+Put repeated ad ops tasks on a schedule
+Put
+repeated
+ad ops
+tasks
+on a
+Mon
+Tue
+Wed
+schedule
+
+Schedule launches, analytics, rules health checks and more with Routines
+
+Set up a routine
+Book demo
+
+Works for:
+
+Turn the task you repeat into a routine
+
+A Routine is a saved Birch AI task that runs on a schedule or on demand
+
+1.
+Pick a template or write your own prompt
+Start from a ready-made Routine, or schedule any prompt you already use in Birch AI.
+2.
+Set the schedule
+Hourly, daily, weekdays, or weekly.
+3.
+Choose how changes happen
+By default, a Routine asks before each change, and you answer Allow once or Deny. You can approve changes in advance instead. Launches from a sheet always ask before they run.
+Every sheet launch waits for your OK
+Analytics and rules templates are read-only
+You choose the approval mode per Routine
+4.
+Read the results and keep going
+Each run posts its findings in a chat. Ask a follow-up or turn on notifications so you don’t miss a run.
+Start from a template built for ad ops
+
+Four ready-made Routines for the reviews, checks and launches you repeat every week
+
+Get an automated performance report before your first coffee
+Learn more
+Use this template
+: Campaign performance advisor
+
+Get an automated performance report on your account or on specific campaigns, read against your goals, ready when your day starts.
+
+Catch creative fatigue before it costs you
+Learn more
+Use this template
+: Creative fatigue watcher
+
+Birch checks your active Meta ads for fatigue, ranks the worst and tells you what to replace. Add replacements to your sheet, and the next scheduled launch picks them up. This Routine is read-only. It uses Meta’s fatigue score, so connect Meta MCP in Birch first.
+
+Run ads audit every week
+Learn more
+Use this template
+: Rules health check
+
+A scheduled Facebook ads audit for your automation. Birch reviews your rules and their logs. It finds rules that are failing, disabled, no longer firing or conflicting, then gives you priority findings and what to change. It reports only and never changes your rules.
+
+Schedule your next launch from a Google Sheet
+Learn more
+Use this template
+: Launch ads from a Google Sheet
+
+Add rows to your Stage sheet and Birch picks them up on every run. It prepares the launch, asks for your OK on each sheet, and never relaunches a row that already created ads.
+
+Or schedule your custom Routine
+with connectors
+All connectors
+Analytics and mobile attribution (MMP)
+Data, CRM and commerce
+Email and engagement
+Work and knowledge
+Ad platforms and SEO
+Amplitude
+Mixpanel
+PostHog
+AppsFlyer
+Adjust
+Singular
+Triple Whale
+Supermetrics
+Airtable
+Stripe
+Pipedrive
+Close
+Klaviyo
+Braze
+Customer.io
+Mailchimp
+Intercom
+Linear
+Atlassian
+Trello
+Notion
+Taboola
+Semrush
+
+Set up your custom routine
+
+How Birch Routines compare to Claude scheduled tasks
+
+Both run a saved prompt on a schedule and can do this unattended. The difference is scope. Claude is a general-purpose agent that reaches your tools through connectors. A Routine runs inside Birch and calls Birch’s own tools on your ad data.
+
+Launch ads from Google Sheets
+Automated ad performance analysis
+Automated rules audit
+Connect ad accounts
+Ad platform API changes
+Step
+
+Claude
+Scheduled tasks
+
+Birch
+Routines
+
+Map columns	Write a prompt that maps sheet columns to each platform’s ad fields.
+Note: the fields differ, e.g. TikTok has no headline and Snapchat has no primary text.
+	Columns are automapped to each platform’s fields.
+Set up	Connect an ad platform’s MCP connector that can create ads, and describe in your prompt what to launch.	Connect your Google Sheet to Stage in Row-by-row mode, one sheet per platform.
+Schedule	Save the prompt as a scheduled task in Claude (hourly, daily, weekdays or weekly).	Click Set up routine and pick the schedule (hourly, daily, weekdays or weekly).
+How rows are picked	You track which rows already launched, and note this in your prompts. Runs don’t remember earlier runs. A common workaround is a “launched” column that the prompt writes back.	Each run picks new rows and rows that failed without creating ads. Rows that already created ads are skipped. After your OK, Stage creates the ads on Meta (Facebook and Instagram), TikTok or Snapchat.
+FAQ
+What are Birch Routines?
+How do I automate Facebook ads reporting?
+What is creative fatigue, and how do I fix it?
+How do I run a Facebook ads audit automatically?
+Can I launch Meta, TikTok and Snapchat ads from a Google Sheet automatically?
+Is Birch an AI media buyer?
+How is this different from scheduling tasks in Claude or ChatGPT?
+Which plans include Routines?
+Can I edit a template or build my own Routine?
+Schedule your reviews, fatigue checks, audits and sheet launches
+Book demo
+14
+days free trial
+Cancel anytime
+No credit card required
+Set up a routine

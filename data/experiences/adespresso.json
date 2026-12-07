@@ -1,0 +1,770 @@
+{
+  "id": "adespresso",
+  "name": "AdEspresso",
+  "category": "ads-management",
+  "url": "https://adespresso.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-07",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://adespresso.com/join/",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "email",
+        "label": "Email *"
+      },
+      {
+        "type": "password",
+        "label": "Password *"
+      },
+      {
+        "type": "text",
+        "label": "First name *"
+      },
+      {
+        "type": "text",
+        "label": "Last name *"
+      },
+      {
+        "type": "text",
+        "label": "Company"
+      },
+      {
+        "type": "select",
+        "label": "Country *"
+      }
+    ],
+    "alternatives": [],
+    "submit": [
+      "Continue"
+    ],
+    "consent": [
+      "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+      "© 2026 · AdEspresso LLC · Terms & Privacy Policy · Copyright"
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": true
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Digital Advertising Made Easy, Fast & Effective",
+      "url": "https://adespresso.com/",
+      "screenshot": "shots/adespresso/step-1.webp",
+      "textFile": "data/captures/adespresso/page-1.txt",
+      "elapsedMs": 6126,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Pinpoint Your Ideal Client",
+        "h2: Create",
+        "h2: Manage",
+        "h2: Analyze",
+        "h2: Collaborate",
+        "h2: Learn"
+      ],
+      "ctas": [
+        "eBooks",
+        "Facebook Ad Examples",
+        "Start Your Free Trial Now!",
+        "Start Free Trial",
+        "Contacts",
+        "Facebook Ads Beginners Guide",
+        "Facebook"
+      ],
+      "prices": [],
+      "description": "Start driving results across Facebook, and Instagram with a free 14-day trial of AdEspresso.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Source Sans Pro",
+            "body": "Source Sans Pro",
+            "distinct": [
+              "Source Sans Pro"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 18,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#213256",
+            "#ffffff",
+            "#f7f7f7",
+            "#3b5998"
+          ],
+          "accents": [
+            "#718dc8",
+            "#5cb85c"
+          ],
+          "textColor": "#3e4553",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 77,
+          "images": 13,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4407,
+          "domNodes": 470,
+          "domContentLoadedMs": 656,
+          "loadMs": 749
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start Your Free Trial Now!",
+            "Start Free Trial"
+          ],
+          "links": 63
+        }
+      },
+      "mobileScreenshot": "shots/adespresso/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing",
+      "url": "https://adespresso.com/pricing/",
+      "screenshot": "shots/adespresso/step-2.webp",
+      "textFile": "data/captures/adespresso/page-2.txt",
+      "elapsedMs": 14028,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Pick your perfect plan",
+        "h3: All plans include these essential features",
+        "h3: Some Frequently Asked Questions:",
+        "h2: What are people saying?"
+      ],
+      "ctas": [
+        "eBooks",
+        "Facebook Ad Examples",
+        "FREE 14-DAY TRIAL",
+        "Start Free Trial",
+        "Facebook",
+        "Contacts",
+        "Facebook Ads Beginners Guide"
+      ],
+      "prices": [
+        ": Home / Pricing Pick your perfect plan STARTER $49 USD PER MONTH Spend limit: $1,000/month FREE 14-D",
+        "rfect plan STARTER $49 USD PER MONTH Spend limit: $1,000/month FREE 14-DAY TRIAL Unlimited ad accounts Facebook,",
+        ", and Instagram campaigns Essential features PLUS $99 USD PER MONTH Manage unlimited ad spend FREE 14-D",
+        "and collaboration tools ENTERPRISE STARTING FROM $259 USD PER MONTH Manage unlimited ad spend FREE 14-D"
+      ],
+      "description": "Pick your perfect plan usd per month Spend limit: $1,000/month Free 14-Day Trial Unlimited ad accounts Facebook, and Instagram campaigns Essential features usd per month Manage unlimited ad spend Free 14-Day Trial Everything in Starter plan + Cross-campaigns customized performance triggers Facebook ",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Source Sans Pro",
+            "body": "Source Sans Pro",
+            "distinct": [
+              "Source Sans Pro"
+            ]
+          },
+          "h1Px": 32,
+          "bodyPx": 14,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#fafafa",
+            "#213256",
+            "#ffffff",
+            "#263961"
+          ],
+          "accents": [
+            "#5cb85c",
+            "#718dc8"
+          ],
+          "textColor": "#3e4553",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 59,
+          "images": 16,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3548,
+          "domNodes": 497,
+          "domContentLoadedMs": 631,
+          "loadMs": 632
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start Free Trial",
+            "Start Free Trial"
+          ],
+          "links": 60
+        }
+      },
+      "mobileScreenshot": "shots/adespresso/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Facebook Advertising Services from the Experts",
+      "url": "https://adespresso.com/tour/marketing-services/",
+      "screenshot": "shots/adespresso/step-3.webp",
+      "textFile": "data/captures/adespresso/page-3.txt",
+      "elapsedMs": 24363,
+      "clicks": 0,
+      "via": "nav: Services",
+      "headings": [
+        "h3: DISCOVER OUR",
+        "h1: Marketing Services",
+        "h3: Campaign Review",
+        "h3: One-on-one Coaching",
+        "h3: CAMPAIGN REVIEW",
+        "h3: ONE-ON-ONE COACHING",
+        "h3: REVIEW IN JUST ONE BUSINESS DAY",
+        "h2: Campaign Reviews",
+        "h3: Video Review",
+        "h3: Actionable Tips",
+        "h3: Expert Strategy",
+        "h3: BOOK YOUR COACHING CALL IN 3 EASY STEPS",
+        "h2: One-on-one Coaching",
+        "h3: Information",
+        "h3: Book your Call",
+        "h3: All set!",
+        "h2: About our experts",
+        "h3: All our marketers need to achieve a minimum of 100 points, based on the following criteria:",
+        "h2: We'd love to hear from you!"
+      ],
+      "ctas": [
+        "eBooks",
+        "Facebook Ad Examples",
+        "Contacts",
+        "Facebook Ads Beginners Guide",
+        "Facebook"
+      ],
+      "prices": [
+        "ith tips to improve your campaign's performance. $27 /each ONE-ON-ONE COACHING &nbsp In this live one hour",
+        "vice on your strategy from our expert marketers. $197 /each REVIEW IN JUST ONE BUSINESS DAY Campaign Reviews",
+        "is here to help you every step of the way. Only $27/each Video Review Receive a 10 minute long* screenca",
+        "Coaching Sessions are the service you need. Only $197/each Information Provide some information for an eff",
+        "en able to get my cost per lead down to as low as $1.30. I haven’t been able to achieve this in years. (.",
+        "ebook Blueprint certification: 40 points Managing $200,000 or more in Facebook ad spend during the past 12 m"
+      ],
+      "description": "Taking your Facebook Advertising Campaigns to the next level requires having a great marketing strategy. That’s where our team of marketing experts can help!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Source Sans Pro",
+            "body": "Source Sans Pro",
+            "distinct": [
+              "Source Sans Pro"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#213256",
+            "#f7f7f7",
+            "#718dc8"
+          ],
+          "accents": [
+            "#718dc8",
+            "#5cb85c"
+          ],
+          "textColor": "#3e4553",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 9,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6422,
+          "domNodes": 554,
+          "domContentLoadedMs": 719,
+          "loadMs": 812
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 4,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 53
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "signup",
+      "title": "Signup",
+      "url": "https://adespresso.com/join/",
+      "screenshot": "shots/adespresso/step-4.webp",
+      "textFile": "data/captures/adespresso/page-4.txt",
+      "elapsedMs": 5418,
+      "clicks": 1,
+      "via": "click: \"Start Your Free Trial Now!\"",
+      "headings": [
+        "h2: Start Your 14-Day Free Trial",
+        "h3: Join 150,000+ advertisers and drive results across Facebook, Instagram and ​Now ​Google",
+        "h2: Start Your 14-Day Free Trial",
+        "h3: Join 150,000+ advertisers and drive results across Facebook, Instagram and ​Now ​Google"
+      ],
+      "ctas": [],
+      "prices": [
+        "ng AdEspresso? 1. Create your Account Step 1 of 2 50% Complete (success) Email * Password * First name",
+        ", Instagram and ​Now ​Google Your 14-day trial is 100% free and lasts until Dec 21, 2026. Cancel any tim",
+        "1, 2026. After your free trial, you’ll be charged $49 monthly (plus tax) until you decide to downgrade",
+        "/Change now!\". 2. Confirm your trial Step 2 of 2 100% Complete (success) This site is protected by reCA"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Source Sans Pro",
+            "distinct": [
+              "Source Sans Pro"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#213256",
+            "#3b5998",
+            "#5cb85c"
+          ],
+          "accents": [
+            "#5cb85c",
+            "#1c2744"
+          ],
+          "textColor": "#3e4553",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 6,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 532,
+          "domContentLoadedMs": 1458,
+          "loadMs": 1465
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start Your 14-Day Free Trial",
+            "What’s included in the free trial?",
+            "Start Your 14-Day Free Trial"
+          ],
+          "links": 6
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "email",
+            "label": "Email *"
+          },
+          {
+            "type": "password",
+            "label": "Password *"
+          },
+          {
+            "type": "text",
+            "label": "First name *"
+          },
+          {
+            "type": "text",
+            "label": "Last name *"
+          },
+          {
+            "type": "text",
+            "label": "Company"
+          },
+          {
+            "type": "select",
+            "label": "Country *"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "Continue"
+        ],
+        "consent": [
+          "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+          "© 2026 · AdEspresso LLC · Terms & Privacy Policy · Copyright"
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": true
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "For Agencies",
+      "href": "https://adespresso.com/agency/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "For e-Commerce",
+      "href": "https://adespresso.com/e-commerce/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "For Small Medium Businesses",
+      "href": "https://adespresso.com/small-medium-business/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "For Every Advertiser",
+      "href": "https://adespresso.com/tour/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Create",
+      "href": "https://adespresso.com/tour/create/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Manage",
+      "href": "https://adespresso.com/tour/manage/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Analyze",
+      "href": "https://adespresso.com/tour/analyze/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Collaborate",
+      "href": "https://adespresso.com/tour/collaborate/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Learn",
+      "href": "https://adespresso.com/tour/learn/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "https://adespresso.com/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Guides",
+      "href": "https://adespresso.com/guides/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://adespresso.com/webinars/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "eBooks",
+      "href": "https://adespresso.com/ebooks/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Facebook Ad Examples",
+      "href": "https://adespresso.com/ads-examples/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://adespresso.com/case-studies/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Services",
+      "href": "https://adespresso.com/tour/marketing-services/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://adespresso.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Signup",
+      "href": "https://adespresso.com/join/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Copyright",
+      "href": "https://adespresso.com/copyright/",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": "WordPress 6.5.5",
+    "scriptHosts": [
+      "www.google-analytics.com",
+      "www.googletagmanager.com",
+      "a.quora.com",
+      "snap.licdn.com",
+      "js.hs-analytics.net",
+      "cdn.mxpnl.com",
+      "cdn.optimizely.com",
+      "static.zest.is",
+      "adespresso.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://adespresso.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "AdEspresso sells small businesses, ecommerce stores and agencies an easier way to create and split-test Facebook and Instagram ads.",
+        "keyPoints": [
+          "Homepage headline: 'Pinpoint Your Ideal Client'.",
+          "Organised as Create, Manage, Analyze and Collaborate, with training under Learn.",
+          "The signup page adds Google to the channel list, while the plans name Facebook and Instagram."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "The software plus two pay-per-use expert services.",
+        "keyPoints": [
+          "Ad charges are still billed by Facebook; AdEspresso charges only for the software."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Ad platform",
+              "Campaign creation, split testing, triggers and reports"
+            ],
+            [
+              "Campaign Review",
+              "A video of tips on your campaign, $27 each"
+            ],
+            [
+              "One-on-one Coaching",
+              "A live hour with a marketer, $197 each"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three monthly plans with a 14-day trial. The entry plan is limited by ad spend and the others are not.",
+        "keyPoints": [
+          "Starter caps ad spend at $1,000 a month.",
+          "White-label reports and up to 15 seats arrive on Plus.",
+          "Enterprise adds monthly live training and API access."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Per month",
+            "Ad spend"
+          ],
+          "rows": [
+            [
+              "Starter",
+              "$49",
+              "$1,000/month limit"
+            ],
+            [
+              "Plus",
+              "$99",
+              "Unlimited"
+            ],
+            [
+              "Enterprise",
+              "from $259",
+              "Unlimited"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A spend cap moves growing advertisers up a plan, and one-off services sell expert help without a subscription upgrade.",
+        "keyPoints": [
+          "The same trial is offered on all three plans.",
+          "Services are priced per item beside the software.",
+          "The pricing FAQ answers how ad spend is billed."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A plain, older marketing site in navy with green buttons.",
+        "keyPoints": [
+          "Source Sans Pro throughout.",
+          "Green #5cb85c buttons with 6px corners.",
+          "Judged from measured styles only; no screenshots were viewed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Proof is mainly a user count and customer quotes.",
+        "keyPoints": [
+          "Claims 150,000+ advertisers on the signup page."
+        ],
+        "gaps": [
+          "No company page was surveyed."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Start Your Free Trial Now!' opens adespresso.com/join, a two-step account form. Step 1 asks for email, password, first and last name, company and country. The page says the trial lasts until Dec 21, 2026 and that $49 monthly plus tax is charged afterwards. Nothing was entered, so step 2 ('Confirm your trial') was not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Names the job of finding the right audience through split testing.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "All plan prices, the spend cap, service prices and the post-trial charge are public.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Software plus review and coaching services.",
+      "step": 3
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "One click to a form, but several fields and a second step.",
+      "step": 4
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Exact trial end date and charge are stated; user count is unsourced.",
+      "step": 4
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "The headline is about clients; the ad tool is explained in the line under it.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Says what will be charged and when, before the account is created.",
+      "step": 4
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three plans with a clear spend and team ladder.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Spend cap, trial and per-item services.",
+      "step": 3
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Free trial is the single primary action.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "A small-advertiser tool that is unusually clear about money: the signup page gives the trial end date and the first charge, and the FAQ separates the software fee from ad spend.",
+    "pros": [
+      "Exact trial end date and first charge on the signup page.",
+      "Explains that Facebook bills the ads separately.",
+      "Expert help can be bought one item at a time."
+    ],
+    "cons": [
+      "The signup form asks for name, company and country up front.",
+      "Channel lists differ between the plans and the signup page."
+    ],
+    "howItSells": "Offers a free trial from the homepage, sells plans by spend and team size, and adds paid expert help for people who are stuck.",
+    "copy": [
+      "Print the trial end date and the first charge above the signup button.",
+      "Sell a single expert review as a small one-off purchase."
+    ],
+    "avoid": [
+      "Asking for company details before the buyer has seen the product."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder",
+      "risk_reversal"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Whether step 2 asks for a card.",
+      "Whether the product is still actively developed."
+    ],
+    "hypothesis": {
+      "statement": "Asking only for email and password on step 1 will raise trial starts.",
+      "metric": "Share of signup-page visitors who finish both steps",
+      "guardrail": "Trial-to-paid conversion",
+      "decisionRule": "Keep it if trial starts rise and paid conversion holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Join 150,000+ advertisers and drive results",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    },
+    {
+      "text": "Your 14-day trial is 100% free",
+      "verdict": "plausible",
+      "step": 4,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}

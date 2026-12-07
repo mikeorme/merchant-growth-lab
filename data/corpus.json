@@ -1452,7 +1452,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 113,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://bir.ch/"
@@ -1465,7 +1465,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 114,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.smartly.io/"
@@ -1478,7 +1478,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 115,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://adespresso.com/"
@@ -1491,7 +1491,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 116,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.optmyzr.com/"
@@ -1504,10 +1504,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 117,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://adzooma.com/"
+      "finalUrl": "https://adzooma.com/",
+      "blockedReason": "lite capture reached only 2 pages (home, pricing)"
     },
     {
       "id": "marin-software",
@@ -1517,7 +1518,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 118,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.marinsoftware.com/"
@@ -1530,7 +1531,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 119,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.stackadapt.com/"
@@ -1543,10 +1544,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 120,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.quantcast.com/home"
+      "finalUrl": "https://www.quantcast.com/home",
+      "blockedReason": "lite capture reached only 3 pages; signup CTA not clickable"
     },
     {
       "id": "criteo",
@@ -1556,10 +1558,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 121,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.criteo.com/"
+      "finalUrl": "https://www.criteo.com/",
+      "blockedReason": "lite capture reached only 3 pages; signup CTA not clickable"
     },
     {
       "id": "simpli-fi",
@@ -1569,10 +1572,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 122,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://simpli.fi/"
+      "finalUrl": "https://simpli.fi/",
+      "blockedReason": "lite capture reached only 1 page (home)"
     },
     {
       "id": "albert",

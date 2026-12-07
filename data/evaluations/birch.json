@@ -1,0 +1,44 @@
+{
+ "dossier": {"sections": [
+  {"id": "positioning", "title": "Positioning", "summary": "Birch sells ad automation to performance teams that run paid social, and now to their AI agents: rules, launches and scheduled tasks they can control from Claude or ChatGPT.", "keyPoints": ["Homepage headline: 'Ad automation for performance teams and their agents'.", "A top banner offers prompts for setting up peak-season rules from Claude or ChatGPT.", "Connecting its MCP server gets its own product page with setup steps for Claude.ai, ChatGPT, Claude Code and Codex."]},
+  {"id": "offerings", "title": "Products and offerings", "summary": "A rules engine at the core, with bulk launching, scheduled Routines and an MCP connection around it.", "keyPoints": ["Rules are checked every 15 minutes.", "A Routine asks before each change by default."], "table": {"columns": ["Product", "What it does"], "rows": [["Rules", "Pauses, scales or edits ads when conditions are met"], ["Stage", "Launches creative tests across accounts, now or on a schedule"], ["Routines", "Saved AI tasks that run on a schedule or on demand"], ["Birch MCP", "Builds and edits rules from an outside AI tool"]]}},
+  {"id": "pricing", "title": "Pricing", "summary": "Two published plans and a custom one, with price set by monthly ad spend across all connected accounts and a 14-day trial without a card.", "keyPoints": ["The page opens on a $10K monthly spend setting.", "Annual billing is offered as one month free.", "Both published plans say no overages apply.", "Automated rules, the headline feature, start on Pro."], "table": {"columns": ["Plan", "Monthly", "Per month, billed annually"], "rows": [["Essential", "$49", "$45"], ["Pro (Most popular)", "$99", "$91"], ["Enterprise", "Let's chat", "Custom"]]}, "gaps": ["Prices at spend levels above the default were not read."]},
+  {"id": "merchandising", "title": "Merchandising", "summary": "The cheap plan leaves out automated rules, so the product the homepage sells starts one rung up at the plan marked Most popular.", "keyPoints": ["A spend selector sits above the plan cards.", "Pro includes a free version of Stage; Enterprise raises the limit.", "Use cases and case studies stand in for a long feature table."]},
+  {"id": "design", "title": "Design", "summary": "One typeface and pill buttons across a dark homepage and a white pricing page.", "keyPoints": ["TT Commons Pro with a 106px home headline.", "Yellow #ffe243 is the accent on both pages.", "Judged from measured styles only; no screenshots were viewed."]},
+  {"id": "company", "title": "Company presentation", "summary": "Proof is platform partnerships, usage volume and named case studies.", "keyPoints": ["Claims 15,000+ clients, $2B annual ad spend and 240M automated actions per year.", "Loop Earplugs case: 90 hours saved monthly."], "gaps": ["No company or team page was surveyed."]}
+ ]},
+ "signupPath": "'Start free trial' is the homepage button and the pricing page repeats it as 'Try for free', stating 14 days and no credit card. This lite survey did not open the signup form, so what it asks for was not seen.",
+ "scores": {
+  "jtbd_fit": {"score": 4, "evidence": "Names the job: launch more, spend smarter and stop losing nights to campaign execution.", "step": 1},
+  "capability_visible": {"score": 4, "evidence": "Example prompts, rule conditions and MCP setup steps are shown logged out.", "step": 3},
+  "pricing_transparency": {"score": 4, "evidence": "Monthly and annual prices, spend basis and trial terms are published.", "step": 2},
+  "product_breadth": {"score": 3, "evidence": "Rules, launching, routines and MCP all serve ad operations.", "step": 1},
+  "platform_depth": {"score": 3, "evidence": "Public MCP server and integrations; no API reference surveyed.", "step": 3},
+  "time_to_value": {"score": null, "evidence": "Signup not reached.", "step": null},
+  "friction": {"score": null, "evidence": "Signup form not opened.", "step": null},
+  "trust": {"score": 4, "evidence": "Platform partner status, client count and named cases.", "step": 2},
+  "value_prop_clarity": {"score": 4, "evidence": "Headline states ad automation and who it is for.", "step": 1},
+  "proof_quality": {"score": 3, "evidence": "Cases give hours saved; the '3× faster scaling' figure has no baseline on the page.", "step": 2},
+  "cta_logic": {"score": 4, "evidence": "Trial first, demo second.", "step": 2},
+  "offer_packaging": {"score": 4, "evidence": "Two clear plans plus custom, with no overages.", "step": 2},
+  "offer_architecture": {"score": 4, "evidence": "Spend-scaled price, annual discount and a feature step to Pro.", "step": 2},
+  "system_coherence": {"score": 4, "evidence": "Same typeface, accent and button shape on home and pricing.", "step": 2}
+ },
+ "read": {
+  "summary": "An established rules tool repositioning so that a buyer's AI assistant can run it. The pricing is easy to read and the AI connection is explained step by step.",
+  "pros": ["Setup steps for connecting an AI tool are public.", "Says that an automation asks before changing anything by default.", "No overages is stated on each plan."],
+  "cons": ["The headline feature is missing from the entry plan.", "Large usage numbers carry no date or source."],
+  "howItSells": "Leads with time saved for ad teams, shows the work being done by prompt, then offers a card-free trial.",
+  "copy": ["Publish the exact steps for connecting your product to the AI tool the buyer already uses.", "Say in plain words that automated changes wait for approval."],
+  "avoid": ["Selling automation on the homepage and leaving it out of the cheapest plan without saying so there."],
+  "tactics": ["social_proof", "risk_reversal"],
+  "confidence": "low",
+  "unknowns": ["What the signup form asks for.", "Prices at higher ad spend."],
+  "hypothesis": {"statement": "Noting on the Essential card that automated rules start on Pro will cut trial users who leave after picking the wrong plan.", "metric": "Trial-to-paid conversion", "guardrail": "Share of paid signups choosing Essential", "decisionRule": "Keep it if conversion rises and total paid signups do not fall."}
+ },
+ "claims": [
+  {"text": "15,000+ clients trust Birch.", "verdict": "unsupported", "step": 2, "evidenceStep": null},
+  {"text": "No overages apply", "verdict": "plausible", "step": 2, "evidenceStep": 2},
+  {"text": "Birch is an official partner of the platforms you advertise on", "verdict": "plausible", "step": 1, "evidenceStep": null}
+ ]
+}

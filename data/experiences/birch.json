@@ -1,0 +1,919 @@
+{
+  "id": "birch",
+  "name": "Birch",
+  "category": "ads-management",
+  "url": "https://bir.ch",
+  "flow": "site survey",
+  "capturedAt": "2026-12-07",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Get started"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Birch (formerly Revealbot): AI-Assisted Ad Automation Platform",
+      "url": "https://bir.ch/",
+      "screenshot": "shots/birch/step-1.webp",
+      "textFile": "data/captures/birch/page-1.txt",
+      "elapsedMs": 9793,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Ad automation for performance teams and their agents",
+        "h2: Birch is an official partner of the platforms you advertise on",
+        "h2: Trusted by",
+        "h2: Plug Bïrch into the AI stack you already built",
+        "h2: Launch creative tests across all accounts. Or schedule them to launch themselves.",
+        "h2: Nested conditions, custom metrics and 20+ actions, checked every 15 minutes",
+        "h2: Ask in natural language to get a complex rule built",
+        "h2: Schedule your repeated tasks with Routines",
+        "h3: Mobile App",
+        "h3: E-commerce",
+        "h3: Agency"
+      ],
+      "ctas": [
+        "Book demo",
+        "Get started",
+        "Start free trial",
+        "Explore integrations",
+        "Try Birch"
+      ],
+      "prices": [
+        "Mobile App With Birch, the marketing team spends 30% less time managing ads Read E-commerce Loop Ear",
+        "anaging ads Read E-commerce Loop Earplugs scale 200% faster with Birch automation Read Agency Birch",
+        "e high-volume campaign management seamless Read $2B annual ad spend 240M automated actions per year"
+      ],
+      "description": "Birch pairs rule-based automation with AI that analyzes your setup and recommends actions. AI assists, you decide. For Meta, Google, TikTok, and Snap.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "TT Commons Pro Variable",
+            "body": "TT Commons Pro Variable",
+            "distinct": [
+              "TT Commons Pro Variable"
+            ]
+          },
+          "h1Px": 106,
+          "bodyPx": 15,
+          "bodyLineHeight": "13px",
+          "backgrounds": [
+            "#0d0d12",
+            "#2a2a2a",
+            "#5b45cd",
+            "#ffffff"
+          ],
+          "accents": [
+            "#ffe243",
+            "#5b45cd"
+          ],
+          "textColor": "#161616",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 79,
+          "images": 123,
+          "videos": 0,
+          "svgs": 33,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11343,
+          "domNodes": 1122,
+          "domContentLoadedMs": 754,
+          "loadMs": 1099
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial",
+            "days free trial",
+            "No credit card required"
+          ],
+          "links": 48
+        }
+      },
+      "mobileScreenshot": "shots/birch/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing | Birch (formerly Revealbot)",
+      "url": "https://bir.ch/pricing",
+      "screenshot": "shots/birch/step-2.webp",
+      "textFile": "data/captures/birch/page-2.txt",
+      "elapsedMs": 15746,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Birch pricing",
+        "h2: My monthly ad spend is up to",
+        "h3: Essential",
+        "h3: Pro Most popular",
+        "h3: Enterprise",
+        "h2: Cases",
+        "h3: Loop Earplugs scale 200% faster with Birch automation",
+        "h3: AdParlor automates TikTok Ads management",
+        "h2: Get started now"
+      ],
+      "ctas": [
+        "Book demo",
+        "Get started",
+        "Annually 1 mo free",
+        "Try for free",
+        "Contact sales",
+        "Try for Free",
+        "Book a Demo"
+      ],
+      "prices": [
+        "ng Performance Stage My monthly ad spend is up to $ 10K Pricing depends on monthly ad spend across all",
+        "nts Billed monthly Annually 1 mo free Essential $49 $45 /mo $540 billed annually Core tools design",
+        "Billed monthly Annually 1 mo free Essential $49 $45 /mo $540 billed annually Core tools designed to hel",
+        "nthly Annually 1 mo free Essential $49 $45 /mo $540 billed annually Core tools designed to help with",
+        "on with Slack Support via email Pro Most popular $99 $91 /mo $1,090 billed annually Full set of fea",
+        "th Slack Support via email Pro Most popular $99 $91 /mo $1,090 billed annually Full set of features to",
+        "Support via email Pro Most popular $99 $91 /mo $1,090 billed annually Full set of features to find eff",
+        ". Meet our customers → Cases Loop Earplugs scale 200% faster with Birch automation 90 hours saved month"
+      ],
+      "description": "Get pricing for Birch (Revealbot). Pricing starts at just $99/mo with a 14 day free trial. Annual pricing available with one month free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "TT Commons Pro Variable",
+            "body": "TT Commons Pro Variable",
+            "distinct": [
+              "TT Commons Pro Variable"
+            ]
+          },
+          "h1Px": 35,
+          "bodyPx": 15,
+          "bodyLineHeight": "13px",
+          "backgrounds": [
+            "#ffffff",
+            "#f1f0f7",
+            "#d3d1e0",
+            "#4450f2"
+          ],
+          "accents": [
+            "#ffe243",
+            "#4450f2"
+          ],
+          "textColor": "#161616",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 79,
+          "images": 52,
+          "videos": 0,
+          "svgs": 9,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6127,
+          "domNodes": 916,
+          "domContentLoadedMs": 245,
+          "loadMs": 280
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [
+            "Most popular"
+          ],
+          "billingToggles": [
+            "Billed monthly",
+            "Annually 1 mo free"
+          ],
+          "tables": 0,
+          "promos": [
+            "14-day free trial",
+            "No credit card required"
+          ],
+          "links": 48
+        }
+      },
+      "mobileScreenshot": "shots/birch/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Birch MCP: Ads MCP for Meta, Google, TikTok & Snapchat | Birch (formerly Revealbot)",
+      "url": "https://bir.ch/mcp",
+      "screenshot": "shots/birch/step-3.webp",
+      "textFile": "data/captures/birch/page-3.txt",
+      "elapsedMs": 23461,
+      "clicks": 0,
+      "via": "nav: Birch MCP New Connect Birch to your AI tool",
+      "headings": [
+        "h1: The ads MCP for ad launches and automation",
+        "h2: How to connect Birch to your AI tool",
+        "h3: 1. Open connector settings",
+        "h3: 2. Add a custom connector",
+        "h3: 3. Sign in to connect",
+        "h2: Track ad launches and edit automation rules",
+        "h3: Create rules by describing them",
+        "h3: Catch broken ad launches",
+        "h3: Change 20 rules in one sentence",
+        "h3: Know what your rules did overnight",
+        "h3: Find zombie rules and keep the winners",
+        "h3: Bring your stack together",
+        "h2: Tool directory",
+        "h3: Rule management",
+        "h3: Stage launches",
+        "h3: Rules & logs",
+        "h3: Metrics catalog",
+        "h3: Webhooks",
+        "h3: Workspace & accounts",
+        "h2: Cross-platform by design",
+        "h3: Birch MCP for Meta Ads",
+        "h2: Two ways to work with your automation",
+        "h3: Birch AI",
+        "h3: Birch MCP",
+        "h2: Learn the difference",
+        "h2: Coming next",
+        "h3: Ad creation",
+        "h2: Your launches, rules and logs — in your AI tool"
+      ],
+      "ctas": [
+        "Book demo",
+        "Get started",
+        "Explore all tools",
+        "Explore →",
+        "Try Birch"
+      ],
+      "prices": [
+        "other AI tools. Ask “Pause Meta ads with CPA over $40 after $100 spend,” and Birch MCP builds the rule",
+        "ools. Ask “Pause Meta ads with CPA over $40 after $100 spend,” and Birch MCP builds the rule with condit",
+        "e rule will affect. Pause Meta ads with CPA over $40 after $100 spend. Used: Birch MCP Here’s the rul",
+        "l affect. Pause Meta ads with CPA over $40 after $100 spend. Used: Birch MCP Here’s the rule. I ran it",
+        "ive ads on the Meta account IF spent (lifetime) ≥ $100 and CPA (last 3 days) > $40 THEN pause the ad Che",
+        "F spent (lifetime) ≥ $100 and CPA (last 3 days) > $40 THEN pause the ad Checks every 30 minutes Right",
+        "it and turn it on? Pause Meta ads with CPA over $40 after $100 Catch broken ad launches Ask whether",
+        "rn it on? Pause Meta ads with CPA over $40 after $100 Catch broken ad launches Ask whether yesterday’s",
+        "ower the CPA threshold on my prospecting rules by 10%.” Two ways to work with your automation Birch AI",
+        "Create a rule to Pause ad sets: 3-day spend over $100 and cost per purchase above $40 Got it. Here’s a",
+        "3-day spend over $100 and cost per purchase above $40 Got it. Here’s a rule based on your conditions:"
+      ],
+      "description": "Ads MCP for Meta, Google, TikTok & Snapchat Ads for Claude and ChatGPT. Track launches, create and edit automation rules, read rule logs. Free 14-day trial.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "TT Commons Pro Variable",
+            "body": "TT Commons Pro Variable",
+            "distinct": [
+              "TT Commons Pro Variable"
+            ]
+          },
+          "h1Px": 106,
+          "bodyPx": 15,
+          "bodyLineHeight": "13px",
+          "backgrounds": [
+            "#0d0d12",
+            "#2a2a2a",
+            "#04de00",
+            "#ffe243"
+          ],
+          "accents": [
+            "#ffe243"
+          ],
+          "textColor": "#161616",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 79,
+          "images": 32,
+          "videos": 0,
+          "svgs": 25,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10023,
+          "domNodes": 1379,
+          "domContentLoadedMs": 378,
+          "loadMs": 399
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [
+            "days free trial",
+            "No credit card required"
+          ],
+          "links": 45
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Integrations | Birch (formerly Revealbot)",
+      "url": "https://bir.ch/integrations",
+      "screenshot": "shots/birch/step-4.webp",
+      "textFile": "data/captures/birch/page-4.txt",
+      "elapsedMs": 28365,
+      "clicks": 0,
+      "via": "nav: Explore integrations",
+      "headings": [
+        "h1: Bring your tools together",
+        "h1: Birch works best with the tools you already use",
+        "h3: Slack",
+        "h3: Rules",
+        "h3: Reports",
+        "h3: Google Analytics",
+        "h3: Rules",
+        "h3: Reports",
+        "h3: Custom metrics",
+        "h3: Explorer",
+        "h3: Google Drive",
+        "h3: Launcher",
+        "h3: Google Sheets",
+        "h3: Rules",
+        "h3: Custom metrics",
+        "h3: Explorer",
+        "h3: Custom audiences",
+        "h3: Adjust",
+        "h3: Rules",
+        "h3: Custom metrics",
+        "h3: How Adjust integration works",
+        "h3: Hyros",
+        "h3: Rules",
+        "h3: Custom metrics",
+        "h3: Explorer",
+        "h3: How Hyros integration works",
+        "h3: Wicked Reports",
+        "h3: Rules",
+        "h3: Custom metrics",
+        "h3: Explorer",
+        "h3: How Wicked Reports integration works",
+        "h3: AppsFlyer",
+        "h3: Rules",
+        "h3: Custom metrics",
+        "h3: Explorer",
+        "h3: How AppsFlyer integration works"
+      ],
+      "ctas": [
+        "Book demo",
+        "Get started",
+        "Learn more",
+        "How to use Hyros data in Explorer",
+        "How to use AppsFlyer data in Explorer",
+        "Try Birch"
+      ],
+      "prices": [],
+      "description": "Automate your performance marketing based on your real data. Connect Birch with tools you already use to build automated Rules, generate Reports. Works with Slack, Google Analytics, Adjust, Hyros, Wicked Reports, AppsFlyer, Google Sheets and Google Drive",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Tt Commons Pro Variable",
+            "body": "Tt Commons Pro Variable",
+            "distinct": [
+              "Tt Commons Pro Variable",
+              "TT Commons Pro Variable"
+            ]
+          },
+          "h1Px": 87,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.008px",
+          "backgrounds": [
+            "#161616",
+            "#2b2b2b",
+            "#36007d",
+            "#006129"
+          ],
+          "accents": [
+            "#ffe243"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "39.6px",
+          "buttonHeightPx": 79,
+          "images": 11,
+          "videos": 0,
+          "svgs": 19,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5101,
+          "domNodes": 910,
+          "domContentLoadedMs": 346,
+          "loadMs": 469
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "days free trial",
+            "No credit card required"
+          ],
+          "links": 76
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Birch Routines: Scheduled AI Agent for Meta, TikTok & Snapchat Ads | Birch (formerly Revealbot)",
+      "url": "https://bir.ch/routines",
+      "screenshot": "shots/birch/step-5.webp",
+      "textFile": "data/captures/birch/page-5.txt",
+      "elapsedMs": 34166,
+      "clicks": 0,
+      "via": "nav: Routines New Schedule repeated workflows",
+      "headings": [
+        "h1: Put repeated ad ops tasks on a schedule",
+        "h2: Turn the task you repeat into a routine",
+        "h2: Start from a template built for ad ops",
+        "h3: Get an automated performance report before your first coffee",
+        "h3: Catch creative fatigue before it costs you",
+        "h3: Run ads audit every week",
+        "h3: Schedule your next launch from a Google Sheet",
+        "h2: Or schedule your custom Routine with connectors",
+        "h2: How Birch Routines compare to Claude scheduled tasks",
+        "h2: Schedule your reviews, fatigue checks, audits and sheet launches"
+      ],
+      "ctas": [
+        "Book demo",
+        "Get started"
+      ],
+      "prices": [],
+      "description": "Set up an AI task once and Birch runs it on schedule: performance reviews, creative fatigue checks, rules audits and ad launches from Google Sheets, with your OK.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "TT Commons Pro Variable",
+            "body": "TT Commons Pro Variable",
+            "distinct": [
+              "TT Commons Pro Variable"
+            ]
+          },
+          "h1Px": 106,
+          "bodyPx": 18,
+          "bodyLineHeight": "13px",
+          "backgrounds": [
+            "#0d0d12",
+            "#2a2a2a",
+            "#3f3f3f",
+            "#ff7700"
+          ],
+          "accents": [
+            "#ffe243",
+            "#dbe96d"
+          ],
+          "textColor": "#161616",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 79,
+          "images": 63,
+          "videos": 0,
+          "svgs": 68,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11873,
+          "domNodes": 1523,
+          "domContentLoadedMs": 249,
+          "loadMs": 352
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 5,
+          "promos": [
+            "days free trial",
+            "No credit card required"
+          ],
+          "links": 45
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Cases",
+      "href": "https://bir.ch/case-studies",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Blog",
+      "href": "https://bir.ch/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://bir.ch/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Book demo",
+      "href": "https://bir.ch/demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Get started",
+      "href": "https://app.bir.ch/signup",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Birch MCP New Connect Birch to your AI tool",
+      "href": "https://bir.ch/mcp",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Routines New Schedule repeated workflows",
+      "href": "https://bir.ch/routines",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Explore integrations",
+      "href": "https://bir.ch/integrations",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "More about Rules",
+      "href": "https://bir.ch/manage",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "More about Birch AI",
+      "href": "https://bir.ch/ai",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Features",
+      "href": "https://bir.ch/features",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Stage",
+      "href": "https://bir.ch/stage",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Ready-made strategies",
+      "href": "https://bir.ch/strategies",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Product roadmap",
+      "href": "https://birch-team.notion.site/features-we-are-building",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Meta ads",
+      "href": "https://bir.ch/facebook-ads-automation",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Google Ads",
+      "href": "https://bir.ch/google-ads-automation",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Snapchat Ads",
+      "href": "https://bir.ch/snapchat-ads-automation",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "TikTok Ads",
+      "href": "https://bir.ch/tiktok-ads-automation",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Birch Crash Course",
+      "href": "https://bir.ch/birch-course",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Help",
+      "href": "https://help.bir.ch/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Meta ad costs",
+      "href": "https://app.bir.ch/facebook-advertising-costs",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Birch experts",
+      "href": "https://bir.ch/experts",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Careers",
+      "href": "https://birch-team.notion.site/Careers-at-B-rch-63ba4c64498e4bb39d91d53087fab75b",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Bounty program",
+      "href": "https://birch-team.notion.site/bounty-program",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Don’t Sell My Info",
+      "href": "https://bir.ch/opt-out",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "cdn.mxpnl.com",
+      "www.googletagmanager.com",
+      "connect.facebook.net",
+      "signals.bir.ch",
+      "snap.licdn.com",
+      "join.bir.ch",
+      "plausible.io",
+      "posthog.bir.ch",
+      "bir.ch",
+      "widget.intercom.io",
+      "googleads.g.doubleclick.net",
+      "static.cloudflareinsights.com",
+      "geo.cookie-script.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://bir.ch"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Birch sells ad automation to performance teams that run paid social, and now to their AI agents: rules, launches and scheduled tasks they can control from Claude or ChatGPT.",
+        "keyPoints": [
+          "Homepage headline: 'Ad automation for performance teams and their agents'.",
+          "A top banner offers prompts for setting up peak-season rules from Claude or ChatGPT.",
+          "Connecting its MCP server gets its own product page with setup steps for Claude.ai, ChatGPT, Claude Code and Codex."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A rules engine at the core, with bulk launching, scheduled Routines and an MCP connection around it.",
+        "keyPoints": [
+          "Rules are checked every 15 minutes.",
+          "A Routine asks before each change by default."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Rules",
+              "Pauses, scales or edits ads when conditions are met"
+            ],
+            [
+              "Stage",
+              "Launches creative tests across accounts, now or on a schedule"
+            ],
+            [
+              "Routines",
+              "Saved AI tasks that run on a schedule or on demand"
+            ],
+            [
+              "Birch MCP",
+              "Builds and edits rules from an outside AI tool"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Two published plans and a custom one, with price set by monthly ad spend across all connected accounts and a 14-day trial without a card.",
+        "keyPoints": [
+          "The page opens on a $10K monthly spend setting.",
+          "Annual billing is offered as one month free.",
+          "Both published plans say no overages apply.",
+          "Automated rules, the headline feature, start on Pro."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Monthly",
+            "Per month, billed annually"
+          ],
+          "rows": [
+            [
+              "Essential",
+              "$49",
+              "$45"
+            ],
+            [
+              "Pro (Most popular)",
+              "$99",
+              "$91"
+            ],
+            [
+              "Enterprise",
+              "Let's chat",
+              "Custom"
+            ]
+          ]
+        },
+        "gaps": [
+          "Prices at spend levels above the default were not read."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The cheap plan leaves out automated rules, so the product the homepage sells starts one rung up at the plan marked Most popular.",
+        "keyPoints": [
+          "A spend selector sits above the plan cards.",
+          "Pro includes a free version of Stage; Enterprise raises the limit.",
+          "Use cases and case studies stand in for a long feature table."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "One typeface and pill buttons across a dark homepage and a white pricing page.",
+        "keyPoints": [
+          "TT Commons Pro with a 106px home headline.",
+          "Yellow #ffe243 is the accent on both pages.",
+          "Judged from measured styles only; no screenshots were viewed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Proof is platform partnerships, usage volume and named case studies.",
+        "keyPoints": [
+          "Claims 15,000+ clients, $2B annual ad spend and 240M automated actions per year.",
+          "Loop Earplugs case: 90 hours saved monthly."
+        ],
+        "gaps": [
+          "No company or team page was surveyed."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Start free trial' is the homepage button and the pricing page repeats it as 'Try for free', stating 14 days and no credit card. This lite survey did not open the signup form, so what it asks for was not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Names the job: launch more, spend smarter and stop losing nights to campaign execution.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Example prompts, rule conditions and MCP setup steps are shown logged out.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Monthly and annual prices, spend basis and trial terms are published.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Rules, launching, routines and MCP all serve ad operations.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Public MCP server and integrations; no API reference surveyed.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup form not opened.",
+      "step": null
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Platform partner status, client count and named cases.",
+      "step": 2
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Headline states ad automation and who it is for.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Cases give hours saved; the '3× faster scaling' figure has no baseline on the page.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Trial first, demo second.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Two clear plans plus custom, with no overages.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Spend-scaled price, annual discount and a feature step to Pro.",
+      "step": 2
+    },
+    "system_coherence": {
+      "score": 4,
+      "evidence": "Same typeface, accent and button shape on home and pricing.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "An established rules tool repositioning so that a buyer's AI assistant can run it. The pricing is easy to read and the AI connection is explained step by step.",
+    "pros": [
+      "Setup steps for connecting an AI tool are public.",
+      "Says that an automation asks before changing anything by default.",
+      "No overages is stated on each plan."
+    ],
+    "cons": [
+      "The headline feature is missing from the entry plan.",
+      "Large usage numbers carry no date or source."
+    ],
+    "howItSells": "Leads with time saved for ad teams, shows the work being done by prompt, then offers a card-free trial.",
+    "copy": [
+      "Publish the exact steps for connecting your product to the AI tool the buyer already uses.",
+      "Say in plain words that automated changes wait for approval."
+    ],
+    "avoid": [
+      "Selling automation on the homepage and leaving it out of the cheapest plan without saying so there."
+    ],
+    "tactics": [
+      "social_proof",
+      "risk_reversal"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What the signup form asks for.",
+      "Prices at higher ad spend."
+    ],
+    "hypothesis": {
+      "statement": "Noting on the Essential card that automated rules start on Pro will cut trial users who leave after picking the wrong plan.",
+      "metric": "Trial-to-paid conversion",
+      "guardrail": "Share of paid signups choosing Essential",
+      "decisionRule": "Keep it if conversion rises and total paid signups do not fall."
+    }
+  },
+  "claims": [
+    {
+      "text": "15,000+ clients trust Birch.",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "No overages apply",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Birch is an official partner of the platforms you advertise on",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}
