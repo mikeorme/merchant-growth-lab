@@ -1,0 +1,404 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Madgicx sells itself as an AI marketer and media buyer built only for Meta (Facebook and Instagram) ads. The pricing page uses an older, broader label, 'Ecom Ad Cloud'.",
+    "keyPoints": [
+     "Homepage promise: find wasted spend, create fresh ads and see what's working, with optimization, creative and reporting together.",
+     "Why Madgicx page: Ads Manager gives metrics and controls; Madgicx adds account recommendations, creative analysis and prepared reports to decide what to change.",
+     "Pricing page calls it 'the first Ecom Ad Cloud' and says it replaces 45+ competitors' point solutions.",
+     "The analytics page lists Google Ads, Google Analytics 4, Shopify, TikTok and Klaviyo as connected sources, wider than the Meta-only pitch."
+    ],
+    "gaps": [
+     "The About page was in the navigation but not surveyed."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "Three product areas on the homepage (Optimization, AI Ads & Creative, Analytics) plus a long list of older named tools such as Ad Launcher and Audience Studio.",
+    "keyPoints": [
+     "Optimization: spots wasted spend and scaling opportunities, shows what to change and why, and makes changes the user approves.",
+     "Creative Insights is a separate add-on to a plan, not part of the base subscription.",
+     "Resources nav lists AI agents (Ads Rotation, Creative Refresh, Ad Fatigue detector) and a Facebook Ads MCP; these pages were not opened."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Optimization",
+       "AI media buyer that flags wasted spend and scaling chances"
+      ],
+      [
+       "Analytics",
+       "Dashboard of revenue, ad spend, ROAS and acquisition cost; One-Click Report with client-ready templates"
+      ],
+      [
+       "Creative Insights",
+       "Creative analytics: where an ad loses people, what winners share, which ad set funds it"
+      ],
+      [
+       "Ads Launcher",
+       "Combine top creatives and copy into new ads; save pre-set ad clusters"
+      ],
+      [
+       "Tracking Pro",
+       "Advanced tracking and attribution per connected account"
+      ]
+     ]
+    },
+    "gaps": [
+     "Optimization and the agent tools were not opened as pages."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "One plan, Madgicx Pro Complete, priced by the advertiser's monthly ad spend and by billing period, with a 7-day free trial. Two add-ons are priced separately.",
+    "keyPoints": [
+     "Start at $45 a month for under $1K of monthly ad spend; the quarterly and annual columns lower it.",
+     "Ad spend above $30K shows 'See price inside the app'.",
+     "Tracking Pro is $49 a month and Creative Insights is $79 a month, each more than the entry plan price.",
+     "The trial is offered as 'Try 100% free for 7 days', with a free trial extension if there are no results."
+    ],
+    "table": {
+     "columns": [
+      "Monthly ad spend",
+      "Billed monthly",
+      "Billed quarterly",
+      "Billed annually"
+     ],
+     "rows": [
+      [
+       "Less than $1K",
+       "$45",
+       "$38",
+       "$32"
+      ],
+      [
+       "$1K - $2.5K",
+       "$99",
+       "$84",
+       "$69"
+      ],
+      [
+       "$2.5K - $5K",
+       "$119",
+       "$101",
+       "$83"
+      ],
+      [
+       "$5K - $10K",
+       "$129",
+       "$110",
+       "$90"
+      ],
+      [
+       "$10K - $20K",
+       "$229",
+       "$195",
+       "$160"
+      ],
+      [
+       "$20K - $30K",
+       "$329",
+       "$280",
+       "$230"
+      ],
+      [
+       "$30K+",
+       "See price inside the app",
+       "",
+       ""
+      ]
+     ]
+    },
+    "gaps": [
+     "No price for the top spend band.",
+     "The cost of the plan plus both add-ons is never shown together."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "Madgicx prices on a spend-based ladder, so the buyer pays more as they spend more, and anchors the trial as the entry offer. Add-ons are the upsell path.",
+    "keyPoints": [
+     "One plan card with a spend selector replaces tiers: the price tracks the buyer's own ad budget.",
+     "Billing toggle (monthly, quarterly, annual) discounts the same plan; quarterly and annual percentages carry over to the Tracking Pro add-on.",
+     "Entry offer is the 7-day trial, repeated on the homepage, pricing page, blog and product pages.",
+     "Add-ons (Tracking Pro, Creative Insights) are the upsell path and are sold as extras on the plan.",
+     "Tools for the merchant's own ads: Ads Launcher saves ad clusters and Creative Insights groups ads as winner, loser or testing. These merchandise ads, not a store catalogue."
+    ],
+    "gaps": [
+     "No sign of store catalogue, collections or promotions tooling; Madgicx is an ad tool, not a storefront."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "A SaaS app behind Cloudflare with Google Tag Manager and the Meta pixel on the marketing site. No public API reference was surveyed, though a Facebook Ads MCP is listed.",
+    "keyPoints": [
+     "Marketing site is served through Cloudflare; Google Tag Manager dataLayer is present.",
+     "Page scripts load from connect.facebook.net, Google Tag Manager, DoubleClick and jsDelivr.",
+     "Integrations shown on the analytics page: Meta Ads, Google Ads, Google Analytics 4, Shopify, TikTok and Klaviyo.",
+     "Tracking Pro describes server-to-server tracking and enhanced conversions with Facebook Click ID support."
+    ],
+    "gaps": [
+     "No developer docs, public API or webhooks were found in the survey.",
+     "The Facebook Ads MCP page was not opened."
+    ]
+   },
+   {
+    "id": "design",
+    "title": "Design",
+    "summary": "The homepage and pricing page look like two different sites: a light page with Arial and monospace type, and a dark purple page with a different typeface.",
+    "keyPoints": [
+     "Homepage: Arial/monospace type, 66px headline, white and cream backgrounds, buttons with 40px corners.",
+     "Pricing page: Aeonik Pro/Proxima nova type, 56px headline, near-black #040114 background, lilac #cab7ff accent and 60px button corners.",
+     "The Ad Launcher page uses older copy ('Launch Hundreds of Winning Facebook Ads in an Instant') and a testimonial block unlike the newer pages.",
+     "Merchants get report templates and white-labeling mentions for agencies; no theme or brand-kit control was surveyed.",
+     "Judged from measured page text and styles only; no screenshots were viewed."
+    ],
+    "gaps": [
+     "Mobile, dark mode and motion were not assessed."
+    ]
+   },
+   {
+    "id": "company",
+    "title": "Company presentation",
+    "summary": "A customer-proof-led story: 30 case studies and a mix of testimonials and reported results, with caveats that outcomes vary.",
+    "keyPoints": [
+     "Case study library has 30 stories: 19 brands and 11 agencies.",
+     "Featured story reports +70% revenue and 4× return on ad spend for a biker apparel brand, stated as reported in the case study.",
+     "Why Madgicx page shows a 37% lower customer acquisition cost for Wizerlink, an agency, in 2024.",
+     "Pricing page claims 'Join 200,000+ successful advertisers' with no source.",
+     "Case study page states 'Results as reported in each study. Individual outcomes vary'."
+    ],
+    "gaps": [
+     "No leadership, funding or headcount information in the surveyed pages."
+    ]
+   }
+  ]
+ },
+ "signupPath": "'Try for free' and 'Start free trial' both open app.madgicx.com/auth/signup, titled 'The SuperApp for Meta Advertisers'. The page offers 'Continue with Google' or 'Sign up with Email', says 'Start your 7-day free trial', and has a line saying registering means agreeing to the terms of use. It is a signup page with an email option, but no fields were entered and the next step was not seen. Whether a card is asked for was not reached.",
+ "signupEnd": "Button 'Try for free' led to the app signup page with Google and email options, a 7-day trial heading and a terms-of-use consent line. Fields beyond the email option and any card ask were not reached.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Homepage names the job: find wasted spend, create fresh ads and see what's working for Meta ads.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Sample reports and dashboards are described on the product pages; the real app is behind signup.",
+   "step": 3
+  },
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Full ad-spend price grid by billing period and add-on prices published; the top spend band is hidden.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 3,
+   "evidence": "Three headline areas plus many older named tools; fit between them is unclear.",
+   "step": 1
+  },
+  "platform_depth": {
+   "score": null,
+   "evidence": "No API reference or extension model was surveyed.",
+   "step": null
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Capture stops at the signup page.",
+   "step": null
+  },
+  "friction": {
+   "score": 4,
+   "evidence": "One click from the home page to a signup page with Google or email.",
+   "step": 10
+  },
+  "trust": {
+   "score": 3,
+   "evidence": "Named case studies and review counts are shown, but the 200,000+ figure is unsourced.",
+   "step": 2
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "No error or empty states reached.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not tested.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 4,
+   "evidence": "'The AI Marketer. Built for Meta ads.' is clear in a few seconds.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "Case studies carry specific results with a stated caveat; the pricing page testimonials and advertiser count have no source.",
+   "step": 5
+  },
+  "persuasion_integrity": {
+   "score": 3,
+   "evidence": "Trial repeated everywhere, plus a pop-up style 'You scrolled so far. You want this. Trust us.' prompt.",
+   "step": 7
+  },
+  "cta_logic": {
+   "score": 4,
+   "evidence": "Start free trial is the primary action on each page and leads to the same signup.",
+   "step": 10
+  },
+  "company_narrative": {
+   "score": 2,
+   "evidence": "Home says Meta-only AI marketer; pricing says 'Ecom Ad Cloud' replacing 45+ competitors; the Ad Launcher page uses older Facebook-era copy.",
+   "step": 2
+  },
+  "offer_packaging": {
+   "score": 3,
+   "evidence": "One plan scaled by ad spend, with two add-ons; the combined cost is not shown.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 4,
+   "evidence": "Spend-based ladder, billing-period discounts, trial entry offer and add-on upsells form a clear path.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "The survey shows ad tools, not catalogue or storefront merchandising.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "Judged from styles only; no screenshots viewed.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": 2,
+   "evidence": "Home and pricing differ in typeface (Arial vs Aeonik Pro), background, headline size and button corners.",
+   "step": 2
+  },
+  "merchant_design_control": {
+   "score": 3,
+   "evidence": "Report templates and white-labeling are mentioned for agencies; no theme tooling surveyed.",
+   "step": 3
+  }
+ },
+ "read": {
+  "summary": "A Meta-ads specialist whose pricing is the sharpest part of the site: a published grid that scales with ad spend. The brand story and visual system drift between pages.",
+  "pros": [
+   "Price grid is public, by spend band and billing period.",
+   "One trial offer repeated on every page and one signup path.",
+   "Case studies carry specific reported results with a caveat that outcomes vary."
+  ],
+  "cons": [
+   "Add-ons of $49 and $79 a month cost more than the $45 entry price and are not totaled anywhere.",
+   "'AI Marketer for Meta' and 'Ecom Ad Cloud' describe the product differently.",
+   "Home and pricing pages look like different sites.",
+   "The 200,000+ advertiser count has no source."
+  ],
+  "howItSells": "Sells a low-risk trial and a price that rises only as the buyer's ad spend rises, then adds creative and tracking add-ons on top. Social proof is case-study results and testimonials.",
+  "copy": [
+   "Tie price to the customer's own spend, so the first rung feels cheap.",
+   "Say that results are as reported and individual outcomes vary next to the numbers."
+  ],
+  "avoid": [
+   "Two product names for one product on different pages.",
+   "A price page that omits what the common add-ons cost together."
+  ],
+  "tactics": [
+   "commitment_ladder",
+   "social_proof",
+   "risk_reversal"
+  ],
+  "confidence": "medium",
+  "unknowns": [
+   "Whether a card is asked for at signup.",
+   "What the full plan plus add-ons costs for a typical store.",
+   "How the app looks after login.",
+   "Mobile experience."
+  ],
+  "hypothesis": {
+   "statement": "Showing a 'plan plus Creative Insights plus Tracking Pro' total beside the spend selector will raise paid conversion after the trial among accounts above $1K ad spend.",
+   "metric": "Trial-to-paid conversion rate",
+   "guardrail": "Add-on attach rate and refund or chargeback rate",
+   "decisionRule": "Ship if trial-to-paid rises by a pre-agreed margin over four weeks and the add-on attach rate does not fall."
+  },
+  "subjects": {
+   "merchandising": {
+    "summary": "A spend-scaled ladder with a trial entry and add-on upsells. The packaging is clear; the all-in cost is not.",
+    "pros": [
+     "Price tracks the buyer's ad spend.",
+     "Billing-period discounts are shown for each band."
+    ],
+    "cons": [
+     "Add-ons are priced above the entry plan and not totaled.",
+     "No store merchandising tools; this is an ad product."
+    ]
+   },
+   "design": {
+    "summary": "Two visual systems: a light, Arial-led homepage and a dark, purple pricing page. Older product pages differ again.",
+    "pros": [
+     "Each page has one clear primary action."
+    ],
+    "cons": [
+     "Different typefaces, backgrounds and button shapes between home and pricing.",
+     "Ad Launcher page uses older copy."
+    ]
+   }
+  }
+ },
+ "claims": [
+  {
+   "text": "Madgicx is the first Ecom Ad Cloud, providing you with all the tools you need to drive kickass ROAS.",
+   "verdict": "unsupported",
+   "step": 2,
+   "evidenceStep": null
+  },
+  {
+   "text": "Join 200,000+ successful advertisers",
+   "verdict": "unsupported",
+   "step": 2,
+   "evidenceStep": null
+  },
+  {
+   "text": "Try 100% free for 7 days. Cancel Anytime",
+   "verdict": "plausible",
+   "step": 2,
+   "evidenceStep": 10
+  },
+  {
+   "text": "Results as reported in each study. Individual outcomes vary",
+   "verdict": "proven",
+   "step": 5,
+   "evidenceStep": 5
+  },
+  {
+   "text": "Did 30x ROAS with 300k in revenue in month 1.",
+   "verdict": "unsupported",
+   "step": 2,
+   "evidenceStep": null
+  },
+  {
+   "text": "a 25% reduction in cost per sale, no mean feat",
+   "verdict": "unsupported",
+   "step": 8,
+   "evidenceStep": null
+  }
+ ]
+}
