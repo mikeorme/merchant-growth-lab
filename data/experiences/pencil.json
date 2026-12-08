@@ -1,0 +1,734 @@
+{
+  "id": "pencil",
+  "name": "Pencil",
+  "category": "ads-management",
+  "url": "https://www.trypencil.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-08",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://app.trypencil.com/signup?plan_id=basic-monthly-14&_gl=1*15yxd4x*_gcl_au*MjQ1NzQ3MjM4LjE3OTY3MzIwNTU.",
+    "clicks": 1,
+    "from": "home",
+    "fields": [],
+    "alternatives": [
+      "Sign up with Google",
+      "Sign up with Email"
+    ],
+    "submit": [
+      "Sign up with Google",
+      "Sign up with Email"
+    ],
+    "consent": [],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Pencil — The AI Operating System for Marketing",
+      "url": "https://trypencil.com/",
+      "screenshot": "shots/pencil/step-1.webp",
+      "textFile": "data/captures/pencil/page-1.txt",
+      "elapsedMs": 7305,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Marketing hasan AI.operating system now",
+        "h2: Proven across global brands",
+        "h2: Every Model. One Platform. Zero Lock-In",
+        "h2: Built for enterprise procurement trusted by global legal teams",
+        "h3: SOC 2 Type II",
+        "h3: No-Train Policy",
+        "h3: Full IP Ownership",
+        "h3: Data compliance",
+        "h3: Role-based access",
+        "h3: Brand Safety",
+        "h2: Latest case studies",
+        "h3: Salomon Created 1,000+ Creatives Without a Shoot",
+        "h2: The Engine of Your AI Strategy",
+        "h2: Latest content",
+        "h3: Pencil Launches Scribble to Orchestrate AI for Marketers",
+        "h3: Your Share of Model Sets Your Growth",
+        "h3: Pencil and GWI Launch Insights Agent",
+        "h3: Oliver Wins Samsung LATAM with Pencil"
+      ],
+      "ctas": [
+        "Talk to Sales",
+        "Book a Demo",
+        "Sign Up"
+      ],
+      "prices": [
+        "growth. Book a Demo Proven across global brands 33% cut-down in costs producing 46K AI assets Double",
+        "I assets Doubled production speed in 24 markets 26% less spent on content built for hiring at scale",
+        "less spent on content built for hiring at scale 33% leaner production costs in 1 year Every Model. O"
+      ],
+      "description": "Marketing has an AI operating system. Pencil aggregates every AI model, enforces enterprise governance, and turns production savings into media growth.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Geist",
+            "body": "Ibmplexmono",
+            "distinct": [
+              "Geist",
+              "Ibmplexmono"
+            ]
+          },
+          "h1Px": 95,
+          "bodyPx": 16,
+          "bodyLineHeight": "23.4px",
+          "backgrounds": [
+            "#0c0b02",
+            "#f4f4ef",
+            "#000000",
+            "#fff310"
+          ],
+          "accents": [
+            "#0c0b02",
+            "#fff310"
+          ],
+          "textColor": "#0c0b02",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 51,
+          "videos": 2,
+          "svgs": 70,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9372,
+          "domNodes": 1585,
+          "domContentLoadedMs": 1718,
+          "loadMs": 2453
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 52
+        }
+      },
+      "mobileScreenshot": "shots/pencil/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing — Plans for Teams & Enterprise | Pencil",
+      "url": "https://trypencil.com/pricing",
+      "screenshot": "shots/pencil/step-2.webp",
+      "textFile": "data/captures/pencil/page-2.txt",
+      "elapsedMs": 14856,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Simple, scalable AI pricing",
+        "h2: Growth",
+        "h3: Pro Add-ons",
+        "h3: Custom pricing",
+        "h2: Frequently asked questions"
+      ],
+      "ctas": [
+        "Talk to Sales",
+        "Book a Demo",
+        "Sign Up"
+      ],
+      "prices": [
+        "with Pencil Monthly Billing Annual Billing save 20% Core For solo entrepreneurs $ 14 per month, bi",
+        "al Billing save 20% Core For solo entrepreneurs $ 14 per month, billed monthly 50 generations per mo",
+        "pace Chat support Growth For fast-growing teams $ 55 per month, billed monthly 250 generations per m"
+      ],
+      "description": "See Pencil's pricing and plans for teams and enterprises — double ad performance and cut production costs with AI. Compare tiers and book a demo.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Geist",
+            "body": "Geist",
+            "distinct": [
+              "Geist",
+              "Ibmplexmono"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "20.8px",
+          "backgrounds": [
+            "#fefefe",
+            "#191915",
+            "#0c0b02",
+            "#f4f4ef"
+          ],
+          "accents": [],
+          "textColor": "#0c0b02",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 1,
+          "videos": 0,
+          "svgs": 23,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4599,
+          "domNodes": 1242,
+          "domContentLoadedMs": 343,
+          "loadMs": 1472
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [
+            "save 20%",
+            "Most Popular"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 48
+        }
+      },
+      "mobileScreenshot": "shots/pencil/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "AI Workflows — Brief to Finished Ads in Minutes | Pencil",
+      "url": "https://trypencil.com/workflows",
+      "screenshot": "shots/pencil/step-3.webp",
+      "textFile": "data/captures/pencil/page-3.txt",
+      "elapsedMs": 22111,
+      "clicks": 0,
+      "via": "nav: Workflows",
+      "headings": [
+        "h1: Connect your Steps.",
+        "h2: Bring order to your work",
+        "h3: One freeform surface",
+        "h3: Structure that scales",
+        "h3: Everything one click away",
+        "h3: Work together in context",
+        "h2: Set up your workspace in minutes",
+        "h2: Work across your project in one place",
+        "h2: Review and align in one place",
+        "h2: Built to work with",
+        "h3: Full Creative Control",
+        "h3: Structure that Scales",
+        "h3: Your AI creative teammates"
+      ],
+      "ctas": [
+        "Talk to Sales",
+        "Book a Demo",
+        "Sign Up"
+      ],
+      "prices": [],
+      "description": "Chain agents into visual, repeatable workflows. Brief to finished ads in minutes with AI-powered automation. Scale content across markets instantly.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Geist",
+            "body": "Geist",
+            "distinct": [
+              "Geist",
+              "Ibmplexmono"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "20.8px",
+          "backgrounds": [
+            "#fefefe",
+            "#0c0b02",
+            "#f4f4ef",
+            "#191915"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 23,
+          "videos": 0,
+          "svgs": 24,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6029,
+          "domNodes": 931,
+          "domContentLoadedMs": 326,
+          "loadMs": 824
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 50
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Integrations | Pencil",
+      "url": "https://trypencil.com/integrations",
+      "screenshot": "shots/pencil/step-4.webp",
+      "textFile": "data/captures/pencil/page-4.txt",
+      "elapsedMs": 26818,
+      "clicks": 0,
+      "via": "nav: Integrations",
+      "headings": [
+        "h1: Every model. One platform.",
+        "h2: Pick your stack",
+        "h1: Monotype",
+        "h1: Adobe Workfront Integration",
+        "h1: Orange Logic",
+        "h1: Campaign Manager 360 (CM360)",
+        "h1: Display & Video 360 (DV360)",
+        "h1: YouTube",
+        "h1: Google Ads",
+        "h1: LinkedIn Ads",
+        "h1: TikTok Ads",
+        "h1: Meta (Facebook & Instagram Ads)",
+        "h1: Bynder",
+        "h1: Target",
+        "h1: Adobe AEM",
+        "h1: Foreplay.co",
+        "h1: GWI Consumer Research",
+        "h2: Open garden, not a walled one.",
+        "h3: Walled garden",
+        "h3: Pencil open garden"
+      ],
+      "ctas": [
+        "Talk to Sales",
+        "Book a Demo",
+        "Sign Up"
+      ],
+      "prices": [],
+      "description": "Connect Pencil with every leading AI model and publish directly to Google Ads, Facebook & Instagram. One platform, unlimited flexibility.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Geist",
+            "body": "Geist",
+            "distinct": [
+              "Geist",
+              "Ibmplexmono"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "23.4px",
+          "backgrounds": [
+            "#0c0b02",
+            "#fefefe",
+            "#f4f4ef",
+            "#191915"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 39,
+          "videos": 0,
+          "svgs": 15,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4497,
+          "domNodes": 1052,
+          "domContentLoadedMs": 259,
+          "loadMs": 1586
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "Coming Soon"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 61
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "signup",
+      "title": "Sign Up | Pencil",
+      "url": "https://app.trypencil.com/signup?plan_id=basic-monthly-14&_gl=1*15yxd4x*_gcl_au*MjQ1NzQ3MjM4LjE3OTY3MzIwNTU.",
+      "screenshot": "shots/pencil/step-5.webp",
+      "textFile": "data/captures/pencil/page-5.txt",
+      "elapsedMs": 10502,
+      "clicks": 1,
+      "via": "click: \"Sign Up\"",
+      "headings": [],
+      "ctas": [
+        "app.trypencil.com",
+        "pro.trypencil.com",
+        "Sign up with Google",
+        "Sign up with Email"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Geist",
+            "distinct": [
+              "Geist"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#141312",
+            "#1f1e1c",
+            "#fff310",
+            "#000000"
+          ],
+          "accents": [
+            "#fff310"
+          ],
+          "textColor": "#a39f95",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 40,
+          "images": 6,
+          "videos": 2,
+          "svgs": 3,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 487,
+          "domContentLoadedMs": 2375,
+          "loadMs": 2375
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 8
+        }
+      },
+      "form": {
+        "fields": [],
+        "alternatives": [
+          "Sign up with Google",
+          "Sign up with Email"
+        ],
+        "submit": [
+          "Sign up with Google",
+          "Sign up with Email"
+        ],
+        "consent": [],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "The Platform",
+      "href": "https://trypencil.com/the-platform",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "For Enterprise",
+      "href": "https://trypencil.com/ai-for-enterprise",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Scribble",
+      "href": "https://trypencil.com/scribble",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://trypencil.com/integrations",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Workflows",
+      "href": "https://trypencil.com/workflows",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Canvas",
+      "href": "https://trypencil.com/canvas",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Content Hub",
+      "href": "https://trypencil.com/content-hub",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Articles",
+      "href": "https://trypencil.com/blog/articles",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "News",
+      "href": "https://trypencil.com/blog/news",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://trypencil.com/blog/case-studies",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "The Help Center",
+      "href": "https://help.trypencil.com/en/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://trypencil.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Community",
+      "href": "https://trypencil.com/community",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Release Notes",
+      "href": "https://trypencil.com/resources/release-notes",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Careers",
+      "href": "https://trypencil.com/careers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "The Trust Center",
+      "href": "https://trust.trypencil.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Talk to Sales",
+      "href": "https://trypencil.com/contact-sales",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Book a Demo",
+      "href": "https://trypencil.com/contact",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sign Up",
+      "href": "https://app.trypencil.com/signup?plan_id=basic-monthly-14&_gl=1*trtawq*_up*MQ..*_ga*MTQ4MzQ0MzY3Ni4xNzUwMDAwMzcz*_ga_E580DTEBCD*czE3NTAwMDAzNzEkbzEkZzEkdDE3NTAwMDAzNzkkajUyJGwwJGgw",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": "Webflow",
+    "scriptHosts": [
+      "scripts.clarity.ms",
+      "js-eu1.hscollectedforms.net",
+      "js-eu1.hs-analytics.net",
+      "js-eu1.hs-banner.com",
+      "snap.licdn.com",
+      "www.googletagmanager.com",
+      "www.clarity.ms",
+      "widget.intercom.io",
+      "ajax.googleapis.com",
+      "cdn.intellimize.co",
+      "api.consentpro.com",
+      "js-eu1.hs-scripts.com",
+      "www.clickcease.com",
+      "challenges.cloudflare.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer",
+      "Segment analytics"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.trypencil.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Pencil publishes two self-serve monthly plans and a custom enterprise tier, with a 20% annual discount. Plans are metered by AI generations.",
+        "keyPoints": [
+          "Core is $14 a month for 50 generations, for solo entrepreneurs.",
+          "Growth is $55 a month for 250 generations, marked Most Popular.",
+          "Pro is custom priced with unlimited generations and a demo route.",
+          "Annual billing shows 'save 20%'."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price and allowance"
+          ],
+          "rows": [
+            [
+              "Core",
+              "$14 per month, 50 generations"
+            ],
+            [
+              "Growth",
+              "$55 per month, 250 generations"
+            ],
+            [
+              "Pro",
+              "Custom pricing, unlimited generations"
+            ]
+          ]
+        },
+        "gaps": [
+          "Cost per generation across models was not stated on the page."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A three-step ladder: two self-serve tiers where the middle one is flagged Most Popular, then a sales-led Pro tier with add-ons and services.",
+        "keyPoints": [
+          "Growth carries the Most Popular badge and 'lower generations cost'.",
+          "Annual toggle shows 'save 20%'.",
+          "Pro Add-ons and custom solutions are sold through a demo."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The Sign Up nav button led to app.trypencil.com/signup, a method chooser rather than an account form. It offers Sign up with Google or Sign up with Email, and a consent line saying a paid subscription will charge a card or invoice and fees may vary with usage. A cookie consent panel opened first. Nothing was entered and the email form was not opened.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home promises an AI operating system for marketing that turns production savings into media growth.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Workflows and integrations pages describe capability; no live demo in captured text.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Two plans priced, Pro custom, generation counting explained only in an FAQ link.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Lite survey; products not fully itemized.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "No API docs surveyed.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Flow stops at the signup chooser.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click from pricing to a chooser with Google or email.",
+      "step": 5
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Home lists SOC 2 Type II, No-Train Policy and full IP ownership; pricing quotes named brand executives.",
+      "step": 1
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "'AI operating system' is broad; sub-lines clarify model aggregation.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Home gives figures such as 33% cost cut; customer attribution is partial.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three tiers with a Most Popular badge and annual discount.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "Pencil sells AI ad generation as metered plans from $14 a month and gates enterprise terms behind a demo. The pricing ladder is clear; the unit being sold, a generation, is explained last.",
+    "pros": [
+      "Entry price of $14 is public.",
+      "Middle tier is flagged Most Popular.",
+      "Governance claims are listed as headings."
+    ],
+    "cons": [
+      "Generation counting is in an FAQ, not next to the prices.",
+      "Signup note says fees may vary with usage."
+    ],
+    "howItSells": "Sells enterprise safety and savings on the home page, then offers a self-serve entry price on pricing.",
+    "copy": [
+      "Show the allowance next to each price."
+    ],
+    "avoid": [
+      "Defining the billing unit only in the FAQ."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What a generation costs by model",
+      "Email form fields"
+    ],
+    "hypothesis": {
+      "statement": "Placing the generation allowance next to each price will raise Core-to-Growth upgrades.",
+      "metric": "Core to Growth upgrade rate within 30 days",
+      "guardrail": "Support tickets about billing",
+      "decisionRule": "Ship if upgrades rise over two weeks and billing tickets do not."
+    }
+  },
+  "claims": [
+    {
+      "text": "33% cut-down in costs producing 46K AI assets",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Join 35,000+ teams making 2,000,000+ ads with Pencil",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

@@ -1,0 +1,55 @@
+{
+  "dossier": {"sections": [
+    {"id":"positioning","title":"Positioning","summary":"Albert sells itself as an autonomous AI colleague that runs paid search, social and programmatic campaigns inside a brand's existing ad accounts. The pitch is about taking work off the marketer, not about a new dashboard.","keyPoints":["Home headline: a 'self-learning digital marketing ally'.","Three named problems it solves: 24/7 optimization, 'Moneyball Media' across channels, and personalization at scale.","Claims it covers 90% of the biddable universe.","A new Agnostic DSP banner extends the pitch to display, video, audio, CTV, in-app and DOOH."],"gaps":["No merchant or ecommerce store segment is addressed; the buyer is an advertiser, agency or consultancy."]},
+    {"id":"offerings","title":"Products and offerings","summary":"One core product, Albert, which plans, builds, optimizes and reports on campaigns, plus a newly announced Agnostic DSP for programmatic buying.","keyPoints":["Product page lists four task groups: Plan, Build, Optimize, Report.","Described as a collection of over 200 different skills.","The DSP starts from a brief and an AI media planner builds the plan for approval."],"table":{"columns":["Product","What it does"],"rows":[["Albert (Social & Search)","Autonomously allocates budget, optimizes creative and evolves campaigns across paid search, social and programmatic"],["Agnostic DSP","Runs programmatic across display, video, audio, CTV, in-app and DOOH from one dashboard"],["Creative optimization","Optimizes ad creative from real-time performance"]]},"gaps":["Supported ad platforms are named only in blog text."]},
+    {"id":"pricing","title":"Pricing","summary":"No prices are published. The pricing page is a quote form keyed to the buyer's yearly advertising budget.","keyPoints":["Page text says to contact the company for a customized pricing plan.","Form asks company type: advertiser/brand, agency or consultancy.","Budget bands offered: $100k-$500k, $500k-$2.5M, $2.5M-$10M and Over $10M.","The smallest band implies the product is not aimed at small advertisers."],"gaps":["No plan names, fees or trial terms."]},
+    {"id":"merchandising","title":"Merchandising","summary":"Albert merchandises itself through a single estimate request rather than tiers. It gives merchants no catalogue tools; its relevant feature is automated ad creative variation.","keyPoints":["One offer: request an estimate, segmented by budget band.","No tiers, anchors, add-ons or entry offer on the pricing page.","Product page lists 'Ad Variations' under Plan and Creative under Report.","Not shown: catalogue, collections, search or recommendation tooling."]},
+    {"id":"platform","title":"Technical platform","summary":"No developer docs or API reference appeared in the survey. The site itself is a WordPress build.","keyPoints":["Site generator reported as WordPress, served from AmazonS3.","The product is described as plugging into an existing tech stack; no integration list was found.","Tracking scripts: Google Tag Manager and Google Analytics."],"gaps":["No API, SDK or docs pages in the nav."]},
+    {"id":"design","title":"Design","summary":"Measured signals show a white page with blue and lime accents and one display typeface. No screenshots were viewed.","keyPoints":["Font measured: SharpSansDispNo1-Medium.","Backgrounds include #ffffff and #394cff; accents #ceff00 and #3949f9.","Pricing page body text measured at 10px.","Merchants get no design controls; this is an ad-buying product."],"gaps":["No screenshot review."]},
+    {"id":"company","title":"Company","summary":"Albert is owned by Zoomd and says so; the resources feed is thin and partly dated.","keyPoints":["About page: Albert by Zoomd (TSXV:ZOMD); acquired by Zoomd Technologies in 2022.","Careers page says it is not currently hiring.","Resources list blog posts dated 2023 and 2025 and a 2022 acquisition release."]}
+  ]},
+  "signupPath":"The capture found no signup button. Every call to action leads to a demo or estimate request, and the pricing page is a quote form asking company type and yearly advertising budget. No account form was reached and nothing was entered.",
+  "signupEnd":"No signup CTA found; the nearest path is the Request an Estimate form on the pricing page, which asks company type and budget band. No account creation, email box or consent line was seen.",
+  "scores":{
+    "jtbd_fit":{"score":4,"evidence":"Home names three advertiser jobs: 24/7 optimization, cross-channel performance, personalization at scale.","step":1},
+    "capability_visible":{"score":2,"evidence":"Product page lists task groups but no screens or demo are in the captured text.","step":3},
+    "pricing_transparency":{"score":1,"evidence":"Pricing page only offers a custom plan via an estimate form; no figures.","step":2},
+    "product_breadth":{"score":3,"evidence":"One core product plus a new DSP are described; the 200 skills are not itemized.","step":3},
+    "platform_depth":{"score":null,"evidence":"No docs or API pages were in the surveyed nav.","step":null},
+    "time_to_value":{"score":null,"evidence":"Home says 'Implement in weeks, not months' but no flow was observed.","step":null},
+    "friction":{"score":null,"evidence":"No signup flow reached.","step":null},
+    "trust":{"score":3,"evidence":"Case figures are given, but the customers are anonymized as 'a leading CPG marketer'.","step":1},
+    "mobile":{"score":null,"evidence":"Not assessed.","step":null},
+    "states":{"score":null,"evidence":"Not assessed.","step":null},
+    "a11y_basics":{"score":null,"evidence":"Not assessed.","step":null},
+    "value_prop_clarity":{"score":3,"evidence":"'Self-learning digital marketing ally' needs the sub-lines to explain what it does.","step":1},
+    "proof_quality":{"score":2,"evidence":"Results like 16.3% YouTube ROI are attributed to unnamed marketers.","step":1},
+    "persuasion_integrity":{"score":3,"evidence":"Standard superlatives ('the world's only marketing AI') with no comparison shown.","step":1},
+    "cta_logic":{"score":3,"evidence":"Learn more and Get a demo on home; pricing is an estimate form. No self-serve route.","step":2},
+    "company_narrative":{"score":3,"evidence":"Ownership by Zoomd is stated plainly; the blog feed shows items from 2022 to 2025 and no recent launches.","step":5},
+    "offer_packaging":{"score":1,"evidence":"No tiers, anchors or add-ons; one estimate form.","step":2},
+    "offer_architecture":{"score":2,"evidence":"Budget bands segment the quote request but no entry offer or upsell path is shown.","step":2},
+    "merchant_merch_tools":{"score":null,"evidence":"Not a merchandising product; ad variations only.","step":null},
+    "visual_craft":{"score":null,"evidence":"No screenshot viewed.","step":null},
+    "system_coherence":{"score":null,"evidence":"Measured signals only; no screenshot viewed.","step":null},
+    "merchant_design_control":{"score":null,"evidence":"Not applicable to the surveyed pages.","step":null}
+  },
+  "read":{
+    "summary":"An autonomous ad-buying pitch with no public price, no demo in the page text and anonymized proof. The surveyed pages tell a marketer what the product claims, not what it costs or looks like.",
+    "pros":["Home states three concrete advertiser problems.","The pricing form names budget bands, which tells a buyer the floor is $100k a year.","Ownership by Zoomd is stated plainly."],
+    "cons":["Case figures such as 16.3% and 800% have no named customer.","No self-serve route or trial.","Latest blog dates on the resources page are 2023 and 2025."],
+    "howItSells":"Sells autonomy and coverage: 'Autonomous', 'Cross-Channel', 'Fast Start', and a 90% claim, then routes every buyer to a demo or estimate form.",
+    "copy":["Segment the quote form by budget so the buyer self-qualifies."],
+    "avoid":["Case results with no named customer.","'World's only' claims with no comparison."],
+    "tactics":["authority"],
+    "confidence":"medium",
+    "unknowns":["Actual price","Integration list","What the product screens look like"],
+    "hypothesis":{"statement":"Naming one customer and the ad spend behind a headline result on the home page will raise demo requests from agencies.","metric":"Demo-request rate from home","guardrail":"Share of requests from the smallest budget band","decisionRule":"Keep if demo requests rise after two weeks and qualified share holds."},
+    "subjects":{"merchandising":{"summary":"The only packaging is a budget-banded estimate form; there is nothing to compare.","pros":["Budget bands pre-qualify buyers."],"cons":["No tiers or anchors."]},"design":{"summary":"Signals show a plain white page with blue and lime accents. No screenshot was reviewed.","pros":["Single display typeface measured."],"cons":["Pricing page body text measured at 10px."]}}
+  },
+  "claims":[
+    {"text":"Covers 90% of the biddable universe","verdict":"unsupported","step":1,"evidenceStep":null},
+    {"text":"Albert.AI improves YouTube ROI by 16.3% for a leading CPG marketer.","verdict":"plausible","step":1,"evidenceStep":null},
+    {"text":"AN INTELLIGENT COLLECTION OF OVER 200 DIFFERENT SKILLS","verdict":"unsupported","step":3,"evidenceStep":null}
+  ]
+}

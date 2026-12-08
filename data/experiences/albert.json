@@ -1,0 +1,732 @@
+{
+  "id": "albert",
+  "name": "Albert",
+  "category": "ads-management",
+  "url": "https://albert.ai",
+  "flow": "site survey",
+  "capturedAt": "2026-12-08",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Artificial Intelligence Marketing - Albert",
+      "url": "https://albert.ai/",
+      "screenshot": "shots/albert/step-1.webp",
+      "textFile": "data/captures/albert/page-1.txt",
+      "elapsedMs": 6579,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: is your self-learning digital marketing ally"
+      ],
+      "ctas": [
+        "Contact Us",
+        "LEARN MORE",
+        "EXPLORE THE AGNOSTIC DSP",
+        "GET A DEMO"
+      ],
+      "prices": [
+        "s in your paid search, social programmati Covers 90% of the biddable universe LEARN MORE NEW: ALBERT.",
+        "SEE IMPACT BLOG Albert.AI improves YouTube ROI by 16.3% for a leading CPG marketer. CPG breakfast food m",
+        "LOG Albert AI for Creative Optimization generates 800% Ad Spend Return With ad creative optimization su"
+      ],
+      "description": "Artificial Intelligence Marketing Platform",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "SharpSansDispNo1-Medium",
+            "body": "SharpSansDispNo1-Medium",
+            "distinct": [
+              "SharpSansDispNo1-Medium",
+              "SharpSansDisplayNo1",
+              "SharpSansDispNo1-Semibold",
+              "SharpSansDispNo1-Bold"
+            ]
+          },
+          "h1Px": 20,
+          "bodyPx": 18,
+          "bodyLineHeight": "25px",
+          "backgrounds": [
+            "#ffffff",
+            "#dcdcdc",
+            "#394cff",
+            "#00b4ff"
+          ],
+          "accents": [
+            "#ceff00",
+            "#3949f9"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 26,
+          "videos": 0,
+          "svgs": 10,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6329,
+          "domNodes": 574,
+          "domContentLoadedMs": 1883,
+          "loadMs": 2494
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 42
+        }
+      },
+      "mobileScreenshot": "shots/albert/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing - Albert",
+      "url": "https://albert.ai/pricing/",
+      "screenshot": "shots/albert/step-2.webp",
+      "textFile": "data/captures/albert/page-2.txt",
+      "elapsedMs": 12702,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Achieve more with Albert.ai",
+        "h2: Request an Estimate"
+      ],
+      "ctas": [
+        "Contact Us"
+      ],
+      "prices": [
+        "sultancy What is your yearly advertising budget? $100k-$500k $500k-$2.5M $2.5M-$10M Over $10M Leave th",
+        "cy What is your yearly advertising budget? $100k-$500k $500k-$2.5M $2.5M-$10M Over $10M Leave this fie",
+        "at is your yearly advertising budget? $100k-$500k $500k-$2.5M $2.5M-$10M Over $10M Leave this field emp",
+        "your yearly advertising budget? $100k-$500k $500k-$2.5M $2.5M-$10M Over $10M Leave this field empty",
+        "early advertising budget? $100k-$500k $500k-$2.5M $2.5M-$10M Over $10M Leave this field empty",
+        "advertising budget? $100k-$500k $500k-$2.5M $2.5M-$10M Over $10M Leave this field empty",
+        "g budget? $100k-$500k $500k-$2.5M $2.5M-$10M Over $10M Leave this field empty"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "SharpSansDispNo1-Medium",
+            "body": "SharpSansDispNo1-Medium",
+            "distinct": [
+              "SharpSansDispNo1-Medium",
+              "SharpSansDisplayNo1"
+            ]
+          },
+          "h1Px": 50,
+          "bodyPx": 10,
+          "bodyLineHeight": "18.4px",
+          "backgrounds": [
+            "#ffffff",
+            "#394cff",
+            "#2d2d2d",
+            "#efefef"
+          ],
+          "accents": [
+            "#3949f9"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 4,
+          "videos": 0,
+          "svgs": 3,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1319,
+          "domNodes": 266,
+          "domContentLoadedMs": 1242,
+          "loadMs": 1243
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 26
+        }
+      },
+      "mobileScreenshot": "shots/albert/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Product - Albert",
+      "url": "https://albert.ai/ai-marketing-software/",
+      "screenshot": "shots/albert/step-3.webp",
+      "textFile": "data/captures/albert/page-3.txt",
+      "elapsedMs": 19878,
+      "clicks": 0,
+      "via": "nav: Social & Search",
+      "headings": [],
+      "ctas": [
+        "Contact Us"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "SharpSansDispNo1-Medium",
+            "distinct": [
+              "SharpSansDispNo1-Medium",
+              "SharpSansDisplayNo1"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 18,
+          "bodyLineHeight": "26px",
+          "backgrounds": [
+            "#ffffff",
+            "#394cff",
+            "#00b4ff",
+            "#cccccc"
+          ],
+          "accents": [
+            "#3949f9"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 13,
+          "videos": 0,
+          "svgs": 5,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4162,
+          "domNodes": 567,
+          "domContentLoadedMs": 336,
+          "loadMs": 516
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 27
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "company",
+      "title": "About Us - Albert",
+      "url": "https://albert.ai/about-us/",
+      "screenshot": "shots/albert/step-4.webp",
+      "textFile": "data/captures/albert/page-4.txt",
+      "elapsedMs": 24048,
+      "clicks": 0,
+      "via": "nav: About Us",
+      "headings": [],
+      "ctas": [
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "Meet Albert's leadership team: we strive to improve marketers' quality of life and build a future where an autonomous colleague works alongside humans.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "SharpSansDispNo1-Medium",
+            "distinct": [
+              "SharpSansDispNo1-Medium",
+              "SharpSansDisplayNo1",
+              "SharpSansDisplayNo1-Semibold"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 13,
+          "bodyLineHeight": "18px",
+          "backgrounds": [
+            "#ffffff",
+            "#2d2d2d",
+            "#394cff",
+            "#ceff00"
+          ],
+          "accents": [
+            "#3949f9",
+            "#394cff"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 4,
+          "videos": 0,
+          "svgs": 3,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1669,
+          "domNodes": 235,
+          "domContentLoadedMs": 287,
+          "loadMs": 287
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 29
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "resources",
+      "title": "Resources - Albert",
+      "url": "https://albert.ai/resources/",
+      "screenshot": "shots/albert/step-5.webp",
+      "textFile": "data/captures/albert/page-5.txt",
+      "elapsedMs": 28222,
+      "clicks": 0,
+      "via": "nav: Resources",
+      "headings": [
+        "h2: NEWS & PRESS RELEASE"
+      ],
+      "ctas": [
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "Download Albert's educational resources to learn about autonomous marketing AI, digital marketing tips, and how to use AI for paid digital campaigns.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "SharpSansDispNo1-Medium",
+            "distinct": [
+              "SharpSansDispNo1-Medium",
+              "SharpSansDisplayNo1",
+              "SharpSansDisplayNo1-Bold"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 13,
+          "bodyLineHeight": "14.95px",
+          "backgrounds": [
+            "#ffffff",
+            "#394cff",
+            "#001b56",
+            "#2d2d2d"
+          ],
+          "accents": [
+            "#3949f9"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 6,
+          "videos": 0,
+          "svgs": 3,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2119,
+          "domNodes": 204,
+          "domContentLoadedMs": 156,
+          "loadMs": 493
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 32
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Our Vision",
+      "href": "https://albert.ai/our-vision/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Impact",
+      "href": "https://albert.ai/impact/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Social & Search",
+      "href": "https://albert.ai/ai-marketing-software/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Agnostic DSP",
+      "href": "https://albert.ai/adsp/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Resources",
+      "href": "https://albert.ai/resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "About Us",
+      "href": "https://albert.ai/about-us/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://albert.ai/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://albert.ai/contact/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "FAQs",
+      "href": "https://albert.ai/faq/",
+      "area": "header",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": "WordPress 6.7.4",
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "www.google-analytics.com",
+      "albert.ai",
+      "unpkg.com",
+      "cdnjs.cloudflare.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "AmazonS3",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://albert.ai"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Albert sells itself as an autonomous AI colleague that runs paid search, social and programmatic campaigns inside a brand's existing ad accounts. The pitch is about taking work off the marketer, not about a new dashboard.",
+        "keyPoints": [
+          "Home headline: a 'self-learning digital marketing ally'.",
+          "Three named problems it solves: 24/7 optimization, 'Moneyball Media' across channels, and personalization at scale.",
+          "Claims it covers 90% of the biddable universe.",
+          "A new Agnostic DSP banner extends the pitch to display, video, audio, CTV, in-app and DOOH."
+        ],
+        "gaps": [
+          "No merchant or ecommerce store segment is addressed; the buyer is an advertiser, agency or consultancy."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One core product, Albert, which plans, builds, optimizes and reports on campaigns, plus a newly announced Agnostic DSP for programmatic buying.",
+        "keyPoints": [
+          "Product page lists four task groups: Plan, Build, Optimize, Report.",
+          "Described as a collection of over 200 different skills.",
+          "The DSP starts from a brief and an AI media planner builds the plan for approval."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Albert (Social & Search)",
+              "Autonomously allocates budget, optimizes creative and evolves campaigns across paid search, social and programmatic"
+            ],
+            [
+              "Agnostic DSP",
+              "Runs programmatic across display, video, audio, CTV, in-app and DOOH from one dashboard"
+            ],
+            [
+              "Creative optimization",
+              "Optimizes ad creative from real-time performance"
+            ]
+          ]
+        },
+        "gaps": [
+          "Supported ad platforms are named only in blog text."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No prices are published. The pricing page is a quote form keyed to the buyer's yearly advertising budget.",
+        "keyPoints": [
+          "Page text says to contact the company for a customized pricing plan.",
+          "Form asks company type: advertiser/brand, agency or consultancy.",
+          "Budget bands offered: $100k-$500k, $500k-$2.5M, $2.5M-$10M and Over $10M.",
+          "The smallest band implies the product is not aimed at small advertisers."
+        ],
+        "gaps": [
+          "No plan names, fees or trial terms."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Albert merchandises itself through a single estimate request rather than tiers. It gives merchants no catalogue tools; its relevant feature is automated ad creative variation.",
+        "keyPoints": [
+          "One offer: request an estimate, segmented by budget band.",
+          "No tiers, anchors, add-ons or entry offer on the pricing page.",
+          "Product page lists 'Ad Variations' under Plan and Creative under Report.",
+          "Not shown: catalogue, collections, search or recommendation tooling."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "No developer docs or API reference appeared in the survey. The site itself is a WordPress build.",
+        "keyPoints": [
+          "Site generator reported as WordPress, served from AmazonS3.",
+          "The product is described as plugging into an existing tech stack; no integration list was found.",
+          "Tracking scripts: Google Tag Manager and Google Analytics."
+        ],
+        "gaps": [
+          "No API, SDK or docs pages in the nav."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "Measured signals show a white page with blue and lime accents and one display typeface. No screenshots were viewed.",
+        "keyPoints": [
+          "Font measured: SharpSansDispNo1-Medium.",
+          "Backgrounds include #ffffff and #394cff; accents #ceff00 and #3949f9.",
+          "Pricing page body text measured at 10px.",
+          "Merchants get no design controls; this is an ad-buying product."
+        ],
+        "gaps": [
+          "No screenshot review."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Albert is owned by Zoomd and says so; the resources feed is thin and partly dated.",
+        "keyPoints": [
+          "About page: Albert by Zoomd (TSXV:ZOMD); acquired by Zoomd Technologies in 2022.",
+          "Careers page says it is not currently hiring.",
+          "Resources list blog posts dated 2023 and 2025 and a 2022 acquisition release."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The capture found no signup button. Every call to action leads to a demo or estimate request, and the pricing page is a quote form asking company type and yearly advertising budget. No account form was reached and nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names three advertiser jobs: 24/7 optimization, cross-channel performance, personalization at scale.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 2,
+      "evidence": "Product page lists task groups but no screens or demo are in the captured text.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "Pricing page only offers a custom plan via an estimate form; no figures.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "One core product plus a new DSP are described; the 200 skills are not itemized.",
+      "step": 3
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "No docs or API pages were in the surveyed nav.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Home says 'Implement in weeks, not months' but no flow was observed.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "No signup flow reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Case figures are given, but the customers are anonymized as 'a leading CPG marketer'.",
+      "step": 1
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "'Self-learning digital marketing ally' needs the sub-lines to explain what it does.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "Results like 16.3% YouTube ROI are attributed to unnamed marketers.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Standard superlatives ('the world's only marketing AI') with no comparison shown.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Learn more and Get a demo on home; pricing is an estimate form. No self-serve route.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Ownership by Zoomd is stated plainly; the blog feed shows items from 2022 to 2025 and no recent launches.",
+      "step": 5
+    },
+    "offer_packaging": {
+      "score": 1,
+      "evidence": "No tiers, anchors or add-ons; one estimate form.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 2,
+      "evidence": "Budget bands segment the quote request but no entry offer or upsell path is shown.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not a merchandising product; ad variations only.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshot viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Measured signals only; no screenshot viewed.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not applicable to the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "An autonomous ad-buying pitch with no public price, no demo in the page text and anonymized proof. The surveyed pages tell a marketer what the product claims, not what it costs or looks like.",
+    "pros": [
+      "Home states three concrete advertiser problems.",
+      "The pricing form names budget bands, which tells a buyer the floor is $100k a year.",
+      "Ownership by Zoomd is stated plainly."
+    ],
+    "cons": [
+      "Case figures such as 16.3% and 800% have no named customer.",
+      "No self-serve route or trial.",
+      "Latest blog dates on the resources page are 2023 and 2025."
+    ],
+    "howItSells": "Sells autonomy and coverage: 'Autonomous', 'Cross-Channel', 'Fast Start', and a 90% claim, then routes every buyer to a demo or estimate form.",
+    "copy": [
+      "Segment the quote form by budget so the buyer self-qualifies."
+    ],
+    "avoid": [
+      "Case results with no named customer.",
+      "'World's only' claims with no comparison."
+    ],
+    "tactics": [
+      "authority"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "Actual price",
+      "Integration list",
+      "What the product screens look like"
+    ],
+    "hypothesis": {
+      "statement": "Naming one customer and the ad spend behind a headline result on the home page will raise demo requests from agencies.",
+      "metric": "Demo-request rate from home",
+      "guardrail": "Share of requests from the smallest budget band",
+      "decisionRule": "Keep if demo requests rise after two weeks and qualified share holds."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "The only packaging is a budget-banded estimate form; there is nothing to compare.",
+        "pros": [
+          "Budget bands pre-qualify buyers."
+        ],
+        "cons": [
+          "No tiers or anchors."
+        ]
+      },
+      "design": {
+        "summary": "Signals show a plain white page with blue and lime accents. No screenshot was reviewed.",
+        "pros": [
+          "Single display typeface measured."
+        ],
+        "cons": [
+          "Pricing page body text measured at 10px."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Covers 90% of the biddable universe",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Albert.AI improves YouTube ROI by 16.3% for a leading CPG marketer.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "AN INTELLIGENT COLLECTION OF OVER 200 DIFFERENT SKILLS",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

@@ -1,0 +1,157 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Pencil publishes two self-serve monthly plans and a custom enterprise tier, with a 20% annual discount. Plans are metered by AI generations.",
+        "keyPoints": [
+          "Core is $14 a month for 50 generations, for solo entrepreneurs.",
+          "Growth is $55 a month for 250 generations, marked Most Popular.",
+          "Pro is custom priced with unlimited generations and a demo route.",
+          "Annual billing shows 'save 20%'."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price and allowance"
+          ],
+          "rows": [
+            [
+              "Core",
+              "$14 per month, 50 generations"
+            ],
+            [
+              "Growth",
+              "$55 per month, 250 generations"
+            ],
+            [
+              "Pro",
+              "Custom pricing, unlimited generations"
+            ]
+          ]
+        },
+        "gaps": [
+          "Cost per generation across models was not stated on the page."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A three-step ladder: two self-serve tiers where the middle one is flagged Most Popular, then a sales-led Pro tier with add-ons and services.",
+        "keyPoints": [
+          "Growth carries the Most Popular badge and 'lower generations cost'.",
+          "Annual toggle shows 'save 20%'.",
+          "Pro Add-ons and custom solutions are sold through a demo."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The Sign Up nav button led to app.trypencil.com/signup, a method chooser rather than an account form. It offers Sign up with Google or Sign up with Email, and a consent line saying a paid subscription will charge a card or invoice and fees may vary with usage. A cookie consent panel opened first. Nothing was entered and the email form was not opened.",
+  "signupEnd": "Method chooser with Google and Email buttons, a Terms and Privacy consent line, and a usage-based billing note. Email form fields were not reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home promises an AI operating system for marketing that turns production savings into media growth.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Workflows and integrations pages describe capability; no live demo in captured text.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Two plans priced, Pro custom, generation counting explained only in an FAQ link.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Lite survey; products not fully itemized.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "No API docs surveyed.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Flow stops at the signup chooser.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click from pricing to a chooser with Google or email.",
+      "step": 5
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Home lists SOC 2 Type II, No-Train Policy and full IP ownership; pricing quotes named brand executives.",
+      "step": 1
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "'AI operating system' is broad; sub-lines clarify model aggregation.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Home gives figures such as 33% cost cut; customer attribution is partial.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three tiers with a Most Popular badge and annual discount.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "Pencil sells AI ad generation as metered plans from $14 a month and gates enterprise terms behind a demo. The pricing ladder is clear; the unit being sold, a generation, is explained last.",
+    "pros": [
+      "Entry price of $14 is public.",
+      "Middle tier is flagged Most Popular.",
+      "Governance claims are listed as headings."
+    ],
+    "cons": [
+      "Generation counting is in an FAQ, not next to the prices.",
+      "Signup note says fees may vary with usage."
+    ],
+    "howItSells": "Sells enterprise safety and savings on the home page, then offers a self-serve entry price on pricing.",
+    "copy": [
+      "Show the allowance next to each price."
+    ],
+    "avoid": [
+      "Defining the billing unit only in the FAQ."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What a generation costs by model",
+      "Email form fields"
+    ],
+    "hypothesis": {
+      "statement": "Placing the generation allowance next to each price will raise Core-to-Growth upgrades.",
+      "metric": "Core to Growth upgrade rate within 30 days",
+      "guardrail": "Support tickets about billing",
+      "decisionRule": "Ship if upgrades rise over two weeks and billing tickets do not."
+    }
+  },
+  "claims": [
+    {
+      "text": "33% cut-down in costs producing 46K AI assets",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Join 35,000+ teams making 2,000,000+ ads with Pencil",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ]
+}

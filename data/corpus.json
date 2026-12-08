@@ -1586,7 +1586,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 123,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://albert.ai/"
@@ -1599,7 +1599,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 124,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://trypencil.com/"
@@ -1612,10 +1612,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 125,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.adcreative.ai/"
+      "finalUrl": "https://www.adcreative.ai/",
+      "blockedReason": "only 2 pages captured after one retry"
     },
     {
       "id": "omneky",
