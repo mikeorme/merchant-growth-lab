@@ -1,0 +1,253 @@
+URL: https://www.omneky.com/api-docs
+TITLE: Omneky API · Image & Video Ad Generation
+DESCRIPTION: Generate brand-aligned image and video ads from a single API call with the Omneky Image Ad API and Video Ad API.
+
+API DOCS
+Overview
+Image API
+Video API
+Billing
+Try Omneky API
+OMNEKY API
+Overview
+
+Generate brand-aligned image and video ads from a single asynchronous API call. Submit a job, get a job_id back immediately, then poll GET /jobs/{job_id} or receive a webhook when the finished creative is ready. Both APIs share the same authentication, job-status endpoint, and credit balance.
+
+BASE URL
+https://api.omneky.com/api/v1/external-api
+
+All paths below are relative to this base URL.
+
+POST
+/create_image_ad_async
+POST
+/create_video_ad_async
+GET
+/jobs/{job_id}
+HOW A REQUEST COMES TOGETHER
+🎨
+brand_metadata
+Logo · fonts · colors · site
+📦
+product_metadata
+Product photos & page
+✏️
+ad_copies
+Headline · subhead · CTA
+⚙️
+generation_metadata
+Ratios · layout · direction
+generate
+job 8f1d2a3e
+SUCCESS
+Authentication
+
+Every request to the Omneky API — both image and video — is authenticated with an X-API-Key header. API keys are generated from the Omneky Admin Dashboard and are subject to per-key rate limits.
+
+Header
+Copy
+X-API-Key: sk-omn-api01-<your-api-key>
+HEADER	FORMAT	WHERE TO GET IT
+X-API-Key	sk-omn-api01-<random>	Omneky Admin Dashboard
+Auth errors: 401 missing or invalid key · 403 account deactivated · 429 rate limit exceeded (respect the Retry-After header).
+No key yet? Try Omneky API and get started with your brand workspace.
+Billing & credits
+
+Omneky runs on a single credit balance shared across the platform and the API. Credits are spent when you generate or edit creative, and when you pull AI performance insights — connecting ad accounts, reporting, and auto-splicing are free. Here's exactly what each action costs.
+
+Image ad generation & editing
+WHAT YOU GENERATE	CREDITS
+Image Generation (1K quality) — via prompt, product data, assets, and/or reference ad style	7
+Image Generation (4K quality) — same as above, in 4K	14
+Image Edit — prompt editing	3
+Upscale to 4K	1
+Copy & resize — each output	2 standard · 5 premium
+Image Layering — image deconstructed into a layered file for editing	16
+Video ad generation & editing
+WHAT YOU GENERATE	CREDITS
+Product Animation Video with sound — 8-second image animation	15
+Short Commercial (formerly Professional Product Video)	12 / sec
+AI Avatar Video without Product — avatar video, no product, motion, or emotion	13 / sec
+AI Avatar Video using Product — avatar using, wearing, or in product / room / location	13 / sec
+Long-form Avatar Scripted Video (Standard / Fast)	75
+Long-form Avatar Scripted Video (Pro)	60
+NEWLong-form Non-UGC Scripted Video (Pro)	60
+NEWSingle Scene Regeneration	20
+Clone a winning video into your own branded video	14 / sec
+Edit a video — remove or change object, adjust color, lighting, or background	13 / sec
+Video Auto-Splicing into Storyboard Clips — per camera cut	Free
+AI insights & launching
+WHAT YOU DO	CREDITS
+Connect ad accounts per ad network for direct-integrated launching	Free
+Connect ad accounts per ad network for basic campaign / ad group / ad-level reporting	Free
+AI Creative Performance Insights	1 / image ad · 2 / video ad
+Credit costs apply to API calls the same way they do in-app. Not sure how many credits your workflow needs? Try Omneky API and our team will help you size a plan.
+IMAGE ADS
+Image Ad API
+
+Generate brand-aligned image advertisements. Typical completion time is 10–20 minutes.
+
+Quickstart guide
+
+Submit a job, then poll until it reaches SUCCESS or FAILED. A minimal request only needs brand and product context.
+
+1 · Submit
+2 · Poll
+Copy
+curl -X POST https://api.omneky.com/api/v1/external-api/create_image_ad_async \
+  -H "X-API-Key: sk-omn-api01-<your-key>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "brand_metadata": {
+      "brand_url": "https://yoursite.com",
+      "brand_name": "Acme Co"
+    },
+    "product_metadata": {
+      "product_name": "Cloud Runners",
+      "product_description": "Lightweight running shoes for daily training",
+      "product_images": null
+    }
+  }'
+# → { "job_id": "a1b2c3d4-5678-90ab-cdef", "job_ids": ["a1b2c3d4-5678-90ab-cdef"], "type": "image_ad", "credits_used": 7 }
+Rate limits
+
+Rate limits are enforced per API key using a fixed one-minute window. When exceeded, the server responds 429 Too Many Requests with a Retry-After header indicating how many seconds until the window resets.
+
+ENDPOINT	LIMIT
+POST /create_image_ad_async	10 requests / minute
+GET /jobs/{job_id}	Configurable per API key
+1
+Create Image Ad
+
+Creates an asynchronous image generation job. The API immediately returns a job_id while generation continues in the background. Typical completion time is 10–20 minutes.
+
+POST
+/create_image_ad_async
+Request body
+JSON
+Copy
+{
+  "no_of_ads": 1,
+  "brand_metadata": {
+    "brand_url": "https://yoursite.com",
+    "brand_name": "Acme Co",
+    "brand_images": [
+      { "image_url": "https://cdn.example.com/logo.png", "labels": ["logo"] }
+    ],
+    "fonts": ["https://example.com/fonts/Poppins-Medium.ttf"],
+    "color_swatches": [
+      { "hex": "#FF5733", "label": "headline" }
+    ]
+  },
+  "product_metadata": {
+    "product_url": "https://yoursite.com/products/cloud-runner",
+    "product_name": "Cloud Runners",
+    "product_description": "Lightweight running shoes for daily training",
+    "product_images": [
+      { "image_url": "https://cdn.example.com/shoe.jpg", "labels": ["top view"] }
+    ]
+  },
+  "ad_copies": [
+    { "copy_type": "headline",    "copy_text": "Run Farther, Feel Lighter" },
+    { "copy_type": "subheadline", "copy_text": "Built for everyday athletes" },
+    { "copy_type": "cta",         "copy_text": "Shop Now" },
+    { "copy_type": "offer",       "copy_text": "20% Off This Week", "price": "$79.99" }
+  ],
+  "generation_metadata": {
+    "aspect_ratios": "1:1",
+    "user_direction": "Outdoor trail scene with golden hour lighting",
+    "language": "en-us",
+    "no_text": false,
+    "resolution": "1K",
+    "reference_layouts": "https://cdn.example.com/reference.jpg"
+  },
+  "callback_url": "https://yourserver.com/webhooks/omneky"
+}
+Top-level fields
+FIELD	REQUIRED	DESCRIPTION
+no_of_ads	Optional	Number of image ads to generate, 1–10. Default 1. The brand is onboarded once; each ad gets its own job ID (in job_ids), credit charge and callback.
+brand_metadata	Mandatory	Who the ad is for. See below.
+product_metadata	Optional	Product details. See below.
+ad_copies	Optional	Headline, subheadline, CTA and offer copy. See below.
+generation_metadata	Optional	Format and creative direction. See below.
+callback_url	Optional	Webhook endpoint that receives the final job result. See Webhooks.
+brand_metadata
+FIELD	REQUIRED	DESCRIPTION
+brand_url	Conditional	Website used for automatic brand extraction. Required unless brand_images are provided.
+brand_name	Optional	Brand display name.
+brand_images	Optional	Brand assets such as logos or lifestyle imagery. Overrides scraped assets.
+fonts	Optional	Brand font URLs. Overrides fonts extracted from the website.
+color_swatches	Optional	Brand colors (hex + label). Overrides colors extracted from the website.
+product_metadata (optional)
+FIELD	REQUIRED	DESCRIPTION
+product_url	Optional	Product page URL used during onboarding.
+product_name	Optional	Product name.
+product_description	Optional	Used for concept generation when user_direction is not provided.
+product_images	Mandatory	Must be present. Pass an array, or null if unavailable.
+ad_copies (optional)
+FIELD	REQUIRED	DESCRIPTION
+copy_type	Mandatory	One of headline, subheadline, cta, offer.
+copy_text	Mandatory	Copy to display in the advertisement.
+price	Optional	Used only with the offer type.
+generation_metadata
+FIELD	REQUIRED	DESCRIPTION
+aspect_ratios	Optional	Output aspect ratio as a string, e.g. "1:1" or "4:5". Default "1:1".
+user_direction	Optional	Creative brief. When provided, automatic concept generation is skipped.
+language	Optional	Language (BCP-47). Default en-us.
+no_text	Optional	true renders the ad without text. Default false.
+resolution	Optional	1K or 2K. Default 1K.
+reference_layouts	Optional	Reference advertisement layout URL.
+Response — 202 Accepted
+202 Accepted
+Copy
+{
+  "job_id": "a1b2c3d4-5678-90ab-cdef",
+  "job_ids": ["a1b2c3d4-5678-90ab-cdef"],
+  "type": "image_ad",
+  "credits_used": 7
+}
+2
+Get job status
+
+Returns the current status of a generation job. This endpoint is shared with video ad jobs — the type field indicates whether the job is "image_ad" or "video_ad". Jobs are private to the API key that created them.
+
+GET
+/jobs/{job_id}
+PARAMETER	TYPE	DESCRIPTION
+job_id	UUID	Job identifier returned during creation.
+Jobs are private. The key used to poll must be the same key that created the job; any other key receives a 404.
+Response — 200 OK
+200 OK
+Copy
+{
+  "job_id": "a1b2c3d4-5678-90ab-cdef",
+  "type": "image_ad",
+  "status": "SUCCESS",
+  "response": { "...": "generated ad" },
+  "error": null,
+  "result_url": "https://cdn.example.com/your-ad.png"
+}
+Job status values
+STATUS	DESCRIPTION
+PENDING	Waiting in queue.
+PROCESSING	Generation is running.
+SUCCESS	Generation completed successfully. The response field contains the result.
+FAILED	Generation failed. The error field contains the reason.
+Background pipeline
+
+Each submitted job passes through the following pipeline:
+
+Step 1 — Brand onboarding (optional)
+
+If brand_metadata.brand_url or product_metadata.product_url is supplied, Omneky extracts brand colors, fonts, logos, headlines, CTAs, and product information. Failures during onboarding do not fail the job.
+
+Step 2 — Ad concept generation (optional)
+
+If generation_metadata.user_direction is not supplied, Omneky generates an AI creative concept that becomes the creative brief. If user_direction is supplied, this step is skipped.
+
+Step 3 — Image generation
+
+The final payload — brand identity, product information, creative concept, and copy — is passed to Omneky's image generation model to produce the final advertisement.
+
+Copy fallback logic. If headline, subheadline, or CTA are omitted, Omneky uses values extracted during brand onboarding. If those are unavailable, empty strings are sent to the generation model.
+Webho

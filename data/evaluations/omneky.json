@@ -1,0 +1,361 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Omneky sells AI-made image and video ads plus the launch and reporting loop, and pitches itself as living inside the AI assistant the buyer already uses. It is a marketer's tool, not a store builder.",
+        "keyPoints": [
+          "Home promise: paste a link, get on-brand image and video ads, launched on nine channels including Meta, Google, TikTok and OpenAI Ads.",
+          "Four-step frame on the home page: Plan, Create, Allocate, Launch, run through an agent chat.",
+          "Runs inside Claude, ChatGPT, Grok Bot and Slack as a connector, so the assistant becomes the interface.",
+          "Brand identity is read from the customer's website rather than entered by hand."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A creative-production suite (statics, video, avatars, clone) bolted to an agent, scheduled automations, an ad launcher and an insights view.",
+        "keyPoints": [
+          "Everything draws on one credit pool; the app shows a generation's cost before it is made.",
+          "Ads launch into the customer's own ad accounts; connecting an account costs no credits."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "AI Ad Generator",
+              "On-brand static ads in every size"
+            ],
+            [
+              "Video ads",
+              "Commercials and product animation, landscape and vertical"
+            ],
+            [
+              "Avatars",
+              "A presenter holding your product"
+            ],
+            [
+              "Clone",
+              "Remake an ad that works, with your product"
+            ],
+            [
+              "Automations",
+              "Recurring work on a schedule, such as a weekly marketing plan emailed to you"
+            ],
+            [
+              "Ad Launcher",
+              "Launch on every channel from one flow"
+            ],
+            [
+              "Insights",
+              "Spend, ROAS and what is working"
+            ],
+            [
+              "API",
+              "Async image and video ad generation with webhooks"
+            ]
+          ]
+        },
+        "gaps": [
+          "Ad Launcher, Insights and Ecommerce pages were in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three self-serve monthly plans priced by credits, brands and seats, an Enterprise lane through sales, and never-expiring credit top-ups. Lite, Standard and Pro start with a 7-day free trial.",
+        "keyPoints": [
+          "Credits are the real price unit: HD image ad 7 credits, 4K image ad 14, commercial 12 a second, avatar video 13 a second, clone video 14 a second.",
+          "Top-ups are 10 credits per dollar, spent only after monthly credits run out.",
+          "A yearly toggle says 'Save up to 20%'; the exact yearly prices were not in the page text.",
+          "Standard's 1,000 monthly credits make about 142 HD image ads, 5 avatar videos with a product up to 15 seconds, or 5 short commercials up to 15 seconds."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Credits a month",
+            "Brands",
+            "Seats"
+          ],
+          "rows": [
+            [
+              "Lite",
+              "$29 / month",
+              "200",
+              "1",
+              "1"
+            ],
+            [
+              "Standard",
+              "$99 / month",
+              "1,000",
+              "3",
+              "3"
+            ],
+            [
+              "Pro",
+              "$249 / month",
+              "2,500",
+              "5",
+              "5"
+            ],
+            [
+              "Enterprise",
+              "Custom",
+              "Custom",
+              "Custom",
+              "Custom"
+            ]
+          ]
+        },
+        "gaps": [
+          "Yearly prices not shown as figures.",
+          "Credit cost of a full video ad is left for the visitor to compute."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A classic good-better-best ladder with the video features held back for Standard, which is the obvious upgrade trigger. For merchants it offers ad-creative tools, not catalogue tools.",
+        "keyPoints": [
+          "Entry: Lite at $29 plus a 7-day free trial; commercials, avatars and clone unlock only on Standard.",
+          "Pro is framed as 2.5× Standard's monthly credits, which makes Standard at $99 the visible mid anchor.",
+          "Top-ups and an Enterprise lane (dedicated success manager, media buying, AI trained on first-party data) cover heavy and large buyers.",
+          "Merchant-facing tools: an Ecommerce page for store ads and product-in-hand avatars.",
+          "Not shown: catalogue, collections, site search or on-site recommendations; Omneky merchandises the ad, not the store."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A public async REST API for image and video ads, an MCP connector for AI assistants, and per-key rate limits, all documented logged out.",
+        "keyPoints": [
+          "POST jobs return a job_id; poll GET /jobs/{job_id} or receive a webhook.",
+          "Authentication is an X-API-Key header; rate limits are per key in a fixed one-minute window, with a 429 and Retry-After header.",
+          "Image creation is limited to 10 requests / minute.",
+          "The Claude connector uses OAuth at an MCP endpoint, with no API key; the owner picks which chats can reach the ad account.",
+          "Third-party data connectors named: HubSpot, Google Drive, PostHog, Semrush, Ahrefs."
+        ],
+        "gaps": [
+          "SDKs, changelog and uptime commitments were not seen."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A restrained, modern marketing site: Figtree type, white and warm-off-white surfaces with a dark purple accent and pill buttons. Product pages lean on illustrative UI mocks.",
+        "keyPoints": [
+          "Typeface is Figtree on home and pricing, with dmSans also present on the home page.",
+          "Accent colours include #322996 and a lighter #8b7cf6; buttons on home are fully rounded.",
+          "Home h1 is 88px against 64px on pricing; the home page is 21549px tall.",
+          "Brand tooling for merchants is the strongest design control: logos, fonts, colours and voice read from the site, plus Brand Skills with never-do rules and an approval step (Ad Central).",
+          "Demo UIs are labelled 'Illustrative demo' and 'Sample figures'."
+        ],
+        "gaps": [
+          "No screenshots were viewed; mobile and dark mode were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Proof comes from named case studies with ROAS and revenue outcomes, mostly small brands, and the pitch is anchored on being tested on ads, in public.",
+        "keyPoints": [
+          "Home highlights +200% sales growth at Omiana, −80% cost per lead at RAD Intel and 7.51× ROAS at 2X Monster Trucks.",
+          "The Hugger Mugger case study cites a 2.53× blended ROAS across summer 2026 on Facebook.",
+          "Home says nine channels; the Brands page says 8 channels.",
+          "The pricing page offers a comparison against AdCreative.ai, Creatify and Pencil.",
+          "Case studies are largely self-reported outcomes; no logos of large brands were surveyed."
+        ],
+        "gaps": [
+          "No about page or leadership information in the surveyed navigation."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The signup page was not part of this survey: the capture followed the product, pricing, API, customer and support pages and stopped before any account form. Every call to action reads 'Free Trial' or 'Book a demo'. The pricing page says Lite, Standard and Pro start with a 7-day free trial, and the home page says the paid plan starts when the trial ends. What the trial asks for (card, email) was not observed.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job (paste a link, get on-brand ads, launch them) and splits it into Plan, Create, Allocate, Launch.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Product pages show step-by-step flows and UI mocks, labelled illustrative; the API reference is public.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Plan prices, credit costs per output and top-up rates are published; yearly prices are not shown as figures.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Navigation maps each product to a one-line job (statics, video, avatars, clone, automations, launcher, insights).",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public async API with webhooks and per-key rate limits, plus an OAuth MCP connector; SDKs and changelog not seen.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup and first generation were not surveyed.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "The signup form was not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named case studies with specific outcomes, but self-reported and mostly small brands; demo data is labelled illustrative.",
+      "step": 5
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "No error or empty states reached.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not tested.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Generate winning ads at scale. Paste a link and get on-brand image and video ads.' is clear in a few seconds.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Specific ROAS and revenue figures per customer, but no method, period or baseline on the home page.",
+      "step": 5
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Costs are shown before generation and the trial terms are stated plainly.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Free Trial paired with Book a demo throughout, with Enterprise routed to sales.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Consistent story, but the channel count differs between home (nine) and Brands (8).",
+      "step": 6
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Plans differ on credits, brands and seats with a side-by-side table, and the video features are called out as Standard-only.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "7-day trial, $29 entry, $99 mid, $249 top, never-expiring top-ups and an Enterprise lane.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Ad-side only: ecommerce ads and product-in-hand avatars; no catalogue, search or recommendations.",
+      "step": 1
+    },
+    "visual_craft": {
+      "score": 4,
+      "evidence": "Clear hierarchy, one typeface, large headline and consistent pill buttons on home.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": 3,
+      "evidence": "Home and pricing share Figtree and accent; home also uses dmSans.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": 4,
+      "evidence": "Brand screen reads logos, fonts, colours and voice from the site; Brand Skills and an approval step add control.",
+      "step": 6
+    }
+  },
+  "read": {
+    "summary": "A credit-metered AI ad factory whose distinctive move is to sit inside the assistants buyers already use, with a clean entry ladder and published per-output costs. The proof is small-brand and self-reported.",
+    "pros": [
+      "Per-output credit costs are published, so a buyer can compute cost per ad.",
+      "Entry ladder is clear: $29 Lite, $99 Standard as the video unlock, $249 Pro.",
+      "Assistant-native connector removes a dashboard from the daily loop.",
+      "Brand rules and an approval step address the on-brand worry."
+    ],
+    "cons": [
+      "Home says nine channels; the Brands page says 8 channels.",
+      "Yearly discount is stated only as 'up to 20%'.",
+      "Case-study figures lack periods and baselines on the home page.",
+      "Nothing for store merchandising beyond ads."
+    ],
+    "howItSells": "Leads with speed and output volume, then moves to proof from named small brands, then a low-risk trial. The pricing page adds a direct comparison link against three rivals.",
+    "copy": [
+      "Show the credit cost of each output on the pricing page.",
+      "Gate the highest-cost formats to the middle tier so it carries the upgrade.",
+      "Offer the product inside the tools the buyer already has open."
+    ],
+    "avoid": [
+      "Quoting different channel counts on different pages.",
+      "Giving a discount range with no figures."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What the trial asks for at signup.",
+      "Yearly prices.",
+      "Real cost of a finished ad with edits.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Showing a worked cost per finished ad beside each plan card will raise trial starts from the pricing page.",
+      "metric": "Pricing-page to trial-start rate",
+      "guardrail": "Trial-to-paid conversion and support tickets about credits",
+      "decisionRule": "Ship if trial starts rise by a pre-agreed margin over two weeks and trial-to-paid does not fall."
+    }
+  },
+  "claims": [
+    {
+      "text": "Omneky launches them on nine channels, including Meta, Google, TikTok, and OpenAI Ads.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 6
+    },
+    {
+      "text": "Credits belong to your company, not to a brand.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Costs can change as the models behind them change.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Omneky helped Hugger Mugger sustain a 2.53× blended ROAS across summer 2026 on Facebook",
+      "verdict": "unsupported",
+      "step": 5,
+      "evidenceStep": null
+    }
+  ]
+}

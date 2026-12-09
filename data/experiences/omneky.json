@@ -1,0 +1,1702 @@
+{
+  "id": "omneky",
+  "name": "Omneky",
+  "category": "ads-management",
+  "url": "https://www.omneky.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-09",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Free Trial"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Omneky - The AI Ad Generator | Generate Winning Ads at Scale",
+      "url": "https://www.omneky.com/",
+      "screenshot": "shots/omneky/step-1.webp",
+      "textFile": "data/captures/omneky/page-1.txt",
+      "elapsedMs": 7643,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Generate winning ads at scale.",
+        "h2: Tested on ads. In public.",
+        "h2: Omneky, inside the AI you already use.",
+        "h2: AI-generated image and video ads.",
+        "h2: What customers got with Omneky",
+        "h3: What customers say",
+        "h2: Omneky, answered.",
+        "h2: Start with your brand. Scale what wins.",
+        "h2: PRODUCT",
+        "h2: CHANNELS",
+        "h2: SOLUTIONS",
+        "h2: RESOURCES",
+        "h2: PRICING"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Free Trial",
+        "Explore Taste Bench"
+      ],
+      "prices": [
+        "e The clay’s texture, up close Budget by channel $500/day Meta 30% TikTok 18% Pinterest 8% OpenAI Ads 6% G",
+        "xture, up close Budget by channel $500/day Meta 30% TikTok 18% Pinterest 8% OpenAI Ads 6% Google 16%",
+        "lose Budget by channel $500/day Meta 30% TikTok 18% Pinterest 8% OpenAI Ads 6% Google 16% X 8% Reddit",
+        "y channel $500/day Meta 30% TikTok 18% Pinterest 8% OpenAI Ads 6% Google 16% X 8% Reddit 8% LinkedIn",
+        "/day Meta 30% TikTok 18% Pinterest 8% OpenAI Ads 6% Google 16% X 8% Reddit 8% LinkedIn 6% Ask anythin",
+        "30% TikTok 18% Pinterest 8% OpenAI Ads 6% Google 16% X 8% Reddit 8% LinkedIn 6% Ask anything Illustra",
+        "ikTok 18% Pinterest 8% OpenAI Ads 6% Google 16% X 8% Reddit 8% LinkedIn 6% Ask anything Illustrative",
+        "Pinterest 8% OpenAI Ads 6% Google 16% X 8% Reddit 8% LinkedIn 6% Ask anything Illustrative campaign d",
+        "OpenAI Ads 6% Google 16% X 8% Reddit 8% LinkedIn 6% Ask anything Illustrative campaign demo using re",
+        "SCORE READY TO RUN 1 GPT Image 2.5 Sunburst 8.1 47% 2 GPT Image 2.6 Sunburst 8.1 49% 3 Nano Banana 2",
+        "5 Sunburst 8.1 47% 2 GPT Image 2.6 Sunburst 8.1 49% 3 Nano Banana 2.1 8.0 37% 4 GPT Image 2.6 Flare",
+        "mage 2.6 Sunburst 8.1 49% 3 Nano Banana 2.1 8.0 37% 4 GPT Image 2.6 Flare 7.9 37% 5 GPT Image 2.5 Fl",
+        "no Banana 2.1 8.0 37% 4 GPT Image 2.6 Flare 7.9 37% 5 GPT Image 2.5 Flare 7.9 49% Ranked by ad scor",
+        "age 2.6 Flare 7.9 37% 5 GPT Image 2.5 Flare 7.9 49% Ranked by ad score. Equal scores are ordered by",
+        "acing well and TikTok is your standout. 3.1× ROAS $4.2k 4.4× ROAS $3.1k 2.7× ROAS $2.6k Make 3 new ads",
+        "ikTok is your standout. 3.1× ROAS $4.2k 4.4× ROAS $3.1k 2.7× ROAS $2.6k Make 3 new ads from the winner",
+        "andout. 3.1× ROAS $4.2k 4.4× ROAS $3.1k 2.7× ROAS $2.6k Make 3 new ads from the winner and launch on Me",
+        "riations of your top creative. Launched to Meta · $50/day Illustrative demo Connects to your data HubSpo",
+        "customers got with Omneky Read the case studies +200% Sales growth Omiana · E-commerce −80% Cost per le",
+        "e studies +200% Sales growth Omiana · E-commerce −80% Cost per lead RAD Intel · SaaS 7.51× ROAS 2× Mons"
+      ],
+      "description": "Create on-brand AI image and video ads with Omneky, then launch them on Meta, Google, TikTok, LinkedIn, Reddit, and OpenAI Ads. Try it free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "dmSans",
+            "distinct": [
+              "dmSans",
+              "Figtree",
+              "dmMono"
+            ]
+          },
+          "h1Px": 88,
+          "bodyPx": 15,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#fbfaf8",
+            "#0c0b14",
+            "#8b7cf6"
+          ],
+          "accents": [
+            "#322996",
+            "#25202f"
+          ],
+          "textColor": "#6e6e73",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 48,
+          "images": 133,
+          "videos": 39,
+          "svgs": 212,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 21549,
+          "domNodes": 3650,
+          "domContentLoadedMs": 768,
+          "loadMs": 1214
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 1,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [
+            "Discount-led statics",
+            "7-day free trial. Your paid plan starts when it ends."
+          ],
+          "links": 91
+        }
+      },
+      "mobileScreenshot": "shots/omneky/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Omneky Pricing — AI Ad Generator Plans From $29",
+      "url": "https://www.omneky.com/pricing-plans",
+      "screenshot": "shots/omneky/step-2.webp",
+      "textFile": "data/captures/omneky/page-2.txt",
+      "elapsedMs": 14591,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Pick a plan. Start free for 7 days.",
+        "h2: Standard",
+        "h2: Enterprise",
+        "h2: Every plan, side by side.",
+        "h2: What credits buy.",
+        "h2: Need more? Top up.",
+        "h2: One pool of credits for every brand.",
+        "h2: Pricing, answered.",
+        "h2: Start free, or talk to us first.",
+        "h2: PRODUCT",
+        "h2: CHANNELS",
+        "h2: SOLUTIONS",
+        "h2: RESOURCES",
+        "h2: PRICING"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Free Trial",
+        "Talk to sales"
+      ],
+      "prices": [
+        "eats. Top up any time. Monthly Yearly Save up to 20% Lite One brand, getting started. $29 / month B",
+        "Save up to 20% Lite One brand, getting started. $29 / month Billed monthly Credits a month 200 Brands 1 Sea",
+        "Standard Adds commercials, avatars, and clone. $99 / month Billed monthly Credits a month 1,000 Brands 3 S",
+        "Trial Pro The most credits, brands, and seats. $249 / month Billed monthly Credits a month 2,500 Brands 5 S",
+        "ndard, and Pro start with a free trial 10 credits/$1 Top-ups, which never expire 1 credit pool Shared",
+        "o top-up if you’d rather not run out. 100 credits $10 200 credits $20 500 credits $50 1,000 credits $10",
+        "d rather not run out. 100 credits $10 200 credits $20 500 credits $50 1,000 credits $100 Custom amount",
+        "out. 100 credits $10 200 credits $20 500 credits $50 1,000 credits $100 Custom amount From 10 credits",
+        "$10 200 credits $20 500 credits $50 1,000 credits $100 Custom amount From 10 credits BRANDS AND TEAMS"
+      ],
+      "description": "Lite $29, Standard $99, Pro $249 a month, or $24, $79, $199 billed yearly. Enterprise is custom. Lite, Standard, and Pro start with a 7-day free trial.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "dmSans",
+              "Figtree"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.5px",
+          "backgrounds": [
+            "#ffffff",
+            "#f5f5f7",
+            "#0c0b14",
+            "#f9fafb"
+          ],
+          "accents": [
+            "#322996"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 3,
+          "videos": 0,
+          "svgs": 97,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7697,
+          "domNodes": 1050,
+          "domContentLoadedMs": 147,
+          "loadMs": 162
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 7,
+          "badges": [
+            "NEW",
+            "Included",
+            "Free"
+          ],
+          "billingToggles": [
+            "Monthly",
+            "Yearly Save up to 20%"
+          ],
+          "tables": 0,
+          "promos": [
+            "Save up to 20%",
+            "Lite, Standard, and Pro start with a 7-day free trial. Prices are in US dollars.",
+            "Lite, Standard, and Pro start with a free trial",
+            "7-DAY FREE TRIAL"
+          ],
+          "links": 65
+        }
+      },
+      "mobileScreenshot": "shots/omneky/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Video Ads — From a Product Still to a Commercial — Omneky",
+      "url": "https://www.omneky.com/video-ads",
+      "screenshot": "shots/omneky/step-3.webp",
+      "textFile": "data/captures/omneky/page-3.txt",
+      "elapsedMs": 23580,
+      "clicks": 0,
+      "via": "nav: Video adsCommercials and product animation",
+      "headings": [
+        "h1: From a product still to a commercial.",
+        "h2: From product info to a live ad, in three steps.",
+        "h2: Every commercial runs in scenes.",
+        "h2: Generation is the start. Editing finishes it.",
+        "h3: Captions",
+        "h3: Voiceover and music",
+        "h3: Resize",
+        "h2: One commercial. Landscape and vertical.",
+        "h2: A still, given a short motion.",
+        "h2: An avatar, or only a voice.",
+        "h2: Video ads, answered.",
+        "h2: PRODUCT",
+        "h2: CHANNELS",
+        "h2: SOLUTIONS",
+        "h2: RESOURCES",
+        "h2: PRICING"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Free Trial"
+      ],
+      "prices": [],
+      "description": "Turn product info into video ads: 16:9 or 9:16, up to 30 seconds, with an avatar or a voice. Edit captions, voiceover, and music, resize, and launch.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "dmSans",
+              "Figtree"
+            ]
+          },
+          "h1Px": 76,
+          "bodyPx": 13,
+          "bodyLineHeight": "19.5px",
+          "backgrounds": [
+            "#0c0b14",
+            "#ffffff",
+            "#f5f5f7",
+            "#f9fafb"
+          ],
+          "accents": [
+            "#322996"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 7,
+          "videos": 12,
+          "svgs": 12,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8190,
+          "domNodes": 532,
+          "domContentLoadedMs": 136,
+          "loadMs": 623
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 61
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Omneky API · Image & Video Ad Generation",
+      "url": "https://www.omneky.com/api-docs",
+      "screenshot": "shots/omneky/step-4.webp",
+      "textFile": "data/captures/omneky/page-4.txt",
+      "elapsedMs": 29502,
+      "clicks": 0,
+      "via": "nav: APINewThe API reference",
+      "headings": [
+        "h1: Overview",
+        "h2: Authentication",
+        "h2: Billing & credits",
+        "h3: Image ad generation & editing",
+        "h3: Video ad generation & editing",
+        "h3: AI insights & launching",
+        "h2: Image Ad API",
+        "h2: Quickstart guide",
+        "h2: Rate limits",
+        "h2: Create Image Ad",
+        "h3: Request body",
+        "h3: Top-level fields",
+        "h3: brand_metadata",
+        "h3: product_metadata (optional)",
+        "h3: ad_copies (optional)",
+        "h3: generation_metadata",
+        "h3: Response — 202 Accepted",
+        "h2: Get job status",
+        "h3: Response — 200 OK",
+        "h3: Job status values",
+        "h2: Background pipeline",
+        "h3: Step 1 — Brand onboarding (optional)",
+        "h3: Step 2 — Ad concept generation (optional)",
+        "h3: Step 3 — Image generation",
+        "h2: Webhooks",
+        "h2: Error reference",
+        "h2: Recommended polling strategy",
+        "h2: Video Ad API",
+        "h2: Quickstart guide",
+        "h2: Rate limits",
+        "h2: Create Video Ad",
+        "h3: Request body",
+        "h3: Field reference",
+        "h3: Aspect ratio → orientation",
+        "h3: Response — 202 Accepted",
+        "h2: Get job status",
+        "h3: Response — 200 OK",
+        "h3: Job status values",
+        "h2: Background pipeline",
+        "h3: Step 1 — Brand onboarding (optional, non-fatal)"
+      ],
+      "ctas": [
+        "Try Omneky API",
+        "Quickstart guide",
+        "Contact support"
+      ],
+      "prices": [
+        ", { \"copy_type\": \"offer\", \"copy_text\": \"20% Off This Week\", \"price\": \"$79.99\" } ], \"gener",
+        "\"copy_text\": \"20% Off This Week\", \"price\": \"$79.99\" } ], \"generation_metadata\": { \"aspect_ra"
+      ],
+      "description": "Generate brand-aligned image and video ads from a single API call with the Omneky Image Ad API and Video Ad API.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "DM Sans",
+              "JetBrains Mono"
+            ]
+          },
+          "h1Px": 42,
+          "bodyPx": 16,
+          "bodyLineHeight": "24.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#f7f4fc",
+            "#ecebfa",
+            "#f6f2fc"
+          ],
+          "accents": [
+            "#322996"
+          ],
+          "textColor": "#3b3746",
+          "buttonRadius": "53px",
+          "buttonHeightPx": 47,
+          "images": 2,
+          "videos": 0,
+          "svgs": 14,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 16485,
+          "domNodes": 1440,
+          "domContentLoadedMs": 502,
+          "loadMs": 567
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 19,
+          "promos": [
+            "\"20% Off This Week\""
+          ],
+          "links": 31
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "customers",
+      "title": "Case Studies — Real Results with Omneky",
+      "url": "https://www.omneky.com/case-studies",
+      "screenshot": "shots/omneky/step-5.webp",
+      "textFile": "data/captures/omneky/page-5.txt",
+      "elapsedMs": 35205,
+      "clicks": 0,
+      "via": "nav: Case studiesHow teams use Omneky",
+      "headings": [
+        "h1: Real Brands. Real Results.",
+        "h2: How Another Side Tours booked 261 tours at a 2.37x return on Meta",
+        "h2: Hugger Mugger x Omneky",
+        "h2: Life Enhancement x Omneky",
+        "h2: Rad Intel",
+        "h2: How 2X Monster Trucks Achieved 7.51 ROAS, 684 Purchases, and a $53K Increase in Revenue with Omneky",
+        "h2: Flex Agent",
+        "h2: How Omiana Achieved 3.5X ROI with Omneky's Gen AI AND Creative Insights",
+        "h2: New Sapience Raises $460K with Omneky’s AI-Driven Crowdfunding Campaign",
+        "h2: GoSun Achieves +10% Lift and 20% Sales Contribution with Omneky’s AI Strategies",
+        "h2: Timeplast Raises $5M with Omneky’s AI-Powered Crowdfunding Strategy",
+        "h2: H-Way",
+        "h2: Virtuous AI",
+        "h2: Thndr",
+        "h2: Jobscan",
+        "h2: Yotta",
+        "h2: Runa HR",
+        "h2: MeetKai",
+        "h2: Torii Homes",
+        "h2: Food St",
+        "h2: Bjorem Speech",
+        "h2: Shiti Coolers",
+        "h2: Casai",
+        "h2: Belle Fever",
+        "h2: Modern Crew",
+        "h2: Spicin",
+        "h2: Debie",
+        "h2: Makeen",
+        "h2: Paintru",
+        "h2: Cut+Dry",
+        "h2: SweepSouth",
+        "h2: Shopping Live",
+        "h2: Getnailed",
+        "h2: TagHawk",
+        "h2: 1Build",
+        "h2: Solve",
+        "h2: Bentocart",
+        "h2: PRODUCT",
+        "h2: CHANNELS",
+        "h2: SOLUTIONS"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Free Trial"
+      ],
+      "prices": [
+        "to maximize returns, lower costs, and raise over $366K through strategic paid media campaigns. The camp",
+        "r Trucks Achieved 7.51 ROAS, 684 Purchases, and a $53K Increase in Revenue with Omneky 2X Monster Truc",
+        "zed results in real-time. The partnership led to +227% sign-ups, 450K+ impressions, and a $1.86 cost Re",
+        "p led to +227% sign-ups, 450K+ impressions, and a $1.86 cost Read Case Study OMIANA How Omiana Achieve",
+        "d data-driven insights, achieving a 3.5X ROI and +200% YoY sales growth. By leveraging Omneky’s scalable",
+        "ead Case Study NEW SAPIENCE New Sapience Raises $460K with Omneky’s AI-Driven Crowdfunding Campaign N",
+        "to surpass their crowdfunding goals, raising over $460,000 directly through AI-driven ad campaigns. With Omn",
+        "eting, c Read Case Study GOSUN GoSun Achieves +10% Lift and 20% Sales Contribution with Omneky’s AI",
+        "d Case Study GOSUN GoSun Achieves +10% Lift and 20% Sales Contribution with Omneky’s AI Strategies G",
+        "g Omneky’s generative AI tools, GoSun achieved a +10% incremental lift, with ads accounting for 20% of",
+        "a +10% incremental lift, with ads accounting for 20% of total sales volume, while uncovering insights",
+        "tal Read Case Study TIMEPLAST Timeplast Raises $5M with Omneky’s AI-Powered Crowdfunding Strategy",
+        "s. With Omneky’s expertise, Timeplast raised over $5M, achieved a 5.3x ROAS, and exponentially increas",
+        "rant operator that owns 1-10 units, is doing over $1M in revenue, and wants to keep more of your hard-",
+        "l with Yotta, they’re entered for a chance to win $10 million daily. When signing up for the credit and",
+        "e. Through this pledge, Omneky was able to donate 1% of time, product, and profit to Nomi Network’s ca"
+      ],
+      "description": "See how brands use Omneky AI to increase ROAS, cut creative costs, and scale ads across every platform.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "poppins",
+            "body": "dmSans",
+            "distinct": [
+              "dmSans",
+              "poppins"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 14,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3f4f6",
+            "#f9fafb",
+            "#322996"
+          ],
+          "accents": [
+            "#322996"
+          ],
+          "textColor": "#6b7280",
+          "buttonRadius": "16px",
+          "buttonHeightPx": 623,
+          "images": 47,
+          "videos": 0,
+          "svgs": 50,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11117,
+          "domNodes": 887,
+          "domContentLoadedMs": 201,
+          "loadMs": 242
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 100
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "company",
+      "title": "Omneky for Brands — On-Brand Ads, Start to Finish",
+      "url": "https://www.omneky.com/brands",
+      "screenshot": "shots/omneky/step-6.webp",
+      "textFile": "data/captures/omneky/page-6.txt",
+      "elapsedMs": 40365,
+      "clicks": 0,
+      "via": "nav: BrandsOn-brand ads for your company",
+      "headings": [
+        "h1: Every ad, on brand.",
+        "h2: Set the look once. Then the rules.",
+        "h2: Every kind of ad, in your brand.",
+        "h3: AI Ad Generator",
+        "h3: Video ads",
+        "h3: Avatars",
+        "h3: Clone",
+        "h2: Review before you launch.",
+        "h2: Launch it. Then see what worked.",
+        "h2: Omneky for Brands, answered.",
+        "h2: PRODUCT",
+        "h2: CHANNELS",
+        "h2: SOLUTIONS",
+        "h2: RESOURCES",
+        "h2: PRICING"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Free Trial",
+        "Explore Brand",
+        "Explore image ads",
+        "Explore video ads",
+        "Explore avatars",
+        "Explore clone",
+        "Explore Ad Launcher",
+        "Explore Insights"
+      ],
+      "prices": [
+        "rformance vs prev period ·5 more metrics SPEND $48.2K +12% ROAS 3.40 +18% CONVERSIONS 1.3K +9% CT",
+        "e vs prev period ·5 more metrics SPEND $48.2K +12% ROAS 3.40 +18% CONVERSIONS 1.3K +9% CTR 2.4",
+        "·5 more metrics SPEND $48.2K +12% ROAS 3.40 +18% CONVERSIONS 1.3K +9% CTR 2.41% -0.4% Best Pe",
+        "$48.2K +12% ROAS 3.40 +18% CONVERSIONS 1.3K +9% CTR 2.41% -0.4% Best Performing Creatives 5 ad",
+        "12% ROAS 3.40 +18% CONVERSIONS 1.3K +9% CTR 2.41% -0.4% Best Performing Creatives 5 ads Grid Tabl",
+        "AS 3.40 +18% CONVERSIONS 1.3K +9% CTR 2.41% -0.4% Best Performing Creatives 5 ads Grid Table Lag",
+        "ng Creatives 5 ads Grid Table Lag report 1 SPEND $12,400.00 2 SPEND $9,800.00 3 SPEND $7,300.00 4 SPEND $5,60",
+        "Grid Table Lag report 1 SPEND $12,400.00 2 SPEND $9,800.00 3 SPEND $7,300.00 4 SPEND $5,600.00 5 SPEND $4,10",
+        "port 1 SPEND $12,400.00 2 SPEND $9,800.00 3 SPEND $7,300.00 4 SPEND $5,600.00 5 SPEND $4,100.00 Sample figur",
+        "00.00 2 SPEND $9,800.00 3 SPEND $7,300.00 4 SPEND $5,600.00 5 SPEND $4,100.00 Sample figures for illustratio",
+        "00.00 3 SPEND $7,300.00 4 SPEND $5,600.00 5 SPEND $4,100.00 Sample figures for illustration, not customer re"
+      ],
+      "description": "Omneky reads your logos, colors, fonts, and brand voice from your website. Make image, video, avatar, and clone ads in your brand, then launch them.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "dmSans",
+              "Figtree"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 13,
+          "bodyLineHeight": "19.5px",
+          "backgrounds": [
+            "#ffffff",
+            "#f5f5f7",
+            "#0c0b14",
+            "#f9fafb"
+          ],
+          "accents": [
+            "#322996"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 19,
+          "videos": 4,
+          "svgs": 47,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6389,
+          "domNodes": 1013,
+          "domContentLoadedMs": 100,
+          "loadMs": 606
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 5,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 67
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "resources",
+      "title": "Support Center — Guides, Tutorials & Answers — Omneky",
+      "url": "https://www.omneky.com/support",
+      "screenshot": "shots/omneky/step-7.webp",
+      "textFile": "data/captures/omneky/page-7.txt",
+      "elapsedMs": 44620,
+      "clicks": 0,
+      "via": "nav: Support",
+      "headings": [
+        "h1: How can we help you?",
+        "h2: Account & Billing",
+        "h2: Creative Generation",
+        "h2: Getting Started",
+        "h2: Integrations & API",
+        "h2: PRODUCT",
+        "h2: CHANNELS",
+        "h2: SOLUTIONS",
+        "h2: RESOURCES",
+        "h2: PRICING"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Free Trial",
+        "Getting Started 1 article"
+      ],
+      "prices": [],
+      "description": "Find answers, step-by-step guides, and tutorials for setting up Omneky, generating creative, launching campaigns, and reading your results.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "poppins",
+            "body": "dmSans",
+            "distinct": [
+              "dmSans",
+              "poppins"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 14,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#f9fafb",
+            "#322996",
+            "#0a0a0f"
+          ],
+          "accents": [
+            "#322996",
+            "#0a0a0f"
+          ],
+          "textColor": "#6b7280",
+          "buttonRadius": "16px",
+          "buttonHeightPx": 82,
+          "images": 3,
+          "videos": 0,
+          "svgs": 25,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2510,
+          "domNodes": 482,
+          "domContentLoadedMs": 160,
+          "loadMs": 553
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 71
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "product",
+      "title": "UGC Avatar — UGC Without a Shoot — Omneky",
+      "url": "https://www.omneky.com/avatar",
+      "screenshot": "shots/omneky/step-8.webp",
+      "textFile": "data/captures/omneky/page-8.txt",
+      "elapsedMs": 50008,
+      "clicks": 0,
+      "via": "nav: AvatarsA presenter holding your product",
+      "headings": [
+        "h1: UGC without a shoot.",
+        "h2: From a product to a presenter, in three steps.",
+        "h2: Your product, in their hands.",
+        "h2: A presenter for every audience.",
+        "h2: Two people, one product.",
+        "h2: The right voice for the line.",
+        "h3: The avatar’s voice",
+        "h3: The voice library",
+        "h3: Your own voice",
+        "h2: Sized for the placement.",
+        "h2: UGC Avatar, answered.",
+        "h2: PRODUCT",
+        "h2: CHANNELS",
+        "h2: SOLUTIONS",
+        "h2: RESOURCES",
+        "h2: PRICING"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Free Trial"
+      ],
+      "prices": [],
+      "description": "An avatar holds your product and says the line you write. Pick from the avatar library, choose a voice, and make 9:16, 1:1, or 16:9 videos.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "dmSans",
+              "Figtree"
+            ]
+          },
+          "h1Px": 68,
+          "bodyPx": 13,
+          "bodyLineHeight": "19.5px",
+          "backgrounds": [
+            "#ffffff",
+            "#0c0b14",
+            "#f5f5f7",
+            "#f9fafb"
+          ],
+          "accents": [
+            "#322996"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 3,
+          "videos": 16,
+          "svgs": 18,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7301,
+          "domNodes": 661,
+          "domContentLoadedMs": 102,
+          "loadMs": 652
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 60
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "platform",
+      "title": "Omneky for Claude — Run Your Ads From a Chat",
+      "url": "https://www.omneky.com/integrations/claude",
+      "screenshot": "shots/omneky/step-9.webp",
+      "textFile": "data/captures/omneky/page-9.txt",
+      "elapsedMs": 55156,
+      "clicks": 0,
+      "via": "nav: ClaudeAbout 2 minutes · Free to Enterprise",
+      "headings": [
+        "h1: Run your ad account from a Claude chat.",
+        "h2: Connect Omneky to Claude",
+        "h2: Describe the outcome. Omneky does the work.",
+        "h2: Prefer a different assistant?",
+        "h2: Claude, answered.",
+        "h2: PRODUCT",
+        "h2: CHANNELS",
+        "h2: SOLUTIONS",
+        "h2: RESOURCES",
+        "h2: PRICING"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Free Trial"
+      ],
+      "prices": [
+        "mple figures This week Meta Google TikTok SPEND $8,420.00 +12% IMPRESSIONS 412K +8% CLICKS 9,860 +5% CTR 2.",
+        "s This week Meta Google TikTok SPEND $8,420.00 +12% IMPRESSIONS 412K +8% CLICKS 9,860 +5% CTR 2.39% +",
+        "gle TikTok SPEND $8,420.00 +12% IMPRESSIONS 412K +8% CLICKS 9,860 +5% CTR 2.39% +3% CONVERSIONS 318 +9",
+        "$8,420.00 +12% IMPRESSIONS 412K +8% CLICKS 9,860 +5% CTR 2.39% +3% CONVERSIONS 318 +9% CPA $26.48 -4%",
+        "00 +12% IMPRESSIONS 412K +8% CLICKS 9,860 +5% CTR 2.39% +3% CONVERSIONS 318 +9% CPA $26.48 -4% Change again",
+        "% CLICKS 9,860 +5% CTR 2.39% +3% CONVERSIONS 318 +9% CPA $26.48 -4% Change against last week. Ask an",
+        "S 9,860 +5% CTR 2.39% +3% CONVERSIONS 318 +9% CPA $26.48 -4% Change against last week. Ask anything Abou",
+        "+5% CTR 2.39% +3% CONVERSIONS 318 +9% CPA $26.48 -4% Change against last week. Ask anything About 2",
+        "S 9,860 +5% CTR 2.39% +3% CONVERSIONS 318 +9% CPA $26.48 -4% Change against last week. Ask anything Clau",
+        "+5% CTR 2.39% +3% CONVERSIONS 318 +9% CPA $26.48 -4% Change against last week. Ask anything Claude O",
+        "Draft next week’s plan. I want blended CPA under $20. Here’s a plan that should land under $20. Omne",
+        "under $20. Here’s a plan that should land under $20. Omneky · Marketing plan Target CPA $20 Next we",
+        "nd under $20. Omneky · Marketing plan Target CPA $20 Next week 1 Pause 2 ad sets with CPA over $35 2",
+        "A $20 Next week 1 Pause 2 ad sets with CPA over $35 2 Shift budget $300 a day to your two best ad set",
+        "Pause 2 ad sets with CPA over $35 2 Shift budget $300 a day to your two best ad sets 3 Expected cost Bl",
+        "wo best ad sets 3 Expected cost Blended CPA about $18 Change it Run the plan Ask anything Claude Omneky",
+        "y · Launch Waiting for you Ready to launch Meta $40.00 a day Est. reach 21K–61K Above the minimum Google",
+        "a day Est. reach 21K–61K Above the minimum Google $40.00 a day Est. reach 12K–35K Above the minimum Nothin",
+        "r a hundred a conversion. Two campaigns are over $100 a conversion. Pause both? Omneky · Live campaign",
+        "both? Omneky · Live campaigns 2 campaigns over $100 a conversion Retargeting Meta · CPA $142.10 Acti",
+        "ns over $100 a conversion Retargeting Meta · CPA $142.10 Active Spring traffic Google · CPA $118.40 Active",
+        "· CPA $142.10 Active Spring traffic Google · CPA $118.40 Active Works on campaigns launched outside Omnek"
+      ],
+      "description": "Add Omneky to Claude as a custom connector and sign in once with OAuth. Then make on-brand ads, pull performance, and launch campaigns from the chat.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "dmSans",
+              "Figtree"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 14,
+          "bodyLineHeight": "19.5px",
+          "backgrounds": [
+            "#ffffff",
+            "#f5f5f7",
+            "#f9fafb",
+            "#0c0b14"
+          ],
+          "accents": [
+            "#322996"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 33,
+          "videos": 0,
+          "svgs": 86,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5603,
+          "domNodes": 1638,
+          "domContentLoadedMs": 169,
+          "loadMs": 173
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 6,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 63
+        }
+      }
+    },
+    {
+      "n": 10,
+      "kind": "product",
+      "title": "Clone — Start From an Ad That Already Works — Omneky",
+      "url": "https://www.omneky.com/clone",
+      "screenshot": "shots/omneky/step-10.webp",
+      "textFile": "data/captures/omneky/page-10.txt",
+      "elapsedMs": 60369,
+      "clicks": 0,
+      "via": "nav: CloneRemake an ad that works, with your product",
+      "headings": [
+        "h1: Start from an ad that already works.",
+        "h2: From a reference to your version, in three steps.",
+        "h2: Same pacing. Your product.",
+        "h2: Their layout. Your brand.",
+        "h2: Clone, answered.",
+        "h2: PRODUCT",
+        "h2: CHANNELS",
+        "h2: SOLUTIONS",
+        "h2: RESOURCES",
+        "h2: PRICING"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Free Trial"
+      ],
+      "prices": [],
+      "description": "Clone a video or image ad that already works. Keep its shots, pacing, or layout; put in your product, swap the person for an avatar, and keep your brand.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "dmSans",
+              "Figtree"
+            ]
+          },
+          "h1Px": 68,
+          "bodyPx": 13,
+          "bodyLineHeight": "19.5px",
+          "backgrounds": [
+            "#ffffff",
+            "#0c0b14",
+            "#f5f5f7",
+            "#f9fafb"
+          ],
+          "accents": [
+            "#322996"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 6,
+          "videos": 6,
+          "svgs": 21,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5134,
+          "domNodes": 596,
+          "domContentLoadedMs": 107,
+          "loadMs": 599
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 60
+        }
+      }
+    },
+    {
+      "n": 11,
+      "kind": "product",
+      "title": "Automations — Your Marketing Plan, Every Monday — Omneky",
+      "url": "https://www.omneky.com/automations",
+      "screenshot": "shots/omneky/step-11.webp",
+      "textFile": "data/captures/omneky/page-11.txt",
+      "elapsedMs": 65751,
+      "clicks": 0,
+      "via": "nav: AutomationsRecurring work on a schedule",
+      "headings": [
+        "h1: Your marketing plan, every Monday.",
+        "h2: From a suggestion to your inbox, in three steps.",
+        "h2: Your days. Your time.",
+        "h2: Every run, on the record.",
+        "h2: Or just ask the agent.",
+        "h2: Pause it, run it, change it.",
+        "h3: Pause and resume",
+        "h3: Run now",
+        "h3: Edit any time",
+        "h2: Start from a suggestion.",
+        "h3: Marketing plan",
+        "h3: Custom playbook",
+        "h3: Pause ads that miss CPA",
+        "h3: Raise budget on winning campaigns",
+        "h2: Automations, answered.",
+        "h2: PRODUCT",
+        "h2: CHANNELS",
+        "h2: SOLUTIONS",
+        "h2: RESOURCES",
+        "h2: PRICING"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Free Trial"
+      ],
+      "prices": [],
+      "description": "Schedule a marketing plan for the days and time you pick. Omneky runs it, emails you the plan, and keeps every run in a history with its status.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "dmSans",
+              "Figtree"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 13,
+          "bodyLineHeight": "19.5px",
+          "backgrounds": [
+            "#ffffff",
+            "#f5f5f7",
+            "#0c0b14",
+            "#f9fafb"
+          ],
+          "accents": [
+            "#322996"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 9,
+          "videos": 3,
+          "svgs": 48,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7583,
+          "domNodes": 893,
+          "domContentLoadedMs": 115,
+          "loadMs": 193
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 60
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Taste BenchNew",
+      "href": "https://www.omneky.com/tastebench",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.omneky.com/pricing-plans",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Book a demo",
+      "href": "https://www.omneky.com/demo-schedule",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Free Trial",
+      "href": "https://cgp.omneky.com/register",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Ad GeneratorOn-brand static ads in every size",
+      "href": "https://www.omneky.com/image-ads",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Video adsCommercials and product animation",
+      "href": "https://www.omneky.com/video-ads",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AvatarsA presenter holding your product",
+      "href": "https://www.omneky.com/avatar",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "CloneRemake an ad that works, with your product",
+      "href": "https://www.omneky.com/clone",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Omneky AI AgentAsk, make, and launch in one chat",
+      "href": "https://www.omneky.com/agent",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AutomationsRecurring work on a schedule",
+      "href": "https://www.omneky.com/automations",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Ad LauncherLaunch on every channel from one flow",
+      "href": "https://www.omneky.com/ad-launcher",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "InsightsSpend, ROAS, and what is working",
+      "href": "https://www.omneky.com/insights",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "BrandLogos, colors, fonts, and products",
+      "href": "https://www.omneky.com/brand",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Meta",
+      "href": "https://www.omneky.com/meta",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Google",
+      "href": "https://www.omneky.com/google",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "TikTok",
+      "href": "https://www.omneky.com/tiktok",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.omneky.com/linkedin",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Reddit",
+      "href": "https://www.omneky.com/reddit",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "OpenAI Ads",
+      "href": "https://www.omneky.com/openai",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "BrandsOn-brand ads for your company",
+      "href": "https://www.omneky.com/brands",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "EnterpriseCustom limits and a named partner",
+      "href": "https://www.omneky.com/enterprise",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "EcommerceImage and video ads for online stores",
+      "href": "https://www.omneky.com/ai-ad-generator-for-ecommerce",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Fundraising",
+      "href": "https://www.omneky.com/fundraising",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Case studiesHow teams use Omneky",
+      "href": "https://www.omneky.com/case-studies",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Ad LibraryAds to study and clone",
+      "href": "https://www.omneky.com/ad-library",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "GuidesTutorials and product guides",
+      "href": "https://www.omneky.com/guides",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "BlogIdeas and product news",
+      "href": "https://www.omneky.com/blog",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "NewsroomAnnouncements and press",
+      "href": "https://www.omneky.com/newsroom",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "CompareOmneky next to other AI ad tools",
+      "href": "https://www.omneky.com/compare",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "APINewThe API reference",
+      "href": "https://www.omneky.com/api-docs",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "MCP serverOmneky inside other agents",
+      "href": "https://www.omneky.com/mcp",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "ClaudeAbout 2 minutes · Free to Enterprise",
+      "href": "https://www.omneky.com/integrations/claude",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "ChatGPTAbout 3 minutes · Paid plans only",
+      "href": "https://www.omneky.com/integrations/chatgpt",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Grok BotAbout 2 minutes · Account-wide once added",
+      "href": "https://www.omneky.com/integrations/grok",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "SlackAlerts, ads, and approvals",
+      "href": "https://www.omneky.com/slack",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Support",
+      "href": "https://www.omneky.com/support",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Affiliate program",
+      "href": "https://www.omneky.com/affiliate-program",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Smart Ads",
+      "href": "https://www.omneky.com/smart-ads",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Creative Generation Pro",
+      "href": "https://www.omneky.com/creative-generation-pro",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Creative Asset Generation",
+      "href": "https://www.omneky.com/creative-asset-generation",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Creative Brief",
+      "href": "https://www.omneky.com/creative-brief",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "analytics.tiktok.com",
+      "js.hs-analytics.net",
+      "js.hs-banner.com",
+      "js.hsadspixel.net",
+      "js.hscollectedforms.net",
+      "www.mczbf.com",
+      "snap.licdn.com",
+      "bat.bing.com",
+      "connect.facebook.net",
+      "www.google-analytics.com",
+      "www.googletagmanager.com",
+      "www.omneky.com",
+      "bzrcdn.openai.com",
+      "googleads.g.doubleclick.net"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": null,
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.omneky.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Omneky sells AI-made image and video ads plus the launch and reporting loop, and pitches itself as living inside the AI assistant the buyer already uses. It is a marketer's tool, not a store builder.",
+        "keyPoints": [
+          "Home promise: paste a link, get on-brand image and video ads, launched on nine channels including Meta, Google, TikTok and OpenAI Ads.",
+          "Four-step frame on the home page: Plan, Create, Allocate, Launch, run through an agent chat.",
+          "Runs inside Claude, ChatGPT, Grok Bot and Slack as a connector, so the assistant becomes the interface.",
+          "Brand identity is read from the customer's website rather than entered by hand."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A creative-production suite (statics, video, avatars, clone) bolted to an agent, scheduled automations, an ad launcher and an insights view.",
+        "keyPoints": [
+          "Everything draws on one credit pool; the app shows a generation's cost before it is made.",
+          "Ads launch into the customer's own ad accounts; connecting an account costs no credits."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "AI Ad Generator",
+              "On-brand static ads in every size"
+            ],
+            [
+              "Video ads",
+              "Commercials and product animation, landscape and vertical"
+            ],
+            [
+              "Avatars",
+              "A presenter holding your product"
+            ],
+            [
+              "Clone",
+              "Remake an ad that works, with your product"
+            ],
+            [
+              "Automations",
+              "Recurring work on a schedule, such as a weekly marketing plan emailed to you"
+            ],
+            [
+              "Ad Launcher",
+              "Launch on every channel from one flow"
+            ],
+            [
+              "Insights",
+              "Spend, ROAS and what is working"
+            ],
+            [
+              "API",
+              "Async image and video ad generation with webhooks"
+            ]
+          ]
+        },
+        "gaps": [
+          "Ad Launcher, Insights and Ecommerce pages were in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three self-serve monthly plans priced by credits, brands and seats, an Enterprise lane through sales, and never-expiring credit top-ups. Lite, Standard and Pro start with a 7-day free trial.",
+        "keyPoints": [
+          "Credits are the real price unit: HD image ad 7 credits, 4K image ad 14, commercial 12 a second, avatar video 13 a second, clone video 14 a second.",
+          "Top-ups are 10 credits per dollar, spent only after monthly credits run out.",
+          "A yearly toggle says 'Save up to 20%'; the exact yearly prices were not in the page text.",
+          "Standard's 1,000 monthly credits make about 142 HD image ads, 5 avatar videos with a product up to 15 seconds, or 5 short commercials up to 15 seconds."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Credits a month",
+            "Brands",
+            "Seats"
+          ],
+          "rows": [
+            [
+              "Lite",
+              "$29 / month",
+              "200",
+              "1",
+              "1"
+            ],
+            [
+              "Standard",
+              "$99 / month",
+              "1,000",
+              "3",
+              "3"
+            ],
+            [
+              "Pro",
+              "$249 / month",
+              "2,500",
+              "5",
+              "5"
+            ],
+            [
+              "Enterprise",
+              "Custom",
+              "Custom",
+              "Custom",
+              "Custom"
+            ]
+          ]
+        },
+        "gaps": [
+          "Yearly prices not shown as figures.",
+          "Credit cost of a full video ad is left for the visitor to compute."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A classic good-better-best ladder with the video features held back for Standard, which is the obvious upgrade trigger. For merchants it offers ad-creative tools, not catalogue tools.",
+        "keyPoints": [
+          "Entry: Lite at $29 plus a 7-day free trial; commercials, avatars and clone unlock only on Standard.",
+          "Pro is framed as 2.5× Standard's monthly credits, which makes Standard at $99 the visible mid anchor.",
+          "Top-ups and an Enterprise lane (dedicated success manager, media buying, AI trained on first-party data) cover heavy and large buyers.",
+          "Merchant-facing tools: an Ecommerce page for store ads and product-in-hand avatars.",
+          "Not shown: catalogue, collections, site search or on-site recommendations; Omneky merchandises the ad, not the store."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A public async REST API for image and video ads, an MCP connector for AI assistants, and per-key rate limits, all documented logged out.",
+        "keyPoints": [
+          "POST jobs return a job_id; poll GET /jobs/{job_id} or receive a webhook.",
+          "Authentication is an X-API-Key header; rate limits are per key in a fixed one-minute window, with a 429 and Retry-After header.",
+          "Image creation is limited to 10 requests / minute.",
+          "The Claude connector uses OAuth at an MCP endpoint, with no API key; the owner picks which chats can reach the ad account.",
+          "Third-party data connectors named: HubSpot, Google Drive, PostHog, Semrush, Ahrefs."
+        ],
+        "gaps": [
+          "SDKs, changelog and uptime commitments were not seen."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A restrained, modern marketing site: Figtree type, white and warm-off-white surfaces with a dark purple accent and pill buttons. Product pages lean on illustrative UI mocks.",
+        "keyPoints": [
+          "Typeface is Figtree on home and pricing, with dmSans also present on the home page.",
+          "Accent colours include #322996 and a lighter #8b7cf6; buttons on home are fully rounded.",
+          "Home h1 is 88px against 64px on pricing; the home page is 21549px tall.",
+          "Brand tooling for merchants is the strongest design control: logos, fonts, colours and voice read from the site, plus Brand Skills with never-do rules and an approval step (Ad Central).",
+          "Demo UIs are labelled 'Illustrative demo' and 'Sample figures'."
+        ],
+        "gaps": [
+          "No screenshots were viewed; mobile and dark mode were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Proof comes from named case studies with ROAS and revenue outcomes, mostly small brands, and the pitch is anchored on being tested on ads, in public.",
+        "keyPoints": [
+          "Home highlights +200% sales growth at Omiana, −80% cost per lead at RAD Intel and 7.51× ROAS at 2X Monster Trucks.",
+          "The Hugger Mugger case study cites a 2.53× blended ROAS across summer 2026 on Facebook.",
+          "Home says nine channels; the Brands page says 8 channels.",
+          "The pricing page offers a comparison against AdCreative.ai, Creatify and Pencil.",
+          "Case studies are largely self-reported outcomes; no logos of large brands were surveyed."
+        ],
+        "gaps": [
+          "No about page or leadership information in the surveyed navigation."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The signup page was not part of this survey: the capture followed the product, pricing, API, customer and support pages and stopped before any account form. Every call to action reads 'Free Trial' or 'Book a demo'. The pricing page says Lite, Standard and Pro start with a 7-day free trial, and the home page says the paid plan starts when the trial ends. What the trial asks for (card, email) was not observed.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job (paste a link, get on-brand ads, launch them) and splits it into Plan, Create, Allocate, Launch.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Product pages show step-by-step flows and UI mocks, labelled illustrative; the API reference is public.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Plan prices, credit costs per output and top-up rates are published; yearly prices are not shown as figures.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Navigation maps each product to a one-line job (statics, video, avatars, clone, automations, launcher, insights).",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public async API with webhooks and per-key rate limits, plus an OAuth MCP connector; SDKs and changelog not seen.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup and first generation were not surveyed.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "The signup form was not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named case studies with specific outcomes, but self-reported and mostly small brands; demo data is labelled illustrative.",
+      "step": 5
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "No error or empty states reached.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not tested.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Generate winning ads at scale. Paste a link and get on-brand image and video ads.' is clear in a few seconds.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Specific ROAS and revenue figures per customer, but no method, period or baseline on the home page.",
+      "step": 5
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Costs are shown before generation and the trial terms are stated plainly.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Free Trial paired with Book a demo throughout, with Enterprise routed to sales.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Consistent story, but the channel count differs between home (nine) and Brands (8).",
+      "step": 6
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Plans differ on credits, brands and seats with a side-by-side table, and the video features are called out as Standard-only.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "7-day trial, $29 entry, $99 mid, $249 top, never-expiring top-ups and an Enterprise lane.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Ad-side only: ecommerce ads and product-in-hand avatars; no catalogue, search or recommendations.",
+      "step": 1
+    },
+    "visual_craft": {
+      "score": 4,
+      "evidence": "Clear hierarchy, one typeface, large headline and consistent pill buttons on home.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": 3,
+      "evidence": "Home and pricing share Figtree and accent; home also uses dmSans.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": 4,
+      "evidence": "Brand screen reads logos, fonts, colours and voice from the site; Brand Skills and an approval step add control.",
+      "step": 6
+    }
+  },
+  "read": {
+    "summary": "A credit-metered AI ad factory whose distinctive move is to sit inside the assistants buyers already use, with a clean entry ladder and published per-output costs. The proof is small-brand and self-reported.",
+    "pros": [
+      "Per-output credit costs are published, so a buyer can compute cost per ad.",
+      "Entry ladder is clear: $29 Lite, $99 Standard as the video unlock, $249 Pro.",
+      "Assistant-native connector removes a dashboard from the daily loop.",
+      "Brand rules and an approval step address the on-brand worry."
+    ],
+    "cons": [
+      "Home says nine channels; the Brands page says 8 channels.",
+      "Yearly discount is stated only as 'up to 20%'.",
+      "Case-study figures lack periods and baselines on the home page.",
+      "Nothing for store merchandising beyond ads."
+    ],
+    "howItSells": "Leads with speed and output volume, then moves to proof from named small brands, then a low-risk trial. The pricing page adds a direct comparison link against three rivals.",
+    "copy": [
+      "Show the credit cost of each output on the pricing page.",
+      "Gate the highest-cost formats to the middle tier so it carries the upgrade.",
+      "Offer the product inside the tools the buyer already has open."
+    ],
+    "avoid": [
+      "Quoting different channel counts on different pages.",
+      "Giving a discount range with no figures."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What the trial asks for at signup.",
+      "Yearly prices.",
+      "Real cost of a finished ad with edits.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Showing a worked cost per finished ad beside each plan card will raise trial starts from the pricing page.",
+      "metric": "Pricing-page to trial-start rate",
+      "guardrail": "Trial-to-paid conversion and support tickets about credits",
+      "decisionRule": "Ship if trial starts rise by a pre-agreed margin over two weeks and trial-to-paid does not fall."
+    }
+  },
+  "claims": [
+    {
+      "text": "Omneky launches them on nine channels, including Meta, Google, TikTok, and OpenAI Ads.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 6
+    },
+    {
+      "text": "Credits belong to your company, not to a brand.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Costs can change as the models behind them change.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Omneky helped Hugger Mugger sustain a 2.53× blended ROAS across summer 2026 on Facebook",
+      "verdict": "unsupported",
+      "step": 5,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}
