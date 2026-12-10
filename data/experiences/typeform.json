@@ -1,0 +1,1656 @@
+{
+  "id": "typeform",
+  "name": "Typeform",
+  "category": "market-research",
+  "url": "https://www.typeform.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-10",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://login.microsoftonline.com/common/oauth2/v2.0/authorize?state=UjV2SzVkcTRxdDFKQkllL2lUY0NFOU00eGt4RUZueGprNGJHRUU2aGYwN1o0S0tHTjcwcmptd09lOExTYXVRNQ&client_id=728f654e-6a39-4149-b2ca-dd813e536171&redirect_uri=https%3A%2F%2Fauth.typeform.com%2Foauth2%2Fv1%2Fauthorize%2Fcallback&response_type=code&display=page&scope=https%3A%2F%2Fgraph.microsoft.com%2FUser.Read+openid+profile+email&sso_reload=true",
+    "clicks": 3,
+    "from": "home",
+    "fields": [
+      {
+        "type": "email",
+        "label": "Enter your email, phone, or Skype."
+      },
+      {
+        "type": "password",
+        "label": "passwd"
+      }
+    ],
+    "alternatives": [],
+    "submit": [
+      "Next"
+    ],
+    "consent": [
+      "Sign in No account? Create one! Can’t access your account? Sign-in options Terms of use Privacy & cookies ...",
+      "Sign in No account? Create one! Can’t access your account? Sign-in options Terms of use Privacy & cookies ...",
+      "Sign in No account? Create one! Can’t access your account? Sign-in options Terms of use Privacy & cookies ..."
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": true
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Form Builder with AI Automation | Typeform",
+      "url": "https://www.typeform.com/",
+      "screenshot": "shots/typeform/step-1.webp",
+      "textFile": "data/captures/typeform/page-1.txt",
+      "elapsedMs": 6590,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h2: Your favorite forms. Now with AI automation.",
+        "h2: Build forms at the drop of a prompt",
+        "h2: High Response Rate",
+        "h2: Deeper Insights",
+        "h2: Advanced Analytics",
+        "h2: When the form ends, the flow begins...",
+        "h2: Be proactive with customer data",
+        "h2: Instant Lead Capture",
+        "h2: Data Enrichment",
+        "h2: Customer Engagement",
+        "h2: Run fast research, moderated by AI",
+        "h2: Fast Insights",
+        "h2: Qualitative & Quantitative",
+        "h2: Verified Panel Recruitment",
+        "h2: Join 150,000+ businesses driving revenue with Typeform",
+        "h2: Integrate with your tech stack",
+        "h2: AI forms and automation. All in Typeform.",
+        "h3: PRODUCT",
+        "h3: TEMPLATES",
+        "h3: INTEGRATIONS",
+        "h3: RESOURCES",
+        "h3: GET TO KNOW US",
+        "h2: Cookie consent"
+      ],
+      "ctas": [
+        "Try it now",
+        "Contact sales",
+        "Sign up",
+        "Get started—it’s free",
+        "Explore forms",
+        "Explore Growth Flow",
+        "Explore Research Flow"
+      ],
+      "prices": [
+        "files, with industry-leading match rates of up to 92% for B2B companies and 71% for B2C companies. Cus",
+        "ng match rates of up to 92% for B2B companies and 71% for B2C companies. Customer Engagement Follow u",
+        "Typeform SmartBug Media increased sales leads by 40% with one form Double Denim Marketing drove $3.67",
+        "y 40% with one form Double Denim Marketing drove $3.67 million in sales Viva scaled talent acquisition",
+        "scaled talent acquisition and cut time to hire by 75% SmartBug Media increased sales leads by 40% with",
+        "e by 75% SmartBug Media increased sales leads by 40% with one form Double Denim Marketing drove $3.67",
+        "scaled talent acquisition and cut time to hire by 75% Read all customer stories Integrate with your te"
+      ],
+      "description": "Build AI-powered forms that get 3.5x more data — then trigger automated workflows to enrich leads, follow up, and grow revenue. No code. Start free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Twklausanne 400",
+            "distinct": [
+              "Twklausanne 400",
+              "Twklausanne 500",
+              "Twklausanne 600",
+              "Tobias",
+              "Arial"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.2px",
+          "backgrounds": [
+            "#2a222b",
+            "#faf9fb",
+            "#eeecee",
+            "#ffffff"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 40,
+          "images": 210,
+          "videos": 5,
+          "svgs": 36,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8742,
+          "domNodes": 2278,
+          "domContentLoadedMs": 1099,
+          "loadMs": 1495
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 37
+        }
+      },
+      "mobileScreenshot": "shots/typeform/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Plans & Pricing | Typeform",
+      "url": "https://www.typeform.com/pricing",
+      "screenshot": "shots/typeform/step-2.webp",
+      "textFile": "data/captures/typeform/page-2.txt",
+      "elapsedMs": 13601,
+      "clicks": 0,
+      "via": "nav: CorePlans for everyone",
+      "headings": [
+        "h2: Get started with AI forms",
+        "h2: Enterprise",
+        "h3: Custom responses & seats",
+        "h3: VIP account management",
+        "h3: Enterprise-grade security",
+        "h3: Custom domains & branding",
+        "h3: Tailored onboarding",
+        "h3: Priority expert support",
+        "h2: Contacts & Automations",
+        "h3: Centralize and manage your contacts",
+        "h3: Automate actions like segmentation and follow-up emails",
+        "h2: Research Flow",
+        "h3: Design & run research",
+        "h3: Analyze & share insights",
+        "h2: Compare all plans",
+        "h2: Trusted by 95% of the Fortune 500",
+        "h2: “We just hosted a virtual event for 60,000 people using Typeform for the bookings.”",
+        "h2: Frequently asked questions",
+        "h3: What are the benefits of a paid vs free plan?",
+        "h3: What’s included in the free plan?",
+        "h3: Can I upgrade, downgrade or switch between plans?",
+        "h3: Can I pause a paid subscription?",
+        "h3: Do you offer discounts if I pay yearly instead of monthly?",
+        "h3: Does Typeform offer discounts for nonprofits, NGOs or students?",
+        "h3: Is there a limit to the number of responses I can collect?",
+        "h3: What happens if I cancel my subscription?",
+        "h3: How secure is Typeform?",
+        "h3: What can I do with my data once it's collected?",
+        "h3: I have additional questions, who do I contact?",
+        "h2: The form is just the beginning",
+        "h3: PRODUCT",
+        "h3: TEMPLATES",
+        "h3: INTEGRATIONS",
+        "h3: RESOURCES",
+        "h3: GET TO KNOW US",
+        "h2: Cookie consent"
+      ],
+      "ctas": [
+        "Try it now",
+        "Contact sales",
+        "Sign up",
+        "Contact sales →",
+        "Learn more",
+        "Free plan",
+        "Start with a template",
+        "Centralize contact management",
+        "What’s included in the free plan?",
+        "Start creating"
+      ],
+      "prices": [
+        "ow Get started with AI forms Monthly Yearly (Save 30%) Enterprise 6+ users, SSO, dedicated support Cont",
+        "re ready. Compare all plans Monthly Yearly (Save 30%) Basic 28 USD per month Get Basic Plus 56 USD",
+        "omes Manager Enterprise only Monthly Yearly (Save 30%) Basic 28 USD per month Get Basic Plus 56 USD",
+        "ow 266 USD per month Get Growth Flow Trusted by 95% of the Fortune 500 “We just hosted a virtual even",
+        "arly instead of monthly? Yes, you can save up to 30% with annual billing. Exact savings vary by plan,",
+        "'t restore your allowance. ‍ We'll email you at 90% and 100% of your limit. At 100%, your forms go in",
+        "re your allowance. ‍ We'll email you at 90% and 100% of your limit. At 100%, your forms go into Privat",
+        "We'll email you at 90% and 100% of your limit. At 100%, your forms go into Private mode until either the"
+      ],
+      "description": "Get started with a FREE account. Get a feel for things. Make typeforms more personable with Professional features. Go with Premium for more enterprise solutions.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Twklausanne 400",
+            "distinct": [
+              "Twklausanne 400",
+              "Twklausanne 500",
+              "Tobias",
+              "Twklausanne 600",
+              "Arial"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "19.2px",
+          "backgrounds": [
+            "#faf9fb",
+            "#ffffff",
+            "#f7edfc",
+            "#2a222b"
+          ],
+          "accents": [
+            "#a25fba"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 40,
+          "images": 528,
+          "videos": 1,
+          "svgs": 197,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 17514,
+          "domNodes": 5462,
+          "domContentLoadedMs": 501,
+          "loadMs": 1468
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "Add-on",
+            "NEW"
+          ],
+          "billingToggles": [
+            "Monthly",
+            "Yearly (Save 30%)",
+            "Monthly",
+            "Yearly (Save 30%)"
+          ],
+          "tables": 0,
+          "promos": [
+            "Do you offer discounts if I pay yearly instead of monthly?",
+            "Does Typeform offer discounts for nonprofits, NGOs or students?"
+          ],
+          "links": 148
+        }
+      },
+      "mobileScreenshot": "shots/typeform/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "GTM Workflow Software for Growth Teams | Typeform",
+      "url": "https://www.typeform.com/growth",
+      "screenshot": "shots/typeform/step-3.webp",
+      "textFile": "data/captures/typeform/page-3.txt",
+      "elapsedMs": 21224,
+      "clicks": 0,
+      "via": "nav: Growth FlowNewAutomated workflows for GTM teams",
+      "headings": [
+        "h1: Boost revenue with conversations that convert",
+        "h2: Turn every response into action. All in Typeform.",
+        "h2: Capture and convert on the spot",
+        "h2: Know your customers better",
+        "h2: Never miss a next move",
+        "h2: Get answers you can act on",
+        "h2: See how it works",
+        "h2: What you can do with Growth Flow",
+        "h2: Enrich leads and recover drop-offs",
+        "h2: All key features included in Growth Flow",
+        "h2: Agentic Actions",
+        "h2: Data enrichment",
+        "h2: Contact hub",
+        "h2: Automations",
+        "h2: Signature collection",
+        "h2: Scheduler question",
+        "h2: Video question",
+        "h2: Video & audio answers",
+        "h2: Topic & sentiment analysis",
+        "h2: Sync data directly into your tech stack",
+        "h3: How does the enrichment work?",
+        "h3: Is Contacts & Automations now included?",
+        "h3: What is lead capture software?",
+        "h3: How is Growth Flow different from a standard lead capture form tool?",
+        "h3: What types of businesses use Growth Flow?",
+        "h3: How does Growth Flow compare to a CRM?",
+        "h3: How does Growth Flow handle lead follow-up?",
+        "h3: Can Growth Flow replace my email marketing tool?",
+        "h3: How does AI lead enrichment improve lead nurturing?",
+        "h2: Try Growth Flow",
+        "h3: PRODUCT",
+        "h3: TEMPLATES",
+        "h3: INTEGRATIONS",
+        "h3: RESOURCES",
+        "h3: GET TO KNOW US",
+        "h2: Cookie consent"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Sign up",
+        "Is Contacts & Automations now included?"
+      ],
+      "prices": [
+        "Know your customers better Automatically enrich ~80% of your leads with high-quality, AI-sourced data.",
+        "Capture high-intent leads effortlessly. Enrich ~80% automatically and recover drop-offs with the Form",
+        "ols. Data enrichment AI automatically enriches ~80% of your leads, so you can improve qualification a",
+        "Sign up SmartBug Media increased sales leads by 40% with one form Double Denim Marketing drove $3.67",
+        "y 40% with one form Double Denim Marketing drove $3.67 million in sales Meghan Stevenson books qualifie",
+        "ovide industry-leading match rates reaching up to 92% for B2B companies and 71% for B2C companies. By a",
+        "ch rates reaching up to 92% for B2B companies and 71% for B2C companies. By automating this process at"
+      ],
+      "description": "Typeform’s new video, AI, and automation features make collecting high-quality insights easier than ever.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Tobias",
+            "body": "Twklausanne 400",
+            "distinct": [
+              "Twklausanne 400",
+              "Twklausanne 500",
+              "Twklausanne 600",
+              "Tobias",
+              "Arial"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 16,
+          "bodyLineHeight": "12px",
+          "backgrounds": [
+            "#2a222b",
+            "#faf9fb",
+            "#000000",
+            "#eeecee"
+          ],
+          "accents": [],
+          "textColor": "#f9f2fd",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 40,
+          "images": 186,
+          "videos": 5,
+          "svgs": 52,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10713,
+          "domNodes": 2424,
+          "domContentLoadedMs": 255,
+          "loadMs": 911
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 54
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Typeform's Developer Platform",
+      "url": "https://www.typeform.com/developers/",
+      "screenshot": "shots/typeform/step-4.webp",
+      "textFile": "data/captures/typeform/page-4.txt",
+      "elapsedMs": 26771,
+      "clicks": 0,
+      "via": "nav: Developers / API",
+      "headings": [
+        "h1: Conversational Data Collection for",
+        "h2: Welcome to Typeform’s APIs!",
+        "h3: MCP_Server",
+        "h3: Create_API",
+        "h3: Responses_API",
+        "h3: Webhooks_API",
+        "h3: Embed_SDK",
+        "h3: Looking for endpoints?",
+        "h3: PRODUCT",
+        "h3: TEMPLATES",
+        "h3: INTEGRATIONS",
+        "h3: RESOURCES",
+        "h3: GET TO KNOW US",
+        "h2: Cookie consent"
+      ],
+      "ctas": [
+        "Sign up",
+        "Get started",
+        "LEARN MORE",
+        "Contact sales",
+        "facebook"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "apercu-pro",
+            "body": "apercu-pro",
+            "distinct": [
+              "apercu-pro",
+              "apercu-mono-pro"
+            ]
+          },
+          "h1Px": 45,
+          "bodyPx": 14,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#ffffff",
+            "#37404a",
+            "#c5721b",
+            "#89bc62"
+          ],
+          "accents": [
+            "#ff6d6d",
+            "#89bc62"
+          ],
+          "textColor": "#aaaaaa",
+          "buttonRadius": "10px",
+          "buttonHeightPx": 42,
+          "images": 2,
+          "videos": 0,
+          "svgs": 34,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4400,
+          "domNodes": 828,
+          "domContentLoadedMs": 744,
+          "loadMs": 1398
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "Popular"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 45
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "AI Market Research Tool: Research Flow | Typeform",
+      "url": "https://www.typeform.com/research-flow",
+      "screenshot": "shots/typeform/step-5.webp",
+      "textFile": "data/captures/typeform/page-5.txt",
+      "elapsedMs": 32250,
+      "clicks": 0,
+      "via": "nav: Research FlowNewAI-moderated research studies",
+      "headings": [
+        "h1: Back business decisions with AI-moderated research",
+        "h2: How Research Flow works",
+        "h2: Design a study in seconds with AI",
+        "h2: See what you can learn from your first study",
+        "h2: Built for teams who need to act fast",
+        "h3: Marketing Teams",
+        "h3: Product Marketing Teams",
+        "h3: Product Teams",
+        "h3: Research and Insights Teams",
+        "h3: UX and Design Teams",
+        "h3: What is Research Flow by Typeform?",
+        "h3: How is AI-moderated research different from a survey?",
+        "h3: Who is Research Flow for?",
+        "h3: How long does a study take to run?",
+        "h3: Where do participants come from?",
+        "h3: What kinds of research can I run?",
+        "h3: Does Research Flow replace researchers?",
+        "h2: Ready to get deeper insights with Research Flow?",
+        "h3: PRODUCT",
+        "h3: TEMPLATES",
+        "h3: INTEGRATIONS",
+        "h3: RESOURCES",
+        "h3: GET TO KNOW US",
+        "h2: Cookie consent"
+      ],
+      "ctas": [
+        "Try it now",
+        "Contact sales",
+        "Sign up",
+        "Request a demo"
+      ],
+      "prices": [],
+      "description": "AI-moderated market research, UX research, and user research in hours. Recruit verified participants and get decision-ready insights. Research Flow by Typeform.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Tobias",
+            "body": "Twklausanne 400",
+            "distinct": [
+              "Twklausanne 400",
+              "Twklausanne 500",
+              "Twklausanne 600",
+              "Tobias",
+              "Arial"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 20,
+          "bodyLineHeight": "19.2px",
+          "backgrounds": [
+            "#2a222b",
+            "#faf9fb",
+            "#000000",
+            "#241925"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 40,
+          "images": 16,
+          "videos": 3,
+          "svgs": 53,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7791,
+          "domNodes": 1841,
+          "domContentLoadedMs": 350,
+          "loadMs": 901
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 40
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Sign up FREE | Typeform",
+      "url": "https://admin.typeform.com/signup?_gl=1*1ao13hu*_gcl_au*MTY2OTY2MDk4MS4xNzk2OTI3NzkyLjE4MTg4NzA5LjE3OTY5Mjc3OTIuMTc5NjkyNzgxNg..&tid=7725e698-5fba-462d-b6b7-fef3a8350773",
+      "screenshot": "shots/typeform/step-6.webp",
+      "textFile": "data/captures/typeform/page-6.txt",
+      "elapsedMs": 8955,
+      "clicks": 1,
+      "via": "click: \"Sign up\"",
+      "headings": [
+        "h2: Cookie consent"
+      ],
+      "ctas": [
+        "Sign up with Google",
+        "Sign up with Microsoft",
+        "Sign up with email"
+      ],
+      "prices": [],
+      "description": "Sign up FREE to Typeform to create beautiful, mobile-ready online forms & surveys with great completion rates. Ask awesomely!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "system-ui",
+            "distinct": [
+              "-apple-system",
+              "system-ui"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 11,
+          "bodyLineHeight": "normal",
+          "backgrounds": [
+            "#2a222b",
+            "#ffffff",
+            "#3c323e",
+            "#655d67"
+          ],
+          "accents": [],
+          "textColor": "#3c323e",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 44,
+          "images": 10,
+          "videos": 0,
+          "svgs": 12,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 332,
+          "domContentLoadedMs": 361,
+          "loadMs": 361
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 2
+        }
+      },
+      "form": {
+        "fields": [],
+        "alternatives": [
+          "Sign up with Google",
+          "Sign up with Microsoft",
+          "Sign up with email"
+        ],
+        "submit": [
+          "Sign up with Google",
+          "Sign up with Microsoft",
+          "Sign up with email"
+        ],
+        "consent": [],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    },
+    {
+      "n": 7,
+      "kind": "signup",
+      "title": "Sign in - Google Accounts",
+      "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-383455827%3A1796927829981581&client_id=6362390987-tg4ho08ait31oaomjia4367ln4e047qd.apps.googleusercontent.com&display=page&o2v=1&redirect_uri=https%3A%2F%2Fauth.typeform.com%2Foauth2%2Fv1%2Fauthorize%2Fcallback&response_type=code&scope=openid+profile+email&service=lso&state=Ujd4cThLTHZDSTFtWW1POWM5SjJYZGVPMTZ2MWZMUnJmTFhXZTF6NFdCTlhPWUJyb3BQNmluOHdhMmsvSEFaTw&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAN6d0SXkzAvu8nlLftuOO_LglzWPThvQdclisD7tK8HqIAHiBE7vXvLs47Ci6jmPPy5TV3_CAWbuSOY-A1efS3F7MwzOEKTqF2X4FufWwmdu4o5ywclLAfRqHaHgpJGP2HCDCnhPKuckr0JvsjqQI1nJKX_wJ4eU_dh8PpLqunq7_SO1DW_1U-asnB8VwkbuYDZC-PXDyw2njOUuAsRGSNwEsbJmZjQAvziUMlEQrxw7-PM79oCSXRF2guVZIBpe1BLEkiaWpM4u7urut9_WPKTQmSzAxNDiLflNlFn4scWnI2Jo9wKIugciIWx12ekXAec3MWK4aFq55cZG1b3X70Sn2lEkoK6QQcJyPguHa5-EZ5qCAxMHoVR_ByqVcOSX6TGWGuIw7MKnt1rQ9J4gBVfkXHDQoQP56MCUZfj_s4IsTDF2v5PzA8KpDC7Ts5WOu8jcGZuDSQnzfwb_SN4aj7Yoze00g%26flowName%3DGeneralOAuthFlow%26as%3DS-383455827%253A1796927829981581%26client_id%3D6362390987-tg4ho08ait31oaomjia4367ln4e047qd.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fauth.typeform.com&rart=ANgoxcfVY7Ymnz4VJV6-l2nZr_-wZhWsfiU3FIlbxlJYK2LcQKZ71ErqhRVDjZ5fPuvUq47MsI557agRsmrRyMgOd9-39QjXLMTOuktpD4foFvJLP5XmCEA",
+      "screenshot": "shots/typeform/step-7.webp",
+      "textFile": "data/captures/typeform/page-7.txt",
+      "elapsedMs": 19239,
+      "clicks": 2,
+      "via": "click: \"Sign up with Google\"",
+      "headings": [
+        "h1: Sign in"
+      ],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "arial",
+            "body": "arial",
+            "distinct": [
+              "arial"
+            ]
+          },
+          "h1Px": 24,
+          "bodyPx": 14,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#1a73e8"
+          ],
+          "accents": [
+            "#1a73e8"
+          ],
+          "textColor": "#202124",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 195,
+          "domContentLoadedMs": 696,
+          "loadMs": 793
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 7
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "Email or phone"
+          },
+          {
+            "type": "select",
+            "label": "hl"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "Next"
+        ],
+        "consent": [
+          "Email or phone Forgot email? Before using this app, you can review Typeform’s Privacy Policy and Terms of Service. Next Create account",
+          "Email or phone Forgot email? Before using this app, you can review Typeform’s Privacy Policy and Terms of Service. Next Create account",
+          "Before using this app, you can review Typeform’s Privacy Policy and Terms of Service."
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    },
+    {
+      "n": 8,
+      "kind": "signup",
+      "title": "Sign in to your account",
+      "url": "https://login.microsoftonline.com/common/oauth2/v2.0/authorize?state=UjV2SzVkcTRxdDFKQkllL2lUY0NFOU00eGt4RUZueGprNGJHRUU2aGYwN1o0S0tHTjcwcmptd09lOExTYXVRNQ&client_id=728f654e-6a39-4149-b2ca-dd813e536171&redirect_uri=https%3A%2F%2Fauth.typeform.com%2Foauth2%2Fv1%2Fauthorize%2Fcallback&response_type=code&display=page&scope=https%3A%2F%2Fgraph.microsoft.com%2FUser.Read+openid+profile+email&sso_reload=true",
+      "screenshot": "shots/typeform/step-8.webp",
+      "textFile": "data/captures/typeform/page-8.txt",
+      "elapsedMs": 23445,
+      "clicks": 3,
+      "via": "click: \"Sign up with Microsoft\"",
+      "headings": [],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Segoe UI Webfont",
+            "distinct": [
+              "Segoe UI Webfont"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 15,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#f2f2f2",
+            "#ffffff",
+            "#0067b8"
+          ],
+          "accents": [],
+          "textColor": "#1b1b1b",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 117,
+          "domContentLoadedMs": 534,
+          "loadMs": 783
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 5
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "email",
+            "label": "Enter your email, phone, or Skype."
+          },
+          {
+            "type": "password",
+            "label": "passwd"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "Next"
+        ],
+        "consent": [
+          "Sign in No account? Create one! Can’t access your account? Sign-in options Terms of use Privacy & cookies ...",
+          "Sign in No account? Create one! Can’t access your account? Sign-in options Terms of use Privacy & cookies ...",
+          "Sign in No account? Create one! Can’t access your account? Sign-in options Terms of use Privacy & cookies ..."
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": true
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Platform overviewWhat is Typeform?",
+      "href": "https://www.typeform.com/platform-overview",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Typeform AIYour AI know-pilot",
+      "href": "https://www.typeform.com/ai",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Typeform MCPNewUse Typeform from your AI tools",
+      "href": "https://www.typeform.com/mcp",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Growth FlowNewAutomated workflows for GTM teams",
+      "href": "https://www.typeform.com/growth",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Research FlowNewAI-moderated research studies",
+      "href": "https://www.typeform.com/research-flow",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Video engagementInteractive video forms",
+      "href": "https://www.typeform.com/video",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Analytics and reportingAnswers you can act on",
+      "href": "https://www.typeform.com/reporting",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "IntegrationsConnect all your apps",
+      "href": "https://www.typeform.com/connect",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Form builder",
+      "href": "https://www.typeform.com/forms",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Survey maker",
+      "href": "https://www.typeform.com/surveys",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Quiz maker",
+      "href": "https://www.typeform.com/quizzes",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Test maker",
+      "href": "https://www.typeform.com/test-maker",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Poll builder",
+      "href": "https://www.typeform.com/poll-builder",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Application form builder",
+      "href": "https://www.typeform.com/application-form-builder",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Landing page builder",
+      "href": "https://www.typeform.com/landing-page-builder",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "NPS form builder",
+      "href": "https://www.typeform.com/nps-form-builder",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Registration form builder",
+      "href": "https://www.typeform.com/registration-form-builder",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Short form builder",
+      "href": "https://www.typeform.com/short-form-builder",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Choose one →",
+      "href": "https://www.typeform.com/templates",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "MarketingFor B2B and B2C marketing",
+      "href": "https://www.typeform.com/roles/b2b-marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "ProductFor product, UX, and research",
+      "href": "https://www.typeform.com/templates-category/product",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Human resourcesFor HR, ops, and talent",
+      "href": "https://www.typeform.com/roles/hr",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Customer successFor CS and education",
+      "href": "https://www.typeform.com/templates-category/customer-success",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Lead generation",
+      "href": "https://www.typeform.com/use-case/lead-generation",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Employee onboarding",
+      "href": "https://www.typeform.com/use-case/employee-onboarding",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Employee satisfaction",
+      "href": "https://www.typeform.com/use-case/employee-satisfaction",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Employee engagement",
+      "href": "https://www.typeform.com/use-case/employee-engagement",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Customer feedback",
+      "href": "https://www.typeform.com/use-case/customer-feedback",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "View all use cases →",
+      "href": "https://www.typeform.com/use-case-gallery",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "CorePlans for everyone",
+      "href": "https://www.typeform.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "TalentPlans for HR and people teams",
+      "href": "https://www.typeform.com/pricing/talent",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "EnterprisePlans for larger orgs",
+      "href": "https://www.typeform.com/enterprise",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Help centerFind quick answers",
+      "href": "https://help.typeform.com/hc/en-us",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "CommunityShare and interact",
+      "href": "https://community.typeform.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Contact usSpeak to our team",
+      "href": "https://help.typeform.com/hc/en-us/requests/new",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "PartnersBrowse or join",
+      "href": "https://www.typeform.com/partners",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "CareersJoin our team",
+      "href": "https://www.typeform.com/careers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "WebinarsLearn and get inspired",
+      "href": "https://www.typeform.com/webinars",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Browse blog →",
+      "href": "https://www.typeform.com/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Contact sales",
+      "href": "https://tfsales.typeform.com/to/PxcVKQGb?source=website&source2=navigation",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Healthcare",
+      "href": "https://www.typeform.com/enterprise/healthcare",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Interactive story template",
+      "href": "https://www.typeform.com/templates/interactive-fiction",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Trivia quiz",
+      "href": "https://www.typeform.com/templates/trivia",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Job application form",
+      "href": "https://www.typeform.com/templates/employee-job-application",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Event registration form",
+      "href": "https://www.typeform.com/templates/event-registration",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "NPS survey",
+      "href": "https://www.typeform.com/templates/nps-survey-template",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Photo upload form",
+      "href": "https://www.typeform.com/templates/photo-upload-form-template",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Customer satisfaction form",
+      "href": "https://www.typeform.com/templates/customer-satisfaction",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Website questionnaire template",
+      "href": "https://www.typeform.com/templates/website-questionnaire-template",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Beta product feedback survey",
+      "href": "https://www.typeform.com/templates/beta-product-feedback-survey-template",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Pre-order form template",
+      "href": "https://www.typeform.com/templates/pre-order-form-template",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Lead gen forms",
+      "href": "https://www.typeform.com/templates-sub-category/lead-generation-forms",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Lead gen quizzes",
+      "href": "https://www.typeform.com/templates-sub-category/lead-generation-quizzes",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Registration forms",
+      "href": "https://www.typeform.com/templates-sub-category/registration",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Customer success forms",
+      "href": "https://www.typeform.com/templates-sub-category/customer-success-forms",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "File upload forms",
+      "href": "https://www.typeform.com/templates-sub-category/file-upload",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Job application forms",
+      "href": "https://www.typeform.com/templates-sub-category/job-application",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Application forms",
+      "href": "https://www.typeform.com/templates-sub-category/application",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Event forms",
+      "href": "https://www.typeform.com/templates-sub-category/event-forms",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Educational templates",
+      "href": "https://www.typeform.com/templates-category/education",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Slack integration",
+      "href": "https://www.typeform.com/connect/slack",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Mailchimp integration",
+      "href": "https://www.typeform.com/connect/mailchimp",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Klaviyo integration",
+      "href": "https://www.typeform.com/connect/klaviyo",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Wordpress integration",
+      "href": "https://www.typeform.com/connect/wordpress",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Pipedrive integration",
+      "href": "https://www.typeform.com/connect/pipedrive",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Google Calendar integration",
+      "href": "https://www.typeform.com/connect/google-calendar",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Zoho integration",
+      "href": "https://www.typeform.com/connect/zoho-crm",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Office 365 integration",
+      "href": "https://www.typeform.com/connect/office-365",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Zendesk integration",
+      "href": "https://www.typeform.com/connect/zendesk",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Analytics reporting integration",
+      "href": "https://www.typeform.com/connect-category/analytics-reporting",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Sales and CRM Integration",
+      "href": "https://www.typeform.com/connect-category/sales-and-crm",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Payments integration",
+      "href": "https://www.typeform.com/connect-category/payments",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Scheduling integration",
+      "href": "https://www.typeform.com/connect-category/scheduling",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Email marketing integration",
+      "href": "https://www.typeform.com/connect-category/email-marketing",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Customer Support integration",
+      "href": "https://www.typeform.com/connect-category/customer-support",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Automation integration",
+      "href": "https://www.typeform.com/connect-category/automation",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Documents integration",
+      "href": "https://www.typeform.com/connect-category/documents",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Rewards integration",
+      "href": "https://www.typeform.com/connect-category/rewards",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Collaboration integration",
+      "href": "https://www.typeform.com/connect-category/collaboration",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Guides",
+      "href": "https://www.typeform.com/guides",
+      "area": "footer",
+      "kind": "resources"
+    }
+  ],
+  "stack": {
+    "generator": "Webflow",
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "www.typeform.com",
+      "js.partnerstack.com",
+      "ajax.googleapis.com",
+      "cdn.jsdelivr.net",
+      "cdn.cookielaw.org",
+      "public-assets.typeform.com",
+      "client.prod.mplat-ppcprotect.com",
+      "cdn.amplitude.com",
+      "d3e54v103j8qbb.cloudfront.net",
+      "cdn.prod.website-files.com",
+      "fast.wistia.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.typeform.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Typeform has moved from 'form builder' to a three-part pitch: intelligent forms (Ask), Growth Flow (Act) and Research Flow (Learn). The home headline is 'Your favorite forms. Now with AI automation.'",
+        "keyPoints": [
+          "Home offers three entry points under Ask, Act and Learn, two of them tagged NEW.",
+          "Proof leans on scale: 48M+ responses a month and, at signup, 'Trusted by over 150,000 brands'.",
+          "A banner promotes connecting Claude, ChatGPT or any MCP-ready assistant to a Typeform account.",
+          "Growth Flow is pitched at revenue teams: lead capture, enrichment and follow-ups."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A core form builder, two newer workflow products on top of it, and an API and MCP layer for developers.",
+        "keyPoints": [
+          "Forms: AI form creation, conditional logic, webhooks and integrations.",
+          "Growth Flow: enriches about 80% of leads and recovers form drop-offs.",
+          "Research Flow: AI-moderated studies sold by demo request, not self-serve.",
+          "Developer portal lists MCP Server, Create, Responses, Webhooks APIs and an Embed SDK."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Intelligent Forms",
+              "Builds forms from a prompt and analyses responses"
+            ],
+            [
+              "Growth Flow",
+              "Captures leads, enriches them with AI-sourced data and automates follow-up"
+            ],
+            [
+              "Research Flow",
+              "Runs AI-moderated qualitative and quantitative studies"
+            ],
+            [
+              "Developer APIs",
+              "Create, read responses, webhooks, embed, MCP"
+            ]
+          ]
+        },
+        "gaps": [
+          "Video engagement and Typeform AI are in the nav but were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Four published monthly tiers from 28 USD to 266 USD, priced mainly on responses per month and seats, with Enterprise on a quote.",
+        "keyPoints": [
+          "Basic 28 USD/mo: 100 responses, 1 user.",
+          "Plus 56 USD/mo: 1,000 responses, 3 users, removes Typeform branding and adds a custom subdomain.",
+          "Business 91 USD/mo: 10,000 responses, 5 users, drop-off rates and conversion tracking.",
+          "Growth Flow 266 USD/mo: 10,000 responses, 5 users, enriches 1,500 responses a month and includes the Contacts & Automations add-on.",
+          "A Yearly toggle says 'Save 30%'; a separate Talent plan starts at 119 USD/mo."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Monthly price",
+            "Responses/mo",
+            "Users"
+          ],
+          "rows": [
+            [
+              "Basic",
+              "28 USD",
+              "100",
+              "1"
+            ],
+            [
+              "Plus",
+              "56 USD",
+              "1,000",
+              "3"
+            ],
+            [
+              "Business",
+              "91 USD",
+              "10,000",
+              "5"
+            ],
+            [
+              "Growth Flow",
+              "266 USD",
+              "10,000",
+              "5"
+            ],
+            [
+              "Enterprise",
+              "Contact sales",
+              "Custom",
+              "6+"
+            ]
+          ]
+        },
+        "gaps": [
+          "No free-plan limits were captured on the pricing page."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The ladder sells brand control and analytics as upgrades: removing Typeform branding is the Plus step, and conversion data is the Business step. Growth Flow bundles an add-on as an incentive.",
+        "keyPoints": [
+          "Each tier's tagline names the reason to move up: 'Make your AI forms more beautiful and on-brand' for Plus.",
+          "Contacts & Automations is shown as an add-on and is 'included for free' in Growth Flow.",
+          "Yearly toggle with a 30% saving; the FAQ says exact savings vary by plan.",
+          "Usage caps come with email warnings at 90% and 100% of the response limit."
+        ],
+        "gaps": [
+          "Typeform is not a merchandising tool for merchants; no catalogue or recommendation tooling."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A documented developer portal with five APIs and an MCP server, on a Webflow marketing site behind Cloudflare.",
+        "keyPoints": [
+          "Portal heading: 'Conversational Data Collection'.",
+          "APIs listed: MCP Server, Create, Responses, Webhooks, plus Embed SDK.",
+          "Integrations in nav include Slack, Mailchimp, Klaviyo, WordPress, Pipedrive, Google Calendar and Zoho.",
+          "Marketing site generator reported as Webflow."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "Measured signals show a soft off-white site with a purple accent and rounded buttons. No screenshots were viewed.",
+        "keyPoints": [
+          "Font measured: Twklausanne.",
+          "Backgrounds include #2a222b and #faf9fb; pricing accent #a25fba.",
+          "Buttons measured at 12px radius and 40px height.",
+          "Merchants control themes and images through the Create API; branding removal is gated to Plus."
+        ],
+        "gaps": [
+          "No screenshot review."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "The company presents as an AI platform for customer data, leaning on enterprise reach and named case studies.",
+        "keyPoints": [
+          "Pricing page: 'Trusted by 95% of the Fortune 500'.",
+          "Case studies cite SmartBug Media and Double Denim Marketing.",
+          "Enterprise tier lists SSO, HIPAA, GDPR and a choice of US or EU data center."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The 'Sign up' button on the Growth Flow page leads to admin.typeform.com/signup, a real account page offering Sign up with Google, Sign up with Microsoft or Sign up with email. A cookie consent banner sits on top. The Google and Microsoft buttons hand off to those providers' sign-in pages; nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home splits into Ask, Act and Learn with a product for each job.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product pages list features but the text shows few screens or results.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Four tiers priced in USD with response and user limits; Enterprise by quote.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Forms, Growth Flow, Research Flow, APIs and MCP server.",
+      "step": 4
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Developer portal lists five APIs plus an MCP server.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup page reached but no first-use flow observed.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Email form not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Fortune 500 and 150,000 brands claims; named case studies on product pages.",
+      "step": 2
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Combine AI forms and automated workflows to drive revenue growth.'",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Case results name the agencies but give little method.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "'Industry-leading match rates' offered with figures but no source.",
+      "step": 3
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Self-serve products use 'Get started' and 'Sign up'; Research Flow uses 'Request a demo'.",
+      "step": 5
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "No company page surveyed.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Response and seat limits scale with tier; branding and analytics gated by tier.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Entry Basic, upsell to Growth Flow with a free add-on, Enterprise by quote.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not a merchandising product.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshot viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Measured signals only.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": 3,
+      "evidence": "Plus removes Typeform branding and adds a custom subdomain; Create API manages themes.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A form tool re-packaged as a revenue-workflow platform. The price ladder is the most reusable part: response caps set the tiers, and brand control and analytics are the upgrade reasons.",
+    "pros": [
+      "Prices and limits are public on four tiers.",
+      "Each tier tagline states why to move up.",
+      "The free add-on in Growth Flow gives the top self-serve tier a visible bonus."
+    ],
+    "cons": [
+      "Research Flow is demo-only, so the research story is not self-serve.",
+      "Proof claims such as 'industry-leading match rates' carry no source."
+    ],
+    "howItSells": "Leads with AI automation, then routes self-serve buyers to Get started and research buyers to a demo.",
+    "copy": [
+      "Gate branding removal and analytics to named tiers and say so in each tier's tagline.",
+      "Bundle an add-on free into the top self-serve plan."
+    ],
+    "avoid": [
+      "Match-rate claims with no source."
+    ],
+    "tactics": [
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What happens after account creation",
+      "Free plan limits",
+      "Design quality from screens"
+    ],
+    "hypothesis": {
+      "statement": "Showing the monthly response cap on the Basic card next to a usage example will move more visitors to Plus.",
+      "metric": "Basic-to-Plus upgrade rate within 30 days",
+      "guardrail": "Basic signups",
+      "decisionRule": "Keep if upgrades rise without a drop in signups after four weeks."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Tiers are built on response caps; brand removal and analytics are the paid upgrade reasons.",
+        "pros": [
+          "Clear tier taglines.",
+          "Free add-on in the top tier."
+        ],
+        "cons": [
+          "Enterprise is by quote only."
+        ]
+      },
+      "design": {
+        "summary": "Signals show an off-white page with a purple accent and rounded buttons. No screenshot was reviewed.",
+        "pros": [
+          "One typeface measured."
+        ],
+        "cons": [
+          "Not visually reviewed."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Combine AI forms and automated workflows to drive revenue growth.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Automatically enrich ~80% of your leads with high-quality, AI-sourced data.",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "Trusted by 95% of the Fortune 500",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

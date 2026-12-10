@@ -1,0 +1,161 @@
+URL: https://www.typeform.com/developers/
+TITLE: Typeform's Developer Platform
+DESCRIPTION: 
+
+Conversational Data
+Collection for
+Welcome to Typeform’s Developer Portal, where you’ll find everything you need to interact with our platform.Get started
+MCP Server
+
+Build an integration that works with Typeform accounts from an LLM client.
+
+Create API
+
+Create, retrieve, update, and delete your typeforms, themes, and images.
+
+Responses API
+
+Retrieve your typeform submissions---on demand and programmatically.
+
+Webhooks API
+
+Automatically deliver your typeform's submissions to your URL or web app.
+
+Embed SDK
+
+Seamlessly integrate your typeform by embedding it in your website or web app.
+
+Welcome to Typeform’s APIs!
+
+With our APIs and developer tools, you can do everything from the basics, like tweak your themes and add new images to your account, to the most powerful features Typeform offers, like retrieve responses on demand and customize forms with Hidden Fields. And you can do it all without using the Typeform builder or even logging into Typeform.com!
+
+MCP_Server
+
+Build an integration that lets your users work with their Typeform accounts from an LLM client, over the Model Context Protocol.
+
+LEARN MORE
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+{
+  "method": "tools/call",
+  "params": {
+    "name": "forms-public_create_form",
+    "arguments": {
+      "title": "Lead Qualification Home Page",
+      "workspace_id": "marketing team"
+    }
+  }
+}
+Create_API
+
+Create, update, delete, and customize typeforms, themes, and images on the fly, without using the Typeform builder.
+
+LEARN MORE
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+{
+  "title": "Monty Python Quiz",
+  "fields": [
+    {
+      "type": "short_text",
+      "title": "What is the
+        airspeed velocity of
+        an unladen swallow?"
+    }
+  ]
+}
+Responses_API
+
+Access the submissions for your typeforms in JSON format, without setting up webhooks or third-party integrations.
+
+LEARN MORE
+0
+1
+2
+3
+4
+5
+6
+7
+8
+{
+  "answers": [
+    {
+      "type": "text",
+      "text": "What do you mean...
+        African or European?"
+    }
+  ]
+}
+Webhooks_API
+
+Send every submission for your typeform directly to any URL or compatible web application, as soon as it's submitted.
+
+LEARN MORE
+0
+1
+2
+3
+4
+5
+6
+7
+{
+  "form_id": "montyp",
+  "tag": "Monty Pyhook",
+  "url": "https://monty-pyform.com",
+  "enabled": false,
+  "created_at": "2016-11-21T12:23:26Z",
+  "updated_at": "2016-11-21T12:23:26Z"
+}
+Embed_SDK
+
+Integrate your typeform into your website or web app---it will look like a part of your site, and people won't have to leave your site to respond.
+
+LEARN MORE
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+import { createWidget } from '@typeform/embed'
+
+createWidget('<form-id>',
+  {
+    hideHeaders: true,
+    hideFooter: true,
+    opacity: 75,
+    hidden: {
+        email: 'user@example.com'
+    }
+  }
+)
+Looking for endpoints?
+Create_APIResponses_APIWebhooks_APIEmbed_SDK
+Cookie consent
+We use our own and third-party cookies to show you more relevant content based on your browsing and navigation history. Manage your cookie settings below. Here's ourcookie policy
+Cookie settings

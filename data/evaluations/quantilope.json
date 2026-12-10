@@ -1,0 +1,55 @@
+{
+  "dossier": {"sections": [
+    {"id":"positioning","title":"Positioning","summary":"Quantilope sells automated market research as a platform: agency-grade statistical methods run by the buyer's own team, with an AI co-pilot named quinn.","keyPoints":["Home headline: 'Activate and Monitor Your Brand Growth'.","Core promise is 'Agency Grade Rigor, Automated at Scale'.","Always-on brand tracking is pitched against static annual trackers.","Aimed at researchers and insights teams, not at small merchants."]},
+    {"id":"offerings","title":"Products and offerings","summary":"Two subscription products, CI Advanced for ad-hoc studies and CI Tracking for always-on tracking, plus a method library and quinn.","keyPoints":["Home advertises 16 Automated Methods; methods include MaxDiff, TURF, Conjoint, Segmentation, Price Sensitivity Meter and A/B tests.","Solution pages map methods to jobs: brand tracking, consumer segmentation, packaging, claims, shelf optimization.","Category Twins is a synthetic community of digital twins, shown as a new item.","Panel services and professional services are listed on the plan table."],"table":{"columns":["Product","What it does"],"rows":[["CI Advanced","Automated advanced research methods for ad-hoc studies"],["CI Tracking","Always-on brand, ad and trend tracking"],["quinn","AI co-pilot for survey inputs, chart headlines and report summaries"]]}},
+    {"id":"pricing","title":"Pricing","summary":"One public figure: the Business plan 'starts at $2,300/month'. Pro and Enterprise say contact us, and subscriptions are bought as credits.","keyPoints":["Business, 3 users: from $2,300/month, a subset of advanced methods or tracking.","Pro, 5 users: adds implicit and qualitative methods and multi-language studies; no price.","Enterprise, 10 users: adds Conjoint, Segmentation, API integrations and SSO; no price.","FAQ: subscribers 'subscribe to credits based on your requirements'.","A limited trial or pilot study is offered only to select clients."],"table":{"columns":["Plan","Users","Price"],"rows":[["Business","3","Starts at $2,300/month"],["Pro","5","Contact us"],["Enterprise","10","Contact us"]]}},
+    {"id":"merchandising","title":"Merchandising","summary":"Three plans differ by seats and which method sets unlock; the feature matrix is the main merchandising device.","keyPoints":["Plan table has rows by method set (Explicit, Tracking, Implicit, Qualitative, Complex).","Seats rise 3, 5, 10 across the tiers.","Every plan includes quinn and research support, so AI is not an upsell.","Only the entry price is shown, which anchors the buyer before the sales call."],"gaps":["Not a merchant merchandising product."]},
+    {"id":"platform","title":"Technical platform","summary":"A closed SaaS platform. API integration appears only as an Enterprise feature; no developer docs were found.","keyPoints":["Plan table: API Integration and Enterprise Security (SSO) on Enterprise only.","Marketing site generator reported as HubSpot.","Tracking and marketing scripts include Marketo, Bizible, Salesloft and Google Tag Manager."],"gaps":["No public API docs."]},
+    {"id":"design","title":"Design","summary":"Measured signals show white and grey surfaces with a lime and teal accent pair and large square-cornered buttons. No screenshots were viewed.","keyPoints":["Font measured: Cera-Pro.","Accents #f2fe6d on home and #007e71 on pricing.","Buttons measured at 4px radius and 60px height.","Merchants get no design controls; it is a research tool."],"gaps":["No screenshot review."]},
+    {"id":"company","title":"Company","summary":"The company presents as a category creator for automated research and ties its tracking method to the Ehrenberg-Bass Institute.","keyPoints":["Pricing page: tracking approach 'developed out of the Ehrenberg-Bass Institute for Marketing Science'.","Pricing page says service staff 'come from traditional market research agencies'.","Quantilope Academy offers certification courses."]}
+  ]},
+  "signupPath":"No signup button was found. The pricing page leads to a 'Request more information about pricing' form asking country and how the visitor heard about the company, with an optional marketing opt-in and a consent line. The FAQ says getting started means requesting a demo. No account form was reached and nothing was entered.",
+  "signupEnd":"No signup CTA found; the nearest path is Request a Demo or the pricing request form. It asks country and referral source, with an unticked marketing opt-in and a consent line about storing personal information. No account creation was reached.",
+  "scores":{
+    "jtbd_fit":{"score":4,"evidence":"Solution pages map named research jobs to methods.","step":4},
+    "capability_visible":{"score":3,"evidence":"Method pages describe benefits and use cases; no product screens are in the text.","step":3},
+    "pricing_transparency":{"score":2,"evidence":"One entry price; Pro and Enterprise are contact us.","step":2},
+    "product_breadth":{"score":4,"evidence":"Methods, tracking, quinn and services.","step":1},
+    "platform_depth":{"score":null,"evidence":"API only named as an Enterprise feature.","step":null},
+    "time_to_value":{"score":null,"evidence":"No flow observed.","step":null},
+    "friction":{"score":null,"evidence":"No signup flow reached.","step":null},
+    "trust":{"score":3,"evidence":"Client logos and an academic method lineage; no named results on the pages read.","step":2},
+    "mobile":{"score":null,"evidence":"Not assessed.","step":null},
+    "states":{"score":null,"evidence":"Not assessed.","step":null},
+    "a11y_basics":{"score":null,"evidence":"Not assessed.","step":null},
+    "value_prop_clarity":{"score":3,"evidence":"Home headline is generic; the sub-lines carry the meaning.","step":1},
+    "proof_quality":{"score":2,"evidence":"Home says clients make 80% more consumer-driven decisions without a method or source.","step":1},
+    "persuasion_integrity":{"score":2,"evidence":"'The #1 technology for market research' is stated with no source.","step":1},
+    "cta_logic":{"score":3,"evidence":"Everything routes to Request a demo; no self-serve route.","step":2},
+    "company_narrative":{"score":null,"evidence":"No company page surveyed.","step":null},
+    "offer_packaging":{"score":3,"evidence":"Three seat-based plans with a method-set matrix.","step":2},
+    "offer_architecture":{"score":3,"evidence":"Entry price anchors; upsell by seats and method sets; pilot only for select clients.","step":2},
+    "merchant_merch_tools":{"score":null,"evidence":"Not a merchandising product.","step":null},
+    "visual_craft":{"score":null,"evidence":"No screenshot viewed.","step":null},
+    "system_coherence":{"score":null,"evidence":"Measured signals only.","step":null},
+    "merchant_design_control":{"score":null,"evidence":"Not applicable.","step":null}
+  },
+  "read":{
+    "summary":"Research sold like enterprise software: a published entry price of $2,300/month, a seat-and-method matrix, and a demo as the only way in. The matrix is the reusable device.",
+    "pros":["Publishes one real entry price.","The plan matrix makes each upgrade reason explicit.","AI co-pilot is included in every plan, not sold as an add-on."],
+    "cons":["No self-serve trial; the pilot is for select clients only.","Headline superlatives carry no source."],
+    "howItSells":"Pitches rigor and speed against agencies, then sends every buyer to a demo.",
+    "copy":["Show one entry price and keep the rest on a feature matrix.","Include the AI assistant in every plan so it is not a price objection."],
+    "avoid":["'The #1 technology' claims with no source.","A trial that exists only for select clients."],
+    "tactics":["authority"],
+    "confidence":"low",
+    "unknowns":["Price of Pro and Enterprise","What the platform looks like","Credit pricing"],
+    "hypothesis":{"statement":"Offering a self-serve pilot on one method will raise qualified demo conversions from small brands.","metric":"Pilot-to-subscription rate","guardrail":"Sales hours per pilot","decisionRule":"Keep if conversion beats demo-only after one quarter."},
+    "subjects":{"merchandising":{"summary":"A seat-and-method matrix with one anchoring price.","pros":["Clear upgrade reasons."],"cons":["Two of three plans unpriced."]},"design":{"summary":"Signals show white and grey surfaces with lime and teal accents. No screenshot was reviewed.","pros":["One typeface measured."],"cons":["Not visually reviewed."]}}
+  },
+  "claims":[
+    {"text":"Using the #1 technology for market research, fueled by AI-powered","verdict":"unsupported","step":1,"evidenceStep":null},
+    {"text":"Pricing starts at $2,300/month","verdict":"proven","step":2,"evidenceStep":2},
+    {"text":"Get the statistical rigor of a top research agency with the speed and flexibility of modern technology.","verdict":"unsupported","step":1,"evidenceStep":null}
+  ]
+}

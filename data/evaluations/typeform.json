@@ -1,0 +1,55 @@
+{
+  "dossier": {"sections": [
+    {"id":"positioning","title":"Positioning","summary":"Typeform has moved from 'form builder' to a three-part pitch: intelligent forms (Ask), Growth Flow (Act) and Research Flow (Learn). The home headline is 'Your favorite forms. Now with AI automation.'","keyPoints":["Home offers three entry points under Ask, Act and Learn, two of them tagged NEW.","Proof leans on scale: 48M+ responses a month and, at signup, 'Trusted by over 150,000 brands'.","A banner promotes connecting Claude, ChatGPT or any MCP-ready assistant to a Typeform account.","Growth Flow is pitched at revenue teams: lead capture, enrichment and follow-ups."]},
+    {"id":"offerings","title":"Products and offerings","summary":"A core form builder, two newer workflow products on top of it, and an API and MCP layer for developers.","keyPoints":["Forms: AI form creation, conditional logic, webhooks and integrations.","Growth Flow: enriches about 80% of leads and recovers form drop-offs.","Research Flow: AI-moderated studies sold by demo request, not self-serve.","Developer portal lists MCP Server, Create, Responses, Webhooks APIs and an Embed SDK."],"table":{"columns":["Product","What it does"],"rows":[["Intelligent Forms","Builds forms from a prompt and analyses responses"],["Growth Flow","Captures leads, enriches them with AI-sourced data and automates follow-up"],["Research Flow","Runs AI-moderated qualitative and quantitative studies"],["Developer APIs","Create, read responses, webhooks, embed, MCP"]]},"gaps":["Video engagement and Typeform AI are in the nav but were not opened."]},
+    {"id":"pricing","title":"Pricing","summary":"Four published monthly tiers from 28 USD to 266 USD, priced mainly on responses per month and seats, with Enterprise on a quote.","keyPoints":["Basic 28 USD/mo: 100 responses, 1 user.","Plus 56 USD/mo: 1,000 responses, 3 users, removes Typeform branding and adds a custom subdomain.","Business 91 USD/mo: 10,000 responses, 5 users, drop-off rates and conversion tracking.","Growth Flow 266 USD/mo: 10,000 responses, 5 users, enriches 1,500 responses a month and includes the Contacts & Automations add-on.","A Yearly toggle says 'Save 30%'; a separate Talent plan starts at 119 USD/mo."],"table":{"columns":["Plan","Monthly price","Responses/mo","Users"],"rows":[["Basic","28 USD","100","1"],["Plus","56 USD","1,000","3"],["Business","91 USD","10,000","5"],["Growth Flow","266 USD","10,000","5"],["Enterprise","Contact sales","Custom","6+"]]},"gaps":["No free-plan limits were captured on the pricing page."]},
+    {"id":"merchandising","title":"Merchandising","summary":"The ladder sells brand control and analytics as upgrades: removing Typeform branding is the Plus step, and conversion data is the Business step. Growth Flow bundles an add-on as an incentive.","keyPoints":["Each tier's tagline names the reason to move up: 'Make your AI forms more beautiful and on-brand' for Plus.","Contacts & Automations is shown as an add-on and is 'included for free' in Growth Flow.","Yearly toggle with a 30% saving; the FAQ says exact savings vary by plan.","Usage caps come with email warnings at 90% and 100% of the response limit."],"gaps":["Typeform is not a merchandising tool for merchants; no catalogue or recommendation tooling."]},
+    {"id":"platform","title":"Technical platform","summary":"A documented developer portal with five APIs and an MCP server, on a Webflow marketing site behind Cloudflare.","keyPoints":["Portal heading: 'Conversational Data Collection'.","APIs listed: MCP Server, Create, Responses, Webhooks, plus Embed SDK.","Integrations in nav include Slack, Mailchimp, Klaviyo, WordPress, Pipedrive, Google Calendar and Zoho.","Marketing site generator reported as Webflow."]},
+    {"id":"design","title":"Design","summary":"Measured signals show a soft off-white site with a purple accent and rounded buttons. No screenshots were viewed.","keyPoints":["Font measured: Twklausanne.","Backgrounds include #2a222b and #faf9fb; pricing accent #a25fba.","Buttons measured at 12px radius and 40px height.","Merchants control themes and images through the Create API; branding removal is gated to Plus."],"gaps":["No screenshot review."]},
+    {"id":"company","title":"Company","summary":"The company presents as an AI platform for customer data, leaning on enterprise reach and named case studies.","keyPoints":["Pricing page: 'Trusted by 95% of the Fortune 500'.","Case studies cite SmartBug Media and Double Denim Marketing.","Enterprise tier lists SSO, HIPAA, GDPR and a choice of US or EU data center."]}
+  ]},
+  "signupPath":"The 'Sign up' button on the Growth Flow page leads to admin.typeform.com/signup, a real account page offering Sign up with Google, Sign up with Microsoft or Sign up with email. A cookie consent banner sits on top. The Google and Microsoft buttons hand off to those providers' sign-in pages; nothing was entered.",
+  "signupEnd":"Button: 'Sign up'. Landed on a signup page headed 'Sign up today. Start with a form, end with a conversation.' with Google, Microsoft and email options and a cookie consent banner. Not reached: the email form fields and anything after account creation.",
+  "scores":{
+    "jtbd_fit":{"score":4,"evidence":"Home splits into Ask, Act and Learn with a product for each job.","step":1},
+    "capability_visible":{"score":3,"evidence":"Product pages list features but the text shows few screens or results.","step":3},
+    "pricing_transparency":{"score":4,"evidence":"Four tiers priced in USD with response and user limits; Enterprise by quote.","step":2},
+    "product_breadth":{"score":4,"evidence":"Forms, Growth Flow, Research Flow, APIs and MCP server.","step":4},
+    "platform_depth":{"score":4,"evidence":"Developer portal lists five APIs plus an MCP server.","step":4},
+    "time_to_value":{"score":null,"evidence":"Signup page reached but no first-use flow observed.","step":null},
+    "friction":{"score":null,"evidence":"Email form not reached.","step":null},
+    "trust":{"score":3,"evidence":"Fortune 500 and 150,000 brands claims; named case studies on product pages.","step":2},
+    "mobile":{"score":null,"evidence":"Not assessed.","step":null},
+    "states":{"score":null,"evidence":"Not assessed.","step":null},
+    "a11y_basics":{"score":null,"evidence":"Not assessed.","step":null},
+    "value_prop_clarity":{"score":4,"evidence":"'Combine AI forms and automated workflows to drive revenue growth.'","step":1},
+    "proof_quality":{"score":3,"evidence":"Case results name the agencies but give little method.","step":3},
+    "persuasion_integrity":{"score":3,"evidence":"'Industry-leading match rates' offered with figures but no source.","step":3},
+    "cta_logic":{"score":4,"evidence":"Self-serve products use 'Get started' and 'Sign up'; Research Flow uses 'Request a demo'.","step":5},
+    "company_narrative":{"score":null,"evidence":"No company page surveyed.","step":null},
+    "offer_packaging":{"score":4,"evidence":"Response and seat limits scale with tier; branding and analytics gated by tier.","step":2},
+    "offer_architecture":{"score":4,"evidence":"Entry Basic, upsell to Growth Flow with a free add-on, Enterprise by quote.","step":2},
+    "merchant_merch_tools":{"score":null,"evidence":"Not a merchandising product.","step":null},
+    "visual_craft":{"score":null,"evidence":"No screenshot viewed.","step":null},
+    "system_coherence":{"score":null,"evidence":"Measured signals only.","step":null},
+    "merchant_design_control":{"score":3,"evidence":"Plus removes Typeform branding and adds a custom subdomain; Create API manages themes.","step":2}
+  },
+  "read":{
+    "summary":"A form tool re-packaged as a revenue-workflow platform. The price ladder is the most reusable part: response caps set the tiers, and brand control and analytics are the upgrade reasons.",
+    "pros":["Prices and limits are public on four tiers.","Each tier tagline states why to move up.","The free add-on in Growth Flow gives the top self-serve tier a visible bonus."],
+    "cons":["Research Flow is demo-only, so the research story is not self-serve.","Proof claims such as 'industry-leading match rates' carry no source."],
+    "howItSells":"Leads with AI automation, then routes self-serve buyers to Get started and research buyers to a demo.",
+    "copy":["Gate branding removal and analytics to named tiers and say so in each tier's tagline.","Bundle an add-on free into the top self-serve plan."],
+    "avoid":["Match-rate claims with no source."],
+    "tactics":["authority"],
+    "confidence":"low",
+    "unknowns":["What happens after account creation","Free plan limits","Design quality from screens"],
+    "hypothesis":{"statement":"Showing the monthly response cap on the Basic card next to a usage example will move more visitors to Plus.","metric":"Basic-to-Plus upgrade rate within 30 days","guardrail":"Basic signups","decisionRule":"Keep if upgrades rise without a drop in signups after four weeks."},
+    "subjects":{"merchandising":{"summary":"Tiers are built on response caps; brand removal and analytics are the paid upgrade reasons.","pros":["Clear tier taglines.","Free add-on in the top tier."],"cons":["Enterprise is by quote only."]},"design":{"summary":"Signals show an off-white page with a purple accent and rounded buttons. No screenshot was reviewed.","pros":["One typeface measured."],"cons":["Not visually reviewed."]}}
+  },
+  "claims":[
+    {"text":"Combine AI forms and automated workflows to drive revenue growth.","verdict":"unsupported","step":1,"evidenceStep":null},
+    {"text":"Automatically enrich ~80% of your leads with high-quality, AI-sourced data.","verdict":"unsupported","step":3,"evidenceStep":null},
+    {"text":"Trusted by 95% of the Fortune 500","verdict":"unsupported","step":2,"evidenceStep":null}
+  ]
+}

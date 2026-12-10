@@ -1,0 +1,55 @@
+{
+  "dossier": {"sections": [
+    {"id":"positioning","title":"Positioning","summary":"Exploding Topics sells early trend discovery: 'Discover Trends 12+ Months Before Everyone Else'. Buyers are founders, marketers, product teams and investors.","keyPoints":["Home shows live proof as trend cards with search volume and growth, such as Lash Clusters at +250%.","Platform page headline: 'Built For Founders, Marketers, and Product Teams'.","Ecommerce Leaders and Marketing Agencies are named solution segments.","Trending Products pitches stocking products before competitors."]},
+    {"id":"offerings","title":"Products and offerings","summary":"One subscription (Exploding Topics Pro) over a trends database, with feature pages for products, startups, TikTok and Meta trends.","keyPoints":["Database described as 1.1M+ under-the-radar markets, products and investment opportunities.","Trending Products tracks emerging products with real-time growth signals.","Also: Channel Breakdowns, Automated Discovery, TikTok Insights, Meta Trends and a Trends API.","Free tools in the nav: AI Visibility Checker, SEO Checker, Website Traffic Checker."],"table":{"columns":["Feature","What it does"],"rows":[["Trends database","Search volume and growth for emerging topics"],["Trending Products","Product ideas with 12-month growth forecasts"],["Trend Tracking","Alerts when a tracked trend starts to move"],["Trends API","Pipes trend data into other tools"]]}},
+    {"id":"pricing","title":"Pricing","summary":"Three monthly tiers at $39, $99 and $249, each with a 7-day free trial. Tiers differ by tracked trends and analyses, and unlock features at the top.","keyPoints":["Entrepreneur $39/month: 100 tracked trends, 10 trend analyses.","Investor $99/month, tagged BEST VALUE: 500 tracked trends, 100 analyses, adds Trending Startups, Trend Forecasting and CSV Export.","Business $249/month: 2,000 tracked trends, 500 analyses, adds Trend Reports.","Platform pages repeat 'Pro plans starts at $1.29/day'."],"table":{"columns":["Plan","Price","Tracked trends","Analyses"],"rows":[["Entrepreneur","$39/month","100","10"],["Investor","$99/month","500","100"],["Business","$249/month","2,000","500"]]}},
+    {"id":"merchandising","title":"Merchandising","summary":"A classic three-tier ladder with a badge on the middle plan and a free trial on every card.","keyPoints":["BEST VALUE badge sits on the $99 middle tier.","Quotas rise steeply at each step (100, 500, 2,000 tracked trends), which pushes buyers up.","Trial CTA repeated on all three cards.","A per-day price on feature pages reframes the entry cost."],"gaps":["Not a merchant merchandising tool; it informs what merchants stock."]},
+    {"id":"platform","title":"Technical platform","summary":"A Next.js site; a Trends API is listed as a feature. Account creation and billing run through Semrush.","keyPoints":["Site stack reported as Next.js behind Cloudflare.","Trends API is named on the platform page; no docs were found.","Signup lands on semrush.com, and the pricing page contact address is a semrush.com one."],"gaps":["No developer docs."]},
+    {"id":"design","title":"Design","summary":"Measured signals show a light blue-white site with a dark navy section colour and one typeface. No screenshots were viewed.","keyPoints":["Font measured: Manrope.","Backgrounds include #ffffff, #f5faff and #121737; accent #2e5ce5.","Home buttons measured at 2px radius and 50px height.","Merchants get no design controls."],"gaps":["No screenshot review."]},
+    {"id":"company","title":"Company","summary":"Company framing is light in the surveyed pages: customer logos, testimonials and a case studies link.","keyPoints":["Trending Products page: 'trusted by 1,200+ teams worldwide'.","Testimonials on the pricing page name founders at ClickFlow, Vivino and Konvoy Ventures.","Newsletter signup is offered in the nav."],"gaps":["About page not opened."]}
+  ]},
+  "signupPath":"The 'Start 7-day free trial' button leads to a Semrush account page headed 'Create your account'. The page text shows an account creation step with a consent line covering the Terms of Service and marketing emails. Nothing was entered, and the fields were not read.",
+  "signupEnd":"Button: 'Start 7-day free trial'. Landed on semrush.com/signup, 'Create your account', with a 'Create account' button and a consent line about the Terms of Service and Semrush emails. Not reached: the form fields, any card request and what happens after signup.",
+  "scores":{
+    "jtbd_fit":{"score":4,"evidence":"Pricing page names four jobs: see trends early, find startups, markets and product categories.","step":2},
+    "capability_visible":{"score":4,"evidence":"Home shows live trend cards with volume and growth figures.","step":1},
+    "pricing_transparency":{"score":5,"evidence":"Three tiers with prices and quotas are public.","step":2},
+    "product_breadth":{"score":3,"evidence":"One subscription with several feature views.","step":4},
+    "platform_depth":{"score":null,"evidence":"API named but no docs surveyed.","step":null},
+    "time_to_value":{"score":null,"evidence":"Signup reached but no first-use flow.","step":null},
+    "friction":{"score":null,"evidence":"Form fields not read.","step":null},
+    "trust":{"score":3,"evidence":"Named testimonials and a 1,200+ teams claim.","step":5},
+    "mobile":{"score":null,"evidence":"Not assessed.","step":null},
+    "states":{"score":null,"evidence":"Not assessed.","step":null},
+    "a11y_basics":{"score":null,"evidence":"Not assessed.","step":null},
+    "value_prop_clarity":{"score":4,"evidence":"'Discover Trends 12+ Months Before Everyone Else' is concrete.","step":1},
+    "proof_quality":{"score":3,"evidence":"Trend cards show real growth numbers; the lead-time claim is not tested.","step":1},
+    "persuasion_integrity":{"score":3,"evidence":"The 12+ months head start is asserted, not shown against a baseline.","step":1},
+    "cta_logic":{"score":4,"evidence":"Start 7-day free trial on every plan card; Start Free Trial on feature pages.","step":2},
+    "company_narrative":{"score":null,"evidence":"About page not surveyed.","step":null},
+    "offer_packaging":{"score":4,"evidence":"Quotas and feature unlocks differentiate three tiers.","step":2},
+    "offer_architecture":{"score":4,"evidence":"Free trial entry, BEST VALUE middle tier, higher tier adds reports.","step":2},
+    "merchant_merch_tools":{"score":null,"evidence":"Not a merchandising product.","step":null},
+    "visual_craft":{"score":null,"evidence":"No screenshot viewed.","step":null},
+    "system_coherence":{"score":null,"evidence":"Measured signals only.","step":null},
+    "merchant_design_control":{"score":null,"evidence":"Not applicable.","step":null}
+  },
+  "read":{
+    "summary":"A data product that proves itself on the home page with live numbers, then sells a three-tier subscription with a trial on every card. A merchant can use it to pick what to stock.",
+    "pros":["Home shows real trend cards with volume and growth, so the product is the demo.","All three prices and quotas are public.","Free trial on every tier."],
+    "cons":["The 12+ months head start is not backed by a visible track record.","Account creation is on a different brand's domain (Semrush), which a buyer may not expect."],
+    "howItSells":"Shows trend cards, names the segments that benefit, then sends buyers to a 7-day trial.",
+    "copy":["Use live product output as the home page proof.","Put a BEST VALUE badge on the middle tier and quota steps that push upward."],
+    "avoid":["A lead-time claim with no visible track record."],
+    "tactics":["authority"],
+    "confidence":"low",
+    "unknowns":["Whether the trial asks for a card","Accuracy of forecasts","Trends API terms"],
+    "hypothesis":{"statement":"Adding one named past trend with the date found and the date it peaked will raise trial starts.","metric":"Trial-start rate from home","guardrail":"Trial-to-paid rate","decisionRule":"Keep if trial starts rise and paid conversion holds after four weeks."},
+    "subjects":{"merchandising":{"summary":"A three-tier ladder with a badge on the middle plan and a trial on each card.","pros":["Clear quota steps."],"cons":["No annual option shown."]},"design":{"summary":"Signals show a light blue-white site with navy sections. No screenshot was reviewed.","pros":["One typeface measured."],"cons":["Not visually reviewed."]}}
+  },
+  "claims":[
+    {"text":"Discover Trends 12+ Months Before Everyone Else","verdict":"unsupported","step":1,"evidenceStep":null},
+    {"text":"An ever-expanding database of 1.1M+ under-the-radar markets, products, and investment opportunities.","verdict":"plausible","step":2,"evidenceStep":null},
+    {"text":"Exploding Topics Pro is trusted by 1,200+ teams worldwide.","verdict":"unsupported","step":5,"evidenceStep":null}
+  ]
+}

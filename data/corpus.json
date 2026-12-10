@@ -1717,7 +1717,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 133,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.typeform.com/"
@@ -1756,10 +1756,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 136,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.zappi.io/web"
+      "finalUrl": "https://www.zappi.io/web",
+      "blockedReason": "lite capture reached only 3 pages (home, pricing, platform); no signup path"
     },
     {
       "id": "remesh",
@@ -1769,10 +1770,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 137,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.remesh.ai/"
+      "finalUrl": "https://www.remesh.ai/",
+      "blockedReason": "lite capture reached only 3 pages"
     },
     {
       "id": "synthetic-users",
@@ -1782,10 +1784,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 138,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.syntheticusers.com/"
+      "finalUrl": "https://www.syntheticusers.com/",
+      "blockedReason": "lite capture reached only 3 pages; no signup path"
     },
     {
       "id": "aaru",
@@ -1795,10 +1798,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 139,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://aaru.com/"
+      "finalUrl": "https://aaru.com/",
+      "blockedReason": "lite capture reached only 3 pages; no signup path"
     },
     {
       "id": "electric-twin",
@@ -1808,10 +1812,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 140,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.electrictwin.com/"
+      "finalUrl": "https://www.electrictwin.com/",
+      "blockedReason": "lite capture reached only 3 pages; no signup path"
     },
     {
       "id": "toluna",
@@ -1821,10 +1826,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 141,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://tolunacorporate.com/"
+      "finalUrl": "https://tolunacorporate.com/",
+      "blockedReason": "lite capture reached only 2 pages; no signup path"
     },
     {
       "id": "quantilope",
@@ -1834,7 +1840,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 142,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.quantilope.com/"
@@ -1847,10 +1853,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 143,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://sparktoro.com/"
+      "finalUrl": "https://sparktoro.com/",
+      "blockedReason": "lite capture reached only 3 pages"
     },
     {
       "id": "exploding-topics",
@@ -1860,7 +1867,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 144,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://explodingtopics.com/"

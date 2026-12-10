@@ -1,0 +1,1196 @@
+{
+  "id": "exploding-topics",
+  "name": "Exploding Topics",
+  "category": "market-research",
+  "url": "https://explodingtopics.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-10",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://www.semrush.com/signup/?redirect_to=%2Fapps%2Ftake-offer%2F%3Foffer_id%3D3zhonbhv%26on_success%3D%252Fapps%252Fexploding-topics%252Ffree-app-activation-after-login%252F%26on_failure%3D%252Fapp%252Fexploding-topics%252F&survey=off&trial=off",
+    "clicks": 1,
+    "from": "pricing",
+    "fields": [
+      {
+        "type": "email",
+        "label": "Email"
+      },
+      {
+        "type": "password",
+        "label": "Password"
+      }
+    ],
+    "alternatives": [],
+    "submit": [
+      "Create account"
+    ],
+    "consent": [
+      "By clicking Create account, you agree that:",
+      "You have read and accepted the Terms of Service.",
+      "Terms of Service"
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": true
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Exploding Topics - Discover the hottest new trends.",
+      "url": "https://explodingtopics.com/",
+      "screenshot": "shots/exploding-topics/step-1.webp",
+      "textFile": "data/captures/exploding-topics/page-1.txt",
+      "elapsedMs": 5877,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h2: Discover Trends 12+ Months Before Everyone Else",
+        "h3: Trusted by brands that refuse to fall behind.",
+        "h1: Discover Exploding Topics",
+        "h3: Lash Clusters",
+        "h3: Loop Earplugs",
+        "h3: Homelab",
+        "h3: Bamboo Pajamas",
+        "h3: Teachable",
+        "h3: Certiverse",
+        "h2: Check Real Search Demand for Any Topic or Keyword",
+        "h2: Powerful Free Tools To Give You An Edge",
+        "h3: Keyword Research",
+        "h3: SEO Checker",
+        "h3: Competitor Analysis",
+        "h3: Rank Checker",
+        "h3: Backlink Checker",
+        "h3: Keyword Difficulty",
+        "h2: Expert Insights, Data, And Trends",
+        "h3: Top Trending Topics (Dec 2026)",
+        "h3: How to Get Trend Alerts in Slack (Exploding Topics + Zapier)",
+        "h3: 7 Best Answer Engine Optimization Tools for AI Search",
+        "h3: Unicorn Startups: 30 New Unicorn Companies (November 2026)",
+        "h2: How We Find Trends",
+        "h3: Analyze",
+        "h3: Identify",
+        "h3: Curate",
+        "h2: Get Exclusive Access to Emerging Trends",
+        "h2: Breaking Down Trends & Strategies",
+        "h3: AI Chatbot Market Share: ChatGPT vs Gemini vs Claude (November 2026)",
+        "h3: E-commerce Conversion Rate Benchmarks by Industry (November 2026)",
+        "h3: How CPG Experts Turn Trends Into 600+ Popular Retail Products",
+        "h3: SpaceX Revenue and Valuation Statistics (October 2026)",
+        "h2: Get Free Email Reports"
+      ],
+      "ctas": [
+        "See All Free Tools",
+        "Try Pro For Free",
+        "Contact",
+        "Unlock Free Access"
+      ],
+      "prices": [
+        "ories Lash Clusters Search Volume 246,000 Growth +250% Lash Clusters search volume grew from 70,286 to 2",
+        "TOPIC Loop Earplugs Search Volume 673,000 Growth +84% Loop Earplugs search volume grew from 365,017 to",
+        "VIEW TOPIC Homelab Search Volume 60,500 Growth +78% Homelab search volume grew from 34,085 to 60,500",
+        "TOPIC Bamboo Pajamas Search Volume 27,100 Growth +55% Bamboo Pajamas search volume grew from 17,484 to",
+        "VIEW TOPIC Teachable Search Volume 60,500 Growth +9% Teachable search volume grew from 55,373 to 60,50",
+        "EW TOPIC Certiverse Search Volume 1,600 Growth +9,000% Certiverse search volume grew from under 100 to 1",
+        "an months, achieving an average cost reduction of 80% compared to traditional methods. Certiverse prima",
+        ",919 unicorn startups worldwide, worth a combined $9.4 trillion , according to the Crunchbase Unicorn Bo",
+        ". A unicorn is a privately held startup valued at $1 billion or more. 195 companies became unicorns in",
+        "ends in our growing database. Pro plans starts at $1.29/day. Powered by Breaking Down Trends & Strategies",
+        "vs Gemini vs Claude (November 2026) ChatGPT had 64.8% of AI chatbot website visits in June 2026, down f",
+        "AI chatbot website visits in June 2026, down from 81.3% a year earlier. See AI chatbot and LLM market sha",
+        "2026) The average e-commerce conversion rate is 2.68%, but the median Shopify store converts at 1.4%. H",
+        "s 2.68%, but the median Shopify store converts at 1.4%. Here's what conversion rate benchmarks reveal.",
+        "Valuation Statistics (October 2026) SpaceX made $18.67 billion in revenue in 2025 and is valued at about",
+        "billion in revenue in 2025 and is valued at about $1.98 trillion. See SpaceX revenue, profit, IPO, owners"
+      ],
+      "description": "See new market opportunities, trending topics, emerging technology, hot startups and more on Exploding Topics.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Manrope",
+            "body": "Manrope",
+            "distinct": [
+              "Manrope"
+            ]
+          },
+          "h1Px": 30,
+          "bodyPx": 14,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#f5faff",
+            "#121737",
+            "#ebf3ff"
+          ],
+          "accents": [
+            "#2e5ce5"
+          ],
+          "textColor": "#121737",
+          "buttonRadius": "2px",
+          "buttonHeightPx": 50,
+          "images": 24,
+          "videos": 0,
+          "svgs": 68,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8057,
+          "domNodes": 1679,
+          "domContentLoadedMs": 731,
+          "loadMs": 1321
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Stay ahead of the competition with a 7-day free trial of Exploding Topics Pro."
+          ],
+          "links": 103
+        }
+      },
+      "mobileScreenshot": "shots/exploding-topics/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Exploding Topics Pro",
+      "url": "https://explodingtopics.com/pricing",
+      "screenshot": "shots/exploding-topics/step-2.webp",
+      "textFile": "data/captures/exploding-topics/page-2.txt",
+      "elapsedMs": 13553,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Discover Trends 12+ Months Before They Take Off",
+        "h2: Leading Companies Use Exploding Topics Pro To See Trends Before They Happen",
+        "h3: See Trends Before Anyone Else",
+        "h3: Discover promising startups",
+        "h3: Find Under-The-Radar Markets",
+        "h3: Explore Untapped Product Categories",
+        "h2: What’s Included",
+        "h3: Comprehensive Trends Database",
+        "h3: Trend Analysis",
+        "h3: Trend Tracking",
+        "h3: Meta Trends",
+        "h3: Trend Forecasting",
+        "h3: Trending Products",
+        "h3: How We Find Trends",
+        "h2: Small Sample Of Trends That We Found Super Early",
+        "h2: Try Exploding Topics Pro"
+      ],
+      "ctas": [
+        "Start 7-day free trial"
+      ],
+      "prices": [
+        ".1M+ trends, Meta Trends, and more. Entrepreneur $39 /month Includes: 100 Tracked Trends 10 Trend Analyses Tr",
+        "akdown Start 7-day free trial BEST VALUE Investor $99 /month Includes: 500 Tracked Trends 100 Trend Analyses T",
+        "asting CSV Export Start 7-day free trial Business $249 /month Includes: 2,000 Tracked Trends 500 Trend Analyses"
+      ],
+      "description": "Try Exploding Topics Pro to get access to our growing database of 1.1M+ trends, Meta Trends, and more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Manrope",
+            "body": "Manrope",
+            "distinct": [
+              "Manrope"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 18,
+          "bodyLineHeight": "28.8px",
+          "backgrounds": [
+            "#f5faff",
+            "#121737",
+            "#ffffff",
+            "#070916"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 39,
+          "videos": 0,
+          "svgs": 27,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10040,
+          "domNodes": 642,
+          "domContentLoadedMs": 309,
+          "loadMs": 499
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 3,
+          "badges": [
+            "BEST VALUE"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start 7-day free trial",
+            "Start 7-day free trial",
+            "Start 7-day free trial"
+          ],
+          "links": 8
+        }
+      },
+      "mobileScreenshot": "shots/exploding-topics/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Trending Marketing Topics & Keywords: December 2026",
+      "url": "https://explodingtopics.com/marketing-topics",
+      "screenshot": "shots/exploding-topics/step-3.webp",
+      "textFile": "data/captures/exploding-topics/page-3.txt",
+      "elapsedMs": 21979,
+      "clicks": 0,
+      "via": "nav: Marketing",
+      "headings": [
+        "h1: Trending Marketing Topics Ranked by Growth Rate",
+        "h2: Top Marketing Trends This Month",
+        "h3: Omnichannel Customer Experience",
+        "h3: SheerID",
+        "h3: Conversion Rate Optimization",
+        "h3: Metricool",
+        "h3: Merch Cat",
+        "h3: Partiful",
+        "h3: Self-Publish",
+        "h3: Inkind",
+        "h3: Tryit",
+        "h3: Hyros",
+        "h3: Getresponse",
+        "h3: Postie",
+        "h3: Bookstagram",
+        "h3: Complir",
+        "h3: Ortto",
+        "h3: Really Good Emails",
+        "h3: Curion",
+        "h3: Inkitt",
+        "h3: Shopier",
+        "h3: Zappi",
+        "h3: Cavai",
+        "h2: Trending Marketing Keywords and Search Volumes",
+        "h2: How to find trending marketing topics",
+        "h2: What’s Trending in Marketing",
+        "h2: Browse Other Categories"
+      ],
+      "ctas": [
+        "Try Exploding Topics Pro",
+        "Tryit",
+        "Bookstagram",
+        "Contact"
+      ],
+      "prices": [
+        "nel Customer Experience Search Volume 170 Growth +830% Omnichannel Customer Experience search volume gre",
+        "VIEW TOPIC SheerID Search Volume 165,000 Growth +317% SheerID search volume grew from 39,600 to 165,000",
+        "ion Rate Optimization Search Volume 6,600 Growth +263% Conversion Rate Optimization search volume grew f",
+        "IEW TOPIC Metricool Search Volume 368,000 Growth +178% Metricool search volume grew from 132,480 to 368,",
+        ". VIEW TOPIC Merch Cat Search Volume 210 Growth +170% Merch Cat search volume grew from under 100 to 21",
+        "or 7 Days. Partiful Search Volume 246,000 Growth +138% Partiful search volume grew from 103,320 to 246,0",
+        "W TOPIC Self-Publish Search Volume 14,800 Growth +129% Self-publish search volume grew from 6,464 to 14,",
+        ". VIEW TOPIC Inkind Search Volume 40,500 Growth +117% Inkind search volume grew from 18,630 to 40,500 m",
+        "s. VIEW TOPIC Tryit Search Volume 49,500 Growth +104% Tryit search volume grew from 24,255 to 49,500 mo",
+        "ss for 7 Days. Hyros Search Volume 14,800 Growth +100% Hyros search volume grew from 7,400 to 14,800 mon",
+        "EW TOPIC Getresponse Search Volume 60,500 Growth +100% Getresponse search volume grew from 30,250 to 60,",
+        "s VIEW TOPIC Postie Search Volume 74,000 Growth +98% Postie search volume grew from 37,407 to 74,000 m",
+        "EW TOPIC Bookstagram Search Volume 12,100 Growth +95% Bookstagram search volume grew from 6,214 to 12,1",
+        "s for 7 Days. Complir Search Volume 1,300 Growth +77% Complir search volume grew from 813 to 1,300 mont",
+        "ce. VIEW TOPIC Ortto Search Volume 1,900 Growth +65% Ortto search volume grew from 1,151 to 1,900 mont",
+        "es. VIEW TOPIC Toky Search Volume 22,200 Growth +59% Toky search volume grew from 13,978 to 22,200 mon",
+        "C Really Good Emails Search Volume 12,100 Growth +48% Really Good Emails search volume grew from 8,168",
+        "s for 7 Days. Curion Search Volume 12,100 Growth +41% Curion search volume grew from 8,571 to 12,100 mo",
+        "VIEW TOPIC Inkitt Search Volume 201,000 Growth +32% Inkitt search volume grew from 151,976 to 201,000",
+        "VIEW TOPIC Shopier Search Volume 165,000 Growth +32% Shopier search volume grew from 124,709 to 165,00",
+        "es. VIEW TOPIC Fark Search Volume 49,500 Growth +30% Fark search volume grew from 38,201 to 49,500 mon",
+        "ss for 7 Days. Zappi Search Volume 18,100 Growth +24% Zappi search volume grew from 14,640 to 18,100 mo",
+        "ts. VIEW TOPIC Coty Search Volume 90,500 Growth +20% Coty search volume grew from 75,115 to 90,500 mon",
+        "s. VIEW TOPIC Cavai Search Volume 74,000 Growth +19% Cavai search volume grew from 62,160 to 74,000 mo",
+        "ce. VIEW TOPIC Ttd Search Volume 823,000 Growth +18% Ttd search volume grew from 698,774 to 823,000 mo"
+      ],
+      "description": "30,684 marketing trends ranked by growth. Omnichannel Customer Experience is up +830%. See search volumes and what is breaking out now. Vetted by human eyes.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Manrope",
+            "body": "Manrope",
+            "distinct": [
+              "Manrope"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 13,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#f5faff",
+            "#dbe7ff",
+            "#ebf3ff"
+          ],
+          "accents": [
+            "#2e5ce5"
+          ],
+          "textColor": "#121737",
+          "buttonRadius": "2px",
+          "buttonHeightPx": 50,
+          "images": 10,
+          "videos": 0,
+          "svgs": 72,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8181,
+          "domNodes": 2107,
+          "domContentLoadedMs": 591,
+          "loadMs": 847
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [],
+          "links": 123
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Exploding Topics Features & Use Cases | Trend Discovery Platform",
+      "url": "https://explodingtopics.com/platform",
+      "screenshot": "shots/exploding-topics/step-4.webp",
+      "textFile": "data/captures/exploding-topics/page-4.txt",
+      "elapsedMs": 26636,
+      "clicks": 0,
+      "via": "nav: View All",
+      "headings": [
+        "h1: Built For Founders, Marketers, and Product Teams",
+        "h2: Features",
+        "h2: Solutions",
+        "h2: Get Exclusive Access to Emerging Trends"
+      ],
+      "ctas": [
+        "Try Pro For Free",
+        "Contact"
+      ],
+      "prices": [
+        "new trends added every month. Pro plans starts at $1.29/day."
+      ],
+      "description": "See how founders, marketers, and product teams use Exploding Topics to spot trends early, validate ideas, and move faster with data-backed insights.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Manrope",
+            "body": "Manrope",
+            "distinct": [
+              "Manrope"
+            ]
+          },
+          "h1Px": 44,
+          "bodyPx": 16,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#f5faff",
+            "#ffffff",
+            "#ebf3ff",
+            "#121737"
+          ],
+          "accents": [
+            "#2e5ce5"
+          ],
+          "textColor": "#121737",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 193,
+          "images": 11,
+          "videos": 0,
+          "svgs": 32,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3246,
+          "domNodes": 943,
+          "domContentLoadedMs": 247,
+          "loadMs": 524
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 75
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Trending Products: Product Research Tool | Exploding Topics",
+      "url": "https://explodingtopics.com/feature/trending-products",
+      "screenshot": "shots/exploding-topics/step-5.webp",
+      "textFile": "data/captures/exploding-topics/page-5.txt",
+      "elapsedMs": 33111,
+      "clicks": 0,
+      "via": "nav: Trending Products",
+      "headings": [
+        "h1: Jump on product trends months before they take off",
+        "h3: Exploding Topics Pro is trusted by 1,200+ teams worldwide.",
+        "h2: How We Find Trends",
+        "h3: Analyze",
+        "h3: Identify",
+        "h3: Curate",
+        "h2: Get Exclusive Access to Emerging Trends",
+        "h2: Trending Products: Stock High-Demand Products Before Your Competitors"
+      ],
+      "ctas": [
+        "Start Free Trial",
+        "Try Pro For Free",
+        "Start your free trial",
+        "Contact"
+      ],
+      "prices": [
+        "ends in our growing database. Pro plans starts at $1.29/day. Powered by FAQ Everything you need to know ab"
+      ],
+      "description": "Discover 3.5K+ trending products with compounding growth 12+ months before they peak. Track real-time data and Amazon metrics to stock what actually sells.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Manrope",
+            "body": "Manrope",
+            "distinct": [
+              "Manrope"
+            ]
+          },
+          "h1Px": 44,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#f5faff",
+            "#ebf3ff",
+            "#121737"
+          ],
+          "accents": [
+            "#2e5ce5"
+          ],
+          "textColor": "#121737",
+          "buttonRadius": "2px",
+          "buttonHeightPx": 50,
+          "images": 20,
+          "videos": 0,
+          "svgs": 43,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8750,
+          "domNodes": 1089,
+          "domContentLoadedMs": 467,
+          "loadMs": 612
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start Free Trial",
+            "Stay ahead of the competition with a 7-day free trial of Exploding Topics Pro.",
+            "Start your free trial"
+          ],
+          "links": 66
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Sign up – Semrush",
+      "url": "https://www.semrush.com/signup/?redirect_to=%2Fapps%2Ftake-offer%2F%3Foffer_id%3D3zhonbhv%26on_success%3D%252Fapps%252Fexploding-topics%252Ffree-app-activation-after-login%252F%26on_failure%3D%252Fapp%252Fexploding-topics%252F&survey=off&trial=off",
+      "screenshot": "shots/exploding-topics/step-6.webp",
+      "textFile": "data/captures/exploding-topics/page-6.txt",
+      "elapsedMs": 10316,
+      "clicks": 1,
+      "via": "click: \"Start 7-day free trial\"",
+      "headings": [
+        "h1: Create your account"
+      ],
+      "ctas": [],
+      "prices": [],
+      "description": "Semrush - Online visibility management and content marketing SaaS platform",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Lazzer",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Lazzer"
+            ]
+          },
+          "h1Px": 32,
+          "bodyPx": 14,
+          "bodyLineHeight": "19.88px",
+          "backgrounds": [
+            "#ffffff"
+          ],
+          "accents": [],
+          "textColor": null,
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 9,
+          "videos": 0,
+          "svgs": 4,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 395,
+          "domContentLoadedMs": 604,
+          "loadMs": 1763
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 5
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "email",
+            "label": "Email"
+          },
+          {
+            "type": "password",
+            "label": "Password"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "Create account"
+        ],
+        "consent": [
+          "By clicking Create account, you agree that:",
+          "You have read and accepted the Terms of Service.",
+          "Terms of Service"
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": true
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Newsletter",
+      "href": "https://explodingtopics.com/newsletter",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI",
+      "href": "https://explodingtopics.com/ai-topics",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Technology",
+      "href": "https://explodingtopics.com/technology-topics",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Fitness",
+      "href": "https://explodingtopics.com/fitness-topics",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Marketing",
+      "href": "https://explodingtopics.com/marketing-topics",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Media",
+      "href": "https://explodingtopics.com/media-topics",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "View All",
+      "href": "https://explodingtopics.com/topic",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Finance",
+      "href": "https://explodingtopics.com/startups/finance",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Education",
+      "href": "https://explodingtopics.com/startups/education",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Sports",
+      "href": "https://explodingtopics.com/startups/sports",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Health",
+      "href": "https://explodingtopics.com/startups/health",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Gaming",
+      "href": "https://explodingtopics.com/startups/gaming",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "View All",
+      "href": "https://explodingtopics.com/startups",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Entertainment",
+      "href": "https://analytics.explodingtopics.com/website/global/entertainment",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Government",
+      "href": "https://analytics.explodingtopics.com/website/global/government",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Investment",
+      "href": "https://analytics.explodingtopics.com/website/global/investment",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Nonprofits",
+      "href": "https://analytics.explodingtopics.com/website/global/nonprofit-organizations",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Real Estate",
+      "href": "https://analytics.explodingtopics.com/website/global/real-estate",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "View All",
+      "href": "https://analytics.explodingtopics.com/website",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Visibility Checker",
+      "href": "https://explodingtopics.com/tools/ai-visibility-checker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "SEO Checker",
+      "href": "https://explodingtopics.com/tools/seo-checker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Website Traffic Checker",
+      "href": "https://explodingtopics.com/tools/website-traffic-checker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Competitor Analysis",
+      "href": "https://explodingtopics.com/tools/competitor-analysis",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Keyword Research",
+      "href": "https://explodingtopics.com/tools/keyword-research",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "View All",
+      "href": "https://explodingtopics.com/tools",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Trending Products",
+      "href": "https://explodingtopics.com/feature/trending-products",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Automated Discovery",
+      "href": "https://explodingtopics.com/feature/integrations",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Meta Trends",
+      "href": "https://explodingtopics.com/feature/meta-trends",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "TikTok Insights",
+      "href": "https://explodingtopics.com/feature/tiktok-add-on",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Trends API",
+      "href": "https://explodingtopics.com/feature/et-api",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "View All",
+      "href": "https://explodingtopics.com/platform",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "E-commerce Leaders",
+      "href": "https://explodingtopics.com/solutions/et-for-ecommerce",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketing Agencies",
+      "href": "https://explodingtopics.com/solutions/seos-and-agencies",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Market Researchers",
+      "href": "https://explodingtopics.com/solutions/market-researchers",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Enterprise Clients",
+      "href": "https://explodingtopics.com/solutions/enterprise",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://explodingtopics.com/case-studies",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "Original Research",
+      "href": "https://explodingtopics.com/research",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://explodingtopics.com/pricing",
+      "area": "footer",
+      "kind": "pricing"
+    },
+    {
+      "label": "About Us",
+      "href": "https://explodingtopics.com/about",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Methodology",
+      "href": "https://explodingtopics.com/methodology",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "For AI Agents",
+      "href": "https://explodingtopics.com/ai-instructions",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "scripts.clarity.ms",
+      "www.gstatic.com",
+      "www.clarity.ms",
+      "www.googletagmanager.com",
+      "cdn.cookiehub.eu",
+      "c4813d.explodingtopics.com",
+      "explodingtopics.com",
+      "static.cloudflareinsights.com",
+      "www.google.com",
+      "www.semrush.com"
+    ],
+    "signals": [
+      "Next.js",
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://explodingtopics.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Exploding Topics sells early trend discovery: 'Discover Trends 12+ Months Before Everyone Else'. Buyers are founders, marketers, product teams and investors.",
+        "keyPoints": [
+          "Home shows live proof as trend cards with search volume and growth, such as Lash Clusters at +250%.",
+          "Platform page headline: 'Built For Founders, Marketers, and Product Teams'.",
+          "Ecommerce Leaders and Marketing Agencies are named solution segments.",
+          "Trending Products pitches stocking products before competitors."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One subscription (Exploding Topics Pro) over a trends database, with feature pages for products, startups, TikTok and Meta trends.",
+        "keyPoints": [
+          "Database described as 1.1M+ under-the-radar markets, products and investment opportunities.",
+          "Trending Products tracks emerging products with real-time growth signals.",
+          "Also: Channel Breakdowns, Automated Discovery, TikTok Insights, Meta Trends and a Trends API.",
+          "Free tools in the nav: AI Visibility Checker, SEO Checker, Website Traffic Checker."
+        ],
+        "table": {
+          "columns": [
+            "Feature",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Trends database",
+              "Search volume and growth for emerging topics"
+            ],
+            [
+              "Trending Products",
+              "Product ideas with 12-month growth forecasts"
+            ],
+            [
+              "Trend Tracking",
+              "Alerts when a tracked trend starts to move"
+            ],
+            [
+              "Trends API",
+              "Pipes trend data into other tools"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three monthly tiers at $39, $99 and $249, each with a 7-day free trial. Tiers differ by tracked trends and analyses, and unlock features at the top.",
+        "keyPoints": [
+          "Entrepreneur $39/month: 100 tracked trends, 10 trend analyses.",
+          "Investor $99/month, tagged BEST VALUE: 500 tracked trends, 100 analyses, adds Trending Startups, Trend Forecasting and CSV Export.",
+          "Business $249/month: 2,000 tracked trends, 500 analyses, adds Trend Reports.",
+          "Platform pages repeat 'Pro plans starts at $1.29/day'."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Tracked trends",
+            "Analyses"
+          ],
+          "rows": [
+            [
+              "Entrepreneur",
+              "$39/month",
+              "100",
+              "10"
+            ],
+            [
+              "Investor",
+              "$99/month",
+              "500",
+              "100"
+            ],
+            [
+              "Business",
+              "$249/month",
+              "2,000",
+              "500"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A classic three-tier ladder with a badge on the middle plan and a free trial on every card.",
+        "keyPoints": [
+          "BEST VALUE badge sits on the $99 middle tier.",
+          "Quotas rise steeply at each step (100, 500, 2,000 tracked trends), which pushes buyers up.",
+          "Trial CTA repeated on all three cards.",
+          "A per-day price on feature pages reframes the entry cost."
+        ],
+        "gaps": [
+          "Not a merchant merchandising tool; it informs what merchants stock."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A Next.js site; a Trends API is listed as a feature. Account creation and billing run through Semrush.",
+        "keyPoints": [
+          "Site stack reported as Next.js behind Cloudflare.",
+          "Trends API is named on the platform page; no docs were found.",
+          "Signup lands on semrush.com, and the pricing page contact address is a semrush.com one."
+        ],
+        "gaps": [
+          "No developer docs."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "Measured signals show a light blue-white site with a dark navy section colour and one typeface. No screenshots were viewed.",
+        "keyPoints": [
+          "Font measured: Manrope.",
+          "Backgrounds include #ffffff, #f5faff and #121737; accent #2e5ce5.",
+          "Home buttons measured at 2px radius and 50px height.",
+          "Merchants get no design controls."
+        ],
+        "gaps": [
+          "No screenshot review."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Company framing is light in the surveyed pages: customer logos, testimonials and a case studies link.",
+        "keyPoints": [
+          "Trending Products page: 'trusted by 1,200+ teams worldwide'.",
+          "Testimonials on the pricing page name founders at ClickFlow, Vivino and Konvoy Ventures.",
+          "Newsletter signup is offered in the nav."
+        ],
+        "gaps": [
+          "About page not opened."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The 'Start 7-day free trial' button leads to a Semrush account page headed 'Create your account'. The page text shows an account creation step with a consent line covering the Terms of Service and marketing emails. Nothing was entered, and the fields were not read.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Pricing page names four jobs: see trends early, find startups, markets and product categories.",
+      "step": 2
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Home shows live trend cards with volume and growth figures.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "Three tiers with prices and quotas are public.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "One subscription with several feature views.",
+      "step": 4
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "API named but no docs surveyed.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup reached but no first-use flow.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Form fields not read.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named testimonials and a 1,200+ teams claim.",
+      "step": 5
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Discover Trends 12+ Months Before Everyone Else' is concrete.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Trend cards show real growth numbers; the lead-time claim is not tested.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "The 12+ months head start is asserted, not shown against a baseline.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Start 7-day free trial on every plan card; Start Free Trial on feature pages.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "About page not surveyed.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Quotas and feature unlocks differentiate three tiers.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free trial entry, BEST VALUE middle tier, higher tier adds reports.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not a merchandising product.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshot viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Measured signals only.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not applicable.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A data product that proves itself on the home page with live numbers, then sells a three-tier subscription with a trial on every card. A merchant can use it to pick what to stock.",
+    "pros": [
+      "Home shows real trend cards with volume and growth, so the product is the demo.",
+      "All three prices and quotas are public.",
+      "Free trial on every tier."
+    ],
+    "cons": [
+      "The 12+ months head start is not backed by a visible track record.",
+      "Account creation is on a different brand's domain (Semrush), which a buyer may not expect."
+    ],
+    "howItSells": "Shows trend cards, names the segments that benefit, then sends buyers to a 7-day trial.",
+    "copy": [
+      "Use live product output as the home page proof.",
+      "Put a BEST VALUE badge on the middle tier and quota steps that push upward."
+    ],
+    "avoid": [
+      "A lead-time claim with no visible track record."
+    ],
+    "tactics": [
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Whether the trial asks for a card",
+      "Accuracy of forecasts",
+      "Trends API terms"
+    ],
+    "hypothesis": {
+      "statement": "Adding one named past trend with the date found and the date it peaked will raise trial starts.",
+      "metric": "Trial-start rate from home",
+      "guardrail": "Trial-to-paid rate",
+      "decisionRule": "Keep if trial starts rise and paid conversion holds after four weeks."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A three-tier ladder with a badge on the middle plan and a trial on each card.",
+        "pros": [
+          "Clear quota steps."
+        ],
+        "cons": [
+          "No annual option shown."
+        ]
+      },
+      "design": {
+        "summary": "Signals show a light blue-white site with navy sections. No screenshot was reviewed.",
+        "pros": [
+          "One typeface measured."
+        ],
+        "cons": [
+          "Not visually reviewed."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Discover Trends 12+ Months Before Everyone Else",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "An ever-expanding database of 1.1M+ under-the-radar markets, products, and investment opportunities.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Exploding Topics Pro is trusted by 1,200+ teams worldwide.",
+      "verdict": "unsupported",
+      "step": 5,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}
