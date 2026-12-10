@@ -1,0 +1,125 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Vibe sells streaming TV advertising bought like search and social, aimed at ecommerce brands that measure in sales.",
+    "keyPoints": [
+     "Home h1: \"Big Screen. Big Results.\"",
+     "Walmart Audiences launched on Vibe, announced by a home banner.",
+     "Navigation pages for Ecommerce, Retail, Education, Automotive, B2B and others."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "One published rate model: a CPM of $15 to $35 and nothing on top, with a budget simulator.",
+    "keyPoints": [
+     "No platform fees, no seat charges, no annual contract.",
+     "At a $25 CPM, $100,000 buys 4 million impressions.",
+     "Vibe states an average CAC of $115 against $245 on paid social.",
+     "Payment by credit card, wire or invoice."
+    ],
+    "table": {
+     "columns": [
+      "Item",
+      "Rate"
+     ],
+     "rows": [
+      [
+       "CPM",
+       "$15 to $35"
+      ],
+      [
+       "Platform, seat or contract fees",
+       "None stated"
+      ],
+      [
+       "Cost per completed view",
+       "$0.01 to $0.04"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "signupPath": "\"Get started\" on the pricing page leads to /sign-up, a real account form: first name, last name, email and password, with Google and Microsoft as alternatives, and a consent line for the Privacy Policy and Terms of Service. Nothing was entered.",
+ "signupEnd": "Button \"Get started\" led to a real account form asking first name, last name, email address and password, with Google and Microsoft sign-in and a consent line. The form was not submitted.",
+ "scores": {
+  "pricing_transparency": {
+   "score": 5,
+   "evidence": "CPM range, worked example, simulator and \"no platform fees, no seat charges, no annual contract\".",
+   "step": 2
+  },
+  "friction": {
+   "score": 4,
+   "evidence": "One click from pricing to a short form with Google and Microsoft options.",
+   "step": 5
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "Specific figures and a G2 rating, but brand counts differ across pages.",
+   "step": 1
+  },
+  "offer_packaging": {
+   "score": 3,
+   "evidence": "One rate, no tiers; Walmart Audiences is an add-on lane starting from $500.",
+   "step": 5
+  }
+ },
+ "read": {
+  "summary": "A rate card as the pitch: a CPM range, a worked example and a short signup. The brand count differs between pages.",
+  "pros": [
+   "Rate, worked example and simulator are on one page.",
+   "Signup is short and offers Google and Microsoft."
+  ],
+  "cons": [
+   "Home says 15,000 brands, signup says 14,500+ businesses.",
+   "Savings claim of $115 CAC against $245 has no source on the page."
+  ],
+  "howItSells": "Sells measurable TV: transparent rate, no contract, and sales as the success metric.",
+  "copy": [
+   "Put the worked CPM example next to the CTA."
+  ],
+  "avoid": [
+   "Two different customer counts on adjacent pages."
+  ],
+  "tactics": [
+   "authority",
+   "social_proof",
+   "reciprocity"
+  ],
+  "confidence": "low",
+  "unknowns": [
+   "Minimum spend in practice.",
+   "What happens after signup."
+  ],
+  "hypothesis": {
+   "statement": "Showing the budget simulator on the home page will raise signup starts.",
+   "metric": "Signup starts per 1,000 home visitors",
+   "guardrail": "Day-30 spend per new account",
+   "decisionRule": "Ship if starts rise over two weeks and spend holds."
+  }
+ },
+ "claims": [
+  {
+   "text": "Join 15,000 hyper-growth brands",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "Trusted by more than 14,500+ businesses",
+   "verdict": "unsupported",
+   "step": 5,
+   "evidenceStep": null
+  },
+  {
+   "text": "No platform fees, no seat charges, no annual contract",
+   "verdict": "plausible",
+   "step": 2,
+   "evidenceStep": 2
+  }
+ ]
+}

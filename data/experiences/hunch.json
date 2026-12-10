@@ -1,0 +1,1407 @@
+{
+  "id": "hunch",
+  "name": "Hunch",
+  "category": "ads-management",
+  "url": "https://www.hunchads.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-10",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Hunch | Creative Performance Platform",
+      "url": "https://www.hunchads.com/",
+      "screenshot": "shots/hunch/step-1.webp",
+      "textFile": "data/captures/hunch/page-1.txt",
+      "elapsedMs": 7572,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Build, launch, learn. 10X FASTER.",
+        "h3: Here’s how modern marketers solve these challenges",
+        "h3: ENHANCED DPAS",
+        "h3: ANIMATED CATALOG ADS",
+        "h3: HYPER-LOCAL AUTOMATION",
+        "h3: AI-DRIVEN PRODUCT SETS",
+        "h3: How does Hunch automate your advertising?",
+        "h3: Results are everything",
+        "h3: SEE HUNCH IN ACTION"
+      ],
+      "ctas": [
+        "REQUEST A DEMO",
+        "EXPLORE INSIGHTS »",
+        "EXPLORE CREATIVE »",
+        "EXPLORE MEDIA »",
+        "Request a Demo"
+      ],
+      "prices": [
+        "d of Display & Paid Social, Adwise · Netherlands 28% more conversions with the same spend \"Working wi",
+        "ng Specialist, Porter Airlines · Toronto, Canada 242% ROI lift, no engineering needed \"The ability to",
+        "Online Marketing, Tom Tailor · Hamburg, Germany 612% increase in video completion rate \"Working with",
+        "Marketing Director, Tribal Agency · Netherlands 47% lower CAC, 700 ads across 110 areas in an instant",
+        "10 areas in an instant \"With Hunch we achieved a 47% lower CAC on Facebook with hyper-localized ads ac",
+        "talog Product Video Catalog Product Video drives 20% more conversions per dollar than static. Hunch ge",
+        "outro. Fully automated, refreshed on schedule. +16% add-to-carts WeRoad, 3-week Meta A/B test vs sta",
+        "ery region you run, in every market you operate. 77% lower CPA, +40% CTR Kiwi.com, automated dynamic",
+        "un, in every market you operate. 77% lower CPA, +40% CTR Kiwi.com, automated dynamic creative at scal",
+        "DPA performance with Hunch AI-powered templates 64% annual savings with Hunch 2.3x incremental lif",
+        "nthly revenue for \"Get Your Car\" with automation 242% ROI lift 97% of car buyer journeys started onl",
+        "r \"Get Your Car\" with automation 242% ROI lift 97% of car buyer journeys started online READ CUSTO",
+        "eir paid social with Hunch's automated solutions 77% decrease in CPA 40% CTR growth READ CUSTOMER",
+        "unch's automated solutions 77% decrease in CPA 40% CTR growth READ CUSTOMER STORY » How Gym Group",
+        "oup achieved scaled personalization for 240 gyms 25% decrease in CPA 55% more bookings through loca",
+        "rsonalization for 240 gyms 25% decrease in CPA 55% more bookings through localization READ CUSTOME"
+      ],
+      "description": "Build, launch and learn 10x faster on paid social. Hunch automates DPAs, Catalog Product Video and localized ads across Meta, Snap and TikTok.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Archia",
+            "body": "Helvetica Neue",
+            "distinct": [
+              "Inter",
+              "Archia"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "18px",
+          "backgrounds": [
+            "#ffffff",
+            "#101110",
+            "#f7f7f7",
+            "#141414"
+          ],
+          "accents": [
+            "#3ce17d",
+            "#1b452b"
+          ],
+          "textColor": "#33475b",
+          "buttonRadius": "15px",
+          "buttonHeightPx": 55,
+          "images": 187,
+          "videos": 4,
+          "svgs": 12,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10006,
+          "domNodes": 1418,
+          "domContentLoadedMs": 1701,
+          "loadMs": 4088
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 82
+        }
+      },
+      "mobileScreenshot": "shots/hunch/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "Hunch Blog Category | Updates",
+      "url": "https://www.hunchads.com/blog-categories/updates",
+      "screenshot": "shots/hunch/step-2.webp",
+      "textFile": "data/captures/hunch/page-2.txt",
+      "elapsedMs": 15188,
+      "clicks": 0,
+      "via": "nav: UpdatesLearn about Hunch product updates.",
+      "headings": [
+        "h1: UPDATES",
+        "h2: Editor’s picks",
+        "h3: Smart Sets: Maximize Meta catalog performance with 1st-party data",
+        "h2: Explore More From Updates",
+        "h3: CATEGORIES",
+        "h3: MOST POPULAR",
+        "h3: Join Hunch Punch - weekly newsletter",
+        "h2: SEE HUNCH IN ACTION"
+      ],
+      "ctas": [
+        "REQUEST A DEMO",
+        "REQUEST A DEMO REQUEST A DEMO",
+        "Request a Demo"
+      ],
+      "prices": [],
+      "description": "Discover what has been Hunch doing to make your job easier, and how can you leverage our platform for your next big breakthrough.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Archia",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Archia"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#101110",
+            "#3ce17d",
+            "#f7f7f7"
+          ],
+          "accents": [
+            "#1b452b"
+          ],
+          "textColor": "#101110",
+          "buttonRadius": "15px",
+          "buttonHeightPx": 55,
+          "images": 78,
+          "videos": 0,
+          "svgs": 5,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5676,
+          "domNodes": 847,
+          "domContentLoadedMs": 1189,
+          "loadMs": 1446
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 94
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Hunch Integrations",
+      "url": "https://www.hunchads.com/integrations",
+      "screenshot": "shots/hunch/step-3.webp",
+      "textFile": "data/captures/hunch/page-3.txt",
+      "elapsedMs": 20060,
+      "clicks": 0,
+      "via": "nav: Integrations",
+      "headings": [
+        "h1: CONNECT WITH AD CHANNELS AND ADVERTISING TOOLS",
+        "h2: Integrations",
+        "h2: SEE HUNCH IN ACTION"
+      ],
+      "ctas": [
+        "REQUEST A DEMO",
+        "REQUEST A DEMO REQUEST A DEMO",
+        "Request a Demo"
+      ],
+      "prices": [],
+      "description": "Push campaigns, measure, optimize, set filtering criteria, target more precisely",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Archia",
+            "body": "Archia",
+            "distinct": [
+              "Inter",
+              "Archia"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#101110",
+            "#ffffff",
+            "#f7f7f7",
+            "#3ce17d"
+          ],
+          "accents": [
+            "#1b452b"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "15px",
+          "buttonHeightPx": 55,
+          "images": 276,
+          "videos": 0,
+          "svgs": 4,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4670,
+          "domNodes": 1629,
+          "domContentLoadedMs": 311,
+          "loadMs": 1266
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 57
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "solutions",
+      "title": "Dynamic Creative | Hunch",
+      "url": "https://www.hunchads.com/dynamic-creative-solution",
+      "screenshot": "shots/hunch/step-4.webp",
+      "textFile": "data/captures/hunch/page-4.txt",
+      "elapsedMs": 25479,
+      "clicks": 0,
+      "via": "nav: Dynamic Creative",
+      "headings": [
+        "h1: Never fail to deliver great ads with Dynamic Creative",
+        "h2: Book a Demo",
+        "h3: Transform your products into beautiful ads",
+        "h3: Generate tons of multi-format ads in a few clicks",
+        "h3: 1 or 100 campaigns? Doesn’t matter with Hunch",
+        "h2: Real reactions from real performance managers"
+      ],
+      "ctas": [
+        "REQUEST A DEMO",
+        "Facebook"
+      ],
+      "prices": [
+        "ered product images Multimarket dynamic campaigns 23% decrease in CPA Market localization Feed-fueled D",
+        "ravel ads Online bookings soar with Dynamic video 70% decrease in CPA 38k products, 2-person team // DY",
+        "d of Display & Paid Social, Adwise · Netherlands 28% more conversions with the same spend \"Working wi",
+        "ng Specialist, Porter Airlines · Toronto, Canada 242% ROI lift, no engineering needed \"The ability to",
+        "Online Marketing, Tom Tailor · Hamburg, Germany 612% increase in video completion rate \"Working with",
+        "Marketing Director, Tribal Agency · Netherlands 47% lower CAC, 700 ads across 110 areas in an instant",
+        "10 areas in an instant \"With Hunch we achieved a 47% lower CAC on Facebook with hyper-localized ads ac"
+      ],
+      "description": "Make an impact with data-driven ads and launch campaigns that perform on Paid Social. Focus on what matters the most - performance.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Archia",
+            "body": "Archia",
+            "distinct": [
+              "Archia",
+              "Inter"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#101110",
+            "#f7f7f7",
+            "#1a1a1a"
+          ],
+          "accents": [
+            "#3ce17d"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 43,
+          "images": 157,
+          "videos": 0,
+          "svgs": 3,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4900,
+          "domNodes": 890,
+          "domContentLoadedMs": 786,
+          "loadMs": 1153
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 31
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "customers",
+      "title": "Customers",
+      "url": "https://www.hunchads.com/customers",
+      "screenshot": "shots/hunch/step-5.webp",
+      "textFile": "data/captures/hunch/page-5.txt",
+      "elapsedMs": 30753,
+      "clicks": 0,
+      "via": "nav: Customer Stories",
+      "headings": [
+        "h1: SUCCESS WITH US",
+        "h3: Academy Sports 2x their DPA performance with AI templates",
+        "h3: Tom Tailor scaled creative production for 38k products with a 2-person team",
+        "h3: Porter Airlines went from static to dynamic ads and achieved 28% more conversions",
+        "h2: WeRoad cut cost per add-to-cart 10% with catalog product video",
+        "h2: How The Gym Group automated messaging for 50+ gym openings",
+        "h2: How ManpowerGroup scaled real-time recruitment marketing",
+        "h2: Carwow drove 242% ROI lift for \"Get Your Car\" with automation",
+        "h2: How Bicycle delivered locally flavored ads that cut CPO by 22% for Papa Johns",
+        "h2: Netprofiler helped 10DAYS run on-brand DPA campaigns with 60% higher ROAS",
+        "h3: Customers love us",
+        "h3: Working hand in hand, Tribal and Hunch are turning social strategies into success stories.",
+        "h3: With Hunch we’re not just running ads. Our partnership proves the power of innovation and teamwork in digital marketing.",
+        "h3: With Hunch we can create advanced social campaigns and multichannel strategies, more relevant and personal than ever before.",
+        "h3: Hunch automated our creative process, reducing the response time from 3 days to the same day.",
+        "h3: Hunch has saved us time and allowed us to create visually appealing catalog-based ads on Facebook and Instagram.",
+        "h3: With Hunch we achieved a 47% lower CAC on Facebook with hyper-localized ads across 110 areas.",
+        "h2: SEE HUNCH IN ACTION"
+      ],
+      "ctas": [
+        "REQUEST A DEMO",
+        "REQUEST A DEMO REQUEST A DEMO",
+        "Request a Demo"
+      ],
+      "prices": [
+        "n for 38k products with a 2-person team Read more 28% Increase in conversions Porter Airlines went fr",
+        "ines went from static to dynamic ads and achieved 28% more conversions Read more 38k products, 2-person",
+        "conversions Read more 38k products, 2-person team 70% decrease in CPA Multimarket dynamic campaigns AI-",
+        "000 unique videos ads created Market localization 23% decrease in CAC 77% CPA decrease Filter by: Compa",
+        "s created Market localization 23% decrease in CAC 77% CPA decrease Filter by: Company type Brand Agency",
+        "Retail Travel Sport Technology Fashion Clear all 10% Lower cost per add-to-cart Brand//Travel WeRoad",
+        "rt Brand//Travel WeRoad cut cost per add-to-cart 10% with catalog product video 50+ Gym launches acti",
+        "powerGroup scaled real-time recruitment marketing 242% ROI lift Brand//E-commerce Carwow drove 242% RO",
+        "ng 242% ROI lift Brand//E-commerce Carwow drove 242% ROI lift for \"Get Your Car\" with automation 22%",
+        "242% ROI lift for \"Get Your Car\" with automation 22% Lower CPO Agency//Retail How Bicycle delivered",
+        "le delivered locally flavored ads that cut CPO by 22% for Papa Johns 60% Higher ROAS Agency//Fashion",
+        "y flavored ads that cut CPO by 22% for Papa Johns 60% Higher ROAS Agency//Fashion Netprofiler helped",
+        "ler helped 10DAYS run on-brand DPA campaigns with 60% higher ROAS Customers love us And there’s proof.",
+        "marketer at Frank & Dick With Hunch we achieved a 47% lower CAC on Facebook with hyper-localized ads ac"
+      ],
+      "description": "Read the success stories of top global brands & agencies that use Hunch. Experience their personalized journeys & see why they trust us.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Archia",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Archia"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#101110",
+            "#000000",
+            "#f2f2f2"
+          ],
+          "accents": [
+            "#1b452b",
+            "#3ce17d"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "15px",
+          "buttonHeightPx": 55,
+          "images": 196,
+          "videos": 0,
+          "svgs": 6,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4750,
+          "domNodes": 1205,
+          "domContentLoadedMs": 726,
+          "loadMs": 1401
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 72
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "company",
+      "title": "Hunch Service: Platform, Process, People",
+      "url": "https://www.hunchads.com/service",
+      "screenshot": "shots/hunch/step-6.webp",
+      "textFile": "data/captures/hunch/page-6.txt",
+      "elapsedMs": 36636,
+      "clicks": 0,
+      "via": "nav: ServiceDiscover more about our strategic guidance.",
+      "headings": [
+        "h1: HUNCH SERVICE: PEO",
+        "h2: PLATFORM",
+        "h2: PROCESS",
+        "h3: Onboarding",
+        "h2: PEOPLE",
+        "h3: Customer Success Manager",
+        "h3: See how Vitapur’s productivity went from 1 to 10 with Hunch - enabling fast campaign setups, quicker edits, and the speediest results.",
+        "h2: SEE HUNCH IN ACTION"
+      ],
+      "ctas": [
+        "REQUEST A DEMO",
+        "REQUEST A DEMO REQUEST A DEMO",
+        "Request a Demo"
+      ],
+      "prices": [
+        "videos ads created Feed-fueled Dynamic travel ads 25% ROAS increase AI driven enhanced DPAs 50% decreas",
+        "vel ads 25% ROAS increase AI driven enhanced DPAs 50% decrease in CPA If you want to automate your work"
+      ],
+      "description": "Our service is designed to make your job efficient. We ensure you receive the guidance and resources needed to succeed, focusing on long-term partnerships.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Archia",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Archia"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#101110",
+            "#ffffff",
+            "#f7f7f7",
+            "#14d172"
+          ],
+          "accents": [
+            "#3ce17d",
+            "#1b452b"
+          ],
+          "textColor": "#101110",
+          "buttonRadius": "15px",
+          "buttonHeightPx": 55,
+          "images": 92,
+          "videos": 0,
+          "svgs": 2,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6547,
+          "domNodes": 740,
+          "domContentLoadedMs": 604,
+          "loadMs": 807
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 67
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "resources",
+      "title": "Blog | Hunch",
+      "url": "https://www.hunchads.com/blog",
+      "screenshot": "shots/hunch/step-7.webp",
+      "textFile": "data/captures/hunch/page-7.txt",
+      "elapsedMs": 41700,
+      "clicks": 0,
+      "via": "nav: Blog",
+      "headings": [
+        "h1: THE HUNCH BLOG",
+        "h2: CREATIVE TESTING ON META - METHODOLOGY EXPLAINED",
+        "h2: CATALOG PRODUCT VIDEO: WHAT IS IT AND HOW TO TEST IT ON META",
+        "h2: Explore articles by topic",
+        "h3: Editor's pick",
+        "h2: SEE HUNCH IN ACTION"
+      ],
+      "ctas": [
+        "Try CPV Accelerator →",
+        "REQUEST A DEMO",
+        "REQUEST A DEMO REQUEST A DEMO",
+        "Request a Demo"
+      ],
+      "prices": [],
+      "description": "Read the Hunch blog and keep up with the latest trends for creative and media stack. Use insights to enhance your strategy.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Archia",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Archia",
+              "Arial"
+            ]
+          },
+          "h1Px": 128,
+          "bodyPx": 16,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#101110",
+            "#ffffff",
+            "#3ce17d",
+            "#f7f7f7"
+          ],
+          "accents": [
+            "#1b452b"
+          ],
+          "textColor": "#101110",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 44,
+          "images": 73,
+          "videos": 0,
+          "svgs": 5,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5211,
+          "domNodes": 791,
+          "domContentLoadedMs": 350,
+          "loadMs": 1128
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 87
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "product",
+      "title": "Hunch Product Overview",
+      "url": "https://www.hunchads.com/product",
+      "screenshot": "shots/hunch/step-8.webp",
+      "textFile": "data/captures/hunch/page-8.txt",
+      "elapsedMs": 46926,
+      "clicks": 0,
+      "via": "nav: Product Overview",
+      "headings": [
+        "h1: BREAK THE SILOS. BRING CREATIVE & MEDIA TOGETHER.",
+        "h3: One connected system, as it should be.",
+        "h3: HOW IT WORKS:",
+        "h3: Our platform. Their words.",
+        "h3: Switching from another platform? We’ll make this smooth too.",
+        "h3: SEE HUNCH IN ACTION"
+      ],
+      "ctas": [
+        "REQUEST A DEMO",
+        "EXPLORE CREATIVE »",
+        "Request a Demo"
+      ],
+      "prices": [],
+      "description": "Discover the platform that brings creative, media & insights together, so you can build, publish & optimize multi-market campaigns with ease.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Archia",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Archia"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#101110",
+            "#ffffff",
+            "#f7f7f7",
+            "#1f1f1f"
+          ],
+          "accents": [
+            "#1b452b"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "15px",
+          "buttonHeightPx": 55,
+          "images": 70,
+          "videos": 12,
+          "svgs": 4,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6734,
+          "domNodes": 732,
+          "domContentLoadedMs": 327,
+          "loadMs": 0
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 54
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "solutions",
+      "title": "Solutions",
+      "url": "https://www.hunchads.com/solutions",
+      "screenshot": "shots/hunch/step-9.webp",
+      "textFile": "data/captures/hunch/page-9.txt",
+      "elapsedMs": 52083,
+      "clicks": 0,
+      "via": "nav: View all solutions",
+      "headings": [
+        "h1: HUNCH SOLUTIONS",
+        "h2: PRODUCT-FOCUSED DYNAMIC ADS",
+        "h2: SEE HUNCH IN ACTION"
+      ],
+      "ctas": [
+        "REQUEST A DEMO",
+        "SCHEDULE A DEMO",
+        "EXPLORE SOLUTION",
+        "REQUEST A DEMO REQUEST A DEMO",
+        "Request a Demo"
+      ],
+      "prices": [
+        "ravel ads Online booking soar with Dynamic videos 30% ROAS uplift 50% decrease in CPA // Product-focuse",
+        "booking soar with Dynamic videos 30% ROAS uplift 50% decrease in CPA // Product-focused Dynamic ads //",
+        "cquisition through localization. READ CASE STUDY 82.4% Drop in CPL 62% Lowered CAC 700+ Localized ads",
+        "localization. READ CASE STUDY 82.4% Drop in CPL 62% Lowered CAC 700+ Localized ads"
+      ],
+      "description": "Unlock growth opportunities with Hunch’s solutions for your business. Learn how to scale effectively.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Archia",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Archia"
+            ]
+          },
+          "h1Px": 128,
+          "bodyPx": 16,
+          "bodyLineHeight": "36px",
+          "backgrounds": [
+            "#101110",
+            "#ffffff",
+            "#f7f7f7",
+            "#14d172"
+          ],
+          "accents": [
+            "#1b452b",
+            "#3ce17d"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "15px",
+          "buttonHeightPx": 55,
+          "images": 89,
+          "videos": 0,
+          "svgs": 29,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4512,
+          "domNodes": 999,
+          "domContentLoadedMs": 633,
+          "loadMs": 1434
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 56
+        }
+      }
+    },
+    {
+      "n": 10,
+      "kind": "product",
+      "title": "Creative Automation | Hunch",
+      "url": "https://www.hunchads.com/creative-automation-solution",
+      "screenshot": "shots/hunch/step-10.webp",
+      "textFile": "data/captures/hunch/page-10.txt",
+      "elapsedMs": 57782,
+      "clicks": 0,
+      "via": "nav: Creative Automation",
+      "headings": [
+        "h1: Make 1000s of personalized ads with creative automation",
+        "h2: Book a Demo",
+        "h3: Go from idea to ad in minutes, not days",
+        "h3: Design once, resize every format with AI",
+        "h3: Automate full campaigns, start to finish",
+        "h2: Real reactions from real performance marketers"
+      ],
+      "ctas": [
+        "REQUEST A DEMO"
+      ],
+      "prices": [
+        "ered product images Multimarket dynamic campaigns 23% decrease in CPA Market localization Feed-fueled D",
+        "ravel ads Online bookings soar with Dynamic video 70% decrease in CPA 38k products, 2-person team // CR",
+        "d of Display & Paid Social, Adwise · Netherlands 28% more conversions with the same spend \"Working wi",
+        "ng Specialist, Porter Airlines · Toronto, Canada 242% ROI lift, no engineering needed \"The ability to",
+        "Online Marketing, Tom Tailor · Hamburg, Germany 612% increase in video completion rate \"Working with",
+        "Marketing Director, Tribal Agency · Netherlands 47% lower CAC, 700 ads across 110 areas in an instant",
+        "10 areas in an instant \"With Hunch we achieved a 47% lower CAC on Facebook with hyper-localized ads ac"
+      ],
+      "description": "Beat all your creative production challenges and get more sleep time. Efficiently produce highly-personalized creatives. On demand. On-brand. At scale.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Archia",
+            "body": "Archia",
+            "distinct": [
+              "Archia",
+              "Inter"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#101110",
+            "#f7f7f7",
+            "#1a1a1a"
+          ],
+          "accents": [
+            "#3ce17d"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 43,
+          "images": 152,
+          "videos": 0,
+          "svgs": 3,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4900,
+          "domNodes": 891,
+          "domContentLoadedMs": 1222,
+          "loadMs": 1668
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 32
+        }
+      }
+    },
+    {
+      "n": 11,
+      "kind": "product",
+      "title": "Hunch for Marketing Leaders",
+      "url": "https://www.hunchads.com/marketing-leaders",
+      "screenshot": "shots/hunch/step-11.webp",
+      "textFile": "data/captures/hunch/page-11.txt",
+      "elapsedMs": 63802,
+      "clicks": 0,
+      "via": "nav: Marketing Leaders",
+      "headings": [
+        "h1: Scale Paid Social efficiently",
+        "h2: Let's make every dollar spent on Paid Social count.",
+        "h3: Increase Operational Efficiency With Custom Solutions",
+        "h3: Scale Revenue Without Scaling Headcount",
+        "h3: Unlock Untapped Potential With Innovation",
+        "h3: RESOURCES YOU'LL LOVE",
+        "h2: SEE HUNCH IN ACTION"
+      ],
+      "ctas": [
+        "REQUEST A DEMO",
+        "REQUEST A DEMO REQUEST A DEMO",
+        "Request a Demo"
+      ],
+      "prices": [],
+      "description": "Get the most out of your Paid Social. Focus your budget on increasing workflow efficiency and maximizing revenue without hiring new people.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Archia",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Archia"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#101110",
+            "#f7f7f7",
+            "#ffffff",
+            "#1f1f1f"
+          ],
+          "accents": [
+            "#1b452b",
+            "#3ce17d"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "15px",
+          "buttonHeightPx": 55,
+          "images": 78,
+          "videos": 0,
+          "svgs": 2,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7701,
+          "domNodes": 740,
+          "domContentLoadedMs": 842,
+          "loadMs": 1076
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 60
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "request a demo",
+      "href": "https://www.hunchads.com/request-demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "MetaAmplify what you can do on Meta with Hunch.",
+      "href": "https://www.hunchads.com/meta",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "ServiceDiscover more about our strategic guidance.",
+      "href": "https://www.hunchads.com/service",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "UpdatesLearn about Hunch product updates.",
+      "href": "https://www.hunchads.com/blog-categories/updates",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Master MarketerDiscover Hunch Manifesto.",
+      "href": "https://www.hunchads.com/master-marketer",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Product Overview",
+      "href": "https://www.hunchads.com/product",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Creative",
+      "href": "https://www.hunchads.com/product/creative",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Media",
+      "href": "https://www.hunchads.com/product/media",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Insights",
+      "href": "https://www.hunchads.com/product/insights",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Autopilot",
+      "href": "https://www.hunchads.com/autopilot",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Snapchat",
+      "href": "https://www.hunchads.com/snap",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "TikTok",
+      "href": "https://www.hunchads.com/tiktok",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://www.hunchads.com/integrations",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Creative Automation",
+      "href": "https://www.hunchads.com/creative-automation-solution",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Dynamic Creative",
+      "href": "https://www.hunchads.com/dynamic-creative-solution",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Localization",
+      "href": "https://www.hunchads.com/localization",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "View all solutions",
+      "href": "https://www.hunchads.com/solutions",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "eCommerce",
+      "href": "https://www.hunchads.com/industries/ecommerce",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Travel",
+      "href": "https://www.hunchads.com/industries/travel",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Betting and gaming",
+      "href": "https://www.hunchads.com/industries/betting-and-gaming",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Retail",
+      "href": "https://www.hunchads.com/industries/retail",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Grocery",
+      "href": "https://www.hunchads.com/industries/grocery",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Automotive",
+      "href": "https://www.hunchads.com/industries/automotive",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "For Agenices",
+      "href": "https://www.hunchads.com/agency",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Performance Marketers",
+      "href": "https://www.hunchads.com/performance-marketers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Creative Strategists",
+      "href": "https://www.hunchads.com/creative-strategists",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Marketing Leaders",
+      "href": "https://www.hunchads.com/marketing-leaders",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Customer Stories",
+      "href": "https://www.hunchads.com/customers",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "Creative Examples",
+      "href": "https://www.hunchads.com/creative-examples",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.hunchads.com/blog",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://help.hunchads.com/en",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Hunch Punch Newsletter",
+      "href": "https://www.hunchads.com/hunch-newsletter",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "About Us",
+      "href": "https://www.hunchads.com/about-us",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Roadmap",
+      "href": "https://www.hunchads.com/product-roadmap",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.hunchads.com/careers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Press",
+      "href": "https://www.hunchads.com/press",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Hunch vs. Smartly.io",
+      "href": "https://www.hunchads.com/hunch-vs-smartly-io",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Hunch vs. ROI Hunter",
+      "href": "https://www.hunchads.com/hunch-vs-roihunter",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Hunch vs. Marpipe",
+      "href": "https://www.hunchads.com/hunch-vs-marpipe",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "snap.licdn.com",
+      "www.googletagmanager.com",
+      "s3-us-west-2.amazonaws.com",
+      "cdn.dreamdata.cloud",
+      "static.hotjar.com",
+      "bat.bing.com",
+      "js.hs-analytics.net",
+      "js.hsadspixel.net",
+      "js.hscollectedforms.net",
+      "js.hs-banner.com",
+      "connect.facebook.net",
+      "www.redditstatic.com",
+      "cdn.claydar.com",
+      "d1b3llzbo1rqxo.cloudfront.net"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer",
+      "Segment analytics"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.hunchads.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Hunch sells paid-social teams a creative performance platform that turns product feeds into catalog ads across Meta, Snap and TikTok. It is a tool for advertisers, not for merchants running a store.",
+        "keyPoints": [
+          "Home h1: \"Build, launch, learn. 10X FASTER.\"",
+          "Four pitch lines: supercharge catalogs, enriched DPAs and CPVs, localize in 10 minutes, SKU-level insights.",
+          "Segments by role (Marketing Leaders, Performance Marketers, Creative Strategists, Agencies) and by industry (eCommerce, Travel, Retail, Grocery, Automotive, Betting and gaming).",
+          "A \"Hunch vs. Smartly.io\" comparison page sits in the navigation."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Four product areas under one platform: Creative, Media, Insights and Creative Automation, plus a managed service.",
+        "keyPoints": [
+          "Dynamic Creative turns feed products into multi-format ads.",
+          "Creative Automation resizes one design across formats and builds full campaigns.",
+          "Product Insights and Smart Sets use first-party data to shape Meta catalog sets.",
+          "A managed service adds onboarding and a customer success manager."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Dynamic Creative",
+              "Product feed to multi-format ads in a few clicks"
+            ],
+            [
+              "Creative Automation",
+              "Design once, resize every format, automate full campaigns"
+            ],
+            [
+              "Insights",
+              "SKU-level reporting that closes the loop on catalog ads"
+            ],
+            [
+              "Service",
+              "Onboarding, platform support and a Customer Success Manager"
+            ]
+          ]
+        },
+        "gaps": [
+          "Media and Insights product pages were in the nav but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price is published anywhere in the surveyed pages. Every call to action is a demo request.",
+        "keyPoints": [
+          "Demo form asks company type (Brand or Agency) and monthly Meta ad spend in bands from 0-10k up to 1m +.",
+          "The spend question suggests pricing or qualification keys off ad spend; the site does not say so."
+        ],
+        "gaps": [
+          "No plan, fee or percentage-of-spend figure was found."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The offer is packaged as a demo-led platform with a free-to-build side entry (CPV Accelerator). For advertisers it supplies catalog merchandising levers.",
+        "keyPoints": [
+          "Blog banner: \"Running Meta catalog ads? Add product video to every product. Free to build.\" with a \"Try CPV Accelerator\" link.",
+          "A post asks \"Hunch or Hunch Accelerator: which one is yours?\", which implies two entry tiers that the surveyed nav does not show.",
+          "Merchant-side levers named: AI-driven product sets, animated catalog ads, review-centric product ads, sale-price and countdown ads, abandoned-cart ads."
+        ],
+        "gaps": [
+          "Plan names, tiers and add-ons were not visible."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Hunch connects to ad channels and feeds rather than exposing a developer platform.",
+        "keyPoints": [
+          "Integrations page lists Meta, Snapchat and Google Ads; categories are ad channels, analytics and end-to-end service.",
+          "No public API reference or developer docs were found in the survey.",
+          "Page scripts include Google Tag Manager, Segment, HubSpot and Hotjar; served through Cloudflare."
+        ],
+        "gaps": [
+          "TikTok appears in the home copy and a Dec 07 post but not on the integrations page text."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A dark and white marketing site with a green accent and rounded buttons, built on a custom type stack. Merchant-side design control is the product itself: templates, fonts and on-brand rules.",
+        "keyPoints": [
+          "Measured: fonts Archia and Helvetica Neue, h1 56px, accent #3ce17d, buttons radius 15px.",
+          "Home page is about 10006px tall with 187 images and 4 videos.",
+          "Solutions list on-brand templates and Dynamic Image templates; an update post covers fonts and Creative Review."
+        ],
+        "gaps": [
+          "No screenshots were viewed for this brief, so layout and mobile were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Presented as a strategic partner with a service layer, backed by named customers and a stream of dated product posts.",
+        "keyPoints": [
+          "Customer page headlines: Academy Sports 2x DPA performance, Tom Tailor 38k products with a 2-person team, Carwow 242% ROI lift.",
+          "Updates page shows posts dated Dec 02, 2026 and Dec 07, 2026, so the product log is current.",
+          "Navigation includes About Us, Press and Careers."
+        ],
+        "gaps": [
+          "Founding date, size and funding were not on the surveyed pages."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No self-serve signup path exists in the surveyed navigation. Every call to action leads to a demo form that asks for company type, monthly Meta ad spend and how the visitor found Hunch, with a consent line covering terms of use and privacy policy. Nothing was submitted and no account form was reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Pitch names the jobs: catalog ads, localization, SKU-level insight, with role and industry pages.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Many capabilities are described and a product video is mentioned, but no logged-out product UI beyond marketing copy was in the text.",
+      "step": 8
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "No price anywhere; demo form asks for spend band.",
+      "step": 4
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Creative, media, insights and automation are separate pages, plus a service layer.",
+      "step": 8
+    },
+    "platform_depth": {
+      "score": 2,
+      "evidence": "Integration list is three ad channels; no public API or docs surfaced.",
+      "step": 3
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "\"Build, launch, learn. 10X FASTER.\" plus four concrete lines under it.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Many named customers with figures, but several are unsourced and metrics vary (CPA, CAC, ROAS, ROI lift).",
+      "step": 5
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Headline \"10X FASTER\" has no measurement behind it on the page.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Single route, demo form, repeated on every page; consistent but no lower-commitment step.",
+      "step": 4
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Partner and service story plus competitor comparison page; little on the company itself.",
+      "step": 6
+    },
+    "offer_packaging": {
+      "score": 2,
+      "evidence": "No plans shown; hints of Hunch and Hunch Accelerator in a blog title.",
+      "step": 7
+    },
+    "merchant_merch_tools": {
+      "score": 4,
+      "evidence": "Product sets, weather, countdown, sale-price and review-centric templates are listed as solutions.",
+      "step": 9
+    }
+  },
+  "read": {
+    "summary": "A paid-social creative platform that sells feed-driven catalog ads with many named outcomes and no public price. Its free-to-build video entry is the only low-commitment step visible.",
+    "pros": [
+      "Solutions page lists concrete merchandising templates: countdowns, sale prices, weather and location, abandoned carts.",
+      "Customer page carries named outcomes with different metrics.",
+      "Blog banner offers a free-to-build product video entry."
+    ],
+    "cons": [
+      "No price or plan is shown.",
+      "The demo form asks for monthly Meta ad spend before any value is shown.",
+      "Outcome metrics vary by story (CPA, CAC, ROAS, ROI lift), so they cannot be compared."
+    ],
+    "howItSells": "Sells speed and scale: ads for thousands of products and locations without design headcount, backed by named case studies and role-based pages.",
+    "copy": [
+      "Put a free-to-build entry (CPV Accelerator style) on the home page.",
+      "Show one comparable metric across all case studies."
+    ],
+    "avoid": [
+      "A \"10X FASTER\" headline with no measured baseline.",
+      "Asking for ad spend before showing any price or plan."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority",
+      "reciprocity"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "Pricing and plan structure.",
+      "What the Accelerator tier includes.",
+      "Whether TikTok integration is live beyond the Dec 07 post."
+    ],
+    "hypothesis": {
+      "statement": "Promoting the free CPV Accelerator from the home page, not only the blog, will raise demo requests from smaller advertisers.",
+      "metric": "Demo requests per 1,000 home visitors from the 0-10k spend band",
+      "guardrail": "Qualified demo rate and sales call load",
+      "decisionRule": "Ship if requests rise over two weeks and qualified rate holds."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Strong merchandising templates for advertisers, weak packaging of Hunch itself.",
+        "pros": [
+          "Template list covers countdowns, sale prices, reviews and carts."
+        ],
+        "cons": [
+          "No plans or tiers visible."
+        ]
+      },
+      "design": {
+        "summary": "Distinct visual identity with measured custom fonts and a green accent; layout not viewed.",
+        "pros": [
+          "Custom type and a consistent accent."
+        ],
+        "cons": [
+          "Mobile and states not assessed."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Localize across markets and channels in 10 minutes",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Free to build.",
+      "verdict": "plausible",
+      "step": 7,
+      "evidenceStep": null
+    },
+    {
+      "text": "Carwow drove 242% ROI lift for \"Get Your Car\" with automation",
+      "verdict": "plausible",
+      "step": 5,
+      "evidenceStep": null
+    },
+    {
+      "text": "Tom Tailor scaled creative production for 38k products with a 2-person team",
+      "verdict": "plausible",
+      "step": 5,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

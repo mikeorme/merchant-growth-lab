@@ -1,0 +1,118 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Motion sells creative analytics for paid social and has moved its pricing page to an AI teammate called Runneth.",
+    "keyPoints": [
+     "Home h1: \"Make ads that win (without getting lucky)\".",
+     "Home banner: \"Meet Runneth, the AI teammate for the world's best marketers.\"",
+     "Home states \"$14B in media spend analyzed every year\"."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Three plans, none with a price: a free tier that is not yet live, and two sales-led tiers.",
+    "keyPoints": [
+     "Community: \"Free forever · coming soon\" with a waitlist.",
+     "Professional: \"Talk to us\", with a monthly AI allowance, unlimited seats and a dedicated CSM.",
+     "Enterprise: \"Talk to us\", unlimited AI usage and security reviews."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "For",
+      "Price"
+     ],
+     "rows": [
+      [
+       "Community",
+       "Anyone getting started",
+       "Free forever, coming soon"
+      ],
+      [
+       "Professional",
+       "Brand and agency teams",
+       "Talk to us"
+      ],
+      [
+       "Enterprise",
+       "Large teams with advanced needs",
+       "Talk to us"
+      ]
+     ]
+    },
+    "gaps": [
+     "No dollar price on any plan."
+    ]
+   }
+  ]
+ },
+ "signupPath": "Home and pricing show \"Start free trial\" and \"Book a demo\". The lite survey did not click through, so no signup form was reached.",
+ "signupEnd": "Buttons seen: \"Start free trial\" and \"Book a demo\". Neither was followed; destination and data requested were not reached.",
+ "scores": {
+  "pricing_transparency": {
+   "score": 1,
+   "evidence": "Three plans, no figures; free tier is a waitlist.",
+   "step": 2
+  },
+  "offer_packaging": {
+   "score": 3,
+   "evidence": "Clear three-tier ladder from free to enterprise, but the free tier is not live.",
+   "step": 2
+  },
+  "cta_logic": {
+   "score": 2,
+   "evidence": "Home says \"Start free trial\" while pricing offers a waitlist for the free plan.",
+   "step": 2
+  }
+ },
+ "read": {
+  "summary": "A clear three-tier ladder with no prices, and a trial promise on the home page that the pricing page does not match.",
+  "pros": [
+   "Plan audiences are named: getting started, brand and agency, large teams."
+  ],
+  "cons": [
+   "Home offers a free trial with no credit card; pricing shows the free tier as coming soon.",
+   "No dollar figure on any plan."
+  ],
+  "howItSells": "Sells outcomes through an AI teammate and shows its own named customers on the home page.",
+  "copy": [
+   "Match the home CTA to what the pricing page offers."
+  ],
+  "avoid": [
+   "A free CTA that points to a waitlist."
+  ],
+  "tactics": [
+   "free_trial_gate",
+   "authority"
+  ],
+  "confidence": "low",
+  "unknowns": [
+   "What the trial includes.",
+   "Plan prices."
+  ],
+  "hypothesis": {
+   "statement": "Aligning the home CTA with the pricing page (waitlist or trial, one story) will raise start-free-trial completion.",
+   "metric": "Trial start rate from the home page",
+   "guardrail": "Demo requests",
+   "decisionRule": "Ship if trial starts hold and complaints fall over two weeks."
+  }
+ },
+ "claims": [
+  {
+   "text": "analyze over $14B in media spend every year",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "Free forever · coming soon",
+   "verdict": "plausible",
+   "step": 2,
+   "evidenceStep": 2
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Hunch sells paid-social teams a creative performance platform that turns product feeds into catalog ads across Meta, Snap and TikTok. It is a tool for advertisers, not for merchants running a store.",
+    "keyPoints": [
+     "Home h1: \"Build, launch, learn. 10X FASTER.\"",
+     "Four pitch lines: supercharge catalogs, enriched DPAs and CPVs, localize in 10 minutes, SKU-level insights.",
+     "Segments by role (Marketing Leaders, Performance Marketers, Creative Strategists, Agencies) and by industry (eCommerce, Travel, Retail, Grocery, Automotive, Betting and gaming).",
+     "A \"Hunch vs. Smartly.io\" comparison page sits in the navigation."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "Four product areas under one platform: Creative, Media, Insights and Creative Automation, plus a managed service.",
+    "keyPoints": [
+     "Dynamic Creative turns feed products into multi-format ads.",
+     "Creative Automation resizes one design across formats and builds full campaigns.",
+     "Product Insights and Smart Sets use first-party data to shape Meta catalog sets.",
+     "A managed service adds onboarding and a customer success manager."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Dynamic Creative",
+       "Product feed to multi-format ads in a few clicks"
+      ],
+      [
+       "Creative Automation",
+       "Design once, resize every format, automate full campaigns"
+      ],
+      [
+       "Insights",
+       "SKU-level reporting that closes the loop on catalog ads"
+      ],
+      [
+       "Service",
+       "Onboarding, platform support and a Customer Success Manager"
+      ]
+     ]
+    },
+    "gaps": [
+     "Media and Insights product pages were in the nav but not opened."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "No price is published anywhere in the surveyed pages. Every call to action is a demo request.",
+    "keyPoints": [
+     "Demo form asks company type (Brand or Agency) and monthly Meta ad spend in bands from 0-10k up to 1m +.",
+     "The spend question suggests pricing or qualification keys off ad spend; the site does not say so."
+    ],
+    "gaps": [
+     "No plan, fee or percentage-of-spend figure was found."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "The offer is packaged as a demo-led platform with a free-to-build side entry (CPV Accelerator). For advertisers it supplies catalog merchandising levers.",
+    "keyPoints": [
+     "Blog banner: \"Running Meta catalog ads? Add product video to every product. Free to build.\" with a \"Try CPV Accelerator\" link.",
+     "A post asks \"Hunch or Hunch Accelerator: which one is yours?\", which implies two entry tiers that the surveyed nav does not show.",
+     "Merchant-side levers named: AI-driven product sets, animated catalog ads, review-centric product ads, sale-price and countdown ads, abandoned-cart ads."
+    ],
+    "gaps": [
+     "Plan names, tiers and add-ons were not visible."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "Hunch connects to ad channels and feeds rather than exposing a developer platform.",
+    "keyPoints": [
+     "Integrations page lists Meta, Snapchat and Google Ads; categories are ad channels, analytics and end-to-end service.",
+     "No public API reference or developer docs were found in the survey.",
+     "Page scripts include Google Tag Manager, Segment, HubSpot and Hotjar; served through Cloudflare."
+    ],
+    "gaps": [
+     "TikTok appears in the home copy and a Dec 07 post but not on the integrations page text."
+    ]
+   },
+   {
+    "id": "design",
+    "title": "Design",
+    "summary": "A dark and white marketing site with a green accent and rounded buttons, built on a custom type stack. Merchant-side design control is the product itself: templates, fonts and on-brand rules.",
+    "keyPoints": [
+     "Measured: fonts Archia and Helvetica Neue, h1 56px, accent #3ce17d, buttons radius 15px.",
+     "Home page is about 10006px tall with 187 images and 4 videos.",
+     "Solutions list on-brand templates and Dynamic Image templates; an update post covers fonts and Creative Review."
+    ],
+    "gaps": [
+     "No screenshots were viewed for this brief, so layout and mobile were not assessed."
+    ]
+   },
+   {
+    "id": "company",
+    "title": "Company",
+    "summary": "Presented as a strategic partner with a service layer, backed by named customers and a stream of dated product posts.",
+    "keyPoints": [
+     "Customer page headlines: Academy Sports 2x DPA performance, Tom Tailor 38k products with a 2-person team, Carwow 242% ROI lift.",
+     "Updates page shows posts dated Dec 02, 2026 and Dec 07, 2026, so the product log is current.",
+     "Navigation includes About Us, Press and Careers."
+    ],
+    "gaps": [
+     "Founding date, size and funding were not on the surveyed pages."
+    ]
+   }
+  ]
+ },
+ "signupPath": "No self-serve signup path exists in the surveyed navigation. Every call to action leads to a demo form that asks for company type, monthly Meta ad spend and how the visitor found Hunch, with a consent line covering terms of use and privacy policy. Nothing was submitted and no account form was reached.",
+ "signupEnd": "Buttons seen: \"request a demo\" and \"Book a Demo\". The form was read from page text, not submitted. No Google or email signup alternative was seen.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Pitch names the jobs: catalog ads, localization, SKU-level insight, with role and industry pages.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Many capabilities are described and a product video is mentioned, but no logged-out product UI beyond marketing copy was in the text.",
+   "step": 8
+  },
+  "pricing_transparency": {
+   "score": 1,
+   "evidence": "No price anywhere; demo form asks for spend band.",
+   "step": 4
+  },
+  "product_breadth": {
+   "score": 3,
+   "evidence": "Creative, media, insights and automation are separate pages, plus a service layer.",
+   "step": 8
+  },
+  "platform_depth": {
+   "score": 2,
+   "evidence": "Integration list is three ad channels; no public API or docs surfaced.",
+   "step": 3
+  },
+  "value_prop_clarity": {
+   "score": 4,
+   "evidence": "\"Build, launch, learn. 10X FASTER.\" plus four concrete lines under it.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "Many named customers with figures, but several are unsourced and metrics vary (CPA, CAC, ROAS, ROI lift).",
+   "step": 5
+  },
+  "persuasion_integrity": {
+   "score": 3,
+   "evidence": "Headline \"10X FASTER\" has no measurement behind it on the page.",
+   "step": 1
+  },
+  "cta_logic": {
+   "score": 3,
+   "evidence": "Single route, demo form, repeated on every page; consistent but no lower-commitment step.",
+   "step": 4
+  },
+  "company_narrative": {
+   "score": 3,
+   "evidence": "Partner and service story plus competitor comparison page; little on the company itself.",
+   "step": 6
+  },
+  "offer_packaging": {
+   "score": 2,
+   "evidence": "No plans shown; hints of Hunch and Hunch Accelerator in a blog title.",
+   "step": 7
+  },
+  "merchant_merch_tools": {
+   "score": 4,
+   "evidence": "Product sets, weather, countdown, sale-price and review-centric templates are listed as solutions.",
+   "step": 9
+  }
+ },
+ "read": {
+  "summary": "A paid-social creative platform that sells feed-driven catalog ads with many named outcomes and no public price. Its free-to-build video entry is the only low-commitment step visible.",
+  "pros": [
+   "Solutions page lists concrete merchandising templates: countdowns, sale prices, weather and location, abandoned carts.",
+   "Customer page carries named outcomes with different metrics.",
+   "Blog banner offers a free-to-build product video entry."
+  ],
+  "cons": [
+   "No price or plan is shown.",
+   "The demo form asks for monthly Meta ad spend before any value is shown.",
+   "Outcome metrics vary by story (CPA, CAC, ROAS, ROI lift), so they cannot be compared."
+  ],
+  "howItSells": "Sells speed and scale: ads for thousands of products and locations without design headcount, backed by named case studies and role-based pages.",
+  "copy": [
+   "Put a free-to-build entry (CPV Accelerator style) on the home page.",
+   "Show one comparable metric across all case studies."
+  ],
+  "avoid": [
+   "A \"10X FASTER\" headline with no measured baseline.",
+   "Asking for ad spend before showing any price or plan."
+  ],
+  "tactics": [
+   "social_proof",
+   "authority",
+   "reciprocity"
+  ],
+  "confidence": "medium",
+  "unknowns": [
+   "Pricing and plan structure.",
+   "What the Accelerator tier includes.",
+   "Whether TikTok integration is live beyond the Dec 07 post."
+  ],
+  "hypothesis": {
+   "statement": "Promoting the free CPV Accelerator from the home page, not only the blog, will raise demo requests from smaller advertisers.",
+   "metric": "Demo requests per 1,000 home visitors from the 0-10k spend band",
+   "guardrail": "Qualified demo rate and sales call load",
+   "decisionRule": "Ship if requests rise over two weeks and qualified rate holds."
+  },
+  "subjects": {
+   "merchandising": {
+    "summary": "Strong merchandising templates for advertisers, weak packaging of Hunch itself.",
+    "pros": [
+     "Template list covers countdowns, sale prices, reviews and carts."
+    ],
+    "cons": [
+     "No plans or tiers visible."
+    ]
+   },
+   "design": {
+    "summary": "Distinct visual identity with measured custom fonts and a green accent; layout not viewed.",
+    "pros": [
+     "Custom type and a consistent accent."
+    ],
+    "cons": [
+     "Mobile and states not assessed."
+    ]
+   }
+  }
+ },
+ "claims": [
+  {
+   "text": "Localize across markets and channels in 10 minutes",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "Free to build.",
+   "verdict": "plausible",
+   "step": 7,
+   "evidenceStep": null
+  },
+  {
+   "text": "Carwow drove 242% ROI lift for \"Get Your Car\" with automation",
+   "verdict": "plausible",
+   "step": 5,
+   "evidenceStep": null
+  },
+  {
+   "text": "Tom Tailor scaled creative production for 38k products with a 2-person team",
+   "verdict": "plausible",
+   "step": 5,
+   "evidenceStep": null
+  }
+ ]
+}

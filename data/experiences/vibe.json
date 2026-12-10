@@ -1,0 +1,984 @@
+{
+  "id": "vibe",
+  "name": "Vibe",
+  "category": "ads-management",
+  "url": "https://www.vibe.co",
+  "flow": "site survey",
+  "capturedAt": "2026-12-10",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://www.vibe.co/sign-up",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "First name"
+      },
+      {
+        "type": "text",
+        "label": "Last name"
+      },
+      {
+        "type": "text",
+        "label": "Email address"
+      },
+      {
+        "type": "password",
+        "label": "Password"
+      }
+    ],
+    "alternatives": [
+      "Google",
+      "Microsoft"
+    ],
+    "submit": [
+      "Continue"
+    ],
+    "consent": [
+      "By clicking on Register you agree to our Privacy Policy and Terms of Service, applicable to the processing of your personal data."
+    ],
+    "pageHeightPx": 901,
+    "passwordAsked": true
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Vibe — Big Screen. Big Results.",
+      "url": "https://www.vibe.co/",
+      "screenshot": "shots/vibe/step-1.webp",
+      "textFile": "data/captures/vibe/page-1.txt",
+      "elapsedMs": 7184,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Big Screen. Big Results.",
+        "h2: Join 15,000 hyper-growth brands that are scaling their marketing mix with performance TV",
+        "h2: Binge-watch your performance. Measure TV in sales.",
+        "h3: Premium streaming inventory",
+        "h3: Walmart Audiences",
+        "h3: Performance TV",
+        "h2: Full funnel solution for ecommerce brands",
+        "h3: Walmart Audiences built on real shopping data NEW",
+        "h3: Certified Supply on 500+ premium streaming channels",
+        "h3: 50+ integrations with the tools you already use",
+        "h3: Experimentation framework to A/B test creatives",
+        "h3: Vibe Agent & MCP in Vibe or your AI assistant",
+        "h2: Built for enterprise teams that drive performance.",
+        "h3: Plugs into the stack you already run. Connect your warehouse, CDP and measurement partners, and plan on the data you already trust.",
+        "h3: Run by people who've bought TV at scale. From goal setup and strategy to measurement and incrementality, TV experts run the campaign with you.",
+        "h3: Ready for your security review. Vibe is SOC 2 Type 2 compliant, audited for security, availability and confidentiality.",
+        "h2: Hear from the brands that grow with Vibe",
+        "h3: Do I need to sell on Walmart to use Vibe?",
+        "h3: How much does it cost to get started?",
+        "h3: How is Vibe different from buying CTV through a DSP like The Trade Desk?",
+        "h3: Which measurement tools does Vibe work with?",
+        "h3: Is my data safe?",
+        "h3: What is Vibe?",
+        "h3: Who is Vibe built for?",
+        "h3: Can I run Vibe alongside MNTN, The Trade Desk or another CTV partner?",
+        "h3: How do I measure incrementality on Vibe?",
+        "h2: Get started with Vibe in minutes.",
+        "h3: Industries",
+        "h3: Features",
+        "h3: Resources",
+        "h3: Company"
+      ],
+      "ctas": [
+        "Get started",
+        "Book a demo",
+        "Talk to our team",
+        "Learn more",
+        "How much does it cost to get started?",
+        "Facebook",
+        "Playbooks & Guides"
+      ],
+      "prices": [
+        "ng mix with performance TV Read customer stories 234.6% Revenue growth 3.4x Leads in 90 days, 47% lowe",
+        "234.6% Revenue growth 3.4x Leads in 90 days, 47% lower cost per lead 70% Of purchases from net-n",
+        "3.4x Leads in 90 days, 47% lower cost per lead 70% Of purchases from net-new customers 4x Spend s",
+        "pend scaled, return per dollar more than doubled 20% Conversion on QR traffic $220K+ Revenue from s",
+        "more than doubled 20% Conversion on QR traffic $220K+ Revenue from streaming TV 3.25x ROAS, with Y",
+        "art Audiences Monthly revenue, Vibe advertisers $2.4M Performance TV Campaigns optimized for sales,",
+        "e. AI optimization “TV is how we reach the other 95% who are just discovering the brand for the first",
+        "purchases last week? Live sports and Hulu drove 62% of purchases. Ask anything about your campaigns",
+        "be, we’ve seen cost of acquisition decrease about 24%.” Natalie McGowan Paid Media Specialist @ TYR"
+      ],
+      "description": "Commerce TV advertising for brands that measure everything in sales.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 100,
+          "bodyPx": 13,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#0440b0",
+            "#4f39f6",
+            "#4f46e5"
+          ],
+          "accents": [
+            "#4f39f6"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 48,
+          "images": 396,
+          "videos": 11,
+          "svgs": 99,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10064,
+          "domNodes": 2347,
+          "domContentLoadedMs": 561,
+          "loadMs": 6008
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [
+            "New",
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 85
+        }
+      },
+      "mobileScreenshot": "shots/vibe/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Streaming TV Advertising Pricing | Vibe",
+      "url": "https://www.vibe.co/pricing",
+      "screenshot": "shots/vibe/step-2.webp",
+      "textFile": "data/captures/vibe/page-2.txt",
+      "elapsedMs": 14795,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h2: PRICING",
+        "h1: One rate. Nothing on top.",
+        "h3: How streaming TV pricing works",
+        "h3: Budget moves on proof, not on a signature",
+        "h3: Built for the budgets that scale",
+        "h3: How your category buys",
+        "h3: What's included",
+        "h3: Testimonials",
+        "h3: Frequently asked questions",
+        "h3: How much does Vibe cost?",
+        "h3: Are there platform fees, seat charges or contracts?",
+        "h3: How do you calculate the cost of a streaming TV campaign?",
+        "h3: What does a $100,000 streaming TV budget buy?",
+        "h3: How should I budget for connected TV advertising?",
+        "h3: How do I split budget between streaming TV and paid social?",
+        "h3: How do you plan reach and frequency on Vibe?",
+        "h3: Does streaming TV advertising work for B2B and lead generation?",
+        "h3: What is the price to advertise on top streaming channels?",
+        "h3: Does Vibe require a minimum commitment?",
+        "h3: What return do advertisers see on streaming TV?",
+        "h3: How does Vibe handle brand safety and inventory quality?",
+        "h3: What support do large advertisers and agencies get?",
+        "h3: Is Vibe built for large advertisers and agencies?",
+        "h3: Get started with Vibe in minutes.",
+        "h3: Planning a larger budget?",
+        "h3: Backed by G2 Awards",
+        "h2: Get started with Vibe in minutes.",
+        "h3: Industries",
+        "h3: Features",
+        "h3: Resources",
+        "h3: Company"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Get started",
+        "Talk to a TV expert",
+        "Facebook",
+        "Playbooks & Guides"
+      ],
+      "prices": [
+        "lts by entering your future campaign budgets. USD $50 $100,000 CPM $15-$35 Impressions 143K-333K Cost p",
+        "by entering your future campaign budgets. USD $50 $100,000 CPM $15-$35 Impressions 143K-333K Cost per View $",
+        "our future campaign budgets. USD $50 $100,000 CPM $15-$35 Impressions 143K-333K Cost per View $0.01-$0.",
+        "future campaign budgets. USD $50 $100,000 CPM $15-$35 Impressions 143K-333K Cost per View $0.01-$0.04 U",
+        "0 CPM $15-$35 Impressions 143K-333K Cost per View $0.01-$0.04 Unique households 28K-108K Web Visits 956-4",
+        "$15-$35 Impressions 143K-333K Cost per View $0.01-$0.04 Unique households 28K-108K Web Visits 956-4.9K Ap",
+        "nd only a CPM Cost per thousand impressions runs $15 to $35, set by the channel, the audience and when",
+        "a CPM Cost per thousand impressions runs $15 to $35, set by the channel, the audience and when the spo",
+        "udget by the CPM and multiply by a thousand. At a $25 CPM, in the middle of the range, $100,000 buys 4",
+        "ousand. At a $25 CPM, in the middle of the range, $100,000 buys 4 million impressions across 500+ premium st",
+        "want it, and cost per completed view works out at $0.01 to $0.04. Budget moves on proof, not on a signat",
+        "and cost per completed view works out at $0.01 to $0.04. Budget moves on proof, not on a signature No a",
+        "udget grows. Vibe customers see an average CAC of $115 against $245 on paid social. 03 Scale Move budg",
+        "Vibe customers see an average CAC of $115 against $245 on paid social. 03 Scale Move budget weekly rat",
+        "e-commerce advertisers, Vibe has driven a median 300% ROAS, and G2’s Winter 2027 Results Index ranks Vi",
+        "s 3.4x in 90 days while cutting its cost per lead 47%. SOC 2 Type 2 compliant, with the report availab",
+        "lly started with a retargeting campaign and saw a 3% lift in returning web visitors. This was an excit",
+        "the cost of a streaming TV campaign? What does a $100,000 streaming TV budget buy? How should I budget for"
+      ],
+      "description": "Vibe charges for media, not software: CPMs of $15 to $35 across 500+ streaming apps, with no platform fees, no seat charges and no annual contract. Model any budget, from a first test flight to $100,000 a month and above.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 70,
+          "bodyPx": 12,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#0052e8",
+            "#4f39f6"
+          ],
+          "accents": [
+            "#4f39f6"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 40,
+          "images": 50,
+          "videos": 0,
+          "svgs": 292,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7851,
+          "domNodes": 1841,
+          "domContentLoadedMs": 610,
+          "loadMs": 2898
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 2,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 61
+        }
+      },
+      "mobileScreenshot": "shots/vibe/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Integrations | Vibe",
+      "url": "https://www.vibe.co/features/integrations-api",
+      "screenshot": "shots/vibe/step-3.webp",
+      "textFile": "data/captures/vibe/page-3.txt",
+      "elapsedMs": 25145,
+      "clicks": 0,
+      "via": "nav: Partners",
+      "headings": [
+        "h1: Connect Vibe with your favorite tools",
+        "h2: Apps Analytics",
+        "h3: AppsFlyer",
+        "h3: Adjust",
+        "h3: Singular",
+        "h3: Airbridge",
+        "h3: Branch",
+        "h3: Gamesight",
+        "h3: Kochava",
+        "h3: Become a Partner",
+        "h2: Audience Partners",
+        "h3: Klaviyo",
+        "h3: Twilio Segment",
+        "h3: HubSpot",
+        "h3: Amperity",
+        "h3: Customer.io",
+        "h3: Dstillery",
+        "h3: Fivetran",
+        "h3: Mailchimp",
+        "h3: mParticle by Rokt",
+        "h3: Omnisend",
+        "h3: Primer",
+        "h3: Snowflake",
+        "h3: Talk Data to Me",
+        "h3: Tealium",
+        "h3: Become a Partner",
+        "h2: Attribution & Measurement",
+        "h3: Northbeam",
+        "h3: CallRail",
+        "h3: Converge",
+        "h3: Fairing",
+        "h3: Fospha",
+        "h3: Google Analytics",
+        "h3: INCRMNTAL",
+        "h3: Invoca",
+        "h3: Lifesight",
+        "h3: Measured",
+        "h3: Mimero",
+        "h3: Paramark",
+        "h3: Polar Analytics"
+      ],
+      "ctas": [
+        "Book a call",
+        "Get started",
+        "Talk to a TV expert. Book a demo",
+        "Book a demo",
+        "Facebook",
+        "Playbooks & Guides"
+      ],
+      "prices": [],
+      "description": "Connect Vibe to 50+ tools including Klaviyo, Triple Whale, Northbeam, HubSpot, and Shopify. Sync your data and measure streaming TV alongside every channel.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 70,
+          "bodyPx": 14,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#0052e8"
+          ],
+          "accents": [
+            "#4f39f6"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 136,
+          "images": 1042,
+          "videos": 0,
+          "svgs": 140,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9165,
+          "domNodes": 3773,
+          "domContentLoadedMs": 1411,
+          "loadMs": 5150
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 1101
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "Walmart Audiences for CTV & Streaming TV Ads | Vibe",
+      "url": "https://www.vibe.co/features/walmart-audiences",
+      "screenshot": "shots/vibe/step-4.webp",
+      "textFile": "data/captures/vibe/page-4.txt",
+      "elapsedMs": 34908,
+      "clicks": 0,
+      "via": "nav: Walmart Audiences",
+      "headings": [
+        "h1: Reach Walmart customers on Vibe.",
+        "h3: Bring your own data",
+        "h3: Let Smart Select do the first pass.",
+        "h3: Target by moment, person, and purchase",
+        "h3: Do I need to sell at Walmart to use Walmart Audiences?",
+        "h3: Can I reach Walmart shoppers in my category if my brand isn't sold at Walmart?",
+        "h3: What are Walmart Audiences built from?",
+        "h3: Can I target customers who bought a specific product or category?",
+        "h3: What is purchase-based audience targeting for TV advertising?",
+        "h3: How is purchase-based targeting different from demographic targeting?",
+        "h3: How does shopper data targeting work on streaming TV without cookies?",
+        "h3: Can beauty, apparel, or home brands use Walmart Audiences?",
+        "h3: Which campaign types can use Walmart Audiences?",
+        "h3: Is there an extra cost to use Walmart Audiences?",
+        "h3: What can I measure when I use Walmart Audiences?",
+        "h3: Do I have to use Smart Select?",
+        "h3: Will this change my existing campaigns?",
+        "h3: Do I need a new integration?",
+        "h3: What do relevance scores and audience sizes mean?",
+        "h2: Get started with Vibe in minutes.",
+        "h3: Industries",
+        "h3: Features",
+        "h3: Resources",
+        "h3: Company"
+      ],
+      "ctas": [
+        "Books, Music & Movies 6",
+        "Sign up",
+        "Book a demo",
+        "Get started",
+        "Facebook",
+        "Playbooks & Guides"
+      ],
+      "prices": [],
+      "description": "Reach Walmart customers on streaming TV by what they buy, search and browse, online and in stores. Walmart Audiences by Walmart Connect. No minimums.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 13,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#0052e8"
+          ],
+          "accents": [
+            "#4f39f6"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 36,
+          "images": 7,
+          "videos": 0,
+          "svgs": 53,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4261,
+          "domNodes": 15677,
+          "domContentLoadedMs": 781,
+          "loadMs": 2475
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 54
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "signup",
+      "title": "Register | Vibe",
+      "url": "https://www.vibe.co/sign-up",
+      "screenshot": "shots/vibe/step-5.webp",
+      "textFile": "data/captures/vibe/page-5.txt",
+      "elapsedMs": 3685,
+      "clicks": 1,
+      "via": "click: \"Get started\"",
+      "headings": [
+        "h1: Create your account now",
+        "h1: Create your account now"
+      ],
+      "ctas": [],
+      "prices": [],
+      "description": "Create your free Vibe account and launch your first streaming TV campaign in minutes. No contracts, no minimums. Reach 3,000+ Walmart shopper segments from $500.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 30,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#06161e",
+            "#4e46e5"
+          ],
+          "accents": [
+            "#4e46e5"
+          ],
+          "textColor": "#62748e",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 13,
+          "videos": 0,
+          "svgs": 17,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 901,
+          "domNodes": 377,
+          "domContentLoadedMs": 449,
+          "loadMs": 2391
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 4
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "First name"
+          },
+          {
+            "type": "text",
+            "label": "Last name"
+          },
+          {
+            "type": "text",
+            "label": "Email address"
+          },
+          {
+            "type": "password",
+            "label": "Password"
+          }
+        ],
+        "alternatives": [
+          "Google",
+          "Microsoft"
+        ],
+        "submit": [
+          "Continue"
+        ],
+        "consent": [
+          "By clicking on Register you agree to our Privacy Policy and Terms of Service, applicable to the processing of your personal data."
+        ],
+        "pageHeightPx": 901,
+        "passwordAsked": true
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Pricing",
+      "href": "https://www.vibe.co/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Partners",
+      "href": "https://www.vibe.co/features/integrations-api",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Customers",
+      "href": "https://www.vibe.co/customers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Walmart Audiences",
+      "href": "https://www.vibe.co/features/walmart-audiences",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Audience Targeting",
+      "href": "https://www.vibe.co/features/audience-targeting",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Full Funnel Solution",
+      "href": "https://www.vibe.co/features/full-funnel",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Build Awareness",
+      "href": "https://www.vibe.co/goals/build-awareness",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Attract Traffic",
+      "href": "https://www.vibe.co/goals/attract-traffic",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Generate Leads",
+      "href": "https://www.vibe.co/goals/generate-leads",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Increase Sales",
+      "href": "https://www.vibe.co/goals/increase-sales",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Retarget Prospects",
+      "href": "https://www.vibe.co/goals/retarget-prospects",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Promote Your App",
+      "href": "https://www.vibe.co/goals/promote-your-app",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Account Based Marketing",
+      "href": "https://www.vibe.co/goals/account-based-marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Book a demo",
+      "href": "https://www.vibe.co/book-a-demo",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Get started",
+      "href": "https://www.vibe.co/sign-up",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AICPASOC2SOC 2 Type 2Compliant",
+      "href": "https://trust.vibe.co/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Apps & Gaming",
+      "href": "https://www.vibe.co/industry/apps-gaming",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Ecommerce",
+      "href": "https://www.vibe.co/industry/ecommerce",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Education & Non-profit",
+      "href": "https://www.vibe.co/industry/education-non-profit",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Automotive",
+      "href": "https://www.vibe.co/industry/automotive",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Media & Agencies",
+      "href": "https://www.vibe.co/industry/media-agencies",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Politics",
+      "href": "https://www.vibe.co/industry/politics",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Home Improvement",
+      "href": "https://www.vibe.co/industry/home-improvement",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Retail",
+      "href": "https://www.vibe.co/industry/retail",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "B2B",
+      "href": "https://www.vibe.co/industry/b2b",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Entertainment",
+      "href": "https://www.vibe.co/industry/entertainment",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Healthcare",
+      "href": "https://www.vibe.co/industry/healthcare",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Apps & Channels",
+      "href": "https://www.vibe.co/features/apps-channels",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Optimization",
+      "href": "https://www.vibe.co/features/ai-optimization",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Measurement & Reporting",
+      "href": "https://www.vibe.co/features/measurement-reporting",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Creatives",
+      "href": "https://www.vibe.co/features/ai-creatives",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://www.vibe.co/blog/case-studies",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Apps & Channels",
+      "href": "https://www.vibe.co/apps-and-channels",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://www.vibe.co/integrations",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Vibe Answers",
+      "href": "https://www.vibe.co/vibe-answers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://help.vibe.co/en/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.vibe.co/blog",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Playbooks & Guides",
+      "href": "https://www.vibe.co/playbooks-guides",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Newsletter",
+      "href": "https://www.vibe.co/newsletter",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Become a Partner",
+      "href": "https://www.vibe.co/become-a-partner",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "About us",
+      "href": "https://www.vibe.co/about",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Events",
+      "href": "https://www.vibe.co/events/vibe-stream-2024",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Newsroom",
+      "href": "https://www.vibe.co/blog/whats-new",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "LLMs",
+      "href": "https://www.vibe.co/llms.txt",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "analytics.tiktok.com",
+      "www.googletagmanager.com",
+      "bat.bing.com",
+      "snap.licdn.com",
+      "connect.facebook.net",
+      "www.redditstatic.com",
+      "cdn.snitcher.com",
+      "static.ads-twitter.com",
+      "s3-us-west-2.amazonaws.com",
+      "s.vibe.co",
+      "s.axon.ai",
+      "res4.applovin.com",
+      "www.vibe.co",
+      "clerk.vibe.co"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "Vercel",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.vibe.co"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Vibe sells streaming TV advertising bought like search and social, aimed at ecommerce brands that measure in sales.",
+        "keyPoints": [
+          "Home h1: \"Big Screen. Big Results.\"",
+          "Walmart Audiences launched on Vibe, announced by a home banner.",
+          "Navigation pages for Ecommerce, Retail, Education, Automotive, B2B and others."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "One published rate model: a CPM of $15 to $35 and nothing on top, with a budget simulator.",
+        "keyPoints": [
+          "No platform fees, no seat charges, no annual contract.",
+          "At a $25 CPM, $100,000 buys 4 million impressions.",
+          "Vibe states an average CAC of $115 against $245 on paid social.",
+          "Payment by credit card, wire or invoice."
+        ],
+        "table": {
+          "columns": [
+            "Item",
+            "Rate"
+          ],
+          "rows": [
+            [
+              "CPM",
+              "$15 to $35"
+            ],
+            [
+              "Platform, seat or contract fees",
+              "None stated"
+            ],
+            [
+              "Cost per completed view",
+              "$0.01 to $0.04"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "signupPath": "\"Get started\" on the pricing page leads to /sign-up, a real account form: first name, last name, email and password, with Google and Microsoft as alternatives, and a consent line for the Privacy Policy and Terms of Service. Nothing was entered.",
+  "scores": {
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "CPM range, worked example, simulator and \"no platform fees, no seat charges, no annual contract\".",
+      "step": 2
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click from pricing to a short form with Google and Microsoft options.",
+      "step": 5
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Specific figures and a G2 rating, but brand counts differ across pages.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "One rate, no tiers; Walmart Audiences is an add-on lane starting from $500.",
+      "step": 5
+    }
+  },
+  "read": {
+    "summary": "A rate card as the pitch: a CPM range, a worked example and a short signup. The brand count differs between pages.",
+    "pros": [
+      "Rate, worked example and simulator are on one page.",
+      "Signup is short and offers Google and Microsoft."
+    ],
+    "cons": [
+      "Home says 15,000 brands, signup says 14,500+ businesses.",
+      "Savings claim of $115 CAC against $245 has no source on the page."
+    ],
+    "howItSells": "Sells measurable TV: transparent rate, no contract, and sales as the success metric.",
+    "copy": [
+      "Put the worked CPM example next to the CTA."
+    ],
+    "avoid": [
+      "Two different customer counts on adjacent pages."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof",
+      "reciprocity"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Minimum spend in practice.",
+      "What happens after signup."
+    ],
+    "hypothesis": {
+      "statement": "Showing the budget simulator on the home page will raise signup starts.",
+      "metric": "Signup starts per 1,000 home visitors",
+      "guardrail": "Day-30 spend per new account",
+      "decisionRule": "Ship if starts rise over two weeks and spend holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Join 15,000 hyper-growth brands",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Trusted by more than 14,500+ businesses",
+      "verdict": "unsupported",
+      "step": 5,
+      "evidenceStep": null
+    },
+    {
+      "text": "No platform fees, no seat charges, no annual contract",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}

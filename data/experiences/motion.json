@@ -1,0 +1,579 @@
+{
+  "id": "motion",
+  "name": "Motion",
+  "category": "ads-management",
+  "url": "https://motionapp.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-10",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Start free trial"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Motion | Ship more winning ads",
+      "url": "https://motionapp.com/",
+      "screenshot": "shots/motion/step-1.webp",
+      "textFile": "data/captures/motion/page-1.txt",
+      "elapsedMs": 7623,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Make ads that win",
+        "h1: (without getting lucky)",
+        "h3: Why Motion?",
+        "h3: Resources",
+        "h3: Explore",
+        "h3: Connect"
+      ],
+      "ctas": [
+        "Learn more.",
+        "Book a demo",
+        "Start free trial",
+        "Book onboarding call",
+        "Start for free",
+        "Explore plans",
+        "For Media Buyers"
+      ],
+      "prices": [
+        "n performance creative Our customers analyze over $14B in media spend every year with Motion. Our AI is",
+        "reative teams, helping our customers analyze over $14B in media spend every year. Whatever your goals f",
+        "the best performance creative teams in the world $14 billion in media spend analyzed every year by Mot"
+      ],
+      "description": "Beautiful creative reporting to help your team generate more revenue from your paid social ads",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter Variable",
+            "body": "Inter Variable",
+            "distinct": [
+              "Inter Variable"
+            ]
+          },
+          "h1Px": 68,
+          "bodyPx": 24,
+          "bodyLineHeight": "19.6px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6f6f6",
+            "#000000",
+            "#a7a3f5"
+          ],
+          "accents": [
+            "#5047eb"
+          ],
+          "textColor": "#101014",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 36,
+          "images": 107,
+          "videos": 0,
+          "svgs": 2,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 26271,
+          "domNodes": 785,
+          "domContentLoadedMs": 754,
+          "loadMs": 2672
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial",
+            "Trusted by 2,100 teams. No credit card required for trial."
+          ],
+          "links": 46
+        }
+      },
+      "mobileScreenshot": "shots/motion/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Motion Pricing",
+      "url": "https://motionapp.com/pricing/",
+      "screenshot": "shots/motion/step-2.webp",
+      "textFile": "data/captures/motion/page-2.txt",
+      "elapsedMs": 15470,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Get the AI teammate that’s right for your marketing crew.",
+        "h2: Runneth keeps reading what your customers say finding the angles worth testing making the ads and pages checking every ad is on brand naming and launching them reporting what worked .",
+        "h2: Trusted by leading marketing teams",
+        "h2: Works where your team already works.",
+        "h2: Every feature, side by side.",
+        "h2: Questions",
+        "h2: Not sure where to start?",
+        "h2: Ready to get started?",
+        "h3: Why Motion?",
+        "h3: Resources",
+        "h3: Explore",
+        "h3: Connect"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Start free trial",
+        "Contact sales",
+        "Book a call",
+        "Get started",
+        "For Media Buyers"
+      ],
+      "prices": [
+        "Dana L. · Verified buyer THEME FOUND Nostalgia 18% of 4,812 reviews. No competitor talks about it. R",
+        "ed, built and live. All plans · Community limited $15.18 Cost per purchase this week ↓ 22% vs last week No",
+        "nity limited $15.18 Cost per purchase this week ↓ 22% vs last week Nostalgia Fridge 3g sugar Cooler Rep"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Epilogue Variable",
+            "body": "Inter Variable",
+            "distinct": [
+              "Inter Variable",
+              "Epilogue Variable",
+              "ui-monospace",
+              "GT Standard"
+            ]
+          },
+          "h1Px": 66,
+          "bodyPx": 13,
+          "bodyLineHeight": "19.6px",
+          "backgrounds": [
+            "#09090a",
+            "#18181a",
+            "#ffffff",
+            "#0f0f0f"
+          ],
+          "accents": [
+            "#5047eb"
+          ],
+          "textColor": "#101014",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 36,
+          "images": 96,
+          "videos": 0,
+          "svgs": 99,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7745,
+          "domNodes": 2068,
+          "domContentLoadedMs": 619,
+          "loadMs": 1557
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 2,
+          "badges": [
+            "Free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial"
+          ],
+          "links": 42
+        }
+      },
+      "mobileScreenshot": "shots/motion/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Runneth — The agent that gets marketing",
+      "url": "https://runneth.com/",
+      "screenshot": "shots/motion/step-3.webp",
+      "textFile": "data/captures/motion/page-3.txt",
+      "elapsedMs": 24493,
+      "clicks": 0,
+      "via": "nav: Integrations",
+      "headings": [
+        "h1: The agent that gets marketing",
+        "h3: # Yapper",
+        "h3: # Graphic Anchor",
+        "h3: # Split Screen",
+        "h3: # Testimonial",
+        "h3: # Product Demo",
+        "h3: # Testimonial",
+        "h3: # Graphic Anchor",
+        "h2: Your marketing protégé that never sleeps.",
+        "h2: Put Runneth to work",
+        "h3: Doomscrolls your customers’ feeds.",
+        "h3: Finds winning angles to test",
+        "h3: Builds your static ad factory",
+        "h3: Gives feedback to creators",
+        "h3: Automates naming and launching ads",
+        "h3: Builds reports to learn what worked",
+        "h2: Try Runneth for free today.",
+        "h3: We’ll help you put Runneth to work.",
+        "h2: Get Thumbstop delivered to your inbox every Sunday.",
+        "h3: Product",
+        "h3: Customers",
+        "h3: Resources",
+        "h3: Company"
+      ],
+      "ctas": [
+        "Start free",
+        "Start free →",
+        "Try Runneth for free today →",
+        "Book your free setup call →",
+        "Book a demo"
+      ],
+      "prices": [],
+      "description": "Runneth is the AI teammate for the world’s best marketers.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "GT Standard",
+            "body": "Inter Variable",
+            "distinct": [
+              "Inter Variable",
+              "GT Standard",
+              "FKT Sinvoll Sans Mono",
+              "ui-monospace"
+            ]
+          },
+          "h1Px": 76,
+          "bodyPx": 16,
+          "bodyLineHeight": "31px",
+          "backgrounds": [
+            "#f6f6f6",
+            "#000000",
+            "#1c180e",
+            "#15161a"
+          ],
+          "accents": [
+            "#1a160e",
+            "#ceff5b"
+          ],
+          "textColor": "#5e5e5a",
+          "buttonRadius": "999px",
+          "buttonHeightPx": 40,
+          "images": 147,
+          "videos": 18,
+          "svgs": 16,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7576,
+          "domNodes": 1434,
+          "domContentLoadedMs": 981,
+          "loadMs": 3680
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card required.",
+            "No credit card required.",
+            "No credit card required."
+          ],
+          "links": 24
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Customers",
+      "href": "https://motionapp.com/resources/customer-stories",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Trending",
+      "href": "https://motionapp.com/trending",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://motionapp.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Book a demo",
+      "href": "https://motionapp.com/book-a-demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Start free trial",
+      "href": "https://projects.motionapp.com/signup",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "For Management",
+      "href": "https://motionapp.com/why-motion/management",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "For Creative Strategists",
+      "href": "https://motionapp.com/why-motion/creative-strategists",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "For Media Buyers",
+      "href": "https://motionapp.com/why-motion/media-buyers",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "For Designers & Creatives",
+      "href": "https://motionapp.com/why-motion/designers-creatives",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Solutions",
+      "href": "https://motionapp.com/solutions",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Blog & Interviews",
+      "href": "https://motionapp.com/resources/blog-interviews",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Events",
+      "href": "https://motionapp.com/resources/events",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Library",
+      "href": "https://motionapp.com/library/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Make Ads That Convert",
+      "href": "https://motionapp.com/make-ads-that-convert",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "How to Stop a Scroll in 3 Seconds",
+      "href": "https://motionapp.com/thumbstop-guide/how-to-create-thumbstopping-ads",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Becoming a Creative Strategist",
+      "href": "https://motionapp.com/guide/becoming-a-creative-strategist",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Creative Strategist Rising",
+      "href": "https://motionapp.com/guide/creative-strategist-rising",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Dara Denney Report Bundle",
+      "href": "https://motionapp.com/dara-creative-reports-bundle",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "LLM Info",
+      "href": "https://motionapp.com/llm-info",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Help Centre",
+      "href": "https://help.motionapp.com/en",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Enterprise",
+      "href": "https://motionapp.com/enterprise",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://motionapp.com/integrations",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Become a Partner",
+      "href": "https://motionapp.com/partner-program",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "CareersWe're Hiring!",
+      "href": "https://motionapp.com/careers",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "fast.wistia.net",
+      "widget.intercom.io",
+      "scripts.clarity.ms",
+      "analytics.tiktok.com",
+      "static.ads-twitter.com",
+      "s3-us-west-2.amazonaws.com",
+      "bzrcdn.openai.com",
+      "www.clarity.ms",
+      "www.google-analytics.com",
+      "www.googletagmanager.com",
+      "js.hs-analytics.net",
+      "js.hubspot.com",
+      "js.hs-banner.com",
+      "js.hscollectedforms.net"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://motionapp.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Motion sells creative analytics for paid social and has moved its pricing page to an AI teammate called Runneth.",
+        "keyPoints": [
+          "Home h1: \"Make ads that win (without getting lucky)\".",
+          "Home banner: \"Meet Runneth, the AI teammate for the world's best marketers.\"",
+          "Home states \"$14B in media spend analyzed every year\"."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three plans, none with a price: a free tier that is not yet live, and two sales-led tiers.",
+        "keyPoints": [
+          "Community: \"Free forever · coming soon\" with a waitlist.",
+          "Professional: \"Talk to us\", with a monthly AI allowance, unlimited seats and a dedicated CSM.",
+          "Enterprise: \"Talk to us\", unlimited AI usage and security reviews."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "For",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Community",
+              "Anyone getting started",
+              "Free forever, coming soon"
+            ],
+            [
+              "Professional",
+              "Brand and agency teams",
+              "Talk to us"
+            ],
+            [
+              "Enterprise",
+              "Large teams with advanced needs",
+              "Talk to us"
+            ]
+          ]
+        },
+        "gaps": [
+          "No dollar price on any plan."
+        ]
+      }
+    ]
+  },
+  "signupPath": "Home and pricing show \"Start free trial\" and \"Book a demo\". The lite survey did not click through, so no signup form was reached.",
+  "scores": {
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "Three plans, no figures; free tier is a waitlist.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Clear three-tier ladder from free to enterprise, but the free tier is not live.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 2,
+      "evidence": "Home says \"Start free trial\" while pricing offers a waitlist for the free plan.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A clear three-tier ladder with no prices, and a trial promise on the home page that the pricing page does not match.",
+    "pros": [
+      "Plan audiences are named: getting started, brand and agency, large teams."
+    ],
+    "cons": [
+      "Home offers a free trial with no credit card; pricing shows the free tier as coming soon.",
+      "No dollar figure on any plan."
+    ],
+    "howItSells": "Sells outcomes through an AI teammate and shows its own named customers on the home page.",
+    "copy": [
+      "Match the home CTA to what the pricing page offers."
+    ],
+    "avoid": [
+      "A free CTA that points to a waitlist."
+    ],
+    "tactics": [
+      "free_trial_gate",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What the trial includes.",
+      "Plan prices."
+    ],
+    "hypothesis": {
+      "statement": "Aligning the home CTA with the pricing page (waitlist or trial, one story) will raise start-free-trial completion.",
+      "metric": "Trial start rate from the home page",
+      "guardrail": "Demo requests",
+      "decisionRule": "Ship if trial starts hold and complaints fall over two weeks."
+    }
+  },
+  "claims": [
+    {
+      "text": "analyze over $14B in media spend every year",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Free forever · coming soon",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}
