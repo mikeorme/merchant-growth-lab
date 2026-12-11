@@ -1,0 +1,354 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Maze sells user research for product teams and is widening toward market research, with AI as the through-line. The home page now leads with 'Market research is changing' rather than prototype testing.",
+    "keyPoints": [
+     "Home organises the offer as Recruit, Research, Decide.",
+     "Use-case pages cover concept testing, usability testing, copy testing and user satisfaction.",
+     "Industry pages target financial services, tech and software, and insurance.",
+     "A Dec 15 fireside chat banner on every page frames UX and market research as converging."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "One research platform with separate pages for recruitment, study types, AI and reporting. AI Moderator and Maze MCP are the newest.",
+    "keyPoints": [
+     "Study types: prototype testing, surveys, card sorting, tree testing, live website testing, mobile testing and moderated interviews.",
+     "AI features: AI Moderator, AI Study Builder, automated reports.",
+     "Integrations include Amplitude, Atlassian, ChatGPT, Claude, Copilot and Cursor."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Panel",
+       "Recruits participants with 400+ filters across 130+ countries"
+      ],
+      [
+       "In-Product Prompts",
+       "Embedded NPS, CSAT and PMF surveys tied to URLs"
+      ],
+      [
+       "AI Moderator",
+       "AI-run interviews guided by goals the researcher sets"
+      ],
+      [
+       "Maze MCP",
+       "Runs and searches studies from AI tools"
+      ],
+      [
+       "Prototype Testing",
+       "Tests prototypes from design tools with missions and questions"
+      ]
+     ]
+    },
+    "gaps": [
+     "Surveys, card sorting and mobile testing pages were not opened."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Two lanes: Free and custom Enterprise. No price is published for any paid tier.",
+    "keyPoints": [
+     "Free: 1 study / month and 5 seats, no credit card required.",
+     "Free includes essential prototype testing, surveys and pay-per-use panel credits.",
+     "Enterprise: custom study quantities, unlimited seats, MCP, moderated interviews and priority support.",
+     "AI Moderator is an add-on on Enterprise."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Terms"
+     ],
+     "rows": [
+      [
+       "Free",
+       "1 study / month, 5 seats"
+      ],
+      [
+       "Enterprise",
+       "Custom pricing, unlimited seats"
+      ]
+     ]
+    },
+    "gaps": [
+     "No team or self-serve paid plan is shown.",
+     "Panel credit rates are not published."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "Maze's own offer is a free entry and a demo-led Enterprise lane. As a research tool it gives merchants no catalogue or promotion tooling.",
+    "keyPoints": [
+     "Free plan is the entry offer; AI Moderator is the add-on upsell.",
+     "Pricing page repeats three outcome claims: 1-2 days to feedback, 75% lower annual research costs and 2x research capacity.",
+     "The comparison table marks features as Included, Add-on or Not included."
+    ],
+    "gaps": [
+     "Merchant merchandising tools do not apply to this product."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "Built on Gatsby and served from Netlify, with HubSpot, Segment, Hotjar and Amplitude tracking. The product side is open to AI tools through an MCP server.",
+    "keyPoints": [
+     "Site generator is Gatsby, served from Netlify.",
+     "Maze MCP works with ChatGPT, Claude, Copilot and Cursor.",
+     "The Help Center lists 147 unmoderated testing articles."
+    ],
+    "gaps": [
+     "No public API reference was seen."
+    ]
+   },
+   {
+    "id": "design",
+    "title": "Design",
+    "summary": "Dark, large-type home page with a Phonic typeface; pricing is lighter. Based on measured signals only, no screenshots were viewed.",
+    "keyPoints": [
+     "Home headline measures 130px on a #000000 background; pricing headline is 90px.",
+     "Body text drops from 17px on home to 15px on pricing."
+    ],
+    "gaps": [
+     "Screenshots were not viewed, so visual judgements are not made.",
+     "Merchant design control not applicable."
+    ]
+   },
+   {
+    "id": "company",
+    "title": "Company",
+    "summary": "Product-led company with about 100+ employees and a values page that includes 'Beautiful always'.",
+    "keyPoints": [
+     "100+ employees, 60,000+ teams and 60M total funding are stated on About.",
+     "Named customers include Hopper, Braze and Itaú Unibanco.",
+     "Panel size reads over 6 million on home and 20M+ on pricing."
+    ],
+    "gaps": [
+     "Funding stage and investors were not read."
+    ]
+   }
+  ]
+ },
+ "signupPath": "The 'Try Maze for free' and 'Get started for free' buttons were seen on pricing and use-case pages, but the survey did not reach a signup page, so the form and what it asks were not seen. The Free plan states no credit card is required. Nothing was entered.",
+ "signupEnd": "Button 'Try Maze for free' was not followed in this survey. Not reached: signup form, account creation, first study.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home organises the job as Recruit, Research, Decide; use-case pages (concept, usability, copy testing) each name a job.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Product pages describe features and show demos, but the free plan and tooling are behind signup; MCP and AI Moderator are demo-gated on Enterprise.",
+   "step": 8
+  },
+  "pricing_transparency": {
+   "score": 2,
+   "evidence": "Only two lanes: Free (1 study / month, 5 seats) and custom Enterprise. No price for any paid tier; panel credits are 'pay-per-use' with no rate shown.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 4,
+   "evidence": "Nav lists panel, prompts, AI moderator, prototype testing, interviews, surveys, card sorting and more, each with its own page and demo CTA.",
+   "step": 7
+  },
+  "platform_depth": {
+   "score": 3,
+   "evidence": "Integrations page lists design, analytics and AI tools, and an MCP server; no public API reference or developer docs were found in the survey.",
+   "step": 3
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Signup was not reached in this survey.",
+   "step": null
+  },
+  "friction": {
+   "score": null,
+   "evidence": "No signup form was captured, so field count is unknown.",
+   "step": null
+  },
+  "trust": {
+   "score": 3,
+   "evidence": "Named customers (Hopper, Braze, Itaú Unibanco) with outcome claims; the headline statistics are unsourced and differ by page.",
+   "step": 12
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "No error or empty states reached.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not tested.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 3,
+   "evidence": "Home headline shifts to 'Market research is changing' and 'Establish how your market sees you', broadening from UX research and diluting the first-read promise.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "Case-study stats are specific (75% faster time-to-insight at Itaú), but panel size reads 6 million on home and 20M+ on pricing, and country counts differ (130+ vs 150+).",
+   "step": 2
+  },
+  "persuasion_integrity": {
+   "score": 4,
+   "evidence": "No countdowns or scarcity; free plan says no credit card required. A dated event banner appears on every page.",
+   "step": 2
+  },
+  "cta_logic": {
+   "score": 3,
+   "evidence": "'Try Maze for free' and 'Get a demo' pair on most pages; Free-vs-Enterprise gap leaves no middle step.",
+   "step": 2
+  },
+  "company_narrative": {
+   "score": 3,
+   "evidence": "Same research-grade AI story across home, About and pricing, but the audience widens to market researchers and panel numbers conflict.",
+   "step": 5
+  },
+  "offer_packaging": {
+   "score": 3,
+   "evidence": "Two plans only, with a detailed feature comparison table; no mid-tier and no published paid prices.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 3,
+   "evidence": "Free entry, Enterprise by demo, AI Moderator as an add-on. The ladder skips the team tier where most buyers would sit.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "Maze is a research tool, not a store product; no merchant catalogue or promotion tools apply.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "No screenshots were viewed; only measured signals (black background, 130px home headline, Phonic font).",
+   "step": null
+  },
+  "system_coherence": {
+   "score": null,
+   "evidence": "No screenshots were viewed.",
+   "step": null
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not applicable to this product and not surveyed.",
+   "step": null
+  }
+ },
+ "read": {
+  "summary": "A broad research platform with a clear free entry and a demo-gated Enterprise tier. Its pitch is widening to market research while headline panel and country numbers differ between pages.",
+  "pros": [
+   "Free plan with no credit card, stated limits (1 study / month, 5 seats).",
+   "Detailed Free vs Enterprise comparison table.",
+   "Named customers with specific outcome claims."
+  ],
+  "cons": [
+   "No paid price anywhere; the buyer jumps from Free to a demo.",
+   "Panel size is 6 million on home and 20M+ on pricing.",
+   "Countries are 130+ on one section of the panel page and 150+ in another."
+  ],
+  "howItSells": "Sells speed and cost savings with three repeating outcome claims, then pushes demos for AI features and Enterprise while keeping a free entry.",
+  "copy": [
+   "Show limits of the free plan next to the CTA.",
+   "Repeat the same three outcome claims across pages."
+  ],
+  "avoid": [
+   "Different panel-size numbers on home and pricing.",
+   "A pricing ladder with no middle step."
+  ],
+  "tactics": [
+   "social_proof",
+   "commitment_ladder"
+  ],
+  "confidence": "medium",
+  "unknowns": [
+   "Signup form and first-study time.",
+   "Paid plan prices.",
+   "Mobile and visual design.",
+   "Which panel number is current."
+  ],
+  "hypothesis": {
+   "statement": "Showing a published team-plan price between Free and Enterprise will raise paid conversion from free users.",
+   "metric": "Free-to-paid conversion within 30 days",
+   "guardrail": "Enterprise demo request volume",
+   "decisionRule": "Ship if paid conversion rises by the agreed margin over four weeks while demo requests stay within 10%."
+  },
+  "subjects": {
+   "merchandising": {
+    "summary": "A two-lane offer with free entry and a demo-led top lane; no middle step.",
+    "pros": [
+     "Free entry with limits stated.",
+     "Add-on for AI Moderator."
+    ],
+    "cons": [
+     "No published paid price.",
+     "No team tier."
+    ]
+   },
+   "design": {
+    "summary": "Not assessed visually; measured signals show a dark home page and a lighter pricing page.",
+    "pros": [
+     "Large 130px home headline."
+    ],
+    "cons": [
+     "Body size changes between pages (17px to 15px)."
+    ]
+   }
+  }
+ },
+ "claims": [
+  {
+   "text": "Reduce annual research costs by 75%",
+   "verdict": "unsupported",
+   "step": 2,
+   "evidenceStep": null
+  },
+  {
+   "text": "Source user feedback in 1-2 days, not weeks",
+   "verdict": "unsupported",
+   "step": 2,
+   "evidenceStep": null
+  },
+  {
+   "text": "2x research capacity and speed",
+   "verdict": "unsupported",
+   "step": 2,
+   "evidenceStep": null
+  },
+  {
+   "text": ">95% invited participants show up",
+   "verdict": "plausible",
+   "step": 7,
+   "evidenceStep": null
+  },
+  {
+   "text": "60,000+ teams use Maze to understand their customers",
+   "verdict": "plausible",
+   "step": 5,
+   "evidenceStep": 12
+  },
+  {
+   "text": "Instantly tap into our panel of over 6 million participants",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  }
+ ]
+}

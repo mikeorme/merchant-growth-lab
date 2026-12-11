@@ -1,0 +1,1652 @@
+{
+  "id": "maze",
+  "name": "Maze",
+  "category": "market-research",
+  "url": "https://maze.co",
+  "flow": "site survey",
+  "capturedAt": "2026-12-11",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Start for free"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Maze | Market and User Research",
+      "url": "https://maze.co/",
+      "screenshot": "shots/maze/step-1.webp",
+      "textFile": "data/captures/maze/page-1.txt",
+      "elapsedMs": 6814,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h2: Recruit",
+        "h2: Research",
+        "h2: Decide",
+        "h3: Reach the right people, effortlessly",
+        "h2: Trusted by research teams who refuse to guess",
+        "h1: Establish how your market sees you",
+        "h3: Recruit the right participants, run rigorous studies with research-grade AI, and bring evidence into every decision. With Maze, every study builds on the last.",
+        "h2: Enterprise security for research at scale",
+        "h1: Market research is changing",
+        "h2: Research that delivers more than insights",
+        "h3: Source user feedback in 1-2 days, not weeks",
+        "h3: Reduce annual research costs by 75%",
+        "h3: 2x research capacity and speed",
+        "h1: Make learning your advantage"
+      ],
+      "ctas": [
+        "Try Maze for free",
+        "Get a demo",
+        "Explore study recruitment",
+        "Download the playbook",
+        "Book a demo",
+        "Contact sales",
+        "Start for free",
+        "Request a demo",
+        "Contact us"
+      ],
+      "prices": [
+        "weeks SAVE BUDGET Reduce annual research costs by 75% SCALE UP 2x research capacity and speed Make lear"
+      ],
+      "description": "Maze is a market and user research platform that brings recruiting, testing, and analysis together—helping teams run better research and make decisions with confidence.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Phonic",
+            "body": "ui-sans-serif",
+            "distinct": [
+              "Phonic",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": 130,
+          "bodyPx": 17,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#212121",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 182,
+          "videos": 0,
+          "svgs": 57,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9758,
+          "domNodes": 2757,
+          "domContentLoadedMs": 853,
+          "loadMs": 1564
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 66
+        }
+      },
+      "mobileScreenshot": "shots/maze/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Maze Pricing & Plans | Consolidate product research",
+      "url": "https://maze.co/pricing/",
+      "screenshot": "shots/maze/step-2.webp",
+      "textFile": "data/captures/maze/page-2.txt",
+      "elapsedMs": 14027,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Pricing & Packages",
+        "h2: Enterprise",
+        "h2: Compare platform features",
+        "h2: Insights in, studies out",
+        "h2: From insights to outcomes",
+        "h3: Source user feedback in 1-2 days, not weeks",
+        "h3: Reduce annual research costs by 75%",
+        "h3: 2x research capacity and speed",
+        "h2: Start building insights today"
+      ],
+      "ctas": [
+        "Try Maze for free",
+        "Get a demo",
+        "Learn more",
+        "Contact us"
+      ],
+      "prices": [
+        "weeks SAVE MONEY Reduce annual research costs by 75% SCALE UP 2x research capacity and speed Start bui"
+      ],
+      "description": "Consolidate product research tools into one holistic platform. Compare Maze's pricing and plans here.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Phonic",
+            "body": "ui-sans-serif",
+            "distinct": [
+              "ui-sans-serif",
+              "Phonic"
+            ]
+          },
+          "h1Px": 90,
+          "bodyPx": 15,
+          "bodyLineHeight": "24px",
+          "backgrounds": [],
+          "accents": [],
+          "textColor": "#212121",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 90,
+          "videos": 0,
+          "svgs": 99,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7881,
+          "domNodes": 2870,
+          "domContentLoadedMs": 939,
+          "loadMs": 2155
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "FREE",
+            "Free",
+            "Included",
+            "Add-on",
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [
+            "For individuals getting started with research. Free to start—no credit card required."
+          ],
+          "links": 57
+        }
+      },
+      "mobileScreenshot": "shots/maze/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Integrate Maze with your product toolkit | Maze",
+      "url": "https://maze.co/integrations/",
+      "screenshot": "shots/maze/step-3.webp",
+      "textFile": "data/captures/maze/page-3.txt",
+      "elapsedMs": 27574,
+      "clicks": 0,
+      "via": "nav: Integrations",
+      "headings": [
+        "h1: Maze Integrations",
+        "h3: Amplitude",
+        "h3: Atlassian",
+        "h3: Axure",
+        "h3: ChatGPT",
+        "h3: Claude",
+        "h3: Copilot",
+        "h3: Cursor",
+        "h3: Exchange",
+        "h3: FigJam",
+        "h3: Figma",
+        "h3: Figma Make",
+        "h3: Google Calendar",
+        "h3: Google Meet",
+        "h3: Lovable",
+        "h3: Microsoft Teams",
+        "h3: Notion",
+        "h3: Office 365",
+        "h3: Outlook.com",
+        "h3: Replit",
+        "h3: Slack",
+        "h3: iCloud",
+        "h2: Get high-quality feedback from real customers",
+        "h2: #1 user research platform for over 60,000 companies",
+        "h2: Gather and connect user insights across all your tools and teams"
+      ],
+      "ctas": [
+        "Try Maze for free",
+        "Get a demo",
+        "Explore Maze Panel",
+        "Request a demo",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Maze integrates with leading design tools and product platforms to accelerate your workflow. Integrate with Figma, Adobe XD, InVision, Sketch, Slack, Notion, and more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Phonic",
+            "body": "Phonic",
+            "distinct": [
+              "Phonic"
+            ]
+          },
+          "h1Px": 90,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#212121",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 48,
+          "images": 93,
+          "videos": 0,
+          "svgs": 51,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6696,
+          "domNodes": 2442,
+          "domContentLoadedMs": 628,
+          "loadMs": 2003
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 73
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "solutions",
+      "title": "Product Concept & Idea Validation | Maze",
+      "url": "https://maze.co/use-cases/concept-and-idea-validation/",
+      "screenshot": "shots/maze/step-4.webp",
+      "textFile": "data/captures/maze/page-4.txt",
+      "elapsedMs": 32861,
+      "clicks": 0,
+      "via": "nav: Concept Testing",
+      "headings": [
+        "h1: Test product and market assumptions",
+        "h2: Don’t leave it down to the wire(frame)",
+        "h2: Everything you need to validate ideas, carefully considered",
+        "h2: Maze is crafted for the curious",
+        "h3: Related resources",
+        "h1: Leave biases at the door"
+      ],
+      "ctas": [
+        "Try Maze for free",
+        "Get a demo",
+        "Get started for free",
+        "Contact sales",
+        "Contact us"
+      ],
+      "prices": [
+        "ed for the curious Through Maze, we reached about 70% of our internal users to validate which KPIs and"
+      ],
+      "description": "Run concept validation tests with Maze to understand user interest, shape product direction, and reduce build risk.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Phonic",
+            "body": "ui-sans-serif",
+            "distinct": [
+              "Phonic",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": 90,
+          "bodyPx": 17,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#212121",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 67,
+          "videos": 0,
+          "svgs": 32,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5202,
+          "domNodes": 2048,
+          "domContentLoadedMs": 530,
+          "loadMs": 1613
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 60
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "company",
+      "title": "Building the future of research | Maze",
+      "url": "https://maze.co/about-us/",
+      "screenshot": "shots/maze/step-5.webp",
+      "textFile": "data/captures/maze/page-5.txt",
+      "elapsedMs": 38615,
+      "clicks": 0,
+      "via": "nav: About",
+      "headings": [
+        "h1: Equipped with research-grade AI, we help teams focus on what matters most: people, insights, and shaping change with confidence",
+        "h2: A leader in modern research",
+        "h2: Our executive team",
+        "h2: Our investors",
+        "h2: Our values are the driving force behind everything we do",
+        "h3: Build fast",
+        "h3: Beautiful always",
+        "h3: Iteration over perfection",
+        "h3: Informed by data",
+        "h3: Embrace vulnerability",
+        "h3: Human design",
+        "h2: Recruit",
+        "h2: Research",
+        "h2: Decide",
+        "h3: Reach the right people, effortlessly",
+        "h2: From insights to outcomes",
+        "h3: Source user feedback in 1-2 days, not weeks",
+        "h3: Reduce annual research costs by 75%",
+        "h3: 2x research capacity and speed",
+        "h2: Think big, build thoughtfully, and help the world make better decisions"
+      ],
+      "ctas": [
+        "Try Maze for free",
+        "Get a demo",
+        "Explore study recruitment",
+        "Contact us"
+      ],
+      "prices": [
+        "weeks SAVE MONEY Reduce annual research costs by 75% SCALE UP 2x research capacity and speed Think big"
+      ],
+      "description": "Teams should be able to continuously learn from real users. Read more about our story and commitment to the future of research.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Phonic",
+            "body": "ui-sans-serif",
+            "distinct": [
+              "ui-sans-serif",
+              "Phonic"
+            ]
+          },
+          "h1Px": 58,
+          "bodyPx": 17,
+          "bodyLineHeight": "24px",
+          "backgrounds": [],
+          "accents": [],
+          "textColor": "#212121",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 83,
+          "videos": 1,
+          "svgs": 41,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7321,
+          "domNodes": 2281,
+          "domContentLoadedMs": 593,
+          "loadMs": 980
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 56
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "resources",
+      "title": "Maze Knowledge Base",
+      "url": "https://help.maze.co/",
+      "screenshot": "shots/maze/step-6.webp",
+      "textFile": "data/captures/maze/page-6.txt",
+      "elapsedMs": 43928,
+      "clicks": 0,
+      "via": "nav: Help Center",
+      "headings": [
+        "h2: Popular Articles"
+      ],
+      "ctas": [],
+      "prices": [],
+      "description": "Maze Knowledge Base",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 18,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#5d9fff",
+            "#e5e5e5"
+          ],
+          "accents": [],
+          "textColor": "#212121",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 4,
+          "videos": 0,
+          "svgs": 15,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1426,
+          "domNodes": 1088,
+          "domContentLoadedMs": 1402,
+          "loadMs": 1625
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 17
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "product",
+      "title": "Maze Panel | Recruit participants for user research",
+      "url": "https://maze.co/features/research-panel/",
+      "screenshot": "shots/maze/step-7.webp",
+      "textFile": "data/captures/maze/page-7.txt",
+      "elapsedMs": 49317,
+      "clicks": 0,
+      "via": "nav: Panel",
+      "headings": [
+        "h1: Reach the right audience, everytime",
+        "h2: Target with precision",
+        "h2: Global reach for interviews",
+        "h2: Test with your users",
+        "h2: Recruit the right audience for the right feedback with Maze Panel",
+        "h2: Get insights in hours.",
+        "h3: Related resources",
+        "h2: Frequently asked questions",
+        "h1: Every interaction is an opportunity to learn"
+      ],
+      "ctas": [
+        "Try Maze for free",
+        "Get a demo",
+        "Start testing today",
+        "Request a demo",
+        "Learn more about Reach",
+        "Contact sales",
+        "Contact us"
+      ],
+      "prices": [
+        "ers meet your criteria before they participate. >95% invited participants show up 15 mins median time"
+      ],
+      "description": "Access a diverse panel of participants to filter, target, and recruit for your product research needs.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Phonic",
+            "body": "ui-sans-serif",
+            "distinct": [
+              "Phonic",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": 90,
+          "bodyPx": 17,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#212121",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 69,
+          "videos": 0,
+          "svgs": 36,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7610,
+          "domNodes": 2122,
+          "domContentLoadedMs": 355,
+          "loadMs": 1561
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 60
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "platform",
+      "title": "Maze MCP | Connect your research with your AI tools",
+      "url": "https://maze.co/platform/mcp/",
+      "screenshot": "shots/maze/step-8.webp",
+      "textFile": "data/captures/maze/page-8.txt",
+      "elapsedMs": 62056,
+      "clicks": 0,
+      "via": "nav: Maze MCPNew",
+      "headings": [
+        "h1: Run research from your AI tools",
+        "h2: More learning. Less friction.",
+        "h2: One workflow, from first question to final readout",
+        "h2: Insights in, studies out",
+        "h2: Start with the question, not the research method",
+        "h2: See Maze in action",
+        "h2: Frequently asked questions",
+        "h2: Learn from your research. Build what’s next."
+      ],
+      "ctas": [
+        "Try Maze for free",
+        "Get a demo",
+        "See pricing",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Maze MCP brings user insight into your AI tools. Connect Claude, ChatGPT, and Copilot to Maze and surface the data you depend on. Decisions made with research in context.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Phonic",
+            "body": "ui-sans-serif",
+            "distinct": [
+              "Phonic",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": 90,
+          "bodyPx": 17,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#f5f4f0",
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#212121",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 77,
+          "videos": 1,
+          "svgs": 44,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9695,
+          "domNodes": 2399,
+          "domContentLoadedMs": 691,
+          "loadMs": 5427
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 57
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "solutions",
+      "title": "Usability Testing | Maze",
+      "url": "https://maze.co/use-cases/wireframe-and-usability-testing/",
+      "screenshot": "shots/maze/step-9.webp",
+      "textFile": "data/captures/maze/page-9.txt",
+      "elapsedMs": 67639,
+      "clicks": 0,
+      "via": "nav: Usability Testing",
+      "headings": [
+        "h1: Validate wireframes and usability",
+        "h2: Understand user behavior",
+        "h2: Everything you need to test product usability in one place",
+        "h2: Maze is crafted for the curious",
+        "h3: The right questions get deeper insights",
+        "h1: Unlock usability testing at scale"
+      ],
+      "ctas": [
+        "Try Maze for free",
+        "Get a demo",
+        "Get started for free",
+        "Contact sales",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Test usability on prototypes or live websites and products with real users. Integrate with your design tool and see results turn into metrics that fuel decision-making.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Phonic",
+            "body": "ui-sans-serif",
+            "distinct": [
+              "Phonic",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": 90,
+          "bodyPx": 17,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#212121",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 111,
+          "videos": 0,
+          "svgs": 46,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5496,
+          "domNodes": 2310,
+          "domContentLoadedMs": 837,
+          "loadMs": 2016
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 60
+        }
+      }
+    },
+    {
+      "n": 10,
+      "kind": "product",
+      "title": "In-Product Prompts | Maze",
+      "url": "https://maze.co/features/in-product-prompts/",
+      "screenshot": "shots/maze/step-10.webp",
+      "textFile": "data/captures/maze/page-10.txt",
+      "elapsedMs": 73264,
+      "clicks": 0,
+      "via": "nav: In-Product Prompts",
+      "headings": [
+        "h1: Gather user feedback in-product",
+        "h2: Keep the questions rolling",
+        "h2: More responses, less work",
+        "h2: Find interview participants from your pool, and beyond",
+        "h2: Getting started with prompts",
+        "h2: Frequently asked questions",
+        "h1: Every interaction is an opportunity to learn"
+      ],
+      "ctas": [
+        "Try Maze for free",
+        "Get a demo",
+        "Try prompts today",
+        "Request a demo",
+        "Try this template",
+        "Get started for free",
+        "Contact sales",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Trigger in-product prompts as users experience your products. Get ongoing feedback, recruit participants, and reduce time to insight.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Phonic",
+            "body": "ui-sans-serif",
+            "distinct": [
+              "Phonic",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": 90,
+          "bodyPx": 17,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#212121",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 63,
+          "videos": 0,
+          "svgs": 30,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5813,
+          "domNodes": 1977,
+          "domContentLoadedMs": 891,
+          "loadMs": 2063
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 58
+        }
+      }
+    },
+    {
+      "n": 11,
+      "kind": "product",
+      "title": "AI-Moderated Interviews for User Research | Maze",
+      "url": "https://maze.co/features/ai-moderator/",
+      "screenshot": "shots/maze/step-11.webp",
+      "textFile": "data/captures/maze/page-11.txt",
+      "elapsedMs": 80576,
+      "clicks": 0,
+      "via": "nav: AI Moderator",
+      "headings": [
+        "h1: AI speed, meet research rigor",
+        "h2: Start with what you want to learn—AI moderator does the rest",
+        "h2: What's new in Maze AI Moderator",
+        "h2: Is this the right problem to solve?",
+        "h2: Is this the right solution to build?",
+        "h2: Is the experience landing with users?",
+        "h2: Get the why behind every decision that matters",
+        "h2: Maze is crafted for the curious",
+        "h1: Scale your impact now",
+        "h2: Frequently asked questions"
+      ],
+      "ctas": [
+        "Try Maze for free",
+        "Get a demo",
+        "Try it now",
+        "Watch a demo",
+        "Request a demo",
+        "Contact sales",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Maze’s AI moderator is an enterprise research companion built to help product teams plan, run, and analyze user insights at scale.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Phonic",
+            "body": "ui-sans-serif",
+            "distinct": [
+              "Phonic",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": 130,
+          "bodyPx": 17,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#212121",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 147,
+          "videos": 1,
+          "svgs": 56,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10499,
+          "domNodes": 2527,
+          "domContentLoadedMs": 873,
+          "loadMs": 2484
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 68
+        }
+      }
+    },
+    {
+      "n": 12,
+      "kind": "customers",
+      "title": "Customers | Maze",
+      "url": "https://maze.co/customers/",
+      "screenshot": "shots/maze/step-12.webp",
+      "textFile": "data/captures/maze/page-12.txt",
+      "elapsedMs": 86658,
+      "clicks": 0,
+      "via": "nav: probe /customers",
+      "headings": [
+        "h1: Customers and Case Studies",
+        "h2: Find success stories from teams like yours",
+        "h3: Elevating customer experiences at Itaú Unibanco",
+        "h3: LCS streamlines UX research and boosts customer sentiment",
+        "h3: Hopper’s research process is 2x faster after switching to Maze",
+        "h3: Exploring different site navigation directions for a healthcare website",
+        "h3: How Bpifrance used Maze to increase research efficiency and launch 3x faster",
+        "h3: HqO triples research efficiency and delivers a user-driven product to market faster with Maze",
+        "h3: A/B testing designs to expand Braze’s product offering for SMS",
+        "h3: Adding new editing capabilities to Uizard’s platform",
+        "h3: Redesigning a new way of exploring job vacancies in NOWJOBS",
+        "h2: The numbers behind the stories",
+        "h2: What people are saying",
+        "h1: Elevate your product through customer insights"
+      ],
+      "ctas": [
+        "Try Maze for free",
+        "Get a demo",
+        "Industry",
+        "Start for free",
+        "Request a demo",
+        "Contact us"
+      ],
+      "prices": [
+        "of annual studies and reducing time-to-insight by 75%. This approach helped the bank deliver exceptiona"
+      ],
+      "description": "Maze helps thousands of the world’s leading companies to unlock user research insights and improve products continuously.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Phonic",
+            "body": "Phonic",
+            "distinct": [
+              "Phonic"
+            ]
+          },
+          "h1Px": 90,
+          "bodyPx": 17,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#212121",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 120,
+          "videos": 0,
+          "svgs": 44,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5605,
+          "domNodes": 2267,
+          "domContentLoadedMs": 1037,
+          "loadMs": 2256
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 65
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Integrations",
+      "href": "https://maze.co/integrations/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Panel",
+      "href": "https://maze.co/features/research-panel/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "In-Product Prompts",
+      "href": "https://maze.co/features/in-product-prompts/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI Moderator",
+      "href": "https://maze.co/features/ai-moderator/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI Study Builder",
+      "href": "https://maze.co/features/ai-study-builder/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Prototype Testing",
+      "href": "https://maze.co/features/prototype-testing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Moderated Interviews",
+      "href": "https://maze.co/features/interview-studies/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Surveys",
+      "href": "https://maze.co/features/surveys/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Live Website Testing",
+      "href": "https://maze.co/features/live-website-testing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Mobile Testing",
+      "href": "https://maze.co/features/mobile-testing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Maze MCPNew",
+      "href": "https://maze.co/platform/mcp/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Maze AI",
+      "href": "https://maze.co/ai/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Automated Reports",
+      "href": "https://maze.co/platform/ux-reporting/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Video Clips",
+      "href": "https://maze.co/features/clips-video-recordings/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Concept Testing",
+      "href": "https://maze.co/use-cases/concept-and-idea-validation/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Usability Testing",
+      "href": "https://maze.co/use-cases/wireframe-and-usability-testing/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Copy Testing",
+      "href": "https://maze.co/use-cases/content-and-copy-testing/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "User Satisfaction",
+      "href": "https://maze.co/use-cases/feedback-and-satisfaction/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Financial Services",
+      "href": "https://maze.co/industry/financial-services/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Tech & Software",
+      "href": "https://maze.co/industry/tech/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Insurance",
+      "href": "https://maze.co/industry/insurance/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "User Researchers",
+      "href": "https://maze.co/roles/user-researchers/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Market Researchers",
+      "href": "https://maze.co/roles/market-researchers/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Designers",
+      "href": "https://maze.co/roles/product-designers/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product Managers",
+      "href": "https://maze.co/roles/product-managers/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "View the full content library",
+      "href": "https://maze.co/resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Question Bank",
+      "href": "https://maze.co/resources/question-bank/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Templates",
+      "href": "https://maze.co/templates/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Sample Size Calculator",
+      "href": "https://maze.co/resources/sample-size/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "EventsNew",
+      "href": "https://maze.co/events/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Reports & GuidesNew",
+      "href": "https://maze.co/guides/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Collections",
+      "href": "https://maze.co/collections/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Podcast",
+      "href": "https://maze.co/podcast/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Read the Blog",
+      "href": "https://maze.co/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Compare Maze",
+      "href": "https://maze.co/compare/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://help.maze.co/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Product Updates",
+      "href": "https://maze.co/product-updates/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "View all customers",
+      "href": "https://maze.co/customers/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "HopperSaaS",
+      "href": "https://maze.co/customers/hopper/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "ItaúFinance",
+      "href": "https://maze.co/customers/itau/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "BrazeSaaS",
+      "href": "https://maze.co/customers/braze-faster-prototype-testing/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "SafeliteRetail",
+      "href": "https://maze.co/customers/safelite-scheduling-experience/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://maze.co/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Try Maze for free",
+      "href": "https://auth.maze.co/signup/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Get a demo",
+      "href": "https://maze.co/demo/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "About",
+      "href": "https://maze.co/about-us/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Newsroom",
+      "href": "https://maze.co/newsroom/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Card Sorting",
+      "href": "https://maze.co/features/card-sorting/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Tree Testing",
+      "href": "https://maze.co/features/tree-testing/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Future of Research Report",
+      "href": "https://maze.co/resources/user-research-report/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Glossary",
+      "href": "https://maze.co/resources/glossary/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Homebase",
+      "href": "https://maze.co/customers/homebase/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "LCS",
+      "href": "https://maze.co/customers/lcs/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Braze",
+      "href": "https://maze.co/customers/braze-ab-testing-designs/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Security",
+      "href": "https://maze.co/security/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Compliance",
+      "href": "https://compliance.maze.co/",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": "Gatsby 5.16.1",
+    "scriptHosts": [
+      "js.hs-banner.com",
+      "js.hs-analytics.net",
+      "js.hubspot.com",
+      "js.hsadspixel.net",
+      "www.googletagmanager.com",
+      "evs.cdp.maze.co",
+      "cdn.jsdelivr.net",
+      "cdn-cookieyes.com",
+      "static.hotjar.com",
+      "snippet.maze.co",
+      "assets.apollo.io",
+      "connect.facebook.net",
+      "cdn.amplitude.com",
+      "snap.licdn.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer",
+      "Segment analytics"
+    ],
+    "server": "Netlify",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://maze.co"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Maze sells user research for product teams and is widening toward market research, with AI as the through-line. The home page now leads with 'Market research is changing' rather than prototype testing.",
+        "keyPoints": [
+          "Home organises the offer as Recruit, Research, Decide.",
+          "Use-case pages cover concept testing, usability testing, copy testing and user satisfaction.",
+          "Industry pages target financial services, tech and software, and insurance.",
+          "A Dec 15 fireside chat banner on every page frames UX and market research as converging."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One research platform with separate pages for recruitment, study types, AI and reporting. AI Moderator and Maze MCP are the newest.",
+        "keyPoints": [
+          "Study types: prototype testing, surveys, card sorting, tree testing, live website testing, mobile testing and moderated interviews.",
+          "AI features: AI Moderator, AI Study Builder, automated reports.",
+          "Integrations include Amplitude, Atlassian, ChatGPT, Claude, Copilot and Cursor."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Panel",
+              "Recruits participants with 400+ filters across 130+ countries"
+            ],
+            [
+              "In-Product Prompts",
+              "Embedded NPS, CSAT and PMF surveys tied to URLs"
+            ],
+            [
+              "AI Moderator",
+              "AI-run interviews guided by goals the researcher sets"
+            ],
+            [
+              "Maze MCP",
+              "Runs and searches studies from AI tools"
+            ],
+            [
+              "Prototype Testing",
+              "Tests prototypes from design tools with missions and questions"
+            ]
+          ]
+        },
+        "gaps": [
+          "Surveys, card sorting and mobile testing pages were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Two lanes: Free and custom Enterprise. No price is published for any paid tier.",
+        "keyPoints": [
+          "Free: 1 study / month and 5 seats, no credit card required.",
+          "Free includes essential prototype testing, surveys and pay-per-use panel credits.",
+          "Enterprise: custom study quantities, unlimited seats, MCP, moderated interviews and priority support.",
+          "AI Moderator is an add-on on Enterprise."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Terms"
+          ],
+          "rows": [
+            [
+              "Free",
+              "1 study / month, 5 seats"
+            ],
+            [
+              "Enterprise",
+              "Custom pricing, unlimited seats"
+            ]
+          ]
+        },
+        "gaps": [
+          "No team or self-serve paid plan is shown.",
+          "Panel credit rates are not published."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Maze's own offer is a free entry and a demo-led Enterprise lane. As a research tool it gives merchants no catalogue or promotion tooling.",
+        "keyPoints": [
+          "Free plan is the entry offer; AI Moderator is the add-on upsell.",
+          "Pricing page repeats three outcome claims: 1-2 days to feedback, 75% lower annual research costs and 2x research capacity.",
+          "The comparison table marks features as Included, Add-on or Not included."
+        ],
+        "gaps": [
+          "Merchant merchandising tools do not apply to this product."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Built on Gatsby and served from Netlify, with HubSpot, Segment, Hotjar and Amplitude tracking. The product side is open to AI tools through an MCP server.",
+        "keyPoints": [
+          "Site generator is Gatsby, served from Netlify.",
+          "Maze MCP works with ChatGPT, Claude, Copilot and Cursor.",
+          "The Help Center lists 147 unmoderated testing articles."
+        ],
+        "gaps": [
+          "No public API reference was seen."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "Dark, large-type home page with a Phonic typeface; pricing is lighter. Based on measured signals only, no screenshots were viewed.",
+        "keyPoints": [
+          "Home headline measures 130px on a #000000 background; pricing headline is 90px.",
+          "Body text drops from 17px on home to 15px on pricing."
+        ],
+        "gaps": [
+          "Screenshots were not viewed, so visual judgements are not made.",
+          "Merchant design control not applicable."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Product-led company with about 100+ employees and a values page that includes 'Beautiful always'.",
+        "keyPoints": [
+          "100+ employees, 60,000+ teams and 60M total funding are stated on About.",
+          "Named customers include Hopper, Braze and Itaú Unibanco.",
+          "Panel size reads over 6 million on home and 20M+ on pricing."
+        ],
+        "gaps": [
+          "Funding stage and investors were not read."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The 'Try Maze for free' and 'Get started for free' buttons were seen on pricing and use-case pages, but the survey did not reach a signup page, so the form and what it asks were not seen. The Free plan states no credit card is required. Nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home organises the job as Recruit, Research, Decide; use-case pages (concept, usability, copy testing) each name a job.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product pages describe features and show demos, but the free plan and tooling are behind signup; MCP and AI Moderator are demo-gated on Enterprise.",
+      "step": 8
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Only two lanes: Free (1 study / month, 5 seats) and custom Enterprise. No price for any paid tier; panel credits are 'pay-per-use' with no rate shown.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Nav lists panel, prompts, AI moderator, prototype testing, interviews, surveys, card sorting and more, each with its own page and demo CTA.",
+      "step": 7
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Integrations page lists design, analytics and AI tools, and an MCP server; no public API reference or developer docs were found in the survey.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup was not reached in this survey.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "No signup form was captured, so field count is unknown.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named customers (Hopper, Braze, Itaú Unibanco) with outcome claims; the headline statistics are unsourced and differ by page.",
+      "step": 12
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "No error or empty states reached.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not tested.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "Home headline shifts to 'Market research is changing' and 'Establish how your market sees you', broadening from UX research and diluting the first-read promise.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Case-study stats are specific (75% faster time-to-insight at Itaú), but panel size reads 6 million on home and 20M+ on pricing, and country counts differ (130+ vs 150+).",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "No countdowns or scarcity; free plan says no credit card required. A dated event banner appears on every page.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "'Try Maze for free' and 'Get a demo' pair on most pages; Free-vs-Enterprise gap leaves no middle step.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Same research-grade AI story across home, About and pricing, but the audience widens to market researchers and panel numbers conflict.",
+      "step": 5
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Two plans only, with a detailed feature comparison table; no mid-tier and no published paid prices.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Free entry, Enterprise by demo, AI Moderator as an add-on. The ladder skips the team tier where most buyers would sit.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Maze is a research tool, not a store product; no merchant catalogue or promotion tools apply.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshots were viewed; only measured signals (black background, 130px home headline, Phonic font).",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "No screenshots were viewed.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not applicable to this product and not surveyed.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A broad research platform with a clear free entry and a demo-gated Enterprise tier. Its pitch is widening to market research while headline panel and country numbers differ between pages.",
+    "pros": [
+      "Free plan with no credit card, stated limits (1 study / month, 5 seats).",
+      "Detailed Free vs Enterprise comparison table.",
+      "Named customers with specific outcome claims."
+    ],
+    "cons": [
+      "No paid price anywhere; the buyer jumps from Free to a demo.",
+      "Panel size is 6 million on home and 20M+ on pricing.",
+      "Countries are 130+ on one section of the panel page and 150+ in another."
+    ],
+    "howItSells": "Sells speed and cost savings with three repeating outcome claims, then pushes demos for AI features and Enterprise while keeping a free entry.",
+    "copy": [
+      "Show limits of the free plan next to the CTA.",
+      "Repeat the same three outcome claims across pages."
+    ],
+    "avoid": [
+      "Different panel-size numbers on home and pricing.",
+      "A pricing ladder with no middle step."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "Signup form and first-study time.",
+      "Paid plan prices.",
+      "Mobile and visual design.",
+      "Which panel number is current."
+    ],
+    "hypothesis": {
+      "statement": "Showing a published team-plan price between Free and Enterprise will raise paid conversion from free users.",
+      "metric": "Free-to-paid conversion within 30 days",
+      "guardrail": "Enterprise demo request volume",
+      "decisionRule": "Ship if paid conversion rises by the agreed margin over four weeks while demo requests stay within 10%."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A two-lane offer with free entry and a demo-led top lane; no middle step.",
+        "pros": [
+          "Free entry with limits stated.",
+          "Add-on for AI Moderator."
+        ],
+        "cons": [
+          "No published paid price.",
+          "No team tier."
+        ]
+      },
+      "design": {
+        "summary": "Not assessed visually; measured signals show a dark home page and a lighter pricing page.",
+        "pros": [
+          "Large 130px home headline."
+        ],
+        "cons": [
+          "Body size changes between pages (17px to 15px)."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Reduce annual research costs by 75%",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Source user feedback in 1-2 days, not weeks",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "2x research capacity and speed",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": ">95% invited participants show up",
+      "verdict": "plausible",
+      "step": 7,
+      "evidenceStep": null
+    },
+    {
+      "text": "60,000+ teams use Maze to understand their customers",
+      "verdict": "plausible",
+      "step": 5,
+      "evidenceStep": 12
+    },
+    {
+      "text": "Instantly tap into our panel of over 6 million participants",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}
