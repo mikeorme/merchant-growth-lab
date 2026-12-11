@@ -1,0 +1,176 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Brandwatch sells a four-part social and consumer intelligence suite to brands and agencies, with AI as the headline and analyst endorsement as proof. The frame is breadth: listening, publishing, influencers and search in one place.",
+        "keyPoints": [
+          "Home h1: \"The most intelligent social suite\".",
+          "Sub-line: \"Leverage pioneering AI and the deepest analytics on the market to make better decisions for your business.\"",
+          "Entry points by use case (market research, brand management, crisis management, customer care) and by industry (retail, financial services, agencies, pharma).",
+          "A Brandwatch + Cision link in the nav signals a combined offer."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Four product lines under one suite, with an AI layer called Iris across them.",
+        "keyPoints": [
+          "Iris AI is pitched as an \"always-on digital colleague\" that distils billions of signals.",
+          "Influence (formerly Paladin) covers discovery, directory, campaign measurement and paying influencers across the globe.",
+          "Search Intelligence finds consumer intent; Consumer Research is a separate nav item.",
+          "APIs and an Integrations page sit in the nav."
+        ],
+        "table": {
+          "columns": ["Product", "What it does"],
+          "rows": [
+            ["Consumer Intelligence", "Understand consumers, brand and market through social listening"],
+            ["Social Media Management", "Engage consumers across social platforms and grow the brand"],
+            ["Influencer Marketing (Influence)", "Discover influencers and manage campaigns end to end"],
+            ["Search Intelligence", "Discover consumer intent and improve visibility"],
+            ["Iris AI", "AI that accelerates search, finds insights, creates content and analyses performance"]
+          ]
+        },
+        "gaps": ["Social Media Management and Consumer Research pages were not opened."]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price in the surveyed pages. The home page has an \"Explore plans\" button, but the captured routes lead to demos.",
+        "keyPoints": [
+          "Home carries both \"Get started\" and \"Explore plans\".",
+          "The Integrations page ends in \"Schedule your free demo\", a form marked \"STEP 1 OF 3\".",
+          "Influence uses \"Get a product demo\" and \"Book a meeting\"."
+        ],
+        "gaps": ["The Plans page was in the nav but was not opened; no plan or price was captured."]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A suite sold as modules with the analyst badge doing the persuading. The nav offers Plans, but the surveyed pages push demos.",
+        "keyPoints": [
+          "Each product has its own demo or meeting button, so the buyer picks a module before talking to anyone.",
+          "A Forrester Wave 2024 badge appears at the top of every page.",
+          "A webinar banner (\"What’s Next for Marketing in 2027\") sits above the nav on every page, used as a lower-commitment step.",
+          "For customers: Influence includes a creator directory with filtering and campaign management; no catalogue or storefront tools."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "An integrations ecosystem with a long list of connectors, plus APIs, and a heavy marketing-technology stack on the site.",
+        "keyPoints": [
+          "Integrations page lists 21 \"Read more\" cards for connectors.",
+          "APIs are a nav item under Products.",
+          "Site scripts include Marketo, Hotjar, ZoomInfo, Microsoft Clarity and several ad-tech pixels; served via Cloudflare."
+        ],
+        "gaps": ["API reference and data-coverage pages were not opened."]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A conventional enterprise look: Roboto, white and grey sections, a green accent and a dark footer.",
+        "keyPoints": [
+          "Measured: Roboto throughout, home h1 69px with 14px body, accent #8ac539, buttons radius 6px and 34px high.",
+          "Home page is 9338px tall with 69 images and 94 inline SVGs.",
+          "Header does not stay fixed."
+        ],
+        "gaps": ["No screenshots were viewed, so layout and mobile were not assessed."]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Heritage and scale: AI \"since 2008\", \"thousands of the world's biggest brands\" and a 65m+ creator database.",
+        "keyPoints": [
+          "\"AI innovators since 2008\".",
+          "\"TRUSTED BY THOUSANDS OF THE WORLD’S BIGGEST BRANDS\" on Influence.",
+          "Nav includes About Us, Press, Awards, an Environmental Commitment and a Brandwatch Academy for certification."
+        ],
+        "gaps": ["Customer case studies were not opened."]
+      }
+    ]
+  },
+  "signupPath": "No self-serve signup was found. \"Get started\" and every product button lead to a demo request. The Integrations page ends in a \"Schedule your free demo\" form that opens at \"STEP 1 OF 3\". Nothing was submitted.",
+  "signupEnd": "Buttons seen: \"Get started\", \"Explore plans\", \"Get a product demo\", \"Book a meeting\", \"Schedule your free demo\". A multi-step demo form was seen but not filled; no account form was reached.",
+  "scores": {
+    "jtbd_fit": { "score": 4, "evidence": "Use cases are named (market research, crisis management, customer care) and each product has a job statement.", "step": 1 },
+    "capability_visible": { "score": 3, "evidence": "Iris AI page lists four capabilities; no logged-out product UI.", "step": 2 },
+    "pricing_transparency": { "score": 1, "evidence": "No price on the captured pages; demo routes only.", "step": 3 },
+    "product_breadth": { "score": 5, "evidence": "Four product lines, an AI layer, consumer research and APIs.", "step": 1 },
+    "platform_depth": { "score": 3, "evidence": "21 integration cards and an APIs nav item; no reference read.", "step": 3 },
+    "value_prop_clarity": { "score": 3, "evidence": "\"The most intelligent social suite\" is a superlative; the four product tiles explain it.", "step": 1 },
+    "proof_quality": { "score": 3, "evidence": "Forrester Wave badge and a 65m+ creator count; \"thousands of the world's biggest brands\" has no logos in text.", "step": 4 },
+    "persuasion_integrity": { "score": 3, "evidence": "\"The deepest analytics on the market\" and \"most intelligent\" are unsupported superlatives.", "step": 1 },
+    "cta_logic": { "score": 3, "evidence": "\"Get started\" and \"Explore plans\" sit side by side but the captured routes end in demo forms.", "step": 1 },
+    "offer_packaging": { "score": 2, "evidence": "Modules named, but no plans or prices captured.", "step": 1 },
+    "merchant_merch_tools": { "score": 2, "evidence": "Influencer directory and campaign tools only; no catalogue or product merchandising.", "step": 4 }
+  },
+  "read": {
+    "summary": "A broad social intelligence suite that leads with AI and analyst credentials and sells through demos. Copyable: one module per product page with its own call to action. Weak: no price, and \"Explore plans\" is not visibly backed by a plan page.",
+    "pros": [
+      "Each module has its own page and demo button.",
+      "A webinar banner offers a lower-commitment step on every page.",
+      "Use-case and industry entry points let a buyer self-identify."
+    ],
+    "cons": [
+      "No price anywhere in the captured pages.",
+      "Superlatives (\"most intelligent\", \"deepest\") carry no evidence on the page.",
+      "A 3-step demo form sits between the buyer and any detail."
+    ],
+    "howItSells": "Sells breadth and authority: four modules, an AI layer with a 2008 heritage claim and a Forrester badge, ending in a demo.",
+    "copy": [
+      "Give each module its own page with its own button.",
+      "Run a webinar banner across every page as a low-commitment path."
+    ],
+    "avoid": [
+      "\"Explore plans\" next to a route that only ends in a demo.",
+      "Superlatives with no cited basis."
+    ],
+    "tactics": ["authority", "social_proof"],
+    "confidence": "low",
+    "unknowns": [
+      "Plans and prices.",
+      "What the Plans page shows.",
+      "What the three demo steps ask for."
+    ],
+    "hypothesis": {
+      "statement": "Showing a starting price on the Plans page will raise demo-to-opportunity rate by filtering out buyers without budget.",
+      "metric": "Demo requests that become opportunities",
+      "guardrail": "Total demo volume",
+      "decisionRule": "Ship if opportunity rate rises over a quarter and volume falls by less than the agreed margin."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Modular suite with a demo per module and an analyst badge as the anchor. No price shown.",
+        "pros": ["One page and one button per module.", "Webinar banner as a softer step."],
+        "cons": ["No plan or price captured."]
+      },
+      "design": {
+        "summary": "A standard enterprise layout; not viewed in screenshots.",
+        "pros": ["Consistent accent and button shape."],
+        "cons": ["Mobile and states not assessed."]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "The most intelligent social suite",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "AI innovators since 2008",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "TRUSTED BY THOUSANDS OF THE WORLD’S BIGGEST BRANDS",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    }
+  ]
+}

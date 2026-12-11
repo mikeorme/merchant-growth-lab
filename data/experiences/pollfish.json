@@ -1,0 +1,985 @@
+{
+  "id": "pollfish",
+  "name": "Pollfish",
+  "category": "market-research",
+  "url": "https://www.pollfish.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-11",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Try it Free"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Pollfish - Pollfish Survey Platform",
+      "url": "https://www.pollfish.com/",
+      "screenshot": "shots/pollfish/step-1.webp",
+      "textFile": "data/captures/pollfish/page-1.txt",
+      "elapsedMs": 9343,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Instant Market Research. Confident Decisions.",
+        "h2: 13,673 businesses trust Pollfish.",
+        "h3: Survey Innovation",
+        "h3: Owned Audience",
+        "h3: 24/7 Researchers",
+        "h3: Flexible Model",
+        "h2: The Most Innovative Survey Platform.",
+        "h2: The Leader in Respondent Quality.",
+        "h2: See Pollfish in Action.",
+        "h2: Testimonials",
+        "h2: Great Product For Fast and Affordable Research.",
+        "h2: Amazing experience. Data was comprehensive.",
+        "h2: I used this platform for a niche market.",
+        "h3: Get Your Insights."
+      ],
+      "ctas": [
+        "Try it Free",
+        "Start Free",
+        "Learn More",
+        "Contact Us",
+        "Book A Demo"
+      ],
+      "prices": [],
+      "description": "Get human insights powered by AI with Pollfish. Trusted by 13,673 businesses, providing survey innovation, owned audience, and 24/7 research support.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 16,
+          "bodyLineHeight": "36px",
+          "backgrounds": [
+            "#000000",
+            "#f8f8f8",
+            "#ffffff",
+            "#eef3f7"
+          ],
+          "accents": [
+            "#0e68f9",
+            "#323945"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 47,
+          "images": 147,
+          "videos": 0,
+          "svgs": 6,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5287,
+          "domNodes": 947,
+          "domContentLoadedMs": 754,
+          "loadMs": 2014
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 66
+        }
+      },
+      "mobileScreenshot": "shots/pollfish/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing - Pollfish Survey Platform",
+      "url": "https://www.pollfish.com/pricing/",
+      "screenshot": "shots/pollfish/step-2.webp",
+      "textFile": "data/captures/pollfish/page-2.txt",
+      "elapsedMs": 15444,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h2: Transparent, Flexible Pricing",
+        "h2: Solutions For Every Team",
+        "h2: DIY Platform",
+        "h2: Full Service Projects",
+        "h2: Enterprise",
+        "h2: Survey Pricing Calculator",
+        "h3: Survey",
+        "h3: Audience",
+        "h3: Estimated Total Cost",
+        "h2: 13,673 businesses trust Pollfish.",
+        "h2: Frequently Asked Questions.",
+        "h2: Testimonials",
+        "h2: Great Product For Fast and Affordable Research.",
+        "h2: Amazing experience. Data was comprehensive.",
+        "h2: I used this platform for a niche market.",
+        "h2: Get the Real Insights You Need today."
+      ],
+      "ctas": [
+        "Try it Free",
+        "Start Building Free",
+        "What’s included with a free account?",
+        "Contact Us",
+        "Book A Demo"
+      ],
+      "prices": [
+        "o join. Only pay for survey responses starting at $0.95. Or explore our full service options and enterpri",
+        "er Access to 120M+ Global Consumers Starting at $0.95/response Start Building Free Full Service Projects Best",
+        "to-end research. Simple, Gen Pop studies start at $5k per market. Presentation Ready Analysis & Repor",
+        "xpert Pay Per Project Pricing Projects start at $5k+/project Get a Quote Enterprise Best for: Larg",
+        "Dedicated Account Manager Packages starting at $10k+/annual commitment Lets Talk Powered by Survey",
+        "ons No screening questions 1 screening question (+$0.50) 2 screening questions (+$1.00) 3 screening quest",
+        "reening question (+$0.50) 2 screening questions (+$1.00) 3 screening questions (+$1.75) 4 screening quest",
+        "eening questions (+$1.00) 3 screening questions (+$1.75) 4 screening questions (+$2.75) 5 screening quest",
+        "eening questions (+$1.75) 4 screening questions (+$2.75) 5 screening questions (+$3.75) 6 screening quest",
+        "eening questions (+$2.75) 5 screening questions (+$3.75) 6 screening questions (+$5.75) Research Methods",
+        "eening questions (+$3.75) 6 screening questions (+$5.75) Research Methods None MaxDiff (+$1.00) Conjoint",
+        "uestions (+$5.75) Research Methods None MaxDiff (+$1.00) Conjoint (+$1.00) Price Sensitivity (+$0.50) Aud",
+        "Research Methods None MaxDiff (+$1.00) Conjoint (+$1.00) Price Sensitivity (+$0.50) Audience Audience Quo",
+        "ff (+$1.00) Conjoint (+$1.00) Price Sensitivity (+$0.50) Audience Audience Quotas No quotas 1 quota (+$0.",
+        ".50) Audience Audience Quotas No quotas 1 quota (+$0.55) 2 quotas (+$1.10) 3 quotas (+$1.65) 4 quotas (+$",
+        "ence Quotas No quotas 1 quota (+$0.55) 2 quotas (+$1.10) 3 quotas (+$1.65) 4 quotas (+$2.20) Advanced Dem",
+        "tas 1 quota (+$0.55) 2 quotas (+$1.10) 3 quotas (+$1.65) 4 quotas (+$2.20) Advanced Demographics (under 1",
+        "5) 2 quotas (+$1.10) 3 quotas (+$1.65) 4 quotas (+$2.20) Advanced Demographics (under 18, high income, Hi",
+        "ispanics and more): None 1 advanced demographic (+$0.55) 2 advanced demographics (+$1.10) 3 advanced demo",
+        "ed demographic (+$0.55) 2 advanced demographics (+$1.10) 3 advanced demographics (+$1.65) 4 advanced demo",
+        "d demographics (+$1.10) 3 advanced demographics (+$1.65) 4 advanced demographics (+$2.20) 5 advanced demo",
+        "d demographics (+$1.65) 4 advanced demographics (+$2.20) 5 advanced demographics (+$2.75) Estimated Total",
+        "d demographics (+$2.20) 5 advanced demographics (+$2.75) Estimated Total Cost $95.00 $0.95 per response",
+        "vanced demographics (+$2.75) Estimated Total Cost $95.00 $0.95 per response This is an estimate based on",
+        "demographics (+$2.75) Estimated Total Cost $95.00 $0.95 per response This is an estimate based on your selections. Fi"
+      ],
+      "description": "Explore Pollfish services and use the pricing calculator to estimate survey costs fast. Transparent pricing starting at $0.95/response.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Poppins",
+            "distinct": [
+              "Poppins"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 18,
+          "bodyLineHeight": "36px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#eef3f7",
+            "#0e68f9"
+          ],
+          "accents": [
+            "#0e68f9",
+            "#323945"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 47,
+          "images": 143,
+          "videos": 0,
+          "svgs": 23,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6216,
+          "domNodes": 1401,
+          "domContentLoadedMs": 351,
+          "loadMs": 965
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 2,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Significant Volume-based Discounts"
+          ],
+          "links": 61
+        }
+      },
+      "mobileScreenshot": "shots/pollfish/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Advanced Survey Tools: Skip Logic, AI & 19+ Question Types",
+      "url": "https://www.pollfish.com/platform/survey-features/",
+      "screenshot": "shots/pollfish/step-3.webp",
+      "textFile": "data/captures/pollfish/page-3.txt",
+      "elapsedMs": 22847,
+      "clicks": 0,
+      "via": "nav: Survey Features",
+      "headings": [
+        "h2: Survey Tools & Features",
+        "h2: 19+ questions types",
+        "h3: Choices and Open-Ended",
+        "h3: Scales and Comparitive",
+        "h3: Advanced Research Methods",
+        "h2: Advanced Features",
+        "h3: Logic & Flow",
+        "h3: Data Quality & Control",
+        "h3: QA & Deployment",
+        "h2: Access to 120M+ global respondents",
+        "h2: From Idea to Insights: See how Pollfish has you covered.",
+        "h3: Survey Building",
+        "h3: Survey Analysis",
+        "h3: Advanced Targeting",
+        "h3: Great tool for Marketing Research",
+        "h3: Ready to Build Your Perfect Survey?"
+      ],
+      "ctas": [
+        "Try it Free",
+        "Start Building Free",
+        "Learn more about our survey targeting",
+        "Get Started Free",
+        "Contact Us",
+        "Book A Demo"
+      ],
+      "prices": [
+        "ries who are fairly rewarded for their time (over $2 billion paid out), ensuring higher engagement rat"
+      ],
+      "description": "Master your research with 19+ advanced survey questions. Utilize skip logic, conjoint analysis, and MaxDiff and build smarter surveys with AI.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Poppins",
+            "distinct": [
+              "Poppins"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "36px",
+          "backgrounds": [
+            "#ffffff",
+            "#eef3f7",
+            "#000000",
+            "#0e68f9"
+          ],
+          "accents": [
+            "#0e68f9",
+            "#323945"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 47,
+          "images": 142,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6093,
+          "domNodes": 1044,
+          "domContentLoadedMs": 148,
+          "loadMs": 812
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 63
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Platform - Pollfish Survey Platform",
+      "url": "https://www.pollfish.com/platform/",
+      "screenshot": "shots/pollfish/step-4.webp",
+      "textFile": "data/captures/pollfish/page-4.txt",
+      "elapsedMs": 28208,
+      "clicks": 0,
+      "via": "nav: Platform",
+      "headings": [
+        "h1: Easy Survey Platform.",
+        "h2: Run all surveys in 1 place.",
+        "h2: Find audiences quick.",
+        "h2: Build surveys fast.",
+        "h3: Single Selection",
+        "h3: Open Ended",
+        "h3: Ranking",
+        "h3: Matrix Table",
+        "h3: Numeric",
+        "h3: Multiple Selection",
+        "h3: Drill Down",
+        "h3: Description",
+        "h3: Rating",
+        "h3: Slider",
+        "h3: Constant Sum",
+        "h3: A/B Test",
+        "h3: Conjoint Analysis",
+        "h3: Max Diff",
+        "h3: ProVan Westendorp",
+        "h2: Leverage 19+ advanced survey features.",
+        "h2: Analyze and share.",
+        "h2: Testimonials",
+        "h2: Great Product For Fast and Affordable Research.",
+        "h2: Amazing experience. Data was comprehensive.",
+        "h2: I used this platform for a niche market.",
+        "h3: Get Your Insights."
+      ],
+      "ctas": [
+        "Try it Free",
+        "Contact Us",
+        "Book A Demo"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#f8f8f8",
+            "#000000",
+            "#ffffff",
+            "#9c75f6"
+          ],
+          "accents": [
+            "#0e68f9",
+            "#323945"
+          ],
+          "textColor": "#323945",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 47,
+          "images": 116,
+          "videos": 0,
+          "svgs": 6,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7030,
+          "domNodes": 964,
+          "domContentLoadedMs": 206,
+          "loadMs": 533
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 62
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Real-Time Market Segmentation Software & Insights | Pollfish",
+      "url": "https://www.pollfish.com/solutions/market-segmentation/",
+      "screenshot": "shots/pollfish/step-5.webp",
+      "textFile": "data/captures/pollfish/page-5.txt",
+      "elapsedMs": 35514,
+      "clicks": 0,
+      "via": "nav: Market Segmentation",
+      "headings": [
+        "h1: Market Segmentation",
+        "h2: Find Your Most Profitable Audience Segments.",
+        "h2: Trusted By",
+        "h2: Precision Tools for Market Segmentation",
+        "h3: Psychographic Profiling",
+        "h3: Behavioral Segmentation",
+        "h3: AI-Powered Insights",
+        "h3: Demographic Granularity",
+        "h2: Hypothesis to Revenue in 3 Simple Steps",
+        "h2: Granular Data Meets Global Scale: The Pollfish Difference",
+        "h3: Why use Pollfish for Market Segmentation?",
+        "h2: How BevCacao Leveraged Audience Segmentation to Save Thousands in Ad Spend",
+        "h2: Resources for Market Segmentation",
+        "h3: The Complete Guide to Market Segmentation",
+        "h3: Implementing a Psychographic Analysis",
+        "h3: The Comprehensive Guide to CPG Market Research",
+        "h2: Frequently Asked Questions",
+        "h2: Explore tailored solutions for your industry or team",
+        "h3: Consumer Packaged Goods (CPG)",
+        "h3: Retail",
+        "h3: Marketing & Growth",
+        "h2: Prefer an expert led study?",
+        "h3: Insights that Fuel Success",
+        "h3: Join top brands that trust Pollfish for agile research."
+      ],
+      "ctas": [
+        "Try it Free",
+        "Get Started Free",
+        "Explore Managed Services",
+        "Learn More",
+        "Start Your Survey",
+        "Start Your DIY Survey",
+        "Contact Us",
+        "Book A Demo"
+      ],
+      "prices": [
+        "e about our managed research services starting at $5,000. Explore Managed Services Insights that Fuel Suc"
+      ],
+      "description": "Profile your audience by demographics, behaviors, and psychographics. Reach 120M+ consumers with agile market segmentation. Get started free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins"
+            ]
+          },
+          "h1Px": 30,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#eef3f7",
+            "#f8f8f8",
+            "#f5f0ff"
+          ],
+          "accents": [
+            "#0e68f9",
+            "#323945"
+          ],
+          "textColor": "#323945",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 47,
+          "images": 152,
+          "videos": 0,
+          "svgs": 20,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11940,
+          "domNodes": 1965,
+          "domContentLoadedMs": 1712,
+          "loadMs": 2175
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 72
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Platform",
+      "href": "https://www.pollfish.com/platform/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Survey Maker",
+      "href": "https://www.pollfish.com/platform/survey-maker",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "AI Survey Tools",
+      "href": "https://www.pollfish.com/platform/ai-survey-tools/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Survey Features",
+      "href": "https://www.pollfish.com/platform/survey-features/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Survey Targeting",
+      "href": "https://www.pollfish.com/platform/survey-targeting/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Survey Analysis",
+      "href": "https://www.pollfish.com/platform/survey-analysis",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Solutions",
+      "href": "https://www.pollfish.com/solutions/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Full Service",
+      "href": "https://www.pollfish.com/solutions/full-service-market-research/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Ad & Creative Testing",
+      "href": "https://www.pollfish.com/solutions/ad-creative-testing/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Brand Tracking",
+      "href": "https://www.pollfish.com/solutions/brand-tracking/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Concept Testing",
+      "href": "https://www.pollfish.com/solutions/concept-testing/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Market Segmentation",
+      "href": "https://www.pollfish.com/solutions/market-segmentation/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Package & Label Testing",
+      "href": "https://www.pollfish.com/solutions/package-and-label-testing/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Path to Purchase Tracking",
+      "href": "https://www.pollfish.com/solutions/path-to-purchase-tracking/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "PR and Content Marketing",
+      "href": "https://www.pollfish.com/solutions/pr-and-content-marketing-surveys/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Pricing Research",
+      "href": "https://www.pollfish.com/solutions/pricing-research/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Usage and Attitude Studies",
+      "href": "https://www.pollfish.com/solutions/usage-and-attitude-studies/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Automotive",
+      "href": "https://www.pollfish.com/solutions/automotive-market-research/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Consulting",
+      "href": "https://www.pollfish.com/solutions/consulting-market-research/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "CPG",
+      "href": "https://www.pollfish.com/solutions/cpg-market-research/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Financial Services",
+      "href": "https://www.pollfish.com/solutions/financial-services-market-research/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketing and PR",
+      "href": "https://www.pollfish.com/solutions/marketing-and-pr-market-research/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Media and Entertainment",
+      "href": "https://www.pollfish.com/solutions/media-and-entertainment-market-research/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Mobile Apps & Gaming",
+      "href": "https://www.pollfish.com/solutions/mobile-apps-and-gaming-market-research/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Retail",
+      "href": "https://www.pollfish.com/solutions/retail-market-research/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Technology",
+      "href": "https://www.pollfish.com/solutions/technology-market-research/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Quality",
+      "href": "https://www.pollfish.com/quality/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "About Us",
+      "href": "https://www.pollfish.com/about-us/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.pollfish.com/resources/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://www.pollfish.com/contact/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.pollfish.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Try it Free",
+      "href": "https://www.pollfish.com/signup/researcher?",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Create a Survey in Seconds",
+      "href": "https://www.pollfish.com/signup/researcher",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Access Research Experts",
+      "href": "https://www.pollfish.com/contact",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "GDPR Compliance",
+      "href": "https://www.pollfish.com/gdpr/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "CCPA Compliance",
+      "href": "https://www.pollfish.com/do-not-sell-my-personal-information/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Accessibility Statement",
+      "href": "https://www.pollfish.com/accessibility-statement",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": "Site Kit by Google 1.192.0",
+    "scriptHosts": [
+      "ws-assets.zoominfo.com",
+      "scripts.clarity.ms",
+      "www.clarity.ms",
+      "snap.licdn.com",
+      "www.googletagmanager.com",
+      "bat.bing.com",
+      "www.google-analytics.com",
+      "www.redditstatic.com",
+      "js.hscollectedforms.net",
+      "js.hs-banner.com",
+      "js.hs-analytics.net",
+      "js.usemessages.com",
+      "js.hubspot.com",
+      "js.hsadspixel.net"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "nginx",
+    "poweredBy": "WP Engine"
+  },
+  "sources": [
+    "https://www.pollfish.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Pollfish sells a free survey tool whose money comes from the respondents you buy through it. The pitch is speed plus an audience it says it owns, aimed at marketers, researchers and consultants.",
+        "keyPoints": [
+          "Home h1: \"Instant Market Research. Confident Decisions.\"",
+          "Four pillars: Survey Innovation, Owned Audience, 24/7 Researchers, Flexible Model (\"Free platform, no licenses, no seats. Start instantly.\").",
+          "Use-case pages: ad and creative testing, brand tracking, concept testing, package and label testing, path to purchase."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Three ways to buy the same research: do it yourself, hand it to Pollfish researchers, or sign an enterprise package.",
+        "keyPoints": [
+          "Survey builder with 19+ question types, logic and data-quality controls.",
+          "Targeting, analysis and segmentation tools, including an AI survey builder and AI survey tools.",
+          "Access to 120M+ respondents, with participants described as rewarded for their time (over $2 billion paid out).",
+          "Team features: single sign-on, sharing, folders, one-click survey duplication, mid-survey editing."
+        ],
+        "table": {
+          "columns": [
+            "Option",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "DIY Platform",
+              "Self-serve survey builder; pay per response"
+            ],
+            [
+              "Full Service Projects",
+              "End-to-end research with a dedicated research expert and presentation-ready analysis"
+            ],
+            [
+              "Enterprise",
+              "Access to both DIY and full service, volume discounts and an account manager"
+            ]
+          ]
+        },
+        "gaps": [
+          "Mobile Apps & Gaming and Pricing Research pages were in the nav but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Unusually open for market research: three lanes with starting prices, plus a calculator that builds a cost estimate from questions, screeners, quotas and methods.",
+        "keyPoints": [
+          "DIY: free to join; pay per response, starting at $0.95.",
+          "Full Service: Gen Pop studies start at $5k per market, projects from $5k+.",
+          "Enterprise: packages from $10k+ per year, with volume discounts.",
+          "Calculator default shows $95.00 total at $0.95 per response.",
+          "Add-ons are itemised: a first screening question is +$0.50, MaxDiff and Conjoint are +$1.00 each, Price Sensitivity +$0.50."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The company packages its offer as a free entry with a metered cost per response, then a services ladder. The pricing calculator is the strongest merchandising device on the site.",
+        "keyPoints": [
+          "Entry offer is free to join with \"Start Building Free\" as the repeated button.",
+          "Cost climbs by itemised add-ons (screeners, quotas, advanced demographics), so a buyer sees what each choice adds.",
+          "Three cards with \"Best for\" lines tell visitors which lane is theirs.",
+          "Enterprise is positioned on volume discounts and an account manager.",
+          "For customers, the useful tools are targeting, quotas and audience filters rather than catalogue or product tools."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A WordPress marketing site on WP Engine in front of a hosted survey product. No developer or API pages were reached.",
+        "keyPoints": [
+          "Site built on WordPress with Site Kit by Google; server nginx, powered by WP Engine.",
+          "Scripts include HubSpot, Microsoft Clarity, ZoomInfo and Google Tag Manager.",
+          "Product side: survey logic, QA and deployment tools, scheduling, pause and stop controls."
+        ],
+        "gaps": [
+          "No API reference or integrations list was found in the surveyed pages."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A blue-and-black marketing look in Poppins with square-ish buttons and a heavy use of images.",
+        "keyPoints": [
+          "Measured: font Poppins, accent #0e68f9, buttons radius 6px and 47px high.",
+          "Home has 147 images and is 5287px tall; pricing is 6216px.",
+          "Home h1 at 40px, body 16px (18px on pricing)."
+        ],
+        "gaps": [
+          "No screenshots were viewed, so layout and mobile were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Built around a counter and customer logos rather than a story. A counted claim, \"13,673 businesses trust Pollfish.\", is repeated on home and pricing.",
+        "keyPoints": [
+          "\"Pollfish was built for researchers by researchers.\"",
+          "Quality is a nav item and the home page claims \"The Leader in Respondent Quality.\"",
+          "Testimonials section and a logo strip on the segmentation page."
+        ],
+        "gaps": [
+          "About Us was not opened."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The signup page was not captured. Buttons on the surveyed pages are \"Start Free\", \"Start Building Free\" and \"Create Account\", and the pricing page says Pollfish is free to join. What those buttons ask for was not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Use-case pages name the jobs: ad testing, brand tracking, concept testing, segmentation.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Features page lists 19+ question types and controls; no live product UI in the text.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "Starting prices for all three lanes plus an itemised calculator with per-add-on costs.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Builder, targeting, analysis, segmentation and managed research.",
+      "step": 1
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "\"Instant Market Research. Confident Decisions.\" plus four pillar lines.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "A \"13,673 businesses\" counter and \"Leader in Respondent Quality\" with no source; testimonials not read.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Precise counter and \"Leader\" claim without a basis on the page; no scarcity devices.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "\"Start Building Free\" is primary; \"Get a Quote\" and \"Lets Talk\" fit the higher lanes.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three lanes with a \"Best for\" line and starting price each.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free entry, metered per-response spend, project lane and annual enterprise commitment.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Targeting, quotas and segmentation tools for researchers; no catalogue or product merchandising.",
+      "step": 4
+    }
+  },
+  "read": {
+    "summary": "A market research vendor that publishes real prices and a working cost calculator, and uses a free platform to sell respondents. The pricing page is the part worth copying.",
+    "pros": [
+      "Three lanes each show a starting price and who they are for.",
+      "The calculator itemises every add-on, so cost is visible before signup.",
+      "\"Free platform, no licenses, no seats\" removes the first objection."
+    ],
+    "cons": [
+      "\"13,673 businesses trust Pollfish.\" and \"Leader in Respondent Quality\" are unsourced.",
+      "The signup path was not reachable in the survey.",
+      "Enterprise and Full Service both end in a quote form."
+    ],
+    "howItSells": "Sells low risk: free to start, pay only for responses, with cost shown up front and a researcher on call if the buyer gets stuck.",
+    "copy": [
+      "Publish a calculator that adds each option to the total, not only a starting price.",
+      "Say who each lane is for next to its price."
+    ],
+    "avoid": [
+      "Precise trust counters with no source.",
+      "A superlative (\"Leader\") with no stated basis."
+    ],
+    "tactics": [
+      "commitment_ladder",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What the account form asks for.",
+      "How the free builder behaves before payment.",
+      "How the quote lanes qualify."
+    ],
+    "hypothesis": {
+      "statement": "Adding the calculator estimate to the home page hero will raise free account creation from visitors who now leave without seeing a price.",
+      "metric": "Home-page visitors who start an account",
+      "guardrail": "Share who reach a paid project within 30 days",
+      "decisionRule": "Ship if starts rise over two weeks and paid conversion holds."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A clear three-lane ladder with an itemised calculator. The weakness is proof, not packaging.",
+        "pros": [
+          "Each lane shows a price and an audience.",
+          "Add-on costs are itemised."
+        ],
+        "cons": [
+          "Trust counter is unsourced."
+        ]
+      },
+      "design": {
+        "summary": "A consistent blue accent and one type family across home and pricing; not viewed in screenshots.",
+        "pros": [
+          "Same accent and button shape on both pages."
+        ],
+        "cons": [
+          "Mobile and states not assessed."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "13,673 businesses trust Pollfish.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Free platform, no licenses, no seats.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 2
+    },
+    {
+      "text": "We don’t rely on 3rd parties for our audience.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

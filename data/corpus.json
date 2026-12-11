@@ -1678,10 +1678,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 130,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://mountain.com/"
+      "finalUrl": "https://mountain.com/",
+      "blockedReason": "lite capture reached only 3 pages (home, platform, signup) on two attempts"
     },
     {
       "id": "surveymonkey",
@@ -1691,7 +1692,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 131,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.surveymonkey.com/"
@@ -1704,7 +1705,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 132,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.qualtrics.com/"
@@ -1730,7 +1731,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 134,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.pollfish.com/"
@@ -1743,7 +1744,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 135,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.askattest.com/"
@@ -1880,7 +1881,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 145,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://meetglimpse.com/"
@@ -1893,7 +1894,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 146,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.brandwatch.com/"
@@ -1906,7 +1907,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 147,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.talkwalker.com/"
@@ -1919,10 +1920,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 148,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.similarweb.com/"
+      "finalUrl": "https://www.similarweb.com/",
+      "blockedReason": "lite capture reached only 1 page (home); no further pages loaded"
     },
     {
       "id": "usertesting",
@@ -1932,7 +1934,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 149,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.usertesting.com/"

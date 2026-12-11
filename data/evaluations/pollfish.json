@@ -1,0 +1,175 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Pollfish sells a free survey tool whose money comes from the respondents you buy through it. The pitch is speed plus an audience it says it owns, aimed at marketers, researchers and consultants.",
+        "keyPoints": [
+          "Home h1: \"Instant Market Research. Confident Decisions.\"",
+          "Four pillars: Survey Innovation, Owned Audience, 24/7 Researchers, Flexible Model (\"Free platform, no licenses, no seats. Start instantly.\").",
+          "Use-case pages: ad and creative testing, brand tracking, concept testing, package and label testing, path to purchase."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Three ways to buy the same research: do it yourself, hand it to Pollfish researchers, or sign an enterprise package.",
+        "keyPoints": [
+          "Survey builder with 19+ question types, logic and data-quality controls.",
+          "Targeting, analysis and segmentation tools, including an AI survey builder and AI survey tools.",
+          "Access to 120M+ respondents, with participants described as rewarded for their time (over $2 billion paid out).",
+          "Team features: single sign-on, sharing, folders, one-click survey duplication, mid-survey editing."
+        ],
+        "table": {
+          "columns": ["Option", "What it is"],
+          "rows": [
+            ["DIY Platform", "Self-serve survey builder; pay per response"],
+            ["Full Service Projects", "End-to-end research with a dedicated research expert and presentation-ready analysis"],
+            ["Enterprise", "Access to both DIY and full service, volume discounts and an account manager"]
+          ]
+        },
+        "gaps": ["Mobile Apps & Gaming and Pricing Research pages were in the nav but not opened."]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Unusually open for market research: three lanes with starting prices, plus a calculator that builds a cost estimate from questions, screeners, quotas and methods.",
+        "keyPoints": [
+          "DIY: free to join; pay per response, starting at $0.95.",
+          "Full Service: Gen Pop studies start at $5k per market, projects from $5k+.",
+          "Enterprise: packages from $10k+ per year, with volume discounts.",
+          "Calculator default shows $95.00 total at $0.95 per response.",
+          "Add-ons are itemised: a first screening question is +$0.50, MaxDiff and Conjoint are +$1.00 each, Price Sensitivity +$0.50."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The company packages its offer as a free entry with a metered cost per response, then a services ladder. The pricing calculator is the strongest merchandising device on the site.",
+        "keyPoints": [
+          "Entry offer is free to join with \"Start Building Free\" as the repeated button.",
+          "Cost climbs by itemised add-ons (screeners, quotas, advanced demographics), so a buyer sees what each choice adds.",
+          "Three cards with \"Best for\" lines tell visitors which lane is theirs.",
+          "Enterprise is positioned on volume discounts and an account manager.",
+          "For customers, the useful tools are targeting, quotas and audience filters rather than catalogue or product tools."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A WordPress marketing site on WP Engine in front of a hosted survey product. No developer or API pages were reached.",
+        "keyPoints": [
+          "Site built on WordPress with Site Kit by Google; server nginx, powered by WP Engine.",
+          "Scripts include HubSpot, Microsoft Clarity, ZoomInfo and Google Tag Manager.",
+          "Product side: survey logic, QA and deployment tools, scheduling, pause and stop controls."
+        ],
+        "gaps": ["No API reference or integrations list was found in the surveyed pages."]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A blue-and-black marketing look in Poppins with square-ish buttons and a heavy use of images.",
+        "keyPoints": [
+          "Measured: font Poppins, accent #0e68f9, buttons radius 6px and 47px high.",
+          "Home has 147 images and is 5287px tall; pricing is 6216px.",
+          "Home h1 at 40px, body 16px (18px on pricing)."
+        ],
+        "gaps": ["No screenshots were viewed, so layout and mobile were not assessed."]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Built around a counter and customer logos rather than a story. A counted claim, \"13,673 businesses trust Pollfish.\", is repeated on home and pricing.",
+        "keyPoints": [
+          "\"Pollfish was built for researchers by researchers.\"",
+          "Quality is a nav item and the home page claims \"The Leader in Respondent Quality.\"",
+          "Testimonials section and a logo strip on the segmentation page."
+        ],
+        "gaps": ["About Us was not opened."]
+      }
+    ]
+  },
+  "signupPath": "The signup page was not captured. Buttons on the surveyed pages are \"Start Free\", \"Start Building Free\" and \"Create Account\", and the pricing page says Pollfish is free to join. What those buttons ask for was not seen.",
+  "signupEnd": "Buttons seen: \"Start Free\", \"Start Building Free\", \"Create Account\", \"Get a Quote\", \"Lets Talk\". No account form was reached.",
+  "scores": {
+    "jtbd_fit": { "score": 4, "evidence": "Use-case pages name the jobs: ad testing, brand tracking, concept testing, segmentation.", "step": 1 },
+    "capability_visible": { "score": 3, "evidence": "Features page lists 19+ question types and controls; no live product UI in the text.", "step": 3 },
+    "pricing_transparency": { "score": 5, "evidence": "Starting prices for all three lanes plus an itemised calculator with per-add-on costs.", "step": 2 },
+    "product_breadth": { "score": 3, "evidence": "Builder, targeting, analysis, segmentation and managed research.", "step": 1 },
+    "value_prop_clarity": { "score": 4, "evidence": "\"Instant Market Research. Confident Decisions.\" plus four pillar lines.", "step": 1 },
+    "proof_quality": { "score": 2, "evidence": "A \"13,673 businesses\" counter and \"Leader in Respondent Quality\" with no source; testimonials not read.", "step": 1 },
+    "persuasion_integrity": { "score": 3, "evidence": "Precise counter and \"Leader\" claim without a basis on the page; no scarcity devices.", "step": 1 },
+    "cta_logic": { "score": 4, "evidence": "\"Start Building Free\" is primary; \"Get a Quote\" and \"Lets Talk\" fit the higher lanes.", "step": 2 },
+    "offer_packaging": { "score": 4, "evidence": "Three lanes with a \"Best for\" line and starting price each.", "step": 2 },
+    "offer_architecture": { "score": 4, "evidence": "Free entry, metered per-response spend, project lane and annual enterprise commitment.", "step": 2 },
+    "merchant_merch_tools": { "score": 2, "evidence": "Targeting, quotas and segmentation tools for researchers; no catalogue or product merchandising.", "step": 4 }
+  },
+  "read": {
+    "summary": "A market research vendor that publishes real prices and a working cost calculator, and uses a free platform to sell respondents. The pricing page is the part worth copying.",
+    "pros": [
+      "Three lanes each show a starting price and who they are for.",
+      "The calculator itemises every add-on, so cost is visible before signup.",
+      "\"Free platform, no licenses, no seats\" removes the first objection."
+    ],
+    "cons": [
+      "\"13,673 businesses trust Pollfish.\" and \"Leader in Respondent Quality\" are unsourced.",
+      "The signup path was not reachable in the survey.",
+      "Enterprise and Full Service both end in a quote form."
+    ],
+    "howItSells": "Sells low risk: free to start, pay only for responses, with cost shown up front and a researcher on call if the buyer gets stuck.",
+    "copy": [
+      "Publish a calculator that adds each option to the total, not only a starting price.",
+      "Say who each lane is for next to its price."
+    ],
+    "avoid": [
+      "Precise trust counters with no source.",
+      "A superlative (\"Leader\") with no stated basis."
+    ],
+    "tactics": ["commitment_ladder", "authority"],
+    "confidence": "low",
+    "unknowns": [
+      "What the account form asks for.",
+      "How the free builder behaves before payment.",
+      "How the quote lanes qualify."
+    ],
+    "hypothesis": {
+      "statement": "Adding the calculator estimate to the home page hero will raise free account creation from visitors who now leave without seeing a price.",
+      "metric": "Home-page visitors who start an account",
+      "guardrail": "Share who reach a paid project within 30 days",
+      "decisionRule": "Ship if starts rise over two weeks and paid conversion holds."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A clear three-lane ladder with an itemised calculator. The weakness is proof, not packaging.",
+        "pros": ["Each lane shows a price and an audience.", "Add-on costs are itemised."],
+        "cons": ["Trust counter is unsourced."]
+      },
+      "design": {
+        "summary": "A consistent blue accent and one type family across home and pricing; not viewed in screenshots.",
+        "pros": ["Same accent and button shape on both pages."],
+        "cons": ["Mobile and states not assessed."]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "13,673 businesses trust Pollfish.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Free platform, no licenses, no seats.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 2
+    },
+    {
+      "text": "We don’t rely on 3rd parties for our audience.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

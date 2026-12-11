@@ -1,0 +1,1224 @@
+{
+  "id": "qualtrics",
+  "name": "Qualtrics",
+  "category": "market-research",
+  "url": "https://www.qualtrics.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-11",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Qualtrics XM AI: The Future of Experience Management",
+      "url": "https://www.qualtrics.com/",
+      "screenshot": "shots/qualtrics/step-1.webp",
+      "textFile": "data/captures/qualtrics/page-1.txt",
+      "elapsedMs": 7540,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: THE FUTURE OF XM",
+        "h2: Turn insights into trusted outcomes.",
+        "h2: Shape what happens next.",
+        "h2: Shape what happens next.",
+        "h2: The most expensive problem in business.",
+        "h2: The most expensive problem in business.",
+        "h2: Elevate the trajectory of your business one great experience at a time.",
+        "h2: Simulation",
+        "h2: Prediction",
+        "h2: Trusted Outcomes",
+        "h2: Make experience your biggest advantage",
+        "h2: Make experience your biggest advantage",
+        "h2: Stay ahead of market shifts",
+        "h3: How Qualtrics helps",
+        "h2: Turn moments into measurable outcomes",
+        "h3: How Qualtrics helps:",
+        "h2: Drive action everywhere it matters",
+        "h3: How Qualtrics helps:",
+        "h2: See how we’ve helped leading organizations",
+        "h2: Trust is not a feature. It’s our track record.",
+        "h2: Trust is not a feature. It’s our track record.",
+        "h2: Burnout is a safety signal",
+        "h2: Ready to build unbreakable loyalty?",
+        "h3: Request demo",
+        "h3: WHAT YOU CAN ACHIEVE",
+        "h3: WHAT QUALTRICS DOES",
+        "h3: INDUSTRIES",
+        "h3: TEAMS",
+        "h3: GET SUPPORT",
+        "h3: THE COMPANY",
+        "h3: Request a demo"
+      ],
+      "ctas": [
+        "Request Demo",
+        "Request demo",
+        "Explore the platform",
+        "Learn more",
+        "Contact"
+      ],
+      "prices": [
+        "ertise See how we’ve helped leading organizations 30% increase in likelihood to recommend 17% increa",
+        "zations 30% increase in likelihood to recommend 17% increase in Shack locations “The Qualtrics plat",
+        "ck Read the story See all stories 2X ARR growth 30% fewer support tickets “When a fleet manager tel",
+        "tomer Experience Strategy Samsara See all stories 50% lower costs vs traditional research 98% faster",
+        "stories 50% lower costs vs traditional research 98% faster time to insights “Synthetic data became",
+        "erience ServiceNow Read the story See all stories 17.3% YOY enrollment increase 95% satisfaction incre",
+        "y See all stories 17.3% YOY enrollment increase 95% satisfaction increase “Qualtrics helped us make"
+      ],
+      "description": "Simulate customer and employee experiences before they happen, predict what comes next, and take intelligent action that drives better outcomes.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "qualtrics-text",
+            "body": "qualtrics-text",
+            "distinct": [
+              "qualtrics-text",
+              "qualtrics-display",
+              "Inter"
+            ]
+          },
+          "h1Px": 24,
+          "bodyPx": 18,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#edf2f4",
+            "#1e1e1e",
+            "#ffffff",
+            "#601ae5"
+          ],
+          "accents": [
+            "#5f1ae5",
+            "#601ae5"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "999px",
+          "buttonHeightPx": 40,
+          "images": 36,
+          "videos": 0,
+          "svgs": 251,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9745,
+          "domNodes": 4480,
+          "domContentLoadedMs": 557,
+          "loadMs": 1386
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 64
+        }
+      },
+      "mobileScreenshot": "shots/qualtrics/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Qualtrics Pricing & Plans",
+      "url": "https://www.qualtrics.com/pricing/",
+      "screenshot": "shots/qualtrics/step-2.webp",
+      "textFile": "data/captures/qualtrics/page-2.txt",
+      "elapsedMs": 13702,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h3: Request pricing",
+        "h2: Pricing & Plans",
+        "h3: Ready for pricing built around your plan?",
+        "h2: EXPERIENCE MANAGEMENT PLATFORM_",
+        "h3: Innovate and scale with the unified power of one platform",
+        "h2: Pricing FAQ",
+        "h3: What counts as an interaction?",
+        "h3: How does Qualtrics balance out pricing the value of different customer interactions, such as surveys and calls?",
+        "h3: Do pricing plans vary based on industry?",
+        "h3: Request a demo",
+        "h3: WHAT YOU CAN ACHIEVE",
+        "h3: WHAT QUALTRICS DOES",
+        "h3: INDUSTRIES",
+        "h3: TEAMS",
+        "h3: GET SUPPORT",
+        "h3: THE COMPANY",
+        "h3: Request a demo"
+      ],
+      "ctas": [
+        "Request Demo",
+        "Contact Center Analytics",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Learn how we price and package our products and solutions including information on pricing metrics, plans, FAQs and more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "qualtrics-text",
+            "distinct": [
+              "qualtrics-text"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#edf2f4",
+            "#ffffff",
+            "#601ae5"
+          ],
+          "accents": [
+            "#5f1ae5",
+            "#601ae5"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "999px",
+          "buttonHeightPx": 40,
+          "images": 21,
+          "videos": 0,
+          "svgs": 162,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5378,
+          "domNodes": 3848,
+          "domContentLoadedMs": 208,
+          "loadMs": 625
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 72
+        }
+      },
+      "mobileScreenshot": "shots/qualtrics/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Qualtrics Demo Hub",
+      "url": "https://www.qualtrics.com/watch-demo/",
+      "screenshot": "shots/qualtrics/step-3.webp",
+      "textFile": "data/captures/qualtrics/page-3.txt",
+      "elapsedMs": 21211,
+      "clicks": 0,
+      "via": "nav: Product demo",
+      "headings": [
+        "h2: Watch a product demo",
+        "h3: Qualtrics XMOS2 Demo",
+        "h3: XM for Customer Experience",
+        "h3: Qualtrics XM for Employee Experience",
+        "h3: Qualtrics XM For Strategy & Research",
+        "h1: All demos",
+        "h3: Qualtrics Provider Reviews & Ratings Solution",
+        "h3: Qualtrics Rounding Solution",
+        "h3: Qualtrics Site of Care Solution",
+        "h3: Qualtrics Magnet Support for Patient & Nurse Experience",
+        "h3: Qualtrics HCAHPS Solution",
+        "h3: Qualtrics DXA for Healthcare",
+        "h3: Qualtrics DAISY Support Program",
+        "h3: Qualtrics K-12 Education Solutions",
+        "h3: Qualtrics for Higher Education",
+        "h3: Qualtrics for Federal Government",
+        "h3: Qualtrics for State and Local Government",
+        "h3: Qualtrics Product & Innovation Research",
+        "h3: WHAT YOU CAN ACHIEVE",
+        "h3: WHAT QUALTRICS DOES",
+        "h3: INDUSTRIES",
+        "h3: TEAMS",
+        "h3: GET SUPPORT",
+        "h3: THE COMPANY",
+        "h3: Request a demo"
+      ],
+      "ctas": [
+        "Request Demo",
+        "Watch demo",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Explore our library of on-demand video demos and product tours to see experience management in action.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "qualtrics-display",
+            "body": "qualtrics-text",
+            "distinct": [
+              "qualtrics-text",
+              "qualtrics-display"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#edf2f4",
+            "#ffffff",
+            "#601ae5"
+          ],
+          "accents": [
+            "#601ae5",
+            "#0761cf"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "999px",
+          "buttonHeightPx": 40,
+          "images": 29,
+          "videos": 0,
+          "svgs": 162,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4422,
+          "domNodes": 2796,
+          "domContentLoadedMs": 798,
+          "loadMs": 1438
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 75
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Marketplace - Qualtrics",
+      "url": "https://www.qualtrics.com/marketplace/",
+      "screenshot": "shots/qualtrics/step-4.webp",
+      "textFile": "data/captures/qualtrics/page-4.txt",
+      "elapsedMs": 26124,
+      "clicks": 0,
+      "via": "nav: Marketplace",
+      "headings": [
+        "h1: Explore experience management solutions",
+        "h3: Instant Insights",
+        "h3: All Solutions",
+        "h3: WHAT YOU CAN ACHIEVE",
+        "h3: WHAT QUALTRICS DOES",
+        "h3: INDUSTRIES",
+        "h3: TEAMS",
+        "h3: GET SUPPORT",
+        "h3: THE COMPANY",
+        "h3: Request a demo"
+      ],
+      "ctas": [
+        "Request Demo",
+        "Contact"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "qualtrics-text",
+            "body": "qualtrics-text",
+            "distinct": [
+              "qualtrics-text"
+            ]
+          },
+          "h1Px": 50,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#edf2f4",
+            "#ffffff",
+            "#000000",
+            "#601ae5"
+          ],
+          "accents": [
+            "#601ae5",
+            "#0761cf"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "999px",
+          "buttonHeightPx": 40,
+          "images": 29,
+          "videos": 0,
+          "svgs": 163,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3428,
+          "domNodes": 2742,
+          "domContentLoadedMs": 251,
+          "loadMs": 567
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 73
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "All CX Product Capabilities - Qualtrics",
+      "url": "https://www.qualtrics.com/customer-experience/capabilities/",
+      "screenshot": "shots/qualtrics/step-5.webp",
+      "textFile": "data/captures/qualtrics/page-5.txt",
+      "elapsedMs": 32048,
+      "clicks": 0,
+      "via": "nav: See all customer experience products",
+      "headings": [
+        "h2: Discover Qualtrics for Customer Experience",
+        "h1: Discover Qualtrics for Customer Experience",
+        "h2: AI needs more than data. It needs context.",
+        "h2: Resolve customer issues in the moment, not after the fact",
+        "h2: Resolve customer issues in the moment, not after the fact",
+        "h2: All Customer Experience (CX) capabilities",
+        "h2: Real results",
+        "h2: Related resources",
+        "h2: Ready to see your customers' lifetime value grow?",
+        "h3: Request demo",
+        "h3: WHAT YOU CAN ACHIEVE",
+        "h3: WHAT QUALTRICS DOES",
+        "h3: INDUSTRIES",
+        "h3: TEAMS",
+        "h3: GET SUPPORT",
+        "h3: THE COMPANY",
+        "h3: Request a demo"
+      ],
+      "ctas": [
+        "Request Demo",
+        "Talk to an expert",
+        "Learn More",
+        "Learn more",
+        "Request demo",
+        "Contact"
+      ],
+      "prices": [
+        "text. 500M Signals analyzed vs. 300K surveys 7% Gross retention + 10% account value increase 2x",
+        "analyzed vs. 300K surveys 7% Gross retention + 10% account value increase 2x Average order value g",
+        "ience Contact Center Experience Analytics Analyze 100% of interactions across calls, chats, emails, and",
+        "rform side by side. Intelligent scoring evaluates 100% of interactions, flags compliance risks, and gene",
+        "nalytics 500M Signals analyzed vs. 300K surveys $30M Total ROI across digital optimization, retentio",
+        "rease through AI-powered predictive intervention 100% Of cancel calls analyzed for comprehensive churn",
+        "mprehensive churn intelligence vs. limited agent $7M+ ROI from closed-loop feedback program with aut"
+      ],
+      "description": "Discover the full suite of Qualtrics CX capabilities, from voice of customer to experience agents, and how each one drives results your business can measure.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "qualtrics-display",
+            "body": "qualtrics-text",
+            "distinct": [
+              "qualtrics-text",
+              "qualtrics-display"
+            ]
+          },
+          "h1Px": 50,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#edf2f4",
+            "#ffffff",
+            "#601ae5"
+          ],
+          "accents": [
+            "#5f1ae5",
+            "#601ae5"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "999px",
+          "buttonHeightPx": 40,
+          "images": 25,
+          "videos": 0,
+          "svgs": 162,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7346,
+          "domNodes": 3061,
+          "domContentLoadedMs": 459,
+          "loadMs": 550
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 64
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Register now",
+      "href": "https://www.qualtrics.com/xmsummit/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Platform",
+      "href": "https://www.qualtrics.com/platform/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Customer Experience",
+      "href": "https://www.qualtrics.com/customer-experience/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Voice Of Customer",
+      "href": "https://www.qualtrics.com/customer-experience/voice-of-customer/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Omnichannel Experience Management",
+      "href": "https://www.qualtrics.com/customer-experience/omnichannel/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Location Experience Management",
+      "href": "https://www.qualtrics.com/customer-experience/locations/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "See all customer experience products",
+      "href": "https://www.qualtrics.com/customer-experience/capabilities/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Increase customer lifetime value",
+      "href": "https://www.qualtrics.com/use-cases/customer-lifetime-value/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Increase NPS/CSAT",
+      "href": "https://www.qualtrics.com/use-cases/nps-csat/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Improve operational efficiency",
+      "href": "https://www.qualtrics.com/use-cases/operational-efficiency/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Decrease churn",
+      "href": "https://www.qualtrics.com/use-cases/customer-retention/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Download the full report",
+      "href": "https://www.qualtrics.com/ebooks-guides/gartner-voice-of-customer/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Patient Experience",
+      "href": "https://www.qualtrics.com/patient-experience/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Regulatory & site of care",
+      "href": "https://www.qualtrics.com/patient-experience/site-of-care/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Capture patient & member feedback",
+      "href": "https://www.qualtrics.com/patient-experience/patient-feedback/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Rounding",
+      "href": "https://www.qualtrics.com/patient-experience/digital-rounding/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Telehealth monitoring",
+      "href": "https://www.qualtrics.com/patient-experience/telehealth/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Improve key metrics (HCAHPS, NPS, LTR)",
+      "href": "https://www.qualtrics.com/use-cases/hcahps/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Improve patient outcomes",
+      "href": "https://www.qualtrics.com/use-cases/patient-outcomes/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Download now",
+      "href": "https://www.qualtrics.com/ebooks-guides/healthcare-trends-report/?utm_lp=nav-merchandising-banner",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Employee Experience",
+      "href": "https://www.qualtrics.com/employee-experience/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "360 Development Feedback",
+      "href": "https://www.qualtrics.com/employee-experience/360-degree-feedback/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Employee Engagement",
+      "href": "https://www.qualtrics.com/employee-experience/employee-engagement/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Employee Onboarding & Exit",
+      "href": "https://www.qualtrics.com/employee-experience/employee-lifecycle/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "See all employee experience products",
+      "href": "https://www.qualtrics.com/employee-experience/capabilities/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Improve employee productivity",
+      "href": "https://www.qualtrics.com/use-cases/employee-productivity/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Improve engagement",
+      "href": "https://www.qualtrics.com/use-cases/employee-engagement/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Reduce unwanted attrition",
+      "href": "https://www.qualtrics.com/use-cases/employee-attrition/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Download the full report",
+      "href": "https://www.qualtrics.com/ebooks-guides/experience-future-of-business/?utm_lp=nav-merchandising-banner",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Market Research",
+      "href": "https://www.qualtrics.com/market-research/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Market & Audience Understanding",
+      "href": "https://www.qualtrics.com/market-research/research/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Product & Innovation Research",
+      "href": "https://www.qualtrics.com/market-research/product-research/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "User Experience Research",
+      "href": "https://www.qualtrics.com/market-research/ux/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "See all market research products",
+      "href": "https://www.qualtrics.com/market-research/capabilities/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Reduce time to market",
+      "href": "https://www.qualtrics.com/use-cases/time-to-market/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Reduce research cost & increase insight quality",
+      "href": "https://www.qualtrics.com/use-cases/research-cost-quality/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Download the full report",
+      "href": "https://www.qualtrics.com/ebooks-guides/experience-research-wave-report/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Healthcare",
+      "href": "https://www.qualtrics.com/industries/healthcare/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Financial services",
+      "href": "https://www.qualtrics.com/industries/financial-services/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Government",
+      "href": "https://www.qualtrics.com/industries/government/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Education",
+      "href": "https://www.qualtrics.com/industries/education/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Retail",
+      "href": "https://www.qualtrics.com/industries/retail/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Travel and hospitality",
+      "href": "https://www.qualtrics.com/industries/travel-hospitality/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "See all industries",
+      "href": "https://www.qualtrics.com/industries/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Register now",
+      "href": "https://www.qualtrics.com/events/burnout-is-a-safety-signal/?utm_lp=nav-merchandising-banner",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "CX professionals",
+      "href": "https://www.qualtrics.com/teams/customer-experience/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Research teams",
+      "href": "https://www.qualtrics.com/teams/research/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Product research",
+      "href": "https://www.qualtrics.com/teams/product/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Digital",
+      "href": "https://www.qualtrics.com/teams/digital/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Human resources",
+      "href": "https://www.qualtrics.com/teams/hr/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "See all teams",
+      "href": "https://www.qualtrics.com/teams/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Download now",
+      "href": "https://www.qualtrics.com/campaigns/cx/nextgen-cx/?utm_lp=nav-merchandising-banner",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Build high-performing culture",
+      "href": "https://www.qualtrics.com/use-cases/high-performing-culture/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Enhance operational excellence",
+      "href": "https://www.qualtrics.com/use-cases/operational-excellence/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Drive revenue growth",
+      "href": "https://www.qualtrics.com/use-cases/revenue-growth/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Accelerate product innovation",
+      "href": "https://www.qualtrics.com/use-cases/product-innovation/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "See all use cases",
+      "href": "https://www.qualtrics.com/use-cases/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Download now",
+      "href": "https://www.qualtrics.com/ebooks-guides/employee-experience-trends/?utm_lp=nav-merchandising-banner",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Events",
+      "href": "https://www.qualtrics.com/resources/events/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Product demo",
+      "href": "https://www.qualtrics.com/watch-demo/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://www.qualtrics.com/resources/webinars/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Customer stories",
+      "href": "https://www.qualtrics.com/customers/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.qualtrics.com/articles/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "See all resources",
+      "href": "https://www.qualtrics.com/resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Learn more",
+      "href": "https://www.qualtrics.com/xm-institute/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "News",
+      "href": "https://www.qualtrics.com/articles/news/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "About",
+      "href": "https://www.qualtrics.com/about/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Contact",
+      "href": "https://www.qualtrics.com/contact/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Marketplace",
+      "href": "https://www.qualtrics.com/marketplace/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Partners",
+      "href": "https://www.qualtrics.com/partnerships/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Trust center",
+      "href": "https://www.qualtrics.com/trust-center/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Request a demo",
+      "href": "https://www.qualtrics.com/request-demo/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Request a demo",
+      "href": "https://www.qualtrics.com/lp/request-demo/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.qualtrics.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "English/UK",
+      "href": "https://www.qualtrics.com/en-gb",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "English/AU & NZ",
+      "href": "https://www.qualtrics.com/en-au",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Deutsch",
+      "href": "https://www.qualtrics.com/de",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "日本語",
+      "href": "https://www.qualtrics.com/ja",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Français",
+      "href": "https://www.qualtrics.com/fr",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Español/América Latina",
+      "href": "https://www.qualtrics.com/es",
+      "area": "header",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "bat.bing.com",
+      "tags.srv.stackadapt.com",
+      "cdn.microad.jp",
+      "connect.facebook.net",
+      "j.6sc.co",
+      "munchkin.marketo.net",
+      "www.google-analytics.com",
+      "snap.licdn.com",
+      "www.googletagmanager.com",
+      "cdn.cookielaw.org",
+      "dev.visualwebsiteoptimizer.com",
+      "www.qualtrics.com",
+      "js.qualified.com",
+      "s.yimg.jp"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "nginx",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.qualtrics.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Qualtrics has moved from survey software to an enterprise \"experience management\" platform with AI on top. The pitch is a gap between what people expect and what a company delivers, sold to executives, health systems and governments.",
+        "keyPoints": [
+          "Home h1: \"THE FUTURE OF XM\"; h2: \"Turn insights into trusted outcomes.\"",
+          "Names its audience: \"Enterprises, governments and healthcare run their most sensitive experience programs on Qualtrics.\"",
+          "Entry points are outcomes (increase NPS/CSAT, decrease churn, reduce time to market) and industries (healthcare, financial services, government, education)."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Four experience areas on one platform, each with its own capabilities page, plus a marketplace of integrations, templates and industry solutions.",
+        "keyPoints": [
+          "XM Data & AI is the new platform layer, described as combining 25 years of experience data with human context.",
+          "Healthcare gets named solutions: Rounding, Site of Care, Provider Reviews & Ratings, Magnet Support.",
+          "Demos are gated by area, not by signup."
+        ],
+        "table": {
+          "columns": [
+            "Area",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Customer Experience",
+              "Detect dissatisfaction in surveys and tickets as it arrives, then act or route automatically"
+            ],
+            [
+              "Employee Experience",
+              "Engagement, onboarding and exit, 360 development feedback"
+            ],
+            [
+              "Strategy and Research",
+              "Product and market research, product innovation"
+            ],
+            [
+              "Marketplace",
+              "Instant Insights, integrations, solutions and survey templates, filterable by industry"
+            ]
+          ]
+        },
+        "gaps": [
+          "Employee and Research capability pages were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price is published. The pricing page is a request form with a short FAQ on what counts as an interaction.",
+        "keyPoints": [
+          "Form asks first name, last name, company, job title, email, phone number and country.",
+          "FAQ headings: what counts as an interaction, how surveys and calls are valued differently, and whether plans vary by industry.",
+          "Page names one plan family: Experience Management Platform."
+        ],
+        "gaps": [
+          "No plan, fee or unit price was found."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The offer is merchandised as a platform sold by demo and proof. Interaction-based pricing is hinted at in the FAQ but never shown.",
+        "keyPoints": [
+          "Every route ends in \"Request demo\" or \"Request pricing\".",
+          "A product-demo library lets a buyer watch before talking to anyone.",
+          "Home and capability pages stack proof: 30% fewer support tickets, $7M+ ROI from a closed-loop program, 50% lower costs vs traditional research.",
+          "For customers, the Marketplace is the catalogue: solutions, integrations and templates filtered by industry and team."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A marketplace and partner model: integrations, instant-insight solutions and survey templates, some built by partners.",
+        "keyPoints": [
+          "Marketplace filters include Solution Type (Instant Insights, Integration, Solution, Survey Template) and a Created By filter.",
+          "Nav includes Platform and Partners.",
+          "Site scripts include Marketo, Google Tag Manager, StackAdapt, Facebook and LinkedIn pixels."
+        ],
+        "gaps": [
+          "No developer docs or API reference were reached."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A purple brand on a mix of white, light grey and near-black sections, with pill buttons and long scrolling pages.",
+        "keyPoints": [
+          "Measured: accent #601ae5, pill buttons (radius 999px, 40px high), one in-house font family (qualtrics-text).",
+          "Home page is 9745px tall with 36 images and 251 inline SVGs.",
+          "Home h1 measured at 24px, smaller than the section headlines."
+        ],
+        "gaps": [
+          "No screenshots were viewed, so layout and mobile were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Presented as the category owner with a data moat, and a stream of events and reports. The claims are about scale and data volume.",
+        "keyPoints": [
+          "\"Qualtrics has developed the world's largest database of experience data ever assembled.\"",
+          "Home cites 25 years of experience data.",
+          "Customer outcomes shown with names such as Samsara."
+        ],
+        "gaps": [
+          "Leadership and funding were not on the surveyed pages."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No self-serve signup was found. The capture found no signup button; every call to action is \"Request demo\" or \"Request pricing\", and the pricing page is a form asking for name, company, job title, email, phone and country. Nothing was submitted.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Outcomes by team and industry: increase NPS/CSAT, decrease churn, reduce time to market.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "A demo library and capability pages show the product, but nothing is usable logged out.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "Pricing page is a request form; no figure appears.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Customer, employee and strategy areas, plus healthcare solutions and a marketplace.",
+      "step": 4
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Marketplace with partner-built solutions and integrations; no API docs surveyed.",
+      "step": 4
+    },
+    "value_prop_clarity": {
+      "score": 2,
+      "evidence": "\"THE FUTURE OF XM\" and \"Turn insights into trusted outcomes\" lean on category vocabulary; the offer is clearer on the capability page.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Specific outcomes (30% fewer support tickets, $7M+ ROI) with a named customer, but most are unsourced.",
+      "step": 5
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "\"The most expensive problem in business\" is asserted, not shown.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Demo and pricing requests only; a watch-a-demo step softens it.",
+      "step": 3
+    },
+    "company_narrative": {
+      "score": 4,
+      "evidence": "Same experience-gap story from home to capability page.",
+      "step": 5
+    },
+    "offer_packaging": {
+      "score": 2,
+      "evidence": "One plan family named; units (interactions) are asked about in the FAQ but not defined in text.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Marketplace of templates and solutions; no catalogue or product merchandising.",
+      "step": 4
+    }
+  },
+  "read": {
+    "summary": "An enterprise platform sold entirely through demos and sales, with proof stacked on every page. Useful as a model of outcome-led positioning and a demo library; a weak model for a small buyer.",
+    "pros": [
+      "A watch-a-demo library gives buyers a product look before a sales conversation.",
+      "Entry points are outcomes and industries, not features.",
+      "Outcome numbers sit next to a named customer."
+    ],
+    "cons": [
+      "No price and no self-serve route.",
+      "Pricing form asks for seven fields, including a phone number, before showing anything.",
+      "Headline vocabulary (XM, XMOS2) needs explaining."
+    ],
+    "howItSells": "Sells an executive problem (the experience gap), then proof of outcomes and a data-scale claim, ending in a demo request.",
+    "copy": [
+      "Offer a demo library so buyers can see the product before a call.",
+      "Pair each outcome number with a named customer."
+    ],
+    "avoid": [
+      "A seven-field pricing form with phone required.",
+      "House acronyms in the headline."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What an interaction costs.",
+      "Whether any free or trial entry exists.",
+      "How the signup or demo flow continues."
+    ],
+    "hypothesis": {
+      "statement": "Showing a starting price range on the pricing page will cut low-fit demo requests without lowering qualified ones.",
+      "metric": "Qualified demo requests per 1,000 pricing-page visits",
+      "guardrail": "Total demo volume",
+      "decisionRule": "Ship if qualified requests hold over four weeks and sales time per qualified lead falls."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Proof-heavy and demo-led. The offer itself has no visible tiers.",
+        "pros": [
+          "Demo library before the sales call.",
+          "Outcome numbers with a named customer."
+        ],
+        "cons": [
+          "No plan or unit price is visible."
+        ]
+      },
+      "design": {
+        "summary": "A consistent purple brand with pill buttons; screenshots not viewed.",
+        "pros": [
+          "One accent and one button shape across home and pricing."
+        ],
+        "cons": [
+          "Mobile and states not assessed."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Qualtrics has developed the world's largest database of experience data ever assembled.",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "Enterprises, governments and healthcare run their most sensitive experience programs on Qualtrics.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

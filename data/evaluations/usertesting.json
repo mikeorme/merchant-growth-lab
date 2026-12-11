@@ -1,0 +1,179 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "UserTesting has rewritten its pitch around AI: building is cheap, so knowing what to build is the bottleneck. It sells enterprise teams fast feedback from real people before they commit to a build.",
+        "keyPoints": [
+          "Home h1: \"When AI can build anything, knowing what to build is everything.\"",
+          "Process line: \"From question to confident decision — in hours, not weeks\", in three steps: Ask, Learn, Act.",
+          "Plans page calls it \"The #1 human insights engine for enterprises\"; the home page calls it \"The human insight engine for the enterprise\".",
+          "Entry points by role (product management, design, UX research, marketing), use case and industry (retail, high-tech, fin-serv, healthcare, travel and hospitality)."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A research platform plus panel access and services, with AI features being added each quarter.",
+        "keyPoints": [
+          "Platform stages named in the nav: Gather, Analyze, Amplify.",
+          "The October 2026 release adds AI Moderation, an MCP Server for customer evidence in AI workflows and AI Relationship Quality for evaluating AI experiences.",
+          "Services: consulting, audience services, insights services; Insight+ and Crafted are separate nav items.",
+          "Integrations include FigJam, Figma, Jira and Jira Product Discovery."
+        ],
+        "table": {
+          "columns": ["Product", "What it does"],
+          "rows": [
+            ["Gather", "Run studies with real participants"],
+            ["Analyze", "AI summaries, themes, visualizations and metrics from any study"],
+            ["AI Moderation", "Asks follow-up questions during a Think Out Loud study"],
+            ["MCP Server", "Brings customer evidence into AI workflows"],
+            ["Services", "Consulting, audience and insights services"]
+          ]
+        },
+        "gaps": ["Insight+, Crafted and UserZoom pages were not opened."]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Two plan models, consumption or unlimited, with no price shown. The page explains how each charges and who it suits.",
+        "keyPoints": [
+          "Test-based Consumption: pay by test usage; unlimited users across the enterprise (no per-seat charges); best for teams getting started or with variable needs.",
+          "Team-based Unlimited: unlimited tests within a defined enterprise scope; predictable pricing across teams and geographies.",
+          "A feature comparison grid carries POPULAR, add-on, included and coming soon markers."
+        ],
+        "gaps": ["No currency price anywhere on the pricing page."]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The offer is packaged by how a team wants to be billed rather than by feature level, with a comparison grid to show what is included. Demo is the only visible route to a price.",
+        "keyPoints": [
+          "Billing model is the choice: pay per test, or buy unlimited tests for a defined scope.",
+          "\"No per-seat charges\" is used as a selling point against seat-based tools.",
+          "The grid tags capabilities as POPULAR, add-on, included or coming soon, which shows the upsell path.",
+          "Recent releases are announced quarterly with a webinar, which keeps a buyer returning.",
+          "Customer-facing tools are research tools only; no catalogue merchandising."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A workflow-integration story more than a developer one: plugins for design and project tools, and a new MCP server for AI tools.",
+        "keyPoints": [
+          "Integrations grouped by collaboration and design, digital optimization and analytics, CRM and productivity.",
+          "The Figma plugin links prototypes for higher-sample usability tests.",
+          "MCP Server brings customer evidence into AI workflows.",
+          "Site scripts include Segment, Marketo and several ad pixels."
+        ],
+        "gaps": ["No public API reference was reached."]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A bold blue and navy marketing site in Public Sans, long and image-rich.",
+        "keyPoints": [
+          "Measured: Public Sans, accent #315cfd, h1 64px, buttons radius 8px and 40px high.",
+          "Home page is 11471px tall with 119 images and 3 videos; pricing is 9580px.",
+          "The header stays fixed."
+        ],
+        "gaps": ["No screenshots were viewed, so layout and mobile were not assessed."]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Scale and enterprise logos: \"TRUSTED BY 75 OF THE FORTUNE 100\" and customer stories with named brands.",
+        "keyPoints": [
+          "Named customers in the nav include Burberry, Costa Coffee and Panera Bread; Walmart is cited for a mobile revenue result.",
+          "Nav includes a Get Paid to Test link for the participant side of the marketplace.",
+          "Company items: Careers, a charitable giving program and Insights for Impact."
+        ],
+        "gaps": ["Customer story pages were not opened."]
+      }
+    ]
+  },
+  "signupPath": "No signup path was found in the capture. Every button on the surveyed pages is \"Book a demo\" or a learn-more link, and there is no free trial. Nothing was submitted.",
+  "signupEnd": "Button seen: \"Book a demo\". No account form, Google option or trial was reached. A \"Sign in\" utility link exists for existing customers.",
+  "scores": {
+    "jtbd_fit": { "score": 4, "evidence": "Ask, Learn, Act framing, with role and industry entry points.", "step": 1 },
+    "capability_visible": { "score": 3, "evidence": "Analyze and release pages describe features; product UI not shown in text.", "step": 5 },
+    "pricing_transparency": { "score": 2, "evidence": "Two billing models explained, no price.", "step": 2 },
+    "product_breadth": { "score": 4, "evidence": "Gather, Analyze, Amplify, AI features, services and integrations.", "step": 1 },
+    "platform_depth": { "score": 3, "evidence": "Plugins for Figma, FigJam and Jira, plus an MCP server; no API reference surveyed.", "step": 4 },
+    "value_prop_clarity": { "score": 4, "evidence": "The AI-era bottleneck framing and the Ask, Learn, Act line are clear.", "step": 1 },
+    "proof_quality": { "score": 3, "evidence": "75 of the Fortune 100 and named customers; \"The #1 human insights engine\" has no source.", "step": 2 },
+    "persuasion_integrity": { "score": 3, "evidence": "\"#1\" on one page is \"The human insight engine\" on another.", "step": 2 },
+    "cta_logic": { "score": 3, "evidence": "Book a demo on every page; no lower-commitment step in the captured pages.", "step": 1 },
+    "company_narrative": { "score": 4, "evidence": "A single AI-bottleneck story runs through home and the October release.", "step": 3 },
+    "offer_packaging": { "score": 4, "evidence": "Two billing models with a \"best for\" and a feature grid.", "step": 2 },
+    "merchant_merch_tools": { "score": 2, "evidence": "Research tools only; no catalogue or product merchandising.", "step": 5 }
+  },
+  "read": {
+    "summary": "An enterprise research platform whose pitch is built around the AI moment and whose pricing is built around billing model rather than seats. The billing-model packaging is the part to copy.",
+    "pros": [
+      "Plans are chosen by how a team wants to pay, with a \"best for\" line.",
+      "\"No per-seat charges\" is a plain, specific differentiator.",
+      "A quarterly release page with a webinar gives buyers a reason to come back."
+    ],
+    "cons": [
+      "No price and no self-serve route.",
+      "The \"#1\" claim appears on one page and not another.",
+      "Every captured button is a demo."
+    ],
+    "howItSells": "Sells a timely problem (AI makes building cheap; knowing what to build is hard), then scale proof and a demo.",
+    "copy": [
+      "Offer a choice of billing model, usage or unlimited, and say who each suits.",
+      "Make the lack of per-seat charges explicit."
+    ],
+    "avoid": [
+      "A \"#1\" claim that is not repeated across pages.",
+      "A demo as the only route when the plan page already explains the models."
+    ],
+    "tactics": ["authority", "social_proof"],
+    "confidence": "low",
+    "unknowns": [
+      "Plan prices.",
+      "Whether a trial or free test exists.",
+      "How the demo is qualified."
+    ],
+    "hypothesis": {
+      "statement": "Adding a worked cost example for the consumption plan (for example, a team running a set number of tests a month) will raise demo requests from teams starting out.",
+      "metric": "Demo requests per 1,000 plans-page visits",
+      "guardrail": "Share of requests from teams below the target size",
+      "decisionRule": "Ship if requests rise over two weeks and the mix holds."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Packaged by billing model with a feature grid, no price shown.",
+        "pros": ["Billing-model choice with a \"best for\" line.", "Feature grid shows upsell markers."],
+        "cons": ["No price."]
+      },
+      "design": {
+        "summary": "Bold blue, one type family and long pages; not viewed in screenshots.",
+        "pros": ["Consistent accent and button shape."],
+        "cons": ["Mobile and states not assessed."]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "TRUSTED BY 75 OF THE FORTUNE 100",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "The #1 human insights engine for enterprises",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Unlimited users across the enterprise (no per-seat charges)",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ]
+}

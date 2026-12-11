@@ -1,0 +1,1008 @@
+{
+  "id": "brandwatch",
+  "name": "Brandwatch",
+  "category": "market-research",
+  "url": "https://www.brandwatch.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-11",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Get started"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Social Media Management & Consumer Intelligence | Brandwatch",
+      "url": "https://www.brandwatch.com/",
+      "screenshot": "shots/brandwatch/step-1.webp",
+      "textFile": "data/captures/brandwatch/page-1.txt",
+      "elapsedMs": 6733,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: The most intelligent social suite",
+        "h2: Consumer Intelligence",
+        "h2: Social Media Management",
+        "h2: Influencer Marketing",
+        "h2: Search Intelligence",
+        "h2: A complementary suite of specialized, best in class tools",
+        "h2: React to the trends that matter",
+        "h2: Collaborate on data-driven content",
+        "h2: Shield your brand from threats",
+        "h2: Manage all channels with ease",
+        "h2: Get better results and ROI",
+        "h3: Better audience engagement",
+        "h2: “My favourite thing about Brandwatch is the ability to really customize the data. We’re able to customize what we’re looking for and the audiences we’re speaking to.”",
+        "h2: A solution that fits",
+        "h3: Use Cases",
+        "h3: Industries",
+        "h3: Roles",
+        "h2: The #1 trusted enterprise solution",
+        "h2: Book a meeting to get started"
+      ],
+      "ctas": [
+        "CONTACT",
+        "By Industry",
+        "Get started",
+        "Explore plans",
+        "Use Cases Explore",
+        "Industries Explore",
+        "Roles Explore",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "Brandwatch, a Cision company, is an AI-powered social media management, consumer intelligence, and influencer marketing suite trusted by half of the Forbes 100.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Roboto",
+            "body": "Roboto",
+            "distinct": [
+              "Roboto"
+            ]
+          },
+          "h1Px": 69,
+          "bodyPx": 14,
+          "bodyLineHeight": "18px",
+          "backgrounds": [
+            "#ffffff",
+            "#f9f9f9",
+            "#303138",
+            "#eeeeee"
+          ],
+          "accents": [
+            "#8ac539"
+          ],
+          "textColor": "#c6c7cc",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 34,
+          "images": 69,
+          "videos": 0,
+          "svgs": 94,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9338,
+          "domNodes": 2384,
+          "domContentLoadedMs": 684,
+          "loadMs": 2390
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 121
+        }
+      },
+      "mobileScreenshot": "shots/brandwatch/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "Advanced AI-powered Enterprise Insights | Brandwatch Iris AI",
+      "url": "https://www.brandwatch.com/products/iris-ai/",
+      "screenshot": "shots/brandwatch/step-2.webp",
+      "textFile": "data/captures/brandwatch/page-2.txt",
+      "elapsedMs": 14509,
+      "clicks": 0,
+      "via": "nav: Iris AI Work smarter with our cutting-edge AI",
+      "headings": [
+        "h1: Welcome to Brandwatch’s AI",
+        "h2: See, understand, and respond to what truly matters.",
+        "h2: AI innovators since 2008",
+        "h2: AI that powers deeper insights and faster action",
+        "h3: Accelerate search",
+        "h3: Identify insights",
+        "h3: Create content effortlessly",
+        "h3: Analyze performance",
+        "h2: What makes Iris AI different?",
+        "h2: Unmatched data foundation",
+        "h2: The best of both worlds",
+        "h2: Building AI responsibly",
+        "h2: Want to learn how Brandwatch can help you use AI to grow?"
+      ],
+      "ctas": [
+        "CONTACT",
+        "By Industry",
+        "Get started",
+        "LEARN MORE",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "Brandwatch’s Iris AI analyzes social media, news, and consumer data to surface instant insights, charts, summaries, and trends for marketing teams.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Roboto",
+            "body": "Roboto",
+            "distinct": [
+              "Roboto"
+            ]
+          },
+          "h1Px": 57,
+          "bodyPx": 14,
+          "bodyLineHeight": "18px",
+          "backgrounds": [
+            "#f9f9f9",
+            "#ffffff",
+            "#2a282f",
+            "#4deabe"
+          ],
+          "accents": [
+            "#8ac539"
+          ],
+          "textColor": "#c6c7cc",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 34,
+          "images": 23,
+          "videos": 0,
+          "svgs": 82,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5052,
+          "domNodes": 2221,
+          "domContentLoadedMs": 2284,
+          "loadMs": 2390
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 105
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Upgrade Your Software Stack | 17 Integrations | Brandwatch",
+      "url": "https://www.brandwatch.com/integrations/",
+      "screenshot": "shots/brandwatch/step-3.webp",
+      "textFile": "data/captures/brandwatch/page-3.txt",
+      "elapsedMs": 20733,
+      "clicks": 0,
+      "via": "nav: Integrations",
+      "headings": [
+        "h1: Integrations",
+        "h2: Discover the power of Brandwatch’s ecosystem"
+      ],
+      "ctas": [
+        "CONTACT",
+        "By Industry",
+        "Get started",
+        "Get a demo",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "Brandwatch integrates with 17 partner tools including Salesforce, HubSpot, Shopify, Zendesk, & ServiceNow, seamlessly unifying data across your marketing stack.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Roboto",
+            "body": "Roboto",
+            "distinct": [
+              "Roboto"
+            ]
+          },
+          "h1Px": 78,
+          "bodyPx": 14,
+          "bodyLineHeight": "18px",
+          "backgrounds": [
+            "#f9f9f9",
+            "#ffffff",
+            "#252328",
+            "#303138"
+          ],
+          "accents": [
+            "#8ac539"
+          ],
+          "textColor": "#c6c7cc",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 34,
+          "images": 42,
+          "videos": 0,
+          "svgs": 92,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3893,
+          "domNodes": 2286,
+          "domContentLoadedMs": 1874,
+          "loadMs": 2465
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 125
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "Influencer Marketing Software | 65M+ Creators | Brandwatch",
+      "url": "https://www.brandwatch.com/products/influence/",
+      "screenshot": "shots/brandwatch/step-4.webp",
+      "textFile": "data/captures/brandwatch/page-4.txt",
+      "elapsedMs": 25927,
+      "clicks": 0,
+      "via": "nav: Influencer Marketing Reach a wider audience",
+      "headings": [
+        "h1: Manage all your influencer marketing in one place",
+        "h2: Discover the best influencers for you",
+        "h2: Manage your influencer directory with ease",
+        "h2: Measure the success of your campaigns",
+        "h2: Pay influencers across the globe",
+        "h2: All the features",
+        "h3: Platform coverage",
+        "h3: Powerful filtering",
+        "h3: Seamless management",
+        "h3: Best-in-class experience",
+        "h3: Sharing functionality",
+        "h3: Streamlined workflows",
+        "h3: Full overview",
+        "h3: Streamlined payments",
+        "h3: Automated reporting",
+        "h2: Ready to build unstoppable influencer marketing campaigns?"
+      ],
+      "ctas": [
+        "CONTACT",
+        "By Industry",
+        "Get a product demo",
+        "Book a meeting",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "With a global database of 65M+ creators, Brandwatch Influence helps brands and agencies discover talent, manage campaigns, and measure their performance.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Roboto",
+            "body": "Roboto",
+            "distinct": [
+              "Roboto"
+            ]
+          },
+          "h1Px": 78,
+          "bodyPx": 14,
+          "bodyLineHeight": "18px",
+          "backgrounds": [
+            "#f9f9f9",
+            "#ffffff",
+            "#fcfcfc",
+            "#252328"
+          ],
+          "accents": [
+            "#8ac539"
+          ],
+          "textColor": "#c6c7cc",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 34,
+          "images": 29,
+          "videos": 0,
+          "svgs": 85,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7069,
+          "domNodes": 2421,
+          "domContentLoadedMs": 272,
+          "loadMs": 852
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 109
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Iris AI Work smarter with our cutting-edge AI",
+      "href": "https://www.brandwatch.com/products/iris-ai/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Data and network coverage",
+      "href": "https://www.brandwatch.com/datanetworks/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Brandwatch + Cision",
+      "href": "https://www.brandwatch.com/enterprise/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Our Suite",
+      "href": "https://www.brandwatch.com/suite/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Consumer Intelligence Understand your customers",
+      "href": "https://www.brandwatch.com/suite/consumer-intelligence/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Social Media Management Engage your customers",
+      "href": "https://www.brandwatch.com/suite/social-media-management/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Influencer Marketing Reach a wider audience",
+      "href": "https://www.brandwatch.com/products/influence/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Media Intelligence & Insights",
+      "href": "https://www.brandwatch.com/suite/insights/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "By Use Case",
+      "href": "https://www.brandwatch.com/use-cases/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Market Research",
+      "href": "https://www.brandwatch.com/use-cases/market-research/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Brand Management",
+      "href": "https://www.brandwatch.com/use-cases/brand-management/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Crisis Management",
+      "href": "https://www.brandwatch.com/use-cases/crisis-management/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Stakeholder Management",
+      "href": "https://www.brandwatch.com/use-cases/stakeholder-management/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Social Media Management",
+      "href": "https://www.brandwatch.com/use-cases/social-media-management/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Content Marketing",
+      "href": "https://www.brandwatch.com/use-cases/content-marketing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Influencer Marketing",
+      "href": "https://www.brandwatch.com/use-cases/influencer-marketing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Customer Care",
+      "href": "https://www.brandwatch.com/use-cases/customer-care/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "By Industry",
+      "href": "https://www.brandwatch.com/industries/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://www.brandwatch.com/industries/agencies/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Financial Services",
+      "href": "https://www.brandwatch.com/industries/financial-services/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Media and Entertainment",
+      "href": "https://www.brandwatch.com/industries/media-and-entertainment/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Pharma & Healthcare",
+      "href": "https://www.brandwatch.com/industries/health-pharma/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Retail",
+      "href": "https://www.brandwatch.com/industries/retail/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "CPG",
+      "href": "https://www.brandwatch.com/industries/cpg/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Technology",
+      "href": "https://www.brandwatch.com/industries/technology/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Education",
+      "href": "https://www.brandwatch.com/industries/education/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "By Role",
+      "href": "https://www.brandwatch.com/roles/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Market Researchers",
+      "href": "https://www.brandwatch.com/roles/for-market-researchers/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketers",
+      "href": "https://www.brandwatch.com/roles/for-marketers/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Social Media Managers",
+      "href": "https://www.brandwatch.com/roles/for-social-media-managers/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Analysts",
+      "href": "https://www.brandwatch.com/roles/for-analysts/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://www.brandwatch.com/roles/for-agencies/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Content Marketers",
+      "href": "https://www.brandwatch.com/roles/for-content-marketers/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "PR & Comms",
+      "href": "https://www.brandwatch.com/roles/for-pr-comms/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Customers",
+      "href": "https://www.brandwatch.com/customer-stories/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Plans",
+      "href": "https://www.brandwatch.com/plans/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Blog Latest data stories and insights",
+      "href": "https://www.brandwatch.com/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Events Meet us in person or virtually",
+      "href": "https://www.brandwatch.com/events/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Webinars Live expert advice",
+      "href": "https://www.brandwatch.com/webinars/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Reports",
+      "href": "https://www.brandwatch.com/reports/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://www.brandwatch.com/case-studies/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Guides",
+      "href": "https://www.brandwatch.com/guides/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Brandwatch Academy Certification and upskilling",
+      "href": "https://academy.brandwatch.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Social Media Glossary",
+      "href": "https://www.brandwatch.com/social-media-glossary/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Register now",
+      "href": "https://www.brandwatch.com/webinars/whats-next-for-marketing-2027/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Consumer Intelligence Brandwatch Consumer Research",
+      "href": "https://my.brandwatch.com/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Influence Formerly Paladin",
+      "href": "https://home.influence.brandwatch.com/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Get started",
+      "href": "https://www.brandwatch.com/demo/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "APIs",
+      "href": "https://www.brandwatch.com/products/apis/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Innovation Spotlight",
+      "href": "https://www.brandwatch.com/product-updates/product-innovation/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Community",
+      "href": "https://community.brandwatch.com/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "About Us",
+      "href": "https://www.brandwatch.com/company/about/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://www.brandwatch.com/contact/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Press",
+      "href": "https://www.brandwatch.com/press/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Partnerships",
+      "href": "https://www.brandwatch.com/partnerships/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://www.brandwatch.com/integrations/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Environmental Commitment",
+      "href": "https://www.brandwatch.com/company/environmental-commitment/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Awards",
+      "href": "https://www.brandwatch.com/press/awards/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Customer Support",
+      "href": "https://www.brandwatch.com/customer-support/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://www.brandwatch.com/help-center/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Deutsch",
+      "href": "https://www.brandwatch.com/de/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Español",
+      "href": "https://www.brandwatch.com/es/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Français",
+      "href": "https://www.brandwatch.com/fr/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Italiano",
+      "href": "https://www.brandwatch.com/p/italy/",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "js.adsrvr.org",
+      "tags.clickagy.com",
+      "cdn.claydar.com",
+      "j.6sc.co",
+      "ws-assets.zoominfo.com",
+      "munchkin.marketo.net",
+      "tr.capterra.com",
+      "connect.facebook.net",
+      "img04.en25.com",
+      "static.hotjar.com",
+      "static.ads-twitter.com",
+      "a.quora.com",
+      "bat.bing.com",
+      "scripts.clarity.ms"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.brandwatch.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Brandwatch sells a four-part social and consumer intelligence suite to brands and agencies, with AI as the headline and analyst endorsement as proof. The frame is breadth: listening, publishing, influencers and search in one place.",
+        "keyPoints": [
+          "Home h1: \"The most intelligent social suite\".",
+          "Sub-line: \"Leverage pioneering AI and the deepest analytics on the market to make better decisions for your business.\"",
+          "Entry points by use case (market research, brand management, crisis management, customer care) and by industry (retail, financial services, agencies, pharma).",
+          "A Brandwatch + Cision link in the nav signals a combined offer."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Four product lines under one suite, with an AI layer called Iris across them.",
+        "keyPoints": [
+          "Iris AI is pitched as an \"always-on digital colleague\" that distils billions of signals.",
+          "Influence (formerly Paladin) covers discovery, directory, campaign measurement and paying influencers across the globe.",
+          "Search Intelligence finds consumer intent; Consumer Research is a separate nav item.",
+          "APIs and an Integrations page sit in the nav."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Consumer Intelligence",
+              "Understand consumers, brand and market through social listening"
+            ],
+            [
+              "Social Media Management",
+              "Engage consumers across social platforms and grow the brand"
+            ],
+            [
+              "Influencer Marketing (Influence)",
+              "Discover influencers and manage campaigns end to end"
+            ],
+            [
+              "Search Intelligence",
+              "Discover consumer intent and improve visibility"
+            ],
+            [
+              "Iris AI",
+              "AI that accelerates search, finds insights, creates content and analyses performance"
+            ]
+          ]
+        },
+        "gaps": [
+          "Social Media Management and Consumer Research pages were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price in the surveyed pages. The home page has an \"Explore plans\" button, but the captured routes lead to demos.",
+        "keyPoints": [
+          "Home carries both \"Get started\" and \"Explore plans\".",
+          "The Integrations page ends in \"Schedule your free demo\", a form marked \"STEP 1 OF 3\".",
+          "Influence uses \"Get a product demo\" and \"Book a meeting\"."
+        ],
+        "gaps": [
+          "The Plans page was in the nav but was not opened; no plan or price was captured."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A suite sold as modules with the analyst badge doing the persuading. The nav offers Plans, but the surveyed pages push demos.",
+        "keyPoints": [
+          "Each product has its own demo or meeting button, so the buyer picks a module before talking to anyone.",
+          "A Forrester Wave 2024 badge appears at the top of every page.",
+          "A webinar banner (\"What’s Next for Marketing in 2027\") sits above the nav on every page, used as a lower-commitment step.",
+          "For customers: Influence includes a creator directory with filtering and campaign management; no catalogue or storefront tools."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "An integrations ecosystem with a long list of connectors, plus APIs, and a heavy marketing-technology stack on the site.",
+        "keyPoints": [
+          "Integrations page lists 21 \"Read more\" cards for connectors.",
+          "APIs are a nav item under Products.",
+          "Site scripts include Marketo, Hotjar, ZoomInfo, Microsoft Clarity and several ad-tech pixels; served via Cloudflare."
+        ],
+        "gaps": [
+          "API reference and data-coverage pages were not opened."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A conventional enterprise look: Roboto, white and grey sections, a green accent and a dark footer.",
+        "keyPoints": [
+          "Measured: Roboto throughout, home h1 69px with 14px body, accent #8ac539, buttons radius 6px and 34px high.",
+          "Home page is 9338px tall with 69 images and 94 inline SVGs.",
+          "Header does not stay fixed."
+        ],
+        "gaps": [
+          "No screenshots were viewed, so layout and mobile were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Heritage and scale: AI \"since 2008\", \"thousands of the world's biggest brands\" and a 65m+ creator database.",
+        "keyPoints": [
+          "\"AI innovators since 2008\".",
+          "\"TRUSTED BY THOUSANDS OF THE WORLD’S BIGGEST BRANDS\" on Influence.",
+          "Nav includes About Us, Press, Awards, an Environmental Commitment and a Brandwatch Academy for certification."
+        ],
+        "gaps": [
+          "Customer case studies were not opened."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No self-serve signup was found. \"Get started\" and every product button lead to a demo request. The Integrations page ends in a \"Schedule your free demo\" form that opens at \"STEP 1 OF 3\". Nothing was submitted.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Use cases are named (market research, crisis management, customer care) and each product has a job statement.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Iris AI page lists four capabilities; no logged-out product UI.",
+      "step": 2
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "No price on the captured pages; demo routes only.",
+      "step": 3
+    },
+    "product_breadth": {
+      "score": 5,
+      "evidence": "Four product lines, an AI layer, consumer research and APIs.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "21 integration cards and an APIs nav item; no reference read.",
+      "step": 3
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "\"The most intelligent social suite\" is a superlative; the four product tiles explain it.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Forrester Wave badge and a 65m+ creator count; \"thousands of the world's biggest brands\" has no logos in text.",
+      "step": 4
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "\"The deepest analytics on the market\" and \"most intelligent\" are unsupported superlatives.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "\"Get started\" and \"Explore plans\" sit side by side but the captured routes end in demo forms.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 2,
+      "evidence": "Modules named, but no plans or prices captured.",
+      "step": 1
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Influencer directory and campaign tools only; no catalogue or product merchandising.",
+      "step": 4
+    }
+  },
+  "read": {
+    "summary": "A broad social intelligence suite that leads with AI and analyst credentials and sells through demos. Copyable: one module per product page with its own call to action. Weak: no price, and \"Explore plans\" is not visibly backed by a plan page.",
+    "pros": [
+      "Each module has its own page and demo button.",
+      "A webinar banner offers a lower-commitment step on every page.",
+      "Use-case and industry entry points let a buyer self-identify."
+    ],
+    "cons": [
+      "No price anywhere in the captured pages.",
+      "Superlatives (\"most intelligent\", \"deepest\") carry no evidence on the page.",
+      "A 3-step demo form sits between the buyer and any detail."
+    ],
+    "howItSells": "Sells breadth and authority: four modules, an AI layer with a 2008 heritage claim and a Forrester badge, ending in a demo.",
+    "copy": [
+      "Give each module its own page with its own button.",
+      "Run a webinar banner across every page as a low-commitment path."
+    ],
+    "avoid": [
+      "\"Explore plans\" next to a route that only ends in a demo.",
+      "Superlatives with no cited basis."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Plans and prices.",
+      "What the Plans page shows.",
+      "What the three demo steps ask for."
+    ],
+    "hypothesis": {
+      "statement": "Showing a starting price on the Plans page will raise demo-to-opportunity rate by filtering out buyers without budget.",
+      "metric": "Demo requests that become opportunities",
+      "guardrail": "Total demo volume",
+      "decisionRule": "Ship if opportunity rate rises over a quarter and volume falls by less than the agreed margin."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Modular suite with a demo per module and an analyst badge as the anchor. No price shown.",
+        "pros": [
+          "One page and one button per module.",
+          "Webinar banner as a softer step."
+        ],
+        "cons": [
+          "No plan or price captured."
+        ]
+      },
+      "design": {
+        "summary": "A standard enterprise layout; not viewed in screenshots.",
+        "pros": [
+          "Consistent accent and button shape."
+        ],
+        "cons": [
+          "Mobile and states not assessed."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "The most intelligent social suite",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "AI innovators since 2008",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "TRUSTED BY THOUSANDS OF THE WORLD’S BIGGEST BRANDS",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

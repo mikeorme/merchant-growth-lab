@@ -1,0 +1,1011 @@
+{
+  "id": "talkwalker",
+  "name": "Talkwalker",
+  "category": "market-research",
+  "url": "https://www.talkwalker.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-11",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Social Listening and Media Monitoring Tool | Lumen by Talkwalker",
+      "url": "https://www.talkwalker.com/",
+      "screenshot": "shots/talkwalker/step-1.webp",
+      "textFile": "data/captures/talkwalker/page-1.txt",
+      "elapsedMs": 9395,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Monitor everything, so your brand is prepared for anything",
+        "h2: Talkwalker is now Lumen by Talkwalker",
+        "h2: 📊 Social listening",
+        "h2: 📱Media monitoring",
+        "h2: 🎯 Social benchmarking",
+        "h2: Real business impact",
+        "h2: What can Lumen by Talkwalker do for you?",
+        "h2: Partnering with...",
+        "h3: PR & comms",
+        "h3: Social marketing",
+        "h3: Consumer insights",
+        "h3: Agencies",
+        "h2: The first choice of over 2,500 organizations",
+        "h2: See what everyone else misses",
+        "h3: Products",
+        "h3: Solutions",
+        "h3: Resources",
+        "h3: About",
+        "h3: Must read"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Request a custom demo",
+        "Contact us"
+      ],
+      "prices": [
+        "walker? What can Lumen by Talkwalker do for you? 93.7% Bayes Business School maintained 93.7% positive s",
+        "for you? 93.7% Bayes Business School maintained 93.7% positive sentiment across a multi-year rebrand by"
+      ],
+      "description": "Lumen by Talkwalker is a social listening, media monitoring, and competitive intelligence platform for marketing, PR, and insights teams.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Montserrat",
+            "distinct": [
+              "Montserrat"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "25.6px",
+          "backgrounds": [
+            "#f2f4f5",
+            "#ffffff",
+            "#fbf9ff",
+            "#1f60c9"
+          ],
+          "accents": [
+            "#1f60c9"
+          ],
+          "textColor": "#012b3a",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 42,
+          "images": 57,
+          "videos": 0,
+          "svgs": 29,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5144,
+          "domNodes": 993,
+          "domContentLoadedMs": 737,
+          "loadMs": 1225
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 52
+        }
+      },
+      "mobileScreenshot": "shots/talkwalker/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing | Talkwalker Social Listening and Media Monitoring",
+      "url": "https://www.talkwalker.com/pricing",
+      "screenshot": "shots/talkwalker/step-2.webp",
+      "textFile": "data/captures/talkwalker/page-2.txt",
+      "elapsedMs": 15079,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Pick your plan to get a custom quote",
+        "h2: Analyze",
+        "h2: Business",
+        "h2: Every Lumen by Talkwalker plan comes with:",
+        "h2: Superior data for sharper insights",
+        "h3: 30% more relevant data",
+        "h3: 150 million data sources",
+        "h3: 30+ social platforms",
+        "h3: 187 languages",
+        "h3: 196 countries",
+        "h2: Frequently asked questions",
+        "h1: Request a free demo",
+        "h2: Actionable insights to protect your brand, improve performance, & engage consumers. Immediate impact.",
+        "h2: Fill out the form to get your personal demo from our social experts",
+        "h3: Products",
+        "h3: Solutions",
+        "h3: Resources",
+        "h3: About",
+        "h3: Must read"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Request a custom demo",
+        "Schedule a demo",
+        "Contact us"
+      ],
+      "prices": [
+        "ad to success Superior data for sharper insights 30% more relevant data leads to improved insights, e"
+      ],
+      "description": "Explore Lumen by Talkwalker plans and find the best social listening and media monitoring solution for your team. Book a free demo today.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Montserrat",
+            "distinct": [
+              "Montserrat"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 14,
+          "bodyLineHeight": "22.4px",
+          "backgrounds": [
+            "#ffffff",
+            "#012b3a",
+            "#fbf9ff",
+            "#f2f4f5"
+          ],
+          "accents": [
+            "#1f60c9"
+          ],
+          "textColor": "#012b3a",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 42,
+          "images": 38,
+          "videos": 0,
+          "svgs": 35,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4499,
+          "domNodes": 1508,
+          "domContentLoadedMs": 160,
+          "loadMs": 747
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "Most popular"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 48
+        }
+      },
+      "mobileScreenshot": "shots/talkwalker/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Social Media Monitoring Analytics Tools",
+      "url": "https://www.talkwalker.com/free-social-media-monitoring-analytics-tools",
+      "screenshot": "shots/talkwalker/step-3.webp",
+      "textFile": "data/captures/talkwalker/page-3.txt",
+      "elapsedMs": 22172,
+      "clicks": 0,
+      "via": "nav: Free tools",
+      "headings": [
+        "h1: Free social media monitoring tools",
+        "h2: Free Social Media Search",
+        "h2: Lumen by Talkwalker Alerts",
+        "h2: Turn online conversations into your next big opportunity",
+        "h2: Protect your reputation, one mention at a time",
+        "h2: Keep your competitors on your radar",
+        "h2: Spot trends before your competitors",
+        "h2: Find the conversations worth your attention",
+        "h2: Frequently asked questions",
+        "h2: Turn social intelligence into your competitive advantage",
+        "h3: Products",
+        "h3: Solutions",
+        "h3: Resources",
+        "h3: About",
+        "h3: Must read"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Try free social search",
+        "Try free alerts",
+        "Can I monitor my competitors for free?",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Optimize your brand with free social media monitoring tools from Talkwalker. Track mentions, hashtags, and competitor activity across the web and social networks to get actionable insights and boost your online presence.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Montserrat",
+            "distinct": [
+              "Montserrat"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "25.6px",
+          "backgrounds": [
+            "#ffffff",
+            "#f2f4f5",
+            "#fbf9ff",
+            "#1f60c9"
+          ],
+          "accents": [
+            "#1f60c9"
+          ],
+          "textColor": "#012b3a",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 42,
+          "images": 54,
+          "videos": 0,
+          "svgs": 38,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5423,
+          "domNodes": 982,
+          "domContentLoadedMs": 260,
+          "loadMs": 444
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 46
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Talkwalker Developer Portal | Talkwalker Developer Portal",
+      "url": "https://developer.talkwalker.com/",
+      "screenshot": "shots/talkwalker/step-4.webp",
+      "textFile": "data/captures/talkwalker/page-4.txt",
+      "elapsedMs": 27477,
+      "clicks": 0,
+      "via": "nav: Developer portal",
+      "headings": [
+        "h1: Talkwalker Developer Portal",
+        "h3: Getting Started",
+        "h3: I want to export data from Talkwalker",
+        "h3: I want to monitor new mentions",
+        "h3: I want to import my content into Talkwalker",
+        "h3: I want to manage my projects from my platform",
+        "h3: I want to use Talkwalker AI services"
+      ],
+      "ctas": [
+        "Getting started",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Description will go into a meta tag in <head />",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Roboto",
+            "body": "Roboto",
+            "distinct": [
+              "Roboto"
+            ]
+          },
+          "h1Px": 42,
+          "bodyPx": 18,
+          "bodyLineHeight": "29.7px",
+          "backgrounds": [
+            "#e7edf6",
+            "#002171",
+            "#ffffff",
+            "#5472d3"
+          ],
+          "accents": [],
+          "textColor": "#e7edf6",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 7,
+          "videos": 0,
+          "svgs": 2,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1143,
+          "domNodes": 187,
+          "domContentLoadedMs": 1400,
+          "loadMs": 1979
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 21
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Social Listening by Talkwalker",
+      "url": "https://www.talkwalker.com/products/social-listening",
+      "screenshot": "shots/talkwalker/step-5.webp",
+      "textFile": "data/captures/talkwalker/page-5.txt",
+      "elapsedMs": 33187,
+      "clicks": 0,
+      "via": "nav: Social listening",
+      "headings": [
+        "h1: Stay relevant and drive impact with Talkwalker social listening",
+        "h2: Social listening software is ideal for:",
+        "h2: Never miss a thing with the broadest social listening coverage on the market",
+        "h3: 30 social networks",
+        "h3: 150+ million websites",
+        "h3: Videos, images, and podcasts",
+        "h2: Hop on viral trends way before your competitors",
+        "h2: Protect and improve your reputation",
+        "h2: Adapt as fast as your audience demands",
+        "h2: Inform your strategy with insights backed by solid data",
+        "h2: Deep social listening, minus the manual reporting labor",
+        "h3: Global multi-channel coverage",
+        "h3: AI chat and answers",
+        "h3: Visual listening",
+        "h3: Customizable dashboards",
+        "h3: Real-time alerts",
+        "h3: Conversation clusters",
+        "h3: Sentiment analysis",
+        "h3: AI summaries",
+        "h3: Virality maps",
+        "h2: Frequently asked questions",
+        "h1: Book a free demo",
+        "h2: Fill out the form to get your personal demo from our social experts",
+        "h3: Products",
+        "h3: Solutions",
+        "h3: Resources",
+        "h3: About",
+        "h3: Must read"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Build insights on your consumers with Talkwalker's next generation social listening. Easy to use, first-class support, and forward-thinking feature releases.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Montserrat",
+            "distinct": [
+              "Montserrat"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "25.6px",
+          "backgrounds": [
+            "#f2f4f5",
+            "#ffffff",
+            "#012b3a",
+            "#fbf9ff"
+          ],
+          "accents": [
+            "#1f60c9"
+          ],
+          "textColor": "#012b3a",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 42,
+          "images": 57,
+          "videos": 0,
+          "svgs": 35,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7926,
+          "domNodes": 1547,
+          "domContentLoadedMs": 326,
+          "loadMs": 1006
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 49
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Why us",
+      "href": "https://www.talkwalker.com/why-talkwalker",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Social listening",
+      "href": "https://www.talkwalker.com/products/social-listening",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Media monitoring",
+      "href": "https://www.talkwalker.com/products/media-monitoring",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Social benchmarking",
+      "href": "https://www.talkwalker.com/products/social-benchmarking",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Audience insights",
+      "href": "https://www.talkwalker.com/products/audience-insights",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Customer feedback analytics",
+      "href": "https://www.talkwalker.com/products/customer-feedback-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Social content ratings",
+      "href": "https://www.talkwalker.com/social-content-ratings",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Marketplace",
+      "href": "https://www.talkwalker.com/marketplace",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Data coverage",
+      "href": "https://www.talkwalker.com/products/data",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Consumer goods",
+      "href": "https://www.talkwalker.com/solutions/consumer-goods",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Pharmaceuticals healthcare",
+      "href": "https://www.talkwalker.com/solutions/pharmaceuticals-healthcare",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Sports",
+      "href": "https://www.talkwalker.com/solutions/sports",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Media",
+      "href": "https://www.talkwalker.com/solutions/media",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Financial services",
+      "href": "https://www.talkwalker.com/solutions/financial-services",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Technology",
+      "href": "https://www.talkwalker.com/solutions/technology",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "PR & comms",
+      "href": "https://www.talkwalker.com/solutions/pr-communication",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Social marketing",
+      "href": "https://www.talkwalker.com/solutions/social-media-managers",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Digital marketing",
+      "href": "https://www.talkwalker.com/solutions/digital-marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Consumer insights",
+      "href": "https://www.talkwalker.com/solutions/consumer-insights",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Customer experience",
+      "href": "https://www.talkwalker.com/solutions/customer-experience",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://www.talkwalker.com/solutions/agencies",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Reputation management",
+      "href": "https://www.talkwalker.com/use-cases/reputation-management",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Crisis management",
+      "href": "https://www.talkwalker.com/use-cases/crisis-management",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Competitive intelligence",
+      "href": "https://www.talkwalker.com/use-cases/competitive-intelligence",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Trend research",
+      "href": "https://www.talkwalker.com/use-cases/trend-research",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Location insights",
+      "href": "https://www.talkwalker.com/products/customer-feedback-analytics/location-insights",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product insights",
+      "href": "https://www.talkwalker.com/use-cases/product-insights",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Resource library",
+      "href": "https://www.talkwalker.com/resources",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.talkwalker.com/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Reports",
+      "href": "https://www.talkwalker.com/resource/reports",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Help center",
+      "href": "https://helpcenter.talkwalker.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Free tools",
+      "href": "https://www.talkwalker.com/free-social-media-monitoring-analytics-tools",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Customer stories",
+      "href": "https://www.talkwalker.com/resources/case-studies",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.talkwalker.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Request a demo",
+      "href": "https://www.talkwalker.com/free-demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Developer portal",
+      "href": "https://developer.talkwalker.com/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Our story",
+      "href": "https://www.talkwalker.com/about-us",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Life @ Talkwalker",
+      "href": "https://www.talkwalker.com/life-at-talkwalker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Newsroom",
+      "href": "https://www.talkwalker.com/news",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://www.talkwalker.com/contact-us",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "The Forrester New Wave™",
+      "href": "https://www.talkwalker.com/blog/forrester-ai-enabled-consumer-intelligence-platforms-leader",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Social media listening guide",
+      "href": "https://www.talkwalker.com/blog/social-media-listening-guide",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Social media analytics guide",
+      "href": "https://www.talkwalker.com/blog/social-media-analytics-guide",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "PR crisis management guide",
+      "href": "https://www.talkwalker.com/blog/pr-crisis-management",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Consumer intelligence guide",
+      "href": "https://www.talkwalker.com/blog/consumer-intelligence-guide",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Best OSINT tools",
+      "href": "https://www.talkwalker.com/blog/best-osint-tools",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Impressum",
+      "href": "https://www.talkwalker.com/impressum",
+      "area": "footer",
+      "kind": "company"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "ws-assets.zoominfo.com",
+      "j.6sc.co",
+      "www.googletagmanager.com",
+      "www.gstatic.com",
+      "edge.fullstory.com",
+      "utt.impactcdn.com",
+      "cdn3.optimizely.com",
+      "js.qualified.com",
+      "cdn.optimizely.com",
+      "www.talkwalker.com",
+      "cdn.cookielaw.org",
+      "googleads.g.doubleclick.net",
+      "www.google.com",
+      "js.zi-scripts.com"
+    ],
+    "signals": [
+      "Next.js",
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "Vercel",
+    "poweredBy": "Next.js"
+  },
+  "sources": [
+    "https://www.talkwalker.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Talkwalker sells social listening and media monitoring to PR, marketing and insights teams, framed as preparedness. The site is mid-rename to \"Lumen by Talkwalker\" as it is brought closer to Hootsuite, and the old name is still in the URL, nav and page titles.",
+        "keyPoints": [
+          "Home h1: \"Monitor everything, so your brand is prepared for anything\".",
+          "Banner: \"Talkwalker is now Lumen by Talkwalker\", with the reassurance \"Same data, same reports, same workflows and integrations.\"",
+          "Solutions by team and need: PR and comms, consumer insights, customer experience, agencies, reputation and crisis management, competitive intelligence, trend research.",
+          "A Forrester New Wave badge is linked from the nav."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A social listening platform with sibling products for benchmarking, audience insights and customer feedback, plus free tools as an entry.",
+        "keyPoints": [
+          "Product nav: social listening, media monitoring, social benchmarking, audience insights, customer feedback analytics, social marketing, digital marketing, location insights, product insights.",
+          "Core plan includes AI features: Wisdom (peak detection, forecasting, AI summaries), AI Agent, LLM Insights (how AI assistants talk about your brand) and IQ Apps.",
+          "Free tools: Free Social Media Search and Lumen by Talkwalker Alerts."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Social listening",
+              "Listen to online conversations as they happen across social networks and the web"
+            ],
+            [
+              "Media monitoring",
+              "Track mentions in media"
+            ],
+            [
+              "Social benchmarking",
+              "Compare performance against competitors"
+            ],
+            [
+              "Free social search and alerts",
+              "Free search of public conversations and emailed brand-mention alerts"
+            ]
+          ]
+        },
+        "gaps": [
+          "Product pages other than social listening were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three plans (Core, Analyze, Business) are laid out with escalating volume, but the page is headed \"Pick your plan to get a custom quote\" and shows no price.",
+        "keyPoints": [
+          "Core: unlimited users, non-sampled results, with Wisdom, AI Agent, LLM Insights and IQ Apps included.",
+          "Analyze (marked \"Most popular\"): 2x non-sampled results volume and 25 additional topics, filters and channels.",
+          "Business: 6x non-sampled results volume, 3x more topics, filters and channels, additional historical data and governance features.",
+          "Every plan comes with the data base: 150 million data sources, 30+ social platforms, 187 languages, 196 countries."
+        ],
+        "gaps": [
+          "No currency price; every \"Select\" button leads to a quote."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A good-better-best ladder where each tier is defined as a multiple of the one below. The multiples are the only price signal shown.",
+        "keyPoints": [
+          "Plan cards say \"Everything in\" the previous plan, plus 2x then 6x volume, so a buyer can compare without a price.",
+          "A \"Most popular\" badge sits on the middle plan.",
+          "All AI features are included from the entry plan, so the upgrade driver is volume and topics, not features.",
+          "Free tools give low-commitment entry before a quote request.",
+          "Merchant tools: dashboards, reports, alerts and pre-built IQ Apps; no catalogue or storefront tools."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A public developer portal with task-based guides, on a Next.js marketing site.",
+        "keyPoints": [
+          "Developer portal sections: Getting Started, Credits / pricing, Access token, API restrictions.",
+          "Tasks: export data, monitor new mentions, import content, manage projects, use AI services such as image detection.",
+          "Marketing site runs on Next.js hosted on Vercel."
+        ],
+        "gaps": [
+          "The API credit pricing page was not opened."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A blue-and-white interface in Montserrat with emoji icons on the home page and rounded buttons.",
+        "keyPoints": [
+          "Measured: Montserrat throughout, accent #1f60c9, buttons radius 8px and 42px high.",
+          "Home page is 5144px tall; pricing 4499px; the header stays fixed.",
+          "Home product headings use emoji as icons."
+        ],
+        "gaps": [
+          "No screenshots were viewed, so layout and mobile were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Leads with product capability, backed by coverage numbers and a customer result.",
+        "keyPoints": [
+          "Home shows a customer result: Bayes Business School maintained 93.7% positive sentiment.",
+          "Social listening page says \"No other listening tool monitors as many sources as Talkwalker.\"",
+          "Nav includes Why us, Our story, Newsroom and an Impressum."
+        ],
+        "gaps": [
+          "Customer stories were not opened."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup path was found. Plan buttons say \"Select\" and the page offers \"Request a custom demo\"; the home page uses \"Request a custom demo\". The free tools page offers \"Try free social search\" and \"Try free alerts\", which were not opened.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Solutions by team and need (PR, crisis management, competitive intelligence).",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product page and developer portal explain capabilities; free tools exist but were not tried.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Three plans with multiples of volume and topics, but no price; every route is a quote.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Nine product areas in the nav plus free tools.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public developer portal with export, import, monitor and AI services guides.",
+      "step": 4
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "\"Prepared for anything\" is broad; the sub-line names listening, monitoring and benchmarking.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "A named customer result (93.7% positive sentiment) alongside \"No other listening tool monitors as many sources\" with no source.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "\"The broadest social listening coverage on the market\" is a claim with no comparison.",
+      "step": 5
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Plan buttons say \"Select\" but lead to a quote, which is a softer promise than the button implies.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Rename to Lumen is explained on the home page, while pricing page text still says Lumen by Talkwalker under the old domain.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three plans, each defined relative to the one below, with a most-popular badge.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free tools, then core plan with AI included, then volume tiers.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Dashboards, alerts and IQ Apps only; no catalogue tools.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A listening platform that sells in plan tiers defined as multiples of volume, with free tools as an entry. A price-less \"Select\" button is the main thing to avoid.",
+    "pros": [
+      "Each plan says \"Everything in\" the one below plus a stated multiple (2x, 6x), so tiers can be compared without a price.",
+      "AI features are in the entry plan, so the upsell is volume, not a feature gate.",
+      "Free search and alerts give a low-commitment way in."
+    ],
+    "cons": [
+      "Buttons say \"Select\" yet lead to a quote.",
+      "No price on a page that asks the visitor to pick a plan.",
+      "Mid-rename: the site is still at talkwalker.com while the product is called Lumen by Talkwalker."
+    ],
+    "howItSells": "Sells coverage and preparedness: a large source count, AI included from the entry plan, a named customer result and a free tool to start.",
+    "copy": [
+      "Define each higher tier as a multiple of the one below.",
+      "Include AI features in the entry plan and upsell on volume."
+    ],
+    "avoid": [
+      "A \"Select\" plan button that opens a quote form.",
+      "Renaming the product on the page while leaving the old name in the domain and nav."
+    ],
+    "tactics": [
+      "anchoring",
+      "authority",
+      "reciprocity"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Plan prices.",
+      "What the free tools ask for.",
+      "How the rename affects the Hootsuite relationship."
+    ],
+    "hypothesis": {
+      "statement": "Changing the plan buttons from \"Select\" to \"Get a quote\" will raise quote-form completion by matching the label to what the button does.",
+      "metric": "Quote-form completions per 1,000 pricing-page visitors",
+      "guardrail": "Bounce rate on the form page",
+      "decisionRule": "Ship if completions rise over two weeks and bounce does not."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A clean ladder with multiples instead of prices; the button labels promise more than they deliver.",
+        "pros": [
+          "Tiers defined as multiples.",
+          "Most-popular badge on the middle plan."
+        ],
+        "cons": [
+          "No price and a misleading \"Select\" label."
+        ]
+      },
+      "design": {
+        "summary": "Consistent blue and Montserrat across pages; not viewed in screenshots.",
+        "pros": [
+          "Same accent and button shape on home and pricing."
+        ],
+        "cons": [
+          "Mobile and states not assessed."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "No other listening tool monitors as many sources as Talkwalker.",
+      "verdict": "unsupported",
+      "step": 5,
+      "evidenceStep": null
+    },
+    {
+      "text": "Same data, same reports, same workflows and integrations.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Pick your plan to get a custom quote",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}

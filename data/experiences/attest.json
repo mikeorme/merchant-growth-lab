@@ -1,0 +1,818 @@
+{
+  "id": "attest",
+  "name": "Attest",
+  "category": "market-research",
+  "url": "https://www.askattest.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-11",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Attest | AI Consumer Insights Engine for B2C Brands",
+      "url": "https://www.askattest.com/",
+      "screenshot": "shots/attest/step-1.webp",
+      "textFile": "data/captures/attest/page-1.txt",
+      "elapsedMs": 7233,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Meet your market in the moment. Know it now.",
+        "h3: Insights your CEO will buy into",
+        "h3: How JCDecaux proved business travel was back on the agenda",
+        "h3: How Reddit uses insights to prove its competitive value",
+        "h3: How U.S. Cotton moved from broad demographics to behavior-based personas",
+        "h3: How Bugaboo optimized the propositions for three new baby strollers",
+        "h3: Solutions for forward-facing brands",
+        "h3: Brand and campaign effectiveness",
+        "h3: Category research",
+        "h3: Product development",
+        "h3: Ad sales pitch",
+        "h3: Retail pitch",
+        "h2: Strategic support from real researchers"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Talk to sales",
+        "Attest Explore",
+        "Contact sales"
+      ],
+      "prices": [],
+      "description": "Join the dots between surveys and AI-moderated interviews with real consumers to make decisions faster, sharper and more valuable.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff"
+          ],
+          "accents": [],
+          "textColor": "#8b8d8d",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 87,
+          "videos": 0,
+          "svgs": 56,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7313,
+          "domNodes": 17213,
+          "domContentLoadedMs": 574,
+          "loadMs": 658
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 51
+        }
+      },
+      "mobileScreenshot": "shots/attest/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Attest Pricing | Transparent Research Costs, No Surprises",
+      "url": "https://www.askattest.com/pricing",
+      "screenshot": "shots/attest/step-2.webp",
+      "textFile": "data/captures/attest/page-2.txt",
+      "elapsedMs": 12936,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Straightforward pricing for predictable research costs",
+        "h2: We believe your time should be spent uncovering high-value insights, not figuring out complex pricing models. With Attest you get clear and transparent pricing based on your research needs.",
+        "h3: Basic",
+        "h3: Standard",
+        "h3: Elite",
+        "h3: Custom",
+        "h3: Frequently asked questions"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Talk to sales",
+        "book a demo",
+        "Attest Explore",
+        "Contact sales"
+      ],
+      "prices": [
+        "up throughout the year when needed, however it’s 10% less cost-effective to do so. We’d ideally aim to"
+      ],
+      "description": "Clear, predictable pricing based on your research needs — no complex models, no hidden costs. Spend your time on insights, not invoices, with Attest.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.99px",
+          "backgrounds": [
+            "#ffffff",
+            "#fbfbfa",
+            "#f5f5f5",
+            "#2d2d2d"
+          ],
+          "accents": [],
+          "textColor": "#6e6f6f",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 38,
+          "videos": 0,
+          "svgs": 9,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4196,
+          "domNodes": 1142,
+          "domContentLoadedMs": 770,
+          "loadMs": 1155
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 43
+        }
+      },
+      "mobileScreenshot": "shots/attest/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Attest Platform | One Connected Consumer Insights Engine",
+      "url": "https://www.askattest.com/platform-features",
+      "screenshot": "shots/attest/step-3.webp",
+      "textFile": "data/captures/attest/page-3.txt",
+      "elapsedMs": 20388,
+      "clicks": 0,
+      "via": "nav: Platform overview",
+      "headings": [
+        "h1: All your insights. Connected.",
+        "h2: One engine for every team and market: tailored research, endless scale, and trustworthy data for answers you can stand behind.",
+        "h3: Your Attest data, live in the tools you already run your business on.",
+        "h3: Our insight engine in action",
+        "h3: An engine built for agile research",
+        "h3: Solutions for forward-facing brands",
+        "h3: Brand and campaign effectiveness",
+        "h3: Category research",
+        "h3: Product development",
+        "h3: Ad sales pitch",
+        "h3: Retail pitch",
+        "h3: Frequently asked questions"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Talk to sales",
+        "Attest Explore",
+        "Contact sales"
+      ],
+      "prices": [],
+      "description": "Stop juggling platforms, agencies and spreadsheets. Surveys, AI interviews and expert support — connected in one insights engine with Attest.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#fbfbfa"
+          ],
+          "accents": [],
+          "textColor": "#2d2d2d",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 62,
+          "videos": 6,
+          "svgs": 54,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7848,
+          "domNodes": 17708,
+          "domContentLoadedMs": 334,
+          "loadMs": 1000
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 47
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "FCA Consumer Duty Research & Compliance Tools | Attest",
+      "url": "https://www.askattest.com/consumer-duty",
+      "screenshot": "shots/attest/step-4.webp",
+      "textFile": "data/captures/attest/page-4.txt",
+      "elapsedMs": 25974,
+      "clicks": 0,
+      "via": "nav: Consumer dutyScoping and new product development",
+      "headings": [
+        "h1: Prove it works for all consumers",
+        "h2: Ensure compliance with FCA Consumer Duty by testing your products, messaging, and propositions with diverse audiences, including vulnerable customers.",
+        "h3: Built for compliance",
+        "h3: Protect every customer",
+        "h3: Introducing your AI co-pilot",
+        "h3: Solutions for forward-facing brands",
+        "h3: Brand and campaign effectiveness",
+        "h3: Category research",
+        "h3: Product development",
+        "h3: Ad sales pitch",
+        "h3: Retail pitch",
+        "h3: Real customers, real results",
+        "h3: How PensionBee created a pension plan loved by 89% of investors",
+        "h3: How Moneybox defined a new brand promise",
+        "h3: Related research",
+        "h3: How to evaluate AI research tools: A smart buyer’s guide",
+        "h3: 2026 UK Consumer trends report",
+        "h3: Frequently asked questions"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Talk to sales",
+        "Attest Explore",
+        "Contact sales"
+      ],
+      "prices": [
+        "es How PensionBee created a pension plan loved by 89% of investors We used evidence from Attest survey"
+      ],
+      "description": "Meet FCA requirements with confidence. Test products and messaging with diverse audiences, including vulnerable customers, at a flat cost.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#fbfbfa",
+            "#2d2d2d"
+          ],
+          "accents": [],
+          "textColor": "#2d2d2d",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 65,
+          "videos": 0,
+          "svgs": 50,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8188,
+          "domNodes": 6369,
+          "domContentLoadedMs": 375,
+          "loadMs": 519
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 52
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "What’s new in the Attest Autumn Wave!",
+      "href": "https://www.askattest.com/blog/attest-news/whats-new-in-the-attest-autumn-wave",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.askattest.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Customers",
+      "href": "https://www.askattest.com/customers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Book a demo",
+      "href": "https://www.askattest.com/book-a-demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Platform overview",
+      "href": "https://www.askattest.com/platform-features",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Data quality",
+      "href": "https://www.askattest.com/data-quality",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Compass",
+      "href": "https://www.askattest.com/compass",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Attest Explore",
+      "href": "https://www.askattest.com/attest-explore",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Attest Measure",
+      "href": "https://www.askattest.com/attest-measure",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Ad sales pitchValidate creative before you pitch",
+      "href": "https://www.askattest.com/ad-sales-pitch",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Brand trackingTrack brand health and performance",
+      "href": "https://www.askattest.com/brand-tracker",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Campaign trackingMonitor performance live",
+      "href": "https://www.askattest.com/campaign-planning-and-tracking",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Concept testingValidate early ideas",
+      "href": "https://www.askattest.com/concept-testing",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Consumer dutyScoping and new product development",
+      "href": "https://www.askattest.com/consumer-duty",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Consumer profilingEvidence good customer outcomes",
+      "href": "https://www.askattest.com/consumer-profiling",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "PR & content pitchTest angles that earn attention",
+      "href": "https://www.askattest.com/pr-and-content-pitch",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Insights",
+      "href": "https://www.askattest.com/insights-teams",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Marketing",
+      "href": "https://www.askattest.com/marketing-teams",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Brand",
+      "href": "https://www.askattest.com/brand-teams",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Product",
+      "href": "https://www.askattest.com/product-teams",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Food & Beverage",
+      "href": "https://www.askattest.com/food-and-beverage",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Media & Entertainment",
+      "href": "https://www.askattest.com/media-and-entertainment",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Financial Services",
+      "href": "https://www.askattest.com/financial-services",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Consumer Goods",
+      "href": "https://www.askattest.com/consumer-goods",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Our research",
+      "href": "https://www.askattest.com/our-research",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.askattest.com/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://www.askattest.com/webinars",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Events",
+      "href": "https://www.askattest.com/events",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Attention Gap AuditNew",
+      "href": "https://www.askattest.com/attention-gap-audit",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "About",
+      "href": "https://www.askattest.com/about",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Careers",
+      "href": "https://careers.askattest.com/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Help center",
+      "href": "https://help.askattest.com/en/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Category research",
+      "href": "https://www.askattest.com/category-research",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Creative testing",
+      "href": "https://www.askattest.com/creative-testing",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Retail pitch",
+      "href": "https://www.askattest.com/retail-pitch",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Press",
+      "href": "https://www.askattest.com/press",
+      "area": "footer",
+      "kind": "company"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "cdn.cookielaw.org",
+      "cdn.mxpnl.com",
+      "cdn.vector.co",
+      "www.googletagmanager.com",
+      "www.askattest.com",
+      "cdn.jsdelivr.net"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.askattest.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Attest positions as an AI consumer insights engine for global consumer brands, with speed, scale and data quality as the three promises. The target is a marketer or insights lead who must persuade senior leaders.",
+        "keyPoints": [
+          "Home h1: \"Meet your market in the moment. Know it now.\"",
+          "Eyebrow: \"AI consumer insights engine for global B2C brands\".",
+          "Section line: \"Insights your CEO will buy into\", framing research as ammunition for internal buy-in.",
+          "Solutions grouped by job: brand and campaign effectiveness, category research, product development, ad sales pitch."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A connected research platform in three parts: quantitative surveys, AI-moderated interviews and an AI assistant for researchers.",
+        "keyPoints": [
+          "A regulatory use case gets its own page: testing products and messaging for FCA Consumer Duty, including vulnerable customers.",
+          "Data is pushed into tools a company already runs.",
+          "Solution pages by task: brand tracking, campaign tracking, concept testing, consumer profiling, PR and content pitch."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Attest Measure",
+              "Quantitative research at speed, scale and rigor"
+            ],
+            [
+              "Attest Explore",
+              "AI-moderated interviews that surface consumers' voices (marked NEW)"
+            ],
+            [
+              "Compass co-pilot",
+              "AI for researchers who are out of time, not insight"
+            ]
+          ]
+        },
+        "gaps": [
+          "Individual solution pages beyond Consumer Duty were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Four subscription tiers sized in credits, with no dollar amounts shown. The page promises predictable cost; the number comes through a demo.",
+        "keyPoints": [
+          "Basic: up to 50,000 credits. Standard: up to 100,000. Elite: up to 200,000. Custom: over 400,000+.",
+          "Credits expire after 12 months and do not roll over.",
+          "Top-ups during the year are 10% less cost-effective.",
+          "No premium for niche audiences: cost per respondent stays constant, though fieldwork time may grow.",
+          "If a survey does not fill, the remaining answers are refunded."
+        ],
+        "gaps": [
+          "No currency price and no credit-to-respondent rate in the captured text."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The offer is sold as a subscription of credits, tiered by number of markets and use cases, with every button leading to a demo. The pricing rules are the interesting merchandising: flat cost for niche audiences, refunds for unfilled surveys.",
+        "keyPoints": [
+          "Tier descriptions match buyer maturity: \"Kickstart your consumer research journey\" (Basic) to \"Always-on insights for continuous learning\" (Elite).",
+          "The use-case ladder is by markets and use cases, not by feature gates.",
+          "\"Book a demo\" sits on every plan card; Custom says \"Talk to sales\".",
+          "Social proof is a stat strip of 150M+ consumers, 59 global markets, 70 languages and a 4.5/5 rating.",
+          "Customers get quantitative surveys and AI-moderated interviews; no catalogue or storefront tools."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A hosted insights engine that exports to other tools, with ISO 27001 and GDPR as stated assurances.",
+        "keyPoints": [
+          "Platform page says data goes \"live in the tools you already run your business on\".",
+          "Panel access comes from partnering with hundreds of panels worldwide.",
+          "Stack: Cloudflare, Google Tag Manager and Mixpanel."
+        ],
+        "gaps": [
+          "No API or developer documentation was found."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A clean white layout set in Inter with a large 56px headline and little color.",
+        "keyPoints": [
+          "Measured: Inter throughout, home and pricing h1 at 56px, white background with light grey and near-black sections.",
+          "Home page is 7313px tall with 87 images; pricing is 4196px.",
+          "The header does not stay fixed."
+        ],
+        "gaps": [
+          "No screenshots were viewed, so layout and mobile were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Case studies with named brands lead the home page, followed by a quality section and a stat strip.",
+        "keyPoints": [
+          "Case studies: JCDecaux, Reddit, U.S. Cotton, Bugaboo and PensionBee (89% of investors loved the pension plan).",
+          "Attest says it offers \"the most transparent quality practices\" and three layers of quality checks on every survey.",
+          "Nav includes About, Press, Customers and a Help center."
+        ],
+        "gaps": [
+          "Leadership and funding were not on the surveyed pages."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup path was found. Every button on home, pricing and platform pages is \"Book a demo\" or \"Talk to sales\"; the capture did not find a signup button. Nothing was submitted.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Solutions are named by job: brand tracking, concept testing, ad sales pitch, Consumer Duty testing.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Platform page describes Measure, Explore and Compass; no product UI in the text.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Credit tiers and rules are shown; no currency price anywhere.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Three products and a regulatory use case.",
+      "step": 3
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "\"Meet your market in the moment\" is vague; the eyebrow \"AI consumer insights engine for global B2C brands\" says what it is.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Named case studies and a stat strip; \"4.5/5\" has no source on the page and \"the only platform\" is asserted.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "\"The only platform that combines speed, scale and support with uncompromising data quality\" is unsupported.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "One route, demo, on every plan card; consistent but no lower-commitment step.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Quality and speed story repeated across pages; little on the company itself.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Tiers explained by credits and buyer maturity, but no price to anchor them.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Annual credit subscription with top-ups and a custom tier; no trial or self-serve entry.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "No catalogue or product merchandising; research tools only.",
+      "step": 3
+    }
+  },
+  "read": {
+    "summary": "A research platform that explains its pricing rules unusually well and hides the price. The credits model and the flat-cost-for-niche-audiences promise are copyable; the demo-only route is not for small buyers.",
+    "pros": [
+      "The pricing FAQ states the awkward rules: expiry, top-up penalty, refund for unfilled surveys.",
+      "A flat cost per respondent for niche audiences removes a common surprise charge.",
+      "Case studies are named and carry a stated result."
+    ],
+    "cons": [
+      "No currency amount appears on the pricing page.",
+      "Every plan card ends in a demo request.",
+      "\"The only platform\" and \"4.5/5\" are unsupported on the page."
+    ],
+    "howItSells": "Sells confidence for internal sign-off: named brands, quality claims, a stat strip and a promise of predictable cost, then a demo.",
+    "copy": [
+      "State the expiry, top-up and refund rules in plain words on the pricing page.",
+      "Promise a flat cost for hard-to-reach audiences and name the tradeoff (longer fieldwork)."
+    ],
+    "avoid": [
+      "A pricing page headed \"clear and transparent\" that shows no price.",
+      "\"The only platform\" with no comparison behind it."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Currency price of a credit and of a respondent.",
+      "Whether any self-serve or trial route exists.",
+      "How a demo is qualified."
+    ],
+    "hypothesis": {
+      "statement": "Showing an example project cost in credits, with the equivalent price, on the Basic card will raise demo requests from small teams who now leave unsure of cost.",
+      "metric": "Demo requests per 1,000 pricing-page visits",
+      "guardrail": "Qualified demo rate",
+      "decisionRule": "Ship if requests rise over two weeks and the qualified rate holds."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Tiers are described well and priced nowhere. The pricing rules do the selling.",
+        "pros": [
+          "Rules on expiry, top-ups and refunds are stated.",
+          "Flat cost for niche audiences."
+        ],
+        "cons": [
+          "No price on any tier."
+        ]
+      },
+      "design": {
+        "summary": "Plain, white and consistent: one typeface, large headline. Not viewed in screenshots.",
+        "pros": [
+          "One type family and the same h1 size on home and pricing."
+        ],
+        "cons": [
+          "Mobile and states not assessed."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Attest is the only platform that combines speed, scale and support with uncompromising data quality.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "At Attest, we don’t charge any premium for reaching more specific audiences",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Every survey goes through three layers of quality checks",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

@@ -1,0 +1,181 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "SurveyMonkey sells itself as the mass-market survey and forms tool that has grown a research, HR and enterprise layer on top. The home page leads with a human-first line and an annual trends report, not a feature.",
+        "keyPoints": [
+          "Home h1: \"Humans still matter. Listen to them.\"",
+          "Nav tagline: \"The world's most popular platform for surveys and forms\".",
+          "Entry points are by use case (employee feedback, customer satisfaction, event feedback, NPS), by role and by industry, including Consumer Goods."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One core survey and forms product, an AI layer, a paid respondent panel and three adjacent products listed in the nav.",
+        "keyPoints": [
+          "AI features include survey import, a question and answer helper, a theme generator, a survey score and text analysis.",
+          "A library of 400+ templates gives non-experts a starting survey.",
+          "Integrations: 200+ apps, with Salesforce named on the Enterprise page."
+        ],
+        "table": {
+          "columns": ["Product", "What it does"],
+          "rows": [
+            ["Surveys and Online Forms", "Build surveys and forms, collect RSVPs and payments"],
+            ["SurveyMonkey Audience", "Buy responses from a panel of 335M+ people in over 130 countries"],
+            ["LaunchPad", "Automated research methods to validate new products and campaigns"],
+            ["Apply", "Application management for grants, scholarships and awards"],
+            ["Wufoo", "Simple form builder for collecting information, payments and more"]
+          ]
+        },
+        "gaps": ["Product Testing and Marketing pages were in the nav but not opened."]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three published plan tiers (Team Advantage, Team Premier, Enterprise), each priced per seat bundle with a response cap. The captured text shows plan contents and the overage rate but no plan price.",
+        "keyPoints": [
+          "Team Advantage: 3+ users, unlimited surveys and questions, 50,000 responses per year.",
+          "Team Premier: 3+ users, 100,000 responses per year, white label branding, advanced logic, phone support.",
+          "Enterprise: 5+ users, custom response limit, SSO, data center choice, premium onboarding.",
+          "Overage is $0.15 per additional response; Audience responses are sold separately.",
+          "Discounts exist for students and educators in the US and UK, and nonprofits may qualify."
+        ],
+        "gaps": ["Monthly or annual plan prices did not appear in the captured text."]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The company packages its own offer as team tiers with a response cap as the upgrade lever, plus a separately sold panel. For customers the merchandising tools are survey templates and brand control, not a storefront.",
+        "keyPoints": [
+          "Plans are a ladder: each tier says \"Everything in\" the one below, then adds branding, logic and governance.",
+          "The response cap and the $0.15 overage charge turn volume into the upsell.",
+          "A separate Audience block on the pricing page sells responses to people who do not have their own list.",
+          "Two plan cards are shown; Enterprise is a sales route.",
+          "Tools for customers: 400+ templates, shared brand assets, premium themes, custom colors and survey URL on Audience projects."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Integration-first rather than developer-first: an app directory and 200+ connectors, with a partner program for resellers and integrators.",
+        "keyPoints": [
+          "Footer links to Developers and an App Directory.",
+          "Partner program has Affiliate, Reseller, Integration and Strategic tracks; affiliates earn up to 20% commission on paid sign-ups.",
+          "Enterprise adds SSO, a US, Canada or EU data center, custom subdomain and Zoom integration."
+        ],
+        "gaps": ["API reference, rate limits and SDKs were not opened."]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A friendly, rounded look: green accent, pill buttons and a large headline, with a sticky header. Customers get brand control from themes up to white label.",
+        "keyPoints": [
+          "Measured: fonts National 2 and Inter, home h1 92px, accent #00bf6f.",
+          "Buttons are fully rounded at 40px high.",
+          "Home page is 6543px tall; pricing is 3248px.",
+          "Brand control scales by plan: shared brand assets, premium themes, then white label."
+        ],
+        "gaps": ["No screenshots were viewed, so layout and mobile were not assessed."]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Leads with scale and original research rather than a founder story. Nav carries Leadership Team, Newsroom and Trust Center.",
+        "keyPoints": [
+          "Annual \"SurveyMonkey Trends 2027\" report is promoted from the home page and pricing menu.",
+          "Home blog items cover AI trust and a CNBC study.",
+          "Copyright line runs from 1999 to 2026."
+        ],
+        "gaps": ["Customer logos and case figures were not on the surveyed pages."]
+      }
+    ]
+  },
+  "signupPath": "\"Sign up free\" opens an Auth0-style page titled \"Create an account\" with a \"Sign up with email\" box and a Next button, plus Google and Apple options. A consent line says that by signing up you agree to the Terms of Use and Privacy Notice and also agree to receive product news and promotions by email. Nothing was entered, so what the next step asks for was not seen.",
+  "signupEnd": "Button: \"Sign up free\". It led to a hosted sign-up page that asks first for an email address only; Google and Apple are alternatives; marketing email consent is bundled into the terms line.",
+  "scores": {
+    "jtbd_fit": { "score": 4, "evidence": "Use-case, role and industry entry points name the job (customer satisfaction, event feedback, NPS).", "step": 1 },
+    "capability_visible": { "score": 3, "evidence": "Features page lists AI and analysis features, but product UI was not shown in the captured text.", "step": 5 },
+    "pricing_transparency": { "score": 3, "evidence": "Plan contents, user minimums, response caps and overage rate are listed; plan prices are not in the captured text.", "step": 2 },
+    "product_breadth": { "score": 4, "evidence": "Surveys, forms, panel, LaunchPad, Apply and Wufoo are all listed in the nav.", "step": 1 },
+    "platform_depth": { "score": 3, "evidence": "200+ integrations, app directory and partner program; no API detail surveyed.", "step": 4 },
+    "friction": { "score": 4, "evidence": "One click to an email-first account page with Google and Apple alternatives.", "step": 6 },
+    "value_prop_clarity": { "score": 3, "evidence": "\"Humans still matter. Listen to them.\" is warm but does not say what the product does; the tagline in the nav does.", "step": 1 },
+    "proof_quality": { "score": 2, "evidence": "Scale claims (335M+ people) are stated without a source; no named customer outcomes on surveyed pages.", "step": 2 },
+    "persuasion_integrity": { "score": 4, "evidence": "No countdowns or scarcity on the surveyed pages; overage fee is shown in a footnote.", "step": 2 },
+    "cta_logic": { "score": 4, "evidence": "\"Sign up free\" is primary and \"Contact Sales\" sits beside it in the header.", "step": 1 },
+    "offer_packaging": { "score": 3, "evidence": "Clear ladder with \"Everything in\" lists, but plan prices are not in the text and the Audience block adds a second pricing model.", "step": 2 },
+    "offer_architecture": { "score": 4, "evidence": "Free signup, two team tiers, an enterprise lane, a pay-per-response panel and a per-response overage form a deliberate ladder.", "step": 2 },
+    "merchant_merch_tools": { "score": 2, "evidence": "Templates, forms with payments and themes exist, but nothing for catalogue or product merchandising.", "step": 5 },
+    "merchant_design_control": { "score": 4, "evidence": "Brand assets, premium themes, theme generator and white label by plan.", "step": 2 }
+  },
+  "read": {
+    "summary": "A mass-market survey tool that moves buyers up through team tiers on response volume and branding, with a paid panel as a second revenue line. Strong on free entry; thin on proof.",
+    "pros": [
+      "Free signup is one click and starts with an email box, with Google and Apple alternatives.",
+      "Each plan says \"Everything in\" the tier below, so the upgrade reason is easy to read.",
+      "The paid panel answers the next problem a survey buyer has: nobody to send it to."
+    ],
+    "cons": [
+      "Scale claims such as 335M+ people carry no source on the page.",
+      "Plan prices were absent from the captured pricing text.",
+      "The signup line bundles marketing email consent into agreement to the terms."
+    ],
+    "howItSells": "Sells ease and familiarity: templates by use case, a free start, then governance and branding at higher tiers.",
+    "copy": [
+      "Use a response cap plus a stated overage rate as the upgrade trigger.",
+      "Sell the audience, not only the tool, so a first-time user is not stuck without respondents."
+    ],
+    "avoid": [
+      "Bundling marketing consent into the terms agreement at signup.",
+      "Unsourced audience-size figures."
+    ],
+    "tactics": ["commitment_ladder", "authority"],
+    "confidence": "low",
+    "unknowns": [
+      "Plan prices.",
+      "What the free plan includes.",
+      "What the account asks for after the email step."
+    ],
+    "hypothesis": {
+      "statement": "Showing the monthly price on each team plan card will raise plan-card clicks to checkout from visitors who now leave to compare elsewhere.",
+      "metric": "Pricing-page to checkout-start rate",
+      "guardrail": "Contact Sales volume",
+      "decisionRule": "Ship if the checkout-start rate rises over two weeks and sales contacts do not fall."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A tidy volume-based ladder with an add-on revenue line. The tiers are easy to read; the price is the missing piece in the captured text.",
+        "pros": ["Each tier is described as everything below plus more.", "Overage rate is stated."],
+        "cons": ["Plan prices were not captured.", "Two pricing models (seats and per-response) share one page."]
+      },
+      "design": {
+        "summary": "Friendly and consistent: green accent, pill buttons, one type pairing. Not viewed in screenshots.",
+        "pros": ["Consistent accent and rounded buttons across home and pricing."],
+        "cons": ["Mobile and states not assessed."]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "The world's most popular platform for surveys and forms",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Reach an audience of 335M+ people in over 130 countries",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Get insights from your target audience in as little as an hour",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ]
+}

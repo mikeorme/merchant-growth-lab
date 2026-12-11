@@ -1,0 +1,1338 @@
+{
+  "id": "glimpse",
+  "name": "Glimpse",
+  "category": "market-research",
+  "url": "https://meetglimpse.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-11",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S872736359%3A1796950803379504&client_id=289630541532-6pgijcgu4pfkg6d2tevrmcr8pilrn22b.apps.googleusercontent.com&include_granted_scopes=true&o2v=2&prompt=consent&redirect_uri=https%3A%2F%2Fmeetglimpse.com%2Fapi%2Fextension%2Fauth%2Fgoogle&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&service=lso&state=%7B%22referral_src%22%3A%22%22%7D&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAP-xqnzlkHW8KBLJodRCgScW0y7NfnA-e2O0Wgider41zL4NcQOaIcXQoUoXYE4VNk3RX877BZ1V-k8uHDUu5wERb7xocG25sISrQ5dpcwInrgLzLG24okk37-jgTt3oEalccCM5hfPhxtNIzJPA70oiO45Xw5wiTQj0aKzInad75AjCAT146v2tsMvmyr8euyIc4aKFMcOpOAkTd71FkLY1XelvmRTgTs_MqQkdKV6r7Yz2lJeKxxBWHZu9zR5tPZyhMv5SeYxW1sORjTxRCSfenG411aRfSPAQOk6kYb6Soh0v8NLry2k7OYzah_8SVBjsGUeF3I_-eVOoz9718jIFlOI63vaE4Fv6ue4eM4oKMQCvqcwO5wxUEG16M_jaCEWLeP1OXwiin3mQMegsEmTmQ6hOZOJ4dSoSm9TrSos_Vvia5stWrQ1LuwiYq2QVLLc28NoE-plwSDBnerJiRvdcgwt9w%26flowName%3DGeneralOAuthFlow%26as%3DS872736359%253A1796950803379504%26client_id%3D289630541532-6pgijcgu4pfkg6d2tevrmcr8pilrn22b.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fmeetglimpse.com&rart=ANgoxcdSbxEq9Ly6FHlSnP42THFP2aIGLvHk2eEesZUvdlYeQ-zJ41fYTrVIyaplQYXpPLSzF9dgozCAuUM6XxN36LZbxTA5O4dYkvhLgFZ-f7ZCSVXK5l0",
+    "clicks": 2,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "Email or phone"
+      },
+      {
+        "type": "select",
+        "label": "hl"
+      }
+    ],
+    "alternatives": [],
+    "submit": [
+      "Next"
+    ],
+    "consent": [
+      "Email or phone Forgot email? Before using this app, you can review meetglimpse.com’s Privacy Policy and Terms of Service. Next Create account",
+      "Email or phone Forgot email? Before using this app, you can review meetglimpse.com’s Privacy Policy and Terms of Service. Next Create account",
+      "Before using this app, you can review meetglimpse.com’s Privacy Policy and Terms of Service."
+    ],
+    "pageHeightPx": 542,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Glimpse - Discover Trends Before They’re Trending",
+      "url": "https://meetglimpse.com/",
+      "screenshot": "shots/glimpse/step-1.webp",
+      "textFile": "data/captures/glimpse/page-1.txt",
+      "elapsedMs": 5376,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Discover trends before they’re trending",
+        "h2: Glimpse is for...",
+        "h3: Discover",
+        "h3: People Also Search",
+        "h3: Search Volume",
+        "h3: Channel Breakdown",
+        "h3: Trend Alerts",
+        "h3: Trajectory + Forecasting",
+        "h2: TRUSTED BY THOUSANDS OF COMPANIES IN 132+ COUNTRIES",
+        "h2: Our data source: The Whole Internet",
+        "h3: Leading Edge",
+        "h3: Massive",
+        "h3: Truthful",
+        "h2: Search data is the most valuable",
+        "h2: Act on Trends Not Fads",
+        "h2: Keep up with the Changing World",
+        "h2: The world's largest trends platform",
+        "h3: Products",
+        "h3: Company",
+        "h3: Trends"
+      ],
+      "ctas": [
+        "Sign Up",
+        "Sign Up IT'S FREE",
+        "Book a demo",
+        "Sign Up It's Free",
+        "Sign up",
+        "Get started",
+        "Books & Publishing"
+      ],
+      "prices": [
+        "oved + See what next year’s trend will look like (95%+ backtested accuracy). Sign Up It's Free View Gl"
+      ],
+      "description": "Stay ahead of the trends. We track every topic across the internet to identify fast-growing and under-the-radar trends.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "SF Pro Display",
+            "body": "SF Pro Text",
+            "distinct": [
+              "SF Pro Text",
+              "SF Pro Display",
+              "Hanuman"
+            ]
+          },
+          "h1Px": 80,
+          "bodyPx": 24,
+          "bodyLineHeight": "32px",
+          "backgrounds": [
+            "#ffffff",
+            "#f2f4f9",
+            "#f7f7f7",
+            "#8dcdd8"
+          ],
+          "accents": [],
+          "textColor": "#667693",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 32,
+          "images": 23,
+          "videos": 0,
+          "svgs": 34,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7911,
+          "domNodes": 820,
+          "domContentLoadedMs": 487,
+          "loadMs": 540
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 125
+        }
+      },
+      "mobileScreenshot": "shots/glimpse/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "Google Trends For Product Research & eCommerce — Glimpse",
+      "url": "https://meetglimpse.com/google-trends/product-research/",
+      "screenshot": "shots/glimpse/step-2.webp",
+      "textFile": "data/captures/glimpse/page-2.txt",
+      "elapsedMs": 11835,
+      "clicks": 0,
+      "via": "nav: Google Trends For Product Research & eCommerce",
+      "headings": [
+        "h3: 01 How to Use Google Trends",
+        "h3: 02 Advantages & Disadvantages",
+        "h3: 03 Accuracy of the Data",
+        "h3: 04 Absolute Number of Searches",
+        "h3: 05 Comparing Terms",
+        "h3: 06 Advanced Boolean Search",
+        "h3: 07 Search Terms vs. Topics",
+        "h3: 08 SEO",
+        "h3: 09 Product Research & eCommerce",
+        "h3: 10 Stock Market Trading & Investing",
+        "h3: 11 Google Trends API",
+        "h3: 12 Downloading & Exporting Data",
+        "h3: 13 How to Cite Google Trends",
+        "h3: 14 Troubleshooting Guide",
+        "h3: 15 Alternative Tools",
+        "h3: 16 Trending Products",
+        "h3: 17 FAQ",
+        "h1: Google Trends For Product Research & eCommerce",
+        "h2: Use case #1: How to find trending products to sell using Google Trends",
+        "h3: Generating subcategories",
+        "h3: How to spot a trend",
+        "h3: Narrowing your search",
+        "h3: Pulling insights on a trending product",
+        "h3: Finding the winning variation of a trending product",
+        "h3: Conclusion to using Google Trends to find a trending product to sell",
+        "h2: Use case #2: Optimize product listings with trending keywords using Google Trends",
+        "h2: Use case #3: Benchmark internal performance",
+        "h2: Use case #4: Manage inventory",
+        "h2: Use case #5: Inform catalog decisions",
+        "h2: How to use Google Trends for Amazon, Etsy, Shopify",
+        "h2: Advantages of Google Trends for eCommerce"
+      ],
+      "ctas": [
+        "Sign Up",
+        "sign up"
+      ],
+      "prices": [
+        "f ~50, up from ~40 in Q3 2023—a growth of roughly 25%. For more precise results, you could download th",
+        "ous years, giving values of 51.85 and 43.79 (or a 19% YoY growth). To make this precise calculation ea",
+        "e, if your luxury watch sales are flat or up only 5% YoY, it indicates you’re underperforming. However",
+        "you’re underperforming. However, if sales are up 50%, it shows you’re outperforming the market and cap",
+        "the inventory, and by then, demand has dropped by 50%. On the flip side, imagine you've been selling c"
+      ],
+      "description": "How to use Google Trends to find trending products, optimize ecommerce listings for SEO, and more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "SF Pro Text",
+            "body": "SF Pro Text",
+            "distinct": [
+              "SF Pro Text"
+            ]
+          },
+          "h1Px": 35,
+          "bodyPx": 18,
+          "bodyLineHeight": "28.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#ecf4ff",
+            "#f0f1f4"
+          ],
+          "accents": [],
+          "textColor": "#292f3b",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 32,
+          "images": 23,
+          "videos": 0,
+          "svgs": 24,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 20583,
+          "domNodes": 730,
+          "domContentLoadedMs": 438,
+          "loadMs": 696
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 80
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Google Trends API with Absolute Search Volume – Glimpse",
+      "url": "https://meetglimpse.com/google-trends-api/",
+      "screenshot": "shots/glimpse/step-3.webp",
+      "textFile": "data/captures/glimpse/page-3.txt",
+      "elapsedMs": 17684,
+      "clicks": 0,
+      "via": "nav: API",
+      "headings": [
+        "h1: Google Trends API with Absolute Search Volume",
+        "h2: Why the Glimpse API?",
+        "h3: Accuracy",
+        "h3: Real-time",
+        "h2: Playground",
+        "h2: Make your first API call",
+        "h2: API Reference",
+        "h3: Interest Over Time",
+        "h3: Search Volume Over Time",
+        "h2: More Information",
+        "h3: Query Parameters",
+        "h3: Products",
+        "h3: Company",
+        "h3: Trends"
+      ],
+      "ctas": [
+        "Sign Up",
+        "Try it out DEMO",
+        "get an API key and try it out",
+        "Try it out in the API Playground",
+        "Books & Publishing"
+      ],
+      "prices": [
+        "delivers the accuracy and reliability trusted by 38% of the Fortune 50. But reliability is only part"
+      ],
+      "description": "Get five years of daily and weekly absolute Google search volume with Glimpse's Google Trends API. Accurate, reliable data built for businesses.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "SF Pro Text",
+            "body": "SF Pro Text",
+            "distinct": [
+              "SF Pro Text"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 18,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#17191e",
+            "#ffffff",
+            "#1e1e1e",
+            "#f0f1f4"
+          ],
+          "accents": [
+            "#3546df"
+          ],
+          "textColor": "#1c2956",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 32,
+          "images": 7,
+          "videos": 0,
+          "svgs": 20,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11904,
+          "domNodes": 2516,
+          "domContentLoadedMs": 264,
+          "loadMs": 416
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 133
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "12 Google Trends Products to Sell in 2026 — Glimpse",
+      "url": "https://meetglimpse.com/google-trends/products/",
+      "screenshot": "shots/glimpse/step-4.webp",
+      "textFile": "data/captures/glimpse/page-4.txt",
+      "elapsedMs": 23476,
+      "clicks": 0,
+      "via": "nav: 12 Google Trends Products to Sell in 2026",
+      "headings": [
+        "h3: 01 How to Use Google Trends",
+        "h3: 02 Advantages & Disadvantages",
+        "h3: 03 Accuracy of the Data",
+        "h3: 04 Absolute Number of Searches",
+        "h3: 05 Comparing Terms",
+        "h3: 06 Advanced Boolean Search",
+        "h3: 07 Search Terms vs. Topics",
+        "h3: 08 SEO",
+        "h3: 09 Product Research & eCommerce",
+        "h3: 10 Stock Market Trading & Investing",
+        "h3: 11 Google Trends API",
+        "h3: 12 Downloading & Exporting Data",
+        "h3: 13 How to Cite Google Trends",
+        "h3: 14 Troubleshooting Guide",
+        "h3: 15 Alternative Tools",
+        "h3: 16 Trending Products",
+        "h3: 17 FAQ",
+        "h1: 12 Google Trends Products to Sell in 2026",
+        "h2: 1. Mouth tape (134% YoY Growth)",
+        "h2: 2. Flat back earrings (65% YoY Growth)",
+        "h2: 3. Glass straw (18% YoY Growth)",
+        "h2: 4. Sauna blanket (8% YoY Growth)",
+        "h2: 5. Sleep bonnet (64% YoY Growth)",
+        "h2: 6. Blue light therapy light (38% YoY Growth)",
+        "h2: 7. Hair repair mask (30% YoY Growth)",
+        "h2: 8. Sleep earbuds (31% YoY Growth)",
+        "h2: 9. Hard water shower filter (20% YoY Growth)",
+        "h2: 10. Hair texture powder (104% YoY Growth)",
+        "h2: 11. Vanity bag (66% YoY Growth)",
+        "h2: 12. Electric pepper grinder (32% YoY Growth)",
+        "h2: How to find trending products on Google Trends"
+      ],
+      "ctas": [
+        "Sign Up",
+        "Try Glimpse"
+      ],
+      "prices": [
+        "for Product Research & eCommerce. 1. Mouth tape (134% YoY Growth) Mouth tape is one of the fastest-gro",
+        "the middle of the night. 2. Flat back earrings (65% YoY Growth) Traditional earrings often have roun",
+        "e is growing as piercings become more common—over 30% of Americans born since the mid-70s have at least",
+        "the mid-70s have at least one, compared to under 10% of those born in the 60s or earlier. Not only thi",
+        "they're often a parent's first choice. And since 14% of the US is under the age of ten, making earring",
+        "getting new customers for life. 3. Glass straw (18% YoY Growth) Drinking straws first became popular",
+        "to over 2x the search volume. 4. Sauna blanket (8% YoY Growth) Not everyone can afford to buy and m",
+        "e top health & wellness trends. 5. Sleep bonnet (64% YoY Growth) As consumers grow more conscious of",
+        "t things done fast. 6. Blue light therapy light (38% YoY Growth) Blue light therapy, a form of light",
+        "saturated, blue light therapy searches are under 5% of red light therapy but growing at a similar rat",
+        "(largely saturated) market. 7. Hair repair mask (30% YoY Growth) Hair repair masks are deep-condition",
+        "e rest of the beauty industry. 8. Sleep earbuds (31% YoY Growth) Sleep earbuds are small, comfortable",
+        "n loud restaurants. 9. Hard water shower filter (20% YoY Growth) While drinking water filters like Br",
+        "in many cities. Given that consumers spend over $10B a year on moisturizing, it’s easy to see why a f",
+        "st in their appearance spend an average of almost $3,800 a year on beauty-related expenses…if you are comb",
+        "nt in your appearance.” 10. Hair texture powder (104% YoY Growth) Hair texture powders and sprays are",
+        "kely to slow down any time soon. 11. Vanity bag (66% YoY Growth) Over 40 million Americans now work h",
+        "use five skincare products daily on average, with 25% using at least five on their evening routines alo",
+        "ing routines alone. 12. Electric pepper grinder (32% YoY Growth) Shifts in the health of a population",
+        "trends. Arthritis diagnoses have increased over 130% worldwide over the past 35 years and are predicte"
+      ],
+      "description": "Discover trending products to sell online in 2026",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "SF Pro Text",
+            "body": "SF Pro Text",
+            "distinct": [
+              "SF Pro Text"
+            ]
+          },
+          "h1Px": 35,
+          "bodyPx": 18,
+          "bodyLineHeight": "28.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#ecf4ff",
+            "#f0f1f4"
+          ],
+          "accents": [],
+          "textColor": "#292f3b",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 32,
+          "images": 13,
+          "videos": 0,
+          "svgs": 24,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11790,
+          "domNodes": 476,
+          "domContentLoadedMs": 195,
+          "loadMs": 714
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 69
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "signup",
+      "title": "Sign up – Glimpse",
+      "url": "https://meetglimpse.com/sign-up/",
+      "screenshot": "shots/glimpse/step-5.webp",
+      "textFile": "data/captures/glimpse/page-5.txt",
+      "elapsedMs": 3007,
+      "clicks": 1,
+      "via": "click: \"Sign Up\"",
+      "headings": [],
+      "ctas": [
+        "Sign up with Google",
+        "Sign up"
+      ],
+      "prices": [],
+      "description": "Supercharge Google Trends with powerful Glimpse data, including related trends, seasonality detection, channel breakdown, longtail keywords, topic map, brand analysis, accurate search volume, and more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "SF Pro Text",
+            "distinct": [
+              "SF Pro Text"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff"
+          ],
+          "accents": [],
+          "textColor": "#b7b7b7",
+          "buttonRadius": "7px",
+          "buttonHeightPx": 56,
+          "images": 2,
+          "videos": 0,
+          "svgs": 7,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 168,
+          "domContentLoadedMs": 30,
+          "loadMs": 33
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 4
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "Your email"
+          }
+        ],
+        "alternatives": [
+          "Sign up with Google"
+        ],
+        "submit": [
+          "Sign up with Google",
+          "Sign up"
+        ],
+        "consent": [
+          "Sign up with Google OR Sign up By signing up, you’re agreeing to our Terms of Use & Privacy Policy Already have an account? Log in"
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Sign in - Google Accounts",
+      "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S872736359%3A1796950803379504&client_id=289630541532-6pgijcgu4pfkg6d2tevrmcr8pilrn22b.apps.googleusercontent.com&include_granted_scopes=true&o2v=2&prompt=consent&redirect_uri=https%3A%2F%2Fmeetglimpse.com%2Fapi%2Fextension%2Fauth%2Fgoogle&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&service=lso&state=%7B%22referral_src%22%3A%22%22%7D&flowName=GeneralOAuthLite&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Flegacy%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAP-xqnzlkHW8KBLJodRCgScW0y7NfnA-e2O0Wgider41zL4NcQOaIcXQoUoXYE4VNk3RX877BZ1V-k8uHDUu5wERb7xocG25sISrQ5dpcwInrgLzLG24okk37-jgTt3oEalccCM5hfPhxtNIzJPA70oiO45Xw5wiTQj0aKzInad75AjCAT146v2tsMvmyr8euyIc4aKFMcOpOAkTd71FkLY1XelvmRTgTs_MqQkdKV6r7Yz2lJeKxxBWHZu9zR5tPZyhMv5SeYxW1sORjTxRCSfenG411aRfSPAQOk6kYb6Soh0v8NLry2k7OYzah_8SVBjsGUeF3I_-eVOoz9718jIFlOI63vaE4Fv6ue4eM4oKMQCvqcwO5wxUEG16M_jaCEWLeP1OXwiin3mQMegsEmTmQ6hOZOJ4dSoSm9TrSos_Vvia5stWrQ1LuwiYq2QVLLc28NoE-plwSDBnerJiRvdcgwt9w%26flowName%3DGeneralOAuthFlow%26as%3DS872736359%253A1796950803379504%26client_id%3D289630541532-6pgijcgu4pfkg6d2tevrmcr8pilrn22b.apps.googleusercontent.com%23&app_domain=https%3A%2F%2Fmeetglimpse.com&rart=ANgoxcdSbxEq9Ly6FHlSnP42THFP2aIGLvHk2eEesZUvdlYeQ-zJ41fYTrVIyaplQYXpPLSzF9dgozCAuUM6XxN36LZbxTA5O4dYkvhLgFZ-f7ZCSVXK5l0",
+      "screenshot": "shots/glimpse/step-6.webp",
+      "textFile": "data/captures/glimpse/page-6.txt",
+      "elapsedMs": 7030,
+      "clicks": 2,
+      "via": "click: \"Sign up with Google\"",
+      "headings": [
+        "h1: Sign in"
+      ],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "arial",
+            "body": "arial",
+            "distinct": [
+              "arial"
+            ]
+          },
+          "h1Px": 24,
+          "bodyPx": 14,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#1a73e8"
+          ],
+          "accents": [
+            "#1a73e8"
+          ],
+          "textColor": "#202124",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 1,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 542,
+          "domNodes": 194,
+          "domContentLoadedMs": 333,
+          "loadMs": 436
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 7
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "Email or phone"
+          },
+          {
+            "type": "select",
+            "label": "hl"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "Next"
+        ],
+        "consent": [
+          "Email or phone Forgot email? Before using this app, you can review meetglimpse.com’s Privacy Policy and Terms of Service. Next Create account",
+          "Email or phone Forgot email? Before using this app, you can review meetglimpse.com’s Privacy Policy and Terms of Service. Next Create account",
+          "Before using this app, you can review meetglimpse.com’s Privacy Policy and Terms of Service."
+        ],
+        "pageHeightPx": 542,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Top Trends",
+      "href": "https://meetglimpse.com/trends/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "API",
+      "href": "https://meetglimpse.com/google-trends-api/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Top Searched",
+      "href": "https://meetglimpse.com/top-searched/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "The 100 Most Searched Things on TikTok in 2026",
+      "href": "https://meetglimpse.com/top-searched/most-searched-things-on-tiktok/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "The 100 Most Asked Questions in 2026",
+      "href": "https://meetglimpse.com/top-searched/most-searched-questions/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Ultimate Guide to Google Trends",
+      "href": "https://meetglimpse.com/google-trends/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Advantages & Disadvantages of Google Trends",
+      "href": "https://meetglimpse.com/google-trends/advantages-disadvantages/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "How Accurate and Reliable Is Google Trends?",
+      "href": "https://meetglimpse.com/google-trends/accuracy/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Advanced Boolean Search in Google Trends",
+      "href": "https://meetglimpse.com/google-trends/advanced-boolean-search/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Google Trends For SEO",
+      "href": "https://meetglimpse.com/google-trends/keyword-research/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Google Trends For Product Research & eCommerce",
+      "href": "https://meetglimpse.com/google-trends/product-research/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Google Trends For Stock Market Trading & Investing",
+      "href": "https://meetglimpse.com/google-trends/stock-trading/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "How to Download & Export Google Trends Data to CSV",
+      "href": "https://meetglimpse.com/google-trends/download-data/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Google Trends Isn’t Working? Troubleshooting Guide",
+      "href": "https://meetglimpse.com/google-trends/not-working/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Top Google Trends Alternatives (2026)",
+      "href": "https://meetglimpse.com/google-trends/alternatives/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "12 Google Trends Products to Sell in 2026",
+      "href": "https://meetglimpse.com/google-trends/products/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Google Trends FAQ",
+      "href": "https://meetglimpse.com/google-trends/faq/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Software Comparison Guides",
+      "href": "https://meetglimpse.com/software-guides/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Google Trends Supercharged",
+      "href": "https://meetglimpse.com/google-trends-supercharged/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Insights",
+      "href": "https://meetglimpse.com/insights/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Extension",
+      "href": "https://meetglimpse.com/sign-up/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "View all categories",
+      "href": "https://meetglimpse.com/trend-category-list/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Beauty",
+      "href": "https://meetglimpse.com/trends/beauty-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Skincare",
+      "href": "https://meetglimpse.com/trends/skincare-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Makeup",
+      "href": "https://meetglimpse.com/trends/makeup-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Perfume & Fragrance",
+      "href": "https://meetglimpse.com/trends/perfume-fragrance-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Hair",
+      "href": "https://meetglimpse.com/trends/hair-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Plastic Surgery",
+      "href": "https://meetglimpse.com/trends/plastic-surgery-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Food & Beverage",
+      "href": "https://meetglimpse.com/trends/food-beverage-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Food",
+      "href": "https://meetglimpse.com/trends/food-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Beverage",
+      "href": "https://meetglimpse.com/trends/beverage-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Coffee",
+      "href": "https://meetglimpse.com/trends/coffee-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Restaurant",
+      "href": "https://meetglimpse.com/trends/restaurant-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Snack",
+      "href": "https://meetglimpse.com/trends/snack-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Alcohol",
+      "href": "https://meetglimpse.com/trends/alcohol-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Wine",
+      "href": "https://meetglimpse.com/trends/wine-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Health & Wellness",
+      "href": "https://meetglimpse.com/trends/health-wellness-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Supplement & Vitamin",
+      "href": "https://meetglimpse.com/trends/supplement-vitamin-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Nutrition",
+      "href": "https://meetglimpse.com/trends/nutrition-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Fitness",
+      "href": "https://meetglimpse.com/trends/fitness-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sleep",
+      "href": "https://meetglimpse.com/trends/sleep-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Mental Health",
+      "href": "https://meetglimpse.com/trends/mental-health-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Healthcare",
+      "href": "https://meetglimpse.com/trends/healthcare-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Personal Care",
+      "href": "https://meetglimpse.com/trends/personal-care-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Diet",
+      "href": "https://meetglimpse.com/trends/diet-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Dental",
+      "href": "https://meetglimpse.com/trends/dental-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Home & Living",
+      "href": "https://meetglimpse.com/trends/home-living-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Kitchen",
+      "href": "https://meetglimpse.com/trends/kitchen-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Home Improvement",
+      "href": "https://meetglimpse.com/trends/home-improvement-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Home Decor",
+      "href": "https://meetglimpse.com/trends/home-decor-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Furniture",
+      "href": "https://meetglimpse.com/trends/furniture-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Pet",
+      "href": "https://meetglimpse.com/trends/pet-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Baby",
+      "href": "https://meetglimpse.com/trends/baby-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Gardening",
+      "href": "https://meetglimpse.com/trends/gardening-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Toy",
+      "href": "https://meetglimpse.com/trends/toy-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Fashion & Apparel",
+      "href": "https://meetglimpse.com/trends/fashion-apparel-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Clothing",
+      "href": "https://meetglimpse.com/trends/clothing-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Jewelry",
+      "href": "https://meetglimpse.com/trends/jewelry-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Shoe",
+      "href": "https://meetglimpse.com/trends/shoe-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Hobbies & Activities",
+      "href": "https://meetglimpse.com/trends/hobbies-activities-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Camping & Hiking",
+      "href": "https://meetglimpse.com/trends/camping-hiking-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sports",
+      "href": "https://meetglimpse.com/trends/sports-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Golf",
+      "href": "https://meetglimpse.com/trends/golf-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Crafting",
+      "href": "https://meetglimpse.com/trends/crafting-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Entertainment & Media",
+      "href": "https://meetglimpse.com/trends/entertainment-media-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Gaming",
+      "href": "https://meetglimpse.com/trends/gaming-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Music & Concerts",
+      "href": "https://meetglimpse.com/trends/music-concerts-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Books & Publishing",
+      "href": "https://meetglimpse.com/trends/books-publishing-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Technology",
+      "href": "https://meetglimpse.com/trends/technology-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI",
+      "href": "https://meetglimpse.com/trends/ai-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Software & Programming",
+      "href": "https://meetglimpse.com/trends/software-development-programming-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Cybersecurity",
+      "href": "https://meetglimpse.com/trends/cybersecurity-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "IT",
+      "href": "https://meetglimpse.com/trends/it-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Digital Transformation",
+      "href": "https://meetglimpse.com/trends/digital-transformation-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Retail",
+      "href": "https://meetglimpse.com/trends/retail-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Ecommerce",
+      "href": "https://meetglimpse.com/trends/ecommerce-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Shopping",
+      "href": "https://meetglimpse.com/trends/shopping-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Finance",
+      "href": "https://meetglimpse.com/trends/finance-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Personal Finance",
+      "href": "https://meetglimpse.com/trends/personal-finance-trends/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Crypto",
+      "href": "https://meetglimpse.com/trends/crypto-trends/",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "scripts.clarity.ms",
+      "meetglimpse.com",
+      "r.wdfl.co",
+      "js.stripe.com",
+      "www.clarity.ms",
+      "plausible.io"
+    ],
+    "signals": [
+      "Nuxt",
+      "Stripe.js"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://meetglimpse.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Glimpse sells trend discovery built on search data: it takes Google Trends' relative index and turns it into absolute search volume, forecasts and alerts. A large content library about Google Trends does most of the acquisition work.",
+        "keyPoints": [
+          "Home h1: \"Discover trends before they’re trending\".",
+          "Pitch line: \"Unlock the power of search data and tap directly into the minds of consumers\".",
+          "Audience spans product teams, marketers, eCommerce sellers and investors; a testimonial from a culinary team lead shows the non-technical user.",
+          "The nav is mostly guides about Google Trends, which makes the product a next step for a reader already using Google Trends."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A web app with six features, a Chrome extension and an API.",
+        "keyPoints": [
+          "Features on the home page: Discover, People Also Search, Search Volume, Channel Breakdown, Trend Alerts, Trajectory + Forecasting.",
+          "Chrome extension listed with a 4.91 rating and 200,000+ users.",
+          "The API covers Interest Over Time and Search Volume Over Time, with five years of daily and weekly absolute volume."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Glimpse web app",
+              "Find rising topics and see search volume, channels, alerts and forecasts"
+            ],
+            [
+              "Chrome extension",
+              "Adds absolute volume to Google Trends pages"
+            ],
+            [
+              "API",
+              "Programmatic access to absolute search volume and interest over time"
+            ]
+          ]
+        },
+        "gaps": [
+          "Pricing and plan pages were not in the survey; feature depth by plan is unknown."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No pricing page was reached. The home page says \"IT'S FREE\" beside Sign Up and also offers a demo.",
+        "keyPoints": [
+          "Free signup is the entry offer.",
+          "\"Book a demo\" and \"Get API Access\" are the routes for larger or technical buyers."
+        ],
+        "gaps": [
+          "No plan, price or free-tier limit was found in the surveyed pages."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Glimpse merchandises its own product through content: guides and a \"12 Google Trends Products to Sell in 2026\" article that doubles as a demonstration. For merchants it is a product-research tool.",
+        "keyPoints": [
+          "The article lists products with year-over-year growth, such as mouth tape at 134% and flat back earrings at 65%, which shows the product's output as content.",
+          "The home page shows a ticker of past trends each marked \"Predicted\", as proof that the forecast works.",
+          "A \"95%+ backtested accuracy\" claim sits next to the forecast feature.",
+          "Free signup is the main button, with a Chrome extension as a second low-commitment entry.",
+          "For merchants it supplies demand signals (search volume, channels, alerts); it has no storefront, catalogue or promotion tools."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "The API page is the most developed part of the site: a playground, a first-call guide and a reference, dated November 4, 2026.",
+        "keyPoints": [
+          "Pitch: other APIs \"often return malformed data\"; Glimpse claims zero malformed responses over the past 10 million API calls.",
+          "Converts Google Trends' relative 0 to 100 index into absolute search-volume estimates.",
+          "Site is built on Nuxt with Stripe.js loaded, so payment is handled in-product.",
+          "Served through Cloudflare; analytics are Plausible and Microsoft Clarity."
+        ],
+        "gaps": [
+          "Rate limits and API pricing were not read."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A light, spacious layout with very large type and a pale teal highlight.",
+        "keyPoints": [
+          "Measured: SF Pro Display and SF Pro Text; home h1 80px and body 24px; buttons radius 6px and 32px high.",
+          "Home page is 7911px tall; the header does not stay fixed.",
+          "Backgrounds are white and light greys with a teal block (#8dcdd8)."
+        ],
+        "gaps": [
+          "No screenshots were viewed, so layout and mobile were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Scale is stated as reach and recognition: \"TRUSTED BY THOUSANDS OF COMPANIES IN 132+ COUNTRIES\", 38% of the Fortune 50 on the API page.",
+        "keyPoints": [
+          "Section titled \"Our data source: The Whole Internet\".",
+          "Testimonials come from named job roles at customers.",
+          "Resources include software comparison guides and a list of Google Trends alternatives."
+        ],
+        "gaps": [
+          "Founders, funding and team were not on the surveyed pages."
+        ]
+      }
+    ]
+  },
+  "signupPath": "\"Sign Up\" on the home page leads to meetglimpse.com/sign-up, a page that shows the Chrome Web Store rating (4.91, 200,000+ users), a \"Sign up with Google\" button, an \"OR\" divider and a \"Sign up\" button, with a line saying that by signing up you agree to the Terms of Use and Privacy Policy. The Google button opens a standard Google sign-in page asking for an email or phone. Nothing was entered, so the fields behind the plain \"Sign up\" button were not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Search volume, alerts and forecasts map to a clear job, finding demand before it peaks; product research page speaks to eCommerce.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Feature list and trend ticker on the home page and an API playground; product UI behind login.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": null,
+      "evidence": "No pricing page was surveyed.",
+      "step": null
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Web app, extension and API.",
+      "step": 3
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "API page with playground, reference and dated update; no SDK or limits read.",
+      "step": 3
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click to a Google-first signup page with an email route.",
+      "step": 5
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "\"Discover trends before they’re trending\" plus a list of six features.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "\"95%+ backtested accuracy\" and \"38% of the Fortune 50\" are stated without a source or method; a trend ticker is shown as proof.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Forecast accuracy and the \"zero malformed responses\" claim are unevidenced on the page.",
+      "step": 3
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Sign Up It's Free is primary; Book a demo and Get API Access serve other buyers.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Scale and data-source story; little about the company.",
+      "step": 1
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Demand and trend signals for deciding what to sell; no catalogue or promotion tools.",
+      "step": 4
+    }
+  },
+  "read": {
+    "summary": "A search-data trend tool that wins attention through guides about Google Trends and a \"products to sell\" article, then offers a free account. The content-as-demo move is the part worth copying.",
+    "pros": [
+      "Guides capture people already using Google Trends and point them at a better version.",
+      "The \"products to sell\" article shows the product's output with growth figures.",
+      "Signup is one click and Google-first, with a Chrome extension as a second entry."
+    ],
+    "cons": [
+      "Accuracy and scale claims have no method or source on the page.",
+      "No pricing was reachable in the survey.",
+      "Free-account limits are unknown."
+    ],
+    "howItSells": "Sells foresight: a ticker of trends it says it predicted, a forecasting feature with a backtest claim, and a free start.",
+    "copy": [
+      "Publish content that shows your product's output, such as a ranked list of rising products.",
+      "Offer a lightweight extension as a second way in."
+    ],
+    "avoid": [
+      "A backtested accuracy number with no method.",
+      "A trend ticker used as proof without showing how the prediction was scored."
+    ],
+    "tactics": [
+      "reciprocity",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Plans and prices.",
+      "What the free account includes.",
+      "How the forecasts were backtested."
+    ],
+    "hypothesis": {
+      "statement": "Adding a free sample of the \"products to sell\" list behind a Google sign-up will raise account creation from eCommerce readers.",
+      "metric": "Article readers who create an account",
+      "guardrail": "Return visits in the first 14 days",
+      "decisionRule": "Ship if account creation rises over two weeks and return visits hold."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Content does the merchandising: guides, a products article and a ticker that stand in for a demo.",
+        "pros": [
+          "The products article shows output with figures.",
+          "Free signup and extension give two entry points."
+        ],
+        "cons": [
+          "No plans or prices were seen."
+        ]
+      },
+      "design": {
+        "summary": "Light and spacious with large type; not viewed in screenshots.",
+        "pros": [
+          "Large headline and plain backgrounds."
+        ],
+        "cons": [
+          "Mobile and states not assessed."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Discover trends before they’re trending",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "TRUSTED BY THOUSANDS OF COMPANIES IN 132+ COUNTRIES",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "With zero malformed responses over the past 10 million API calls",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

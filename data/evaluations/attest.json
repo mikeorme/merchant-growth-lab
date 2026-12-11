@@ -1,0 +1,177 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Attest positions as an AI consumer insights engine for global consumer brands, with speed, scale and data quality as the three promises. The target is a marketer or insights lead who must persuade senior leaders.",
+        "keyPoints": [
+          "Home h1: \"Meet your market in the moment. Know it now.\"",
+          "Eyebrow: \"AI consumer insights engine for global B2C brands\".",
+          "Section line: \"Insights your CEO will buy into\", framing research as ammunition for internal buy-in.",
+          "Solutions grouped by job: brand and campaign effectiveness, category research, product development, ad sales pitch."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A connected research platform in three parts: quantitative surveys, AI-moderated interviews and an AI assistant for researchers.",
+        "keyPoints": [
+          "A regulatory use case gets its own page: testing products and messaging for FCA Consumer Duty, including vulnerable customers.",
+          "Data is pushed into tools a company already runs.",
+          "Solution pages by task: brand tracking, campaign tracking, concept testing, consumer profiling, PR and content pitch."
+        ],
+        "table": {
+          "columns": ["Product", "What it does"],
+          "rows": [
+            ["Attest Measure", "Quantitative research at speed, scale and rigor"],
+            ["Attest Explore", "AI-moderated interviews that surface consumers' voices (marked NEW)"],
+            ["Compass co-pilot", "AI for researchers who are out of time, not insight"]
+          ]
+        },
+        "gaps": ["Individual solution pages beyond Consumer Duty were not opened."]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Four subscription tiers sized in credits, with no dollar amounts shown. The page promises predictable cost; the number comes through a demo.",
+        "keyPoints": [
+          "Basic: up to 50,000 credits. Standard: up to 100,000. Elite: up to 200,000. Custom: over 400,000+.",
+          "Credits expire after 12 months and do not roll over.",
+          "Top-ups during the year are 10% less cost-effective.",
+          "No premium for niche audiences: cost per respondent stays constant, though fieldwork time may grow.",
+          "If a survey does not fill, the remaining answers are refunded."
+        ],
+        "gaps": ["No currency price and no credit-to-respondent rate in the captured text."]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The offer is sold as a subscription of credits, tiered by number of markets and use cases, with every button leading to a demo. The pricing rules are the interesting merchandising: flat cost for niche audiences, refunds for unfilled surveys.",
+        "keyPoints": [
+          "Tier descriptions match buyer maturity: \"Kickstart your consumer research journey\" (Basic) to \"Always-on insights for continuous learning\" (Elite).",
+          "The use-case ladder is by markets and use cases, not by feature gates.",
+          "\"Book a demo\" sits on every plan card; Custom says \"Talk to sales\".",
+          "Social proof is a stat strip of 150M+ consumers, 59 global markets, 70 languages and a 4.5/5 rating.",
+          "Customers get quantitative surveys and AI-moderated interviews; no catalogue or storefront tools."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A hosted insights engine that exports to other tools, with ISO 27001 and GDPR as stated assurances.",
+        "keyPoints": [
+          "Platform page says data goes \"live in the tools you already run your business on\".",
+          "Panel access comes from partnering with hundreds of panels worldwide.",
+          "Stack: Cloudflare, Google Tag Manager and Mixpanel."
+        ],
+        "gaps": ["No API or developer documentation was found."]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A clean white layout set in Inter with a large 56px headline and little color.",
+        "keyPoints": [
+          "Measured: Inter throughout, home and pricing h1 at 56px, white background with light grey and near-black sections.",
+          "Home page is 7313px tall with 87 images; pricing is 4196px.",
+          "The header does not stay fixed."
+        ],
+        "gaps": ["No screenshots were viewed, so layout and mobile were not assessed."]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Case studies with named brands lead the home page, followed by a quality section and a stat strip.",
+        "keyPoints": [
+          "Case studies: JCDecaux, Reddit, U.S. Cotton, Bugaboo and PensionBee (89% of investors loved the pension plan).",
+          "Attest says it offers \"the most transparent quality practices\" and three layers of quality checks on every survey.",
+          "Nav includes About, Press, Customers and a Help center."
+        ],
+        "gaps": ["Leadership and funding were not on the surveyed pages."]
+      }
+    ]
+  },
+  "signupPath": "No signup path was found. Every button on home, pricing and platform pages is \"Book a demo\" or \"Talk to sales\"; the capture did not find a signup button. Nothing was submitted.",
+  "signupEnd": "Buttons seen: \"Book a demo\", \"Talk to sales\". No account form or free trial was reached.",
+  "scores": {
+    "jtbd_fit": { "score": 4, "evidence": "Solutions are named by job: brand tracking, concept testing, ad sales pitch, Consumer Duty testing.", "step": 1 },
+    "capability_visible": { "score": 3, "evidence": "Platform page describes Measure, Explore and Compass; no product UI in the text.", "step": 3 },
+    "pricing_transparency": { "score": 2, "evidence": "Credit tiers and rules are shown; no currency price anywhere.", "step": 2 },
+    "product_breadth": { "score": 3, "evidence": "Three products and a regulatory use case.", "step": 3 },
+    "value_prop_clarity": { "score": 3, "evidence": "\"Meet your market in the moment\" is vague; the eyebrow \"AI consumer insights engine for global B2C brands\" says what it is.", "step": 1 },
+    "proof_quality": { "score": 3, "evidence": "Named case studies and a stat strip; \"4.5/5\" has no source on the page and \"the only platform\" is asserted.", "step": 1 },
+    "persuasion_integrity": { "score": 3, "evidence": "\"The only platform that combines speed, scale and support with uncompromising data quality\" is unsupported.", "step": 1 },
+    "cta_logic": { "score": 3, "evidence": "One route, demo, on every plan card; consistent but no lower-commitment step.", "step": 2 },
+    "company_narrative": { "score": 3, "evidence": "Quality and speed story repeated across pages; little on the company itself.", "step": 1 },
+    "offer_packaging": { "score": 3, "evidence": "Tiers explained by credits and buyer maturity, but no price to anchor them.", "step": 2 },
+    "offer_architecture": { "score": 3, "evidence": "Annual credit subscription with top-ups and a custom tier; no trial or self-serve entry.", "step": 2 },
+    "merchant_merch_tools": { "score": 2, "evidence": "No catalogue or product merchandising; research tools only.", "step": 3 }
+  },
+  "read": {
+    "summary": "A research platform that explains its pricing rules unusually well and hides the price. The credits model and the flat-cost-for-niche-audiences promise are copyable; the demo-only route is not for small buyers.",
+    "pros": [
+      "The pricing FAQ states the awkward rules: expiry, top-up penalty, refund for unfilled surveys.",
+      "A flat cost per respondent for niche audiences removes a common surprise charge.",
+      "Case studies are named and carry a stated result."
+    ],
+    "cons": [
+      "No currency amount appears on the pricing page.",
+      "Every plan card ends in a demo request.",
+      "\"The only platform\" and \"4.5/5\" are unsupported on the page."
+    ],
+    "howItSells": "Sells confidence for internal sign-off: named brands, quality claims, a stat strip and a promise of predictable cost, then a demo.",
+    "copy": [
+      "State the expiry, top-up and refund rules in plain words on the pricing page.",
+      "Promise a flat cost for hard-to-reach audiences and name the tradeoff (longer fieldwork)."
+    ],
+    "avoid": [
+      "A pricing page headed \"clear and transparent\" that shows no price.",
+      "\"The only platform\" with no comparison behind it."
+    ],
+    "tactics": ["authority", "social_proof"],
+    "confidence": "low",
+    "unknowns": [
+      "Currency price of a credit and of a respondent.",
+      "Whether any self-serve or trial route exists.",
+      "How a demo is qualified."
+    ],
+    "hypothesis": {
+      "statement": "Showing an example project cost in credits, with the equivalent price, on the Basic card will raise demo requests from small teams who now leave unsure of cost.",
+      "metric": "Demo requests per 1,000 pricing-page visits",
+      "guardrail": "Qualified demo rate",
+      "decisionRule": "Ship if requests rise over two weeks and the qualified rate holds."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Tiers are described well and priced nowhere. The pricing rules do the selling.",
+        "pros": ["Rules on expiry, top-ups and refunds are stated.", "Flat cost for niche audiences."],
+        "cons": ["No price on any tier."]
+      },
+      "design": {
+        "summary": "Plain, white and consistent: one typeface, large headline. Not viewed in screenshots.",
+        "pros": ["One type family and the same h1 size on home and pricing."],
+        "cons": ["Mobile and states not assessed."]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Attest is the only platform that combines speed, scale and support with uncompromising data quality.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "At Attest, we don’t charge any premium for reaching more specific audiences",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Every survey goes through three layers of quality checks",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ]
+}

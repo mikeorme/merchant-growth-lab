@@ -1,0 +1,1255 @@
+{
+  "id": "surveymonkey",
+  "name": "SurveyMonkey",
+  "category": "market-research",
+  "url": "https://www.surveymonkey.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-11",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "email-capture",
+    "url": "https://auth-us.surveymonkey.com/login?state=hKFo2SB5Wi1kbW9TYVhQSHBHeG1zS3Y4MVRhYUp6VHdhN1F2YqFupWxvZ2luo3RpZNkgWU0xTEp1dzJOZEVRd2pIZzlsbkVadWlqLU1obEJ5M06jY2lk2SBzQTM0RFVtUUE0RUlySkM3cTlRdVBDZjFUNzc4QmZMdg&client=sA34DUmQA4EIrJC7q9QuPCf1T778BfLv&protocol=oauth2&prompt=login&scope=openid%20profile%20email&redirect_uri=https%3A%2F%2Fwww.surveymonkey.com%2Flogin%2Fcallback&ut_source=homepage&ut_source3=desktop-header-cta&ui_locales=en&sm.amp_did=df4160a0-c7ba-4528-8f36-e1d03fa05095&sm.amp_sid=1796950604318&sm.show=sign-up&sm.locale=en&sm.country=US&sm.subdomain=www&sm.social_popup=false&response_type=code&response_mode=query&nonce=LmpZcnVFQVBIaVNMcHlBRTBHbFNPemhZNEZWRVRST1daU2xNc0FnTXlpWA%3D%3D&code_challenge=MTAUHfuKl_h9efrCgGSO3_DLBtICLjzvl5tnjvApoiQ&code_challenge_method=S256&auth0Client=eyJuYW1lIjoiYXV0aDAtc3BhLWpzIiwidmVyc2lvbiI6IjIuMC4xIn0%3D#/sign-up",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "email",
+        "label": "Sign up with email"
+      }
+    ],
+    "alternatives": [
+      "Sign up with Google",
+      "Sign up with Apple"
+    ],
+    "submit": [
+      "Continue",
+      "Next"
+    ],
+    "consent": [
+      "We value your privacy",
+      "We value your privacy"
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "SurveyMonkey: The World’s Most Popular Survey Platform",
+      "url": "https://www.surveymonkey.com/",
+      "screenshot": "shots/surveymonkey/step-1.webp",
+      "textFile": "data/captures/surveymonkey/page-1.txt",
+      "elapsedMs": 7997,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Humans still matter. Listen to them.",
+        "h3: SurveyMonkey Trends 2027",
+        "h2: Powering smarter decisions across your business",
+        "h3: Build a high performing team",
+        "h3: Turn employee feedback into a thriving workplace",
+        "h2: Insights to fuel your curiosity",
+        "h3: How SurveyMonkey is building AI you can trust",
+        "h3: CNBC and SurveyMonkey explore the American Dream",
+        "h3: Inside SurveyMonkey’s biggest product evolution",
+        "h3: Meet SurveyMonkey LaunchPad",
+        "h3: Greyhound increased NPS by 15 points within months",
+        "h3: Noom turned market research into a winning product",
+        "h2: Our commitment to using AI responsibly",
+        "h2: Share your opinion. Earn rewards."
+      ],
+      "ctas": [
+        "RSVP and Contact Information Survey",
+        "Contact Sales",
+        "Sign up free",
+        "Try it out",
+        "Get started free",
+        "Explore solutions",
+        "Learn more",
+        "Explore AI features",
+        "Start earning rewards",
+        "Or, create a survey for free",
+        "Free Tools",
+        "Free Survey Templates",
+        "Sign up"
+      ],
+      "prices": [],
+      "description": "Easily create surveys and forms with AI and templates for employee and customer feedback, market research, event registrations and more. Get started free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "National 2",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "National 2",
+              "Arial"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.6px",
+          "backgrounds": [
+            "#fefdfb",
+            "#f7f5f3",
+            "#f7fafc",
+            "#00bf6f"
+          ],
+          "accents": [
+            "#00bf6f",
+            "#08794a"
+          ],
+          "textColor": "#333e48",
+          "buttonRadius": "1002.63px",
+          "buttonHeightPx": 40,
+          "images": 19,
+          "videos": 0,
+          "svgs": 195,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6543,
+          "domNodes": 3042,
+          "domContentLoadedMs": 698,
+          "loadMs": 2500
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 126
+        }
+      },
+      "mobileScreenshot": "shots/surveymonkey/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "SurveyMonkey Plans and Pricing",
+      "url": "https://www.surveymonkey.com/pricing/",
+      "screenshot": "shots/surveymonkey/step-2.webp",
+      "textFile": "data/captures/surveymonkey/page-2.txt",
+      "elapsedMs": 13931,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Your next decision starts with a question",
+        "h2: Team Advantage",
+        "h2: Team Premier",
+        "h2: Enterprise",
+        "h2: Get survey responses from around the world in minutes with SurveyMonkey Audience"
+      ],
+      "ctas": [
+        "RSVP and Contact Information Survey",
+        "Contact Sales",
+        "Sign up free",
+        "Sign up",
+        "Get a demo",
+        "Facebook"
+      ],
+      "prices": [
+        "ased tagging Zoom integration View all features *$0.15 per additional response. SurveyMonkey Audience responses sold se"
+      ],
+      "description": "Create and publish online surveys in minutes, and view results graphically and in real time. SurveyMonkey provides free online questionnaire and survey software.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "National 2",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "National 2"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.6px",
+          "backgrounds": [
+            "#f7f7f7",
+            "#f7fafc",
+            "#ffffff",
+            "#00bf6f"
+          ],
+          "accents": [
+            "#00bf6f",
+            "#e2bf36"
+          ],
+          "textColor": "#333e48",
+          "buttonRadius": "1002.63px",
+          "buttonHeightPx": 40,
+          "images": 5,
+          "videos": 0,
+          "svgs": 188,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3248,
+          "domNodes": 2274,
+          "domContentLoadedMs": 1099,
+          "loadMs": 1756
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 2,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Do you offer discounts?",
+            "what discounts are available"
+          ],
+          "links": 107
+        }
+      },
+      "mobileScreenshot": "shots/surveymonkey/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Enterprise Survey Software | SurveyMonkey Enterprise",
+      "url": "https://www.surveymonkey.com/product/enterprise/",
+      "screenshot": "shots/surveymonkey/step-3.webp",
+      "textFile": "data/captures/surveymonkey/page-3.txt",
+      "elapsedMs": 22460,
+      "clicks": 0,
+      "via": "nav: Enterprise",
+      "headings": [
+        "h1: The world’s most popular survey platform, scaled for large teams",
+        "h2: The Enterprise advantage: our most powerful capabilities with support to match",
+        "h3: Exclusive features and integrations",
+        "h3: Enhanced platform security",
+        "h3: Unified administration",
+        "h3: Premium support and services",
+        "h2: More features. More collaboration. Still easy to use.",
+        "h3: Customize every detail of your survey and form branding",
+        "h2: Connected to 200+ go-to apps",
+        "h3: Salesforce",
+        "h3: Tableau",
+        "h3: Power BI",
+        "h2: Security and compliance that keeps you in control",
+        "h3: Enterprise-grade security and compliance",
+        "h3: Centralized admin dashboard",
+        "h2: Maximize your ROI with a dedicated team from day one.",
+        "h2: See why teams chose SurveyMonkey Enterprise",
+        "h3: SurveyMonkey gave YES Communities what Qualtrics couldn’t: simplicity and support",
+        "h2: Scale feedback across your organization",
+        "h3: Craft campaigns that deliver",
+        "h3: Understand every customer",
+        "h3: Nurture thriving teams",
+        "h3: Deliver timely market insights",
+        "h3: Empower your org with the right tools",
+        "h2: Talk to our sales team",
+        "h2: Frequently asked questions",
+        "h2: Resources",
+        "h3: Trends report",
+        "h3: Privacy white paper",
+        "h3: Our AI principles",
+        "h3: What’s new at SurveyMonkey"
+      ],
+      "ctas": [
+        "RSVP and Contact Information Survey",
+        "Contact Sales",
+        "Sign up free",
+        "Contact sales",
+        "Watch demo",
+        "Explore security and admin features",
+        "Learn more",
+        "Explore more solutions",
+        "Request a demo",
+        "contact sales",
+        "contact our sales team",
+        "Free Tools",
+        "Free Survey Templates",
+        "Sign up"
+      ],
+      "prices": [],
+      "description": "Powerful enterprise survey software that scales with your organization. Learn why Fortune 500 companies trust SurveyMonkey Enterprise.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "National 2",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "National 2"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.6px",
+          "backgrounds": [
+            "#fefdfb",
+            "#f7f5f3",
+            "#f7fafc",
+            "#00bf6f"
+          ],
+          "accents": [
+            "#00bf6f",
+            "#08794a"
+          ],
+          "textColor": "#333e48",
+          "buttonRadius": "1002.63px",
+          "buttonHeightPx": 40,
+          "images": 64,
+          "videos": 0,
+          "svgs": 161,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10547,
+          "domNodes": 3420,
+          "domContentLoadedMs": 235,
+          "loadMs": 1296
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Do you offer a free trial of your Enterprise plan?"
+          ],
+          "links": 153
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "SurveyMonkey Partnerships | SurveyMonkey",
+      "url": "https://www.surveymonkey.com/mp/partner-program/",
+      "screenshot": "shots/surveymonkey/step-4.webp",
+      "textFile": "data/captures/surveymonkey/page-4.txt",
+      "elapsedMs": 27295,
+      "clicks": 0,
+      "via": "nav: Partnership Programs",
+      "headings": [
+        "h1: Helping our partners scale and support our customers better together",
+        "h2: Partner with SurveyMonkey",
+        "h3: Affiliate",
+        "h3: Reseller",
+        "h3: Integration",
+        "h3: Strategic Partnerships"
+      ],
+      "ctas": [
+        "RSVP and Contact Information Survey",
+        "Contact Sales",
+        "Sign up free",
+        "Free Tools",
+        "Free Survey Templates",
+        "Sign up"
+      ],
+      "prices": [
+        "atform? Join our Affiliate Program and earn up to 20% commission when someone signs up for a paid Surve"
+      ],
+      "description": "With SurveyMonkey’s Partner Program, we make it easier for our partners to build, launch, amplify, and scale together with SurveyMonkey.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "National 2",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "National 2"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.6px",
+          "backgrounds": [
+            "#fefdfb",
+            "#f7f5f3",
+            "#f7fafc",
+            "#00bf6f"
+          ],
+          "accents": [
+            "#00bf6f",
+            "#e2bf36"
+          ],
+          "textColor": "#333e48",
+          "buttonRadius": "1002.63px",
+          "buttonHeightPx": 40,
+          "images": 11,
+          "videos": 0,
+          "svgs": 148,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3768,
+          "domNodes": 2375,
+          "domContentLoadedMs": 207,
+          "loadMs": 1246
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 112
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "SurveyMonkey Features: Explore Tools & Capabilities",
+      "url": "https://www.surveymonkey.com/product/features/",
+      "screenshot": "shots/surveymonkey/step-5.webp",
+      "textFile": "data/captures/surveymonkey/page-5.txt",
+      "elapsedMs": 32930,
+      "clicks": 0,
+      "via": "nav: See more features",
+      "headings": [
+        "h1: SurveyMonkey features",
+        "h2: All the features you need to act with speed and confidence",
+        "h2: Transform your surveys with AI",
+        "h2: Build with AI",
+        "h3: AI-powered survey import",
+        "h3: Question and answer genius",
+        "h3: Survey theme generator",
+        "h3: Survey score",
+        "h3: Analyze with AI",
+        "h3: Text analysis",
+        "h3: Response quality",
+        "h3: AI-powered insights",
+        "h2: Create and customize surveys and forms",
+        "h3: 400+ templates",
+        "h3: Question bank",
+        "h3: 25+ question types",
+        "h3: Question and page skip logic",
+        "h3: Add logo, custom colors, fonts, and themes",
+        "h3: Accept payments",
+        "h3: Custom URL ending",
+        "h3: Multilingual surveys",
+        "h2: Get the responses you need, anywhere",
+        "h2: SurveyMonkey Audience",
+        "h3: Email invitation",
+        "h3: QR code",
+        "h3: Website collector",
+        "h3: Web link",
+        "h3: Social media",
+        "h3: Offline mode",
+        "h2: Increase your team’s efficiency",
+        "h3: Get feedback on surveys and results",
+        "h3: Shared asset library",
+        "h3: Roles and permissions",
+        "h3: Contributor seats",
+        "h3: Divisions",
+        "h3: Smart notifications",
+        "h3: User reports",
+        "h3: Workgroups",
+        "h2: Unlock connected insights that drive action",
+        "h3: Custom reports and charts"
+      ],
+      "ctas": [
+        "RSVP and Contact Information Survey",
+        "Contact Sales",
+        "Sign up free",
+        "Learn more",
+        "Learn More",
+        "Free Tools",
+        "Free Survey Templates",
+        "Sign up"
+      ],
+      "prices": [],
+      "description": "SurveyMonkey features help you create better surveys and forms fast: Build with AI, expert-written templates, global survey panel, automatic insights & more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "National 2",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "National 2"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.6px",
+          "backgrounds": [
+            "#fefdfb",
+            "#f7f5f3",
+            "#f7fafc",
+            "#00bf6f"
+          ],
+          "accents": [
+            "#00bf6f",
+            "#08794a"
+          ],
+          "textColor": "#333e48",
+          "buttonRadius": "1002.63px",
+          "buttonHeightPx": 40,
+          "images": 14,
+          "videos": 0,
+          "svgs": 202,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 13230,
+          "domNodes": 3663,
+          "domContentLoadedMs": 152,
+          "loadMs": 1167
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 180
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "SurveyMonkey - Create an account",
+      "url": "https://auth-us.surveymonkey.com/login?state=hKFo2SB5Wi1kbW9TYVhQSHBHeG1zS3Y4MVRhYUp6VHdhN1F2YqFupWxvZ2luo3RpZNkgWU0xTEp1dzJOZEVRd2pIZzlsbkVadWlqLU1obEJ5M06jY2lk2SBzQTM0RFVtUUE0RUlySkM3cTlRdVBDZjFUNzc4QmZMdg&client=sA34DUmQA4EIrJC7q9QuPCf1T778BfLv&protocol=oauth2&prompt=login&scope=openid%20profile%20email&redirect_uri=https%3A%2F%2Fwww.surveymonkey.com%2Flogin%2Fcallback&ut_source=homepage&ut_source3=desktop-header-cta&ui_locales=en&sm.amp_did=df4160a0-c7ba-4528-8f36-e1d03fa05095&sm.amp_sid=1796950604318&sm.show=sign-up&sm.locale=en&sm.country=US&sm.subdomain=www&sm.social_popup=false&response_type=code&response_mode=query&nonce=LmpZcnVFQVBIaVNMcHlBRTBHbFNPemhZNEZWRVRST1daU2xNc0FnTXlpWA%3D%3D&code_challenge=MTAUHfuKl_h9efrCgGSO3_DLBtICLjzvl5tnjvApoiQ&code_challenge_method=S256&auth0Client=eyJuYW1lIjoiYXV0aDAtc3BhLWpzIiwidmVyc2lvbiI6IjIuMC4xIn0%3D#/sign-up",
+      "screenshot": "shots/surveymonkey/step-6.webp",
+      "textFile": "data/captures/surveymonkey/page-6.txt",
+      "elapsedMs": 3850,
+      "clicks": 1,
+      "via": "click: \"Sign up free\"",
+      "headings": [
+        "h1: Create an account"
+      ],
+      "ctas": [
+        "Sign up with Google",
+        "Sign up with Apple"
+      ],
+      "prices": [],
+      "description": "Login Client",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "National 2",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "National 2"
+            ]
+          },
+          "h1Px": 32,
+          "bodyPx": 14,
+          "bodyLineHeight": "19.6px",
+          "backgrounds": [
+            "#ffffff",
+            "#f7f5f3",
+            "#f7fafc",
+            "#08794a"
+          ],
+          "accents": [
+            "#00bf6f",
+            "#08794a"
+          ],
+          "textColor": "#333e48",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 0,
+          "videos": 0,
+          "svgs": 13,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 252,
+          "domContentLoadedMs": 532,
+          "loadMs": 533
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 8
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "email",
+            "label": "Sign up with email"
+          }
+        ],
+        "alternatives": [
+          "Sign up with Google",
+          "Sign up with Apple"
+        ],
+        "submit": [
+          "Continue",
+          "Next"
+        ],
+        "consent": [
+          "We value your privacy",
+          "We value your privacy"
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Enterprise",
+      "href": "https://www.surveymonkey.com/product/enterprise/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.surveymonkey.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "AICreate surveys in seconds and spot insights fast",
+      "href": "https://www.surveymonkey.com/product/features/ai/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "See more features",
+      "href": "https://www.surveymonkey.com/product/features/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Customer Satisfaction Survey",
+      "href": "https://www.surveymonkey.com/templates/customer-satisfaction-survey-template/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "RSVP and Contact Information Survey",
+      "href": "https://www.surveymonkey.com/templates/rsvp-contact-information-survey-template/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "360-Degree Employee Evaluation Survey",
+      "href": "https://www.surveymonkey.com/templates/360-degree-employee-evaluation-survey-template/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Event Registration Form",
+      "href": "https://www.surveymonkey.com/templates/event-registration-form-template/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "See all 400+ templates",
+      "href": "https://www.surveymonkey.com/templates/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "See more use cases",
+      "href": "https://www.surveymonkey.com/use-cases/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketing",
+      "href": "https://www.surveymonkey.com/roles/marketing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Customer Experience",
+      "href": "https://www.surveymonkey.com/roles/customer-experience/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Human Resources",
+      "href": "https://www.surveymonkey.com/roles/human-resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "IT",
+      "href": "https://www.surveymonkey.com/roles/it/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "See more roles",
+      "href": "https://www.surveymonkey.com/roles/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Technology",
+      "href": "https://www.surveymonkey.com/industries/technology/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Healthcare",
+      "href": "https://www.surveymonkey.com/industries/healthcare/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Professional Services",
+      "href": "https://www.surveymonkey.com/industries/professional-services/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Consumer Goods",
+      "href": "https://www.surveymonkey.com/industries/consumer/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "See more industries",
+      "href": "https://www.surveymonkey.com/industries/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Read the report",
+      "href": "https://www.surveymonkey.com/learn/surveymonkey-trends/?utm_campaign=q426octglobalnbcontent2027trendsreport&utm_medium=web&utm_product=sme&utm_source=surveymonkey&utm_term=resource-nav",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Contact Sales",
+      "href": "https://www.surveymonkey.com/mp/contact-sales/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Sign up free",
+      "href": "https://www.surveymonkey.com/sign-up/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "SurveyMonkey Overview",
+      "href": "https://www.surveymonkey.com/product/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Surveys",
+      "href": "https://www.surveymonkey.com/product/surveys/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Online Forms",
+      "href": "https://www.surveymonkey.com/product/forms/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://www.surveymonkey.com/product/integrations/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "SurveyMonkey LaunchPad",
+      "href": "https://www.surveymonkey.com/product/launchpad/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "SurveyMonkey Apply",
+      "href": "https://apply.surveymonkey.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Employee Engagement",
+      "href": "https://www.surveymonkey.com/templates/employee-engagement-survey-template/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Event Feedback",
+      "href": "https://www.surveymonkey.com/templates/general-event-feedback-survey-template/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Product Testing",
+      "href": "https://www.surveymonkey.com/templates/product-testing-survey-template/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Net Promoter Score (NPS)",
+      "href": "https://www.surveymonkey.com/templates/net-promoter-score-survey-template/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Course Evaluation",
+      "href": "https://www.surveymonkey.com/templates/course-evaluation-survey-template/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Customers",
+      "href": "https://www.surveymonkey.com/customers/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.surveymonkey.com/curiosity/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Free Tools",
+      "href": "https://www.surveymonkey.com/learn/tools/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Trust Center",
+      "href": "https://www.surveymonkey.com/learn/trust-center/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Support",
+      "href": "https://help.surveymonkey.com/en",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Partnership Programs",
+      "href": "https://www.surveymonkey.com/mp/partner-program/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "How to Create Surveys",
+      "href": "https://www.surveymonkey.com/learn/survey-best-practices/how-to-create-surveys/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "AI Survey Generator",
+      "href": "https://www.surveymonkey.com/product/features/ai-survey-generator/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "NPS Calculator",
+      "href": "https://www.surveymonkey.com/learn/customer-feedback/nps-calculator/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Margin of Error Calculator",
+      "href": "https://www.surveymonkey.com/learn/research-and-analysis/margin-of-error-calculator/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Sample Size Calculator",
+      "href": "https://www.surveymonkey.com/learn/research-and-analysis/sample-size-calculator/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "AB Test Significance Calculator",
+      "href": "https://www.surveymonkey.com/learn/research-and-analysis/ab-testing-significance-calculator/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Likert Scale",
+      "href": "https://www.surveymonkey.com/learn/survey-best-practices/likert-scale/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Online Quizzes",
+      "href": "https://www.surveymonkey.com/use-cases/online-quiz/",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Survey Best Practices",
+      "href": "https://www.surveymonkey.com/learn/survey-best-practices/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "SurveyMonkey vs. Google Forms",
+      "href": "https://www.surveymonkey.com/compare/surveymonkey-vs-google-forms/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Leadership Team",
+      "href": "https://www.surveymonkey.com/about/leadership/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Newsroom",
+      "href": "https://www.surveymonkey.com/newsroom/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Vision and Mission",
+      "href": "https://www.surveymonkey.com/about/vision-mission/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Social Impact and Inclusion",
+      "href": "https://www.surveymonkey.com/about/social-impact-inclusion/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Locations",
+      "href": "https://www.surveymonkey.com/about/office-locations/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Imprint",
+      "href": "https://www.surveymonkey.com/about/imprint/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Health Plan Transparency in Coverage",
+      "href": "https://www.surveymonkey.com/about/health-plan-machine-readable-file/",
+      "area": "footer",
+      "kind": "company"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "capi-automation.s3.us-east-2.amazonaws.com",
+      "get.surveymonkey.com",
+      "tr.capterra.com",
+      "www.googletagmanager.com",
+      "bzrcdn.openai.com",
+      "pvdpix.com",
+      "cdn.mgln.ai",
+      "c.amazon-adsystem.com",
+      "www.redditstatic.com",
+      "snap.licdn.com",
+      "connect.facebook.net",
+      "js.hs-banner.com",
+      "js.hs-analytics.net",
+      "bat.bing.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "nginx",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.surveymonkey.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "SurveyMonkey sells itself as the mass-market survey and forms tool that has grown a research, HR and enterprise layer on top. The home page leads with a human-first line and an annual trends report, not a feature.",
+        "keyPoints": [
+          "Home h1: \"Humans still matter. Listen to them.\"",
+          "Nav tagline: \"The world's most popular platform for surveys and forms\".",
+          "Entry points are by use case (employee feedback, customer satisfaction, event feedback, NPS), by role and by industry, including Consumer Goods."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One core survey and forms product, an AI layer, a paid respondent panel and three adjacent products listed in the nav.",
+        "keyPoints": [
+          "AI features include survey import, a question and answer helper, a theme generator, a survey score and text analysis.",
+          "A library of 400+ templates gives non-experts a starting survey.",
+          "Integrations: 200+ apps, with Salesforce named on the Enterprise page."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Surveys and Online Forms",
+              "Build surveys and forms, collect RSVPs and payments"
+            ],
+            [
+              "SurveyMonkey Audience",
+              "Buy responses from a panel of 335M+ people in over 130 countries"
+            ],
+            [
+              "LaunchPad",
+              "Automated research methods to validate new products and campaigns"
+            ],
+            [
+              "Apply",
+              "Application management for grants, scholarships and awards"
+            ],
+            [
+              "Wufoo",
+              "Simple form builder for collecting information, payments and more"
+            ]
+          ]
+        },
+        "gaps": [
+          "Product Testing and Marketing pages were in the nav but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three published plan tiers (Team Advantage, Team Premier, Enterprise), each priced per seat bundle with a response cap. The captured text shows plan contents and the overage rate but no plan price.",
+        "keyPoints": [
+          "Team Advantage: 3+ users, unlimited surveys and questions, 50,000 responses per year.",
+          "Team Premier: 3+ users, 100,000 responses per year, white label branding, advanced logic, phone support.",
+          "Enterprise: 5+ users, custom response limit, SSO, data center choice, premium onboarding.",
+          "Overage is $0.15 per additional response; Audience responses are sold separately.",
+          "Discounts exist for students and educators in the US and UK, and nonprofits may qualify."
+        ],
+        "gaps": [
+          "Monthly or annual plan prices did not appear in the captured text."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The company packages its own offer as team tiers with a response cap as the upgrade lever, plus a separately sold panel. For customers the merchandising tools are survey templates and brand control, not a storefront.",
+        "keyPoints": [
+          "Plans are a ladder: each tier says \"Everything in\" the one below, then adds branding, logic and governance.",
+          "The response cap and the $0.15 overage charge turn volume into the upsell.",
+          "A separate Audience block on the pricing page sells responses to people who do not have their own list.",
+          "Two plan cards are shown; Enterprise is a sales route.",
+          "Tools for customers: 400+ templates, shared brand assets, premium themes, custom colors and survey URL on Audience projects."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Integration-first rather than developer-first: an app directory and 200+ connectors, with a partner program for resellers and integrators.",
+        "keyPoints": [
+          "Footer links to Developers and an App Directory.",
+          "Partner program has Affiliate, Reseller, Integration and Strategic tracks; affiliates earn up to 20% commission on paid sign-ups.",
+          "Enterprise adds SSO, a US, Canada or EU data center, custom subdomain and Zoom integration."
+        ],
+        "gaps": [
+          "API reference, rate limits and SDKs were not opened."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A friendly, rounded look: green accent, pill buttons and a large headline, with a sticky header. Customers get brand control from themes up to white label.",
+        "keyPoints": [
+          "Measured: fonts National 2 and Inter, home h1 92px, accent #00bf6f.",
+          "Buttons are fully rounded at 40px high.",
+          "Home page is 6543px tall; pricing is 3248px.",
+          "Brand control scales by plan: shared brand assets, premium themes, then white label."
+        ],
+        "gaps": [
+          "No screenshots were viewed, so layout and mobile were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Leads with scale and original research rather than a founder story. Nav carries Leadership Team, Newsroom and Trust Center.",
+        "keyPoints": [
+          "Annual \"SurveyMonkey Trends 2027\" report is promoted from the home page and pricing menu.",
+          "Home blog items cover AI trust and a CNBC study.",
+          "Copyright line runs from 1999 to 2026."
+        ],
+        "gaps": [
+          "Customer logos and case figures were not on the surveyed pages."
+        ]
+      }
+    ]
+  },
+  "signupPath": "\"Sign up free\" opens an Auth0-style page titled \"Create an account\" with a \"Sign up with email\" box and a Next button, plus Google and Apple options. A consent line says that by signing up you agree to the Terms of Use and Privacy Notice and also agree to receive product news and promotions by email. Nothing was entered, so what the next step asks for was not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Use-case, role and industry entry points name the job (customer satisfaction, event feedback, NPS).",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Features page lists AI and analysis features, but product UI was not shown in the captured text.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Plan contents, user minimums, response caps and overage rate are listed; plan prices are not in the captured text.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Surveys, forms, panel, LaunchPad, Apply and Wufoo are all listed in the nav.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "200+ integrations, app directory and partner program; no API detail surveyed.",
+      "step": 4
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click to an email-first account page with Google and Apple alternatives.",
+      "step": 6
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "\"Humans still matter. Listen to them.\" is warm but does not say what the product does; the tagline in the nav does.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "Scale claims (335M+ people) are stated without a source; no named customer outcomes on surveyed pages.",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "No countdowns or scarcity on the surveyed pages; overage fee is shown in a footnote.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "\"Sign up free\" is primary and \"Contact Sales\" sits beside it in the header.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Clear ladder with \"Everything in\" lists, but plan prices are not in the text and the Audience block adds a second pricing model.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free signup, two team tiers, an enterprise lane, a pay-per-response panel and a per-response overage form a deliberate ladder.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Templates, forms with payments and themes exist, but nothing for catalogue or product merchandising.",
+      "step": 5
+    },
+    "merchant_design_control": {
+      "score": 4,
+      "evidence": "Brand assets, premium themes, theme generator and white label by plan.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A mass-market survey tool that moves buyers up through team tiers on response volume and branding, with a paid panel as a second revenue line. Strong on free entry; thin on proof.",
+    "pros": [
+      "Free signup is one click and starts with an email box, with Google and Apple alternatives.",
+      "Each plan says \"Everything in\" the tier below, so the upgrade reason is easy to read.",
+      "The paid panel answers the next problem a survey buyer has: nobody to send it to."
+    ],
+    "cons": [
+      "Scale claims such as 335M+ people carry no source on the page.",
+      "Plan prices were absent from the captured pricing text.",
+      "The signup line bundles marketing email consent into agreement to the terms."
+    ],
+    "howItSells": "Sells ease and familiarity: templates by use case, a free start, then governance and branding at higher tiers.",
+    "copy": [
+      "Use a response cap plus a stated overage rate as the upgrade trigger.",
+      "Sell the audience, not only the tool, so a first-time user is not stuck without respondents."
+    ],
+    "avoid": [
+      "Bundling marketing consent into the terms agreement at signup.",
+      "Unsourced audience-size figures."
+    ],
+    "tactics": [
+      "commitment_ladder",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Plan prices.",
+      "What the free plan includes.",
+      "What the account asks for after the email step."
+    ],
+    "hypothesis": {
+      "statement": "Showing the monthly price on each team plan card will raise plan-card clicks to checkout from visitors who now leave to compare elsewhere.",
+      "metric": "Pricing-page to checkout-start rate",
+      "guardrail": "Contact Sales volume",
+      "decisionRule": "Ship if the checkout-start rate rises over two weeks and sales contacts do not fall."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A tidy volume-based ladder with an add-on revenue line. The tiers are easy to read; the price is the missing piece in the captured text.",
+        "pros": [
+          "Each tier is described as everything below plus more.",
+          "Overage rate is stated."
+        ],
+        "cons": [
+          "Plan prices were not captured.",
+          "Two pricing models (seats and per-response) share one page."
+        ]
+      },
+      "design": {
+        "summary": "Friendly and consistent: green accent, pill buttons, one type pairing. Not viewed in screenshots.",
+        "pros": [
+          "Consistent accent and rounded buttons across home and pricing."
+        ],
+        "cons": [
+          "Mobile and states not assessed."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "The world's most popular platform for surveys and forms",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Reach an audience of 335M+ people in over 130 countries",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Get insights from your target audience in as little as an hour",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

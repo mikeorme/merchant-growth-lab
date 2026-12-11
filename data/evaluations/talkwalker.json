@@ -1,0 +1,178 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Talkwalker sells social listening and media monitoring to PR, marketing and insights teams, framed as preparedness. The site is mid-rename to \"Lumen by Talkwalker\" as it is brought closer to Hootsuite, and the old name is still in the URL, nav and page titles.",
+        "keyPoints": [
+          "Home h1: \"Monitor everything, so your brand is prepared for anything\".",
+          "Banner: \"Talkwalker is now Lumen by Talkwalker\", with the reassurance \"Same data, same reports, same workflows and integrations.\"",
+          "Solutions by team and need: PR and comms, consumer insights, customer experience, agencies, reputation and crisis management, competitive intelligence, trend research.",
+          "A Forrester New Wave badge is linked from the nav."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A social listening platform with sibling products for benchmarking, audience insights and customer feedback, plus free tools as an entry.",
+        "keyPoints": [
+          "Product nav: social listening, media monitoring, social benchmarking, audience insights, customer feedback analytics, social marketing, digital marketing, location insights, product insights.",
+          "Core plan includes AI features: Wisdom (peak detection, forecasting, AI summaries), AI Agent, LLM Insights (how AI assistants talk about your brand) and IQ Apps.",
+          "Free tools: Free Social Media Search and Lumen by Talkwalker Alerts."
+        ],
+        "table": {
+          "columns": ["Product", "What it does"],
+          "rows": [
+            ["Social listening", "Listen to online conversations as they happen across social networks and the web"],
+            ["Media monitoring", "Track mentions in media"],
+            ["Social benchmarking", "Compare performance against competitors"],
+            ["Free social search and alerts", "Free search of public conversations and emailed brand-mention alerts"]
+          ]
+        },
+        "gaps": ["Product pages other than social listening were not opened."]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three plans (Core, Analyze, Business) are laid out with escalating volume, but the page is headed \"Pick your plan to get a custom quote\" and shows no price.",
+        "keyPoints": [
+          "Core: unlimited users, non-sampled results, with Wisdom, AI Agent, LLM Insights and IQ Apps included.",
+          "Analyze (marked \"Most popular\"): 2x non-sampled results volume and 25 additional topics, filters and channels.",
+          "Business: 6x non-sampled results volume, 3x more topics, filters and channels, additional historical data and governance features.",
+          "Every plan comes with the data base: 150 million data sources, 30+ social platforms, 187 languages, 196 countries."
+        ],
+        "gaps": ["No currency price; every \"Select\" button leads to a quote."]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A good-better-best ladder where each tier is defined as a multiple of the one below. The multiples are the only price signal shown.",
+        "keyPoints": [
+          "Plan cards say \"Everything in\" the previous plan, plus 2x then 6x volume, so a buyer can compare without a price.",
+          "A \"Most popular\" badge sits on the middle plan.",
+          "All AI features are included from the entry plan, so the upgrade driver is volume and topics, not features.",
+          "Free tools give low-commitment entry before a quote request.",
+          "Merchant tools: dashboards, reports, alerts and pre-built IQ Apps; no catalogue or storefront tools."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A public developer portal with task-based guides, on a Next.js marketing site.",
+        "keyPoints": [
+          "Developer portal sections: Getting Started, Credits / pricing, Access token, API restrictions.",
+          "Tasks: export data, monitor new mentions, import content, manage projects, use AI services such as image detection.",
+          "Marketing site runs on Next.js hosted on Vercel."
+        ],
+        "gaps": ["The API credit pricing page was not opened."]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A blue-and-white interface in Montserrat with emoji icons on the home page and rounded buttons.",
+        "keyPoints": [
+          "Measured: Montserrat throughout, accent #1f60c9, buttons radius 8px and 42px high.",
+          "Home page is 5144px tall; pricing 4499px; the header stays fixed.",
+          "Home product headings use emoji as icons."
+        ],
+        "gaps": ["No screenshots were viewed, so layout and mobile were not assessed."]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Leads with product capability, backed by coverage numbers and a customer result.",
+        "keyPoints": [
+          "Home shows a customer result: Bayes Business School maintained 93.7% positive sentiment.",
+          "Social listening page says \"No other listening tool monitors as many sources as Talkwalker.\"",
+          "Nav includes Why us, Our story, Newsroom and an Impressum."
+        ],
+        "gaps": ["Customer stories were not opened."]
+      }
+    ]
+  },
+  "signupPath": "No signup path was found. Plan buttons say \"Select\" and the page offers \"Request a custom demo\"; the home page uses \"Request a custom demo\". The free tools page offers \"Try free social search\" and \"Try free alerts\", which were not opened.",
+  "signupEnd": "Buttons seen: \"Request a custom demo\", \"Select\", \"Try free social search\", \"Try free alerts\". No account form was reached.",
+  "scores": {
+    "jtbd_fit": { "score": 4, "evidence": "Solutions by team and need (PR, crisis management, competitive intelligence).", "step": 1 },
+    "capability_visible": { "score": 3, "evidence": "Product page and developer portal explain capabilities; free tools exist but were not tried.", "step": 3 },
+    "pricing_transparency": { "score": 2, "evidence": "Three plans with multiples of volume and topics, but no price; every route is a quote.", "step": 2 },
+    "product_breadth": { "score": 4, "evidence": "Nine product areas in the nav plus free tools.", "step": 1 },
+    "platform_depth": { "score": 4, "evidence": "Public developer portal with export, import, monitor and AI services guides.", "step": 4 },
+    "value_prop_clarity": { "score": 3, "evidence": "\"Prepared for anything\" is broad; the sub-line names listening, monitoring and benchmarking.", "step": 1 },
+    "proof_quality": { "score": 3, "evidence": "A named customer result (93.7% positive sentiment) alongside \"No other listening tool monitors as many sources\" with no source.", "step": 1 },
+    "persuasion_integrity": { "score": 3, "evidence": "\"The broadest social listening coverage on the market\" is a claim with no comparison.", "step": 5 },
+    "cta_logic": { "score": 3, "evidence": "Plan buttons say \"Select\" but lead to a quote, which is a softer promise than the button implies.", "step": 2 },
+    "company_narrative": { "score": 3, "evidence": "Rename to Lumen is explained on the home page, while pricing page text still says Lumen by Talkwalker under the old domain.", "step": 1 },
+    "offer_packaging": { "score": 4, "evidence": "Three plans, each defined relative to the one below, with a most-popular badge.", "step": 2 },
+    "offer_architecture": { "score": 4, "evidence": "Free tools, then core plan with AI included, then volume tiers.", "step": 2 },
+    "merchant_merch_tools": { "score": 2, "evidence": "Dashboards, alerts and IQ Apps only; no catalogue tools.", "step": 2 }
+  },
+  "read": {
+    "summary": "A listening platform that sells in plan tiers defined as multiples of volume, with free tools as an entry. A price-less \"Select\" button is the main thing to avoid.",
+    "pros": [
+      "Each plan says \"Everything in\" the one below plus a stated multiple (2x, 6x), so tiers can be compared without a price.",
+      "AI features are in the entry plan, so the upsell is volume, not a feature gate.",
+      "Free search and alerts give a low-commitment way in."
+    ],
+    "cons": [
+      "Buttons say \"Select\" yet lead to a quote.",
+      "No price on a page that asks the visitor to pick a plan.",
+      "Mid-rename: the site is still at talkwalker.com while the product is called Lumen by Talkwalker."
+    ],
+    "howItSells": "Sells coverage and preparedness: a large source count, AI included from the entry plan, a named customer result and a free tool to start.",
+    "copy": [
+      "Define each higher tier as a multiple of the one below.",
+      "Include AI features in the entry plan and upsell on volume."
+    ],
+    "avoid": [
+      "A \"Select\" plan button that opens a quote form.",
+      "Renaming the product on the page while leaving the old name in the domain and nav."
+    ],
+    "tactics": ["anchoring", "authority", "reciprocity"],
+    "confidence": "low",
+    "unknowns": [
+      "Plan prices.",
+      "What the free tools ask for.",
+      "How the rename affects the Hootsuite relationship."
+    ],
+    "hypothesis": {
+      "statement": "Changing the plan buttons from \"Select\" to \"Get a quote\" will raise quote-form completion by matching the label to what the button does.",
+      "metric": "Quote-form completions per 1,000 pricing-page visitors",
+      "guardrail": "Bounce rate on the form page",
+      "decisionRule": "Ship if completions rise over two weeks and bounce does not."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A clean ladder with multiples instead of prices; the button labels promise more than they deliver.",
+        "pros": ["Tiers defined as multiples.", "Most-popular badge on the middle plan."],
+        "cons": ["No price and a misleading \"Select\" label."]
+      },
+      "design": {
+        "summary": "Consistent blue and Montserrat across pages; not viewed in screenshots.",
+        "pros": ["Same accent and button shape on home and pricing."],
+        "cons": ["Mobile and states not assessed."]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "No other listening tool monitors as many sources as Talkwalker.",
+      "verdict": "unsupported",
+      "step": 5,
+      "evidenceStep": null
+    },
+    {
+      "text": "Same data, same reports, same workflows and integrations.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Pick your plan to get a custom quote",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ]
+}

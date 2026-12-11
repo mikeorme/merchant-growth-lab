@@ -1,0 +1,168 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Qualtrics has moved from survey software to an enterprise \"experience management\" platform with AI on top. The pitch is a gap between what people expect and what a company delivers, sold to executives, health systems and governments.",
+        "keyPoints": [
+          "Home h1: \"THE FUTURE OF XM\"; h2: \"Turn insights into trusted outcomes.\"",
+          "Names its audience: \"Enterprises, governments and healthcare run their most sensitive experience programs on Qualtrics.\"",
+          "Entry points are outcomes (increase NPS/CSAT, decrease churn, reduce time to market) and industries (healthcare, financial services, government, education)."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Four experience areas on one platform, each with its own capabilities page, plus a marketplace of integrations, templates and industry solutions.",
+        "keyPoints": [
+          "XM Data & AI is the new platform layer, described as combining 25 years of experience data with human context.",
+          "Healthcare gets named solutions: Rounding, Site of Care, Provider Reviews & Ratings, Magnet Support.",
+          "Demos are gated by area, not by signup."
+        ],
+        "table": {
+          "columns": ["Area", "What it does"],
+          "rows": [
+            ["Customer Experience", "Detect dissatisfaction in surveys and tickets as it arrives, then act or route automatically"],
+            ["Employee Experience", "Engagement, onboarding and exit, 360 development feedback"],
+            ["Strategy and Research", "Product and market research, product innovation"],
+            ["Marketplace", "Instant Insights, integrations, solutions and survey templates, filterable by industry"]
+          ]
+        },
+        "gaps": ["Employee and Research capability pages were not opened."]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price is published. The pricing page is a request form with a short FAQ on what counts as an interaction.",
+        "keyPoints": [
+          "Form asks first name, last name, company, job title, email, phone number and country.",
+          "FAQ headings: what counts as an interaction, how surveys and calls are valued differently, and whether plans vary by industry.",
+          "Page names one plan family: Experience Management Platform."
+        ],
+        "gaps": ["No plan, fee or unit price was found."]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The offer is merchandised as a platform sold by demo and proof. Interaction-based pricing is hinted at in the FAQ but never shown.",
+        "keyPoints": [
+          "Every route ends in \"Request demo\" or \"Request pricing\".",
+          "A product-demo library lets a buyer watch before talking to anyone.",
+          "Home and capability pages stack proof: 30% fewer support tickets, $7M+ ROI from a closed-loop program, 50% lower costs vs traditional research.",
+          "For customers, the Marketplace is the catalogue: solutions, integrations and templates filtered by industry and team."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A marketplace and partner model: integrations, instant-insight solutions and survey templates, some built by partners.",
+        "keyPoints": [
+          "Marketplace filters include Solution Type (Instant Insights, Integration, Solution, Survey Template) and a Created By filter.",
+          "Nav includes Platform and Partners.",
+          "Site scripts include Marketo, Google Tag Manager, StackAdapt, Facebook and LinkedIn pixels."
+        ],
+        "gaps": ["No developer docs or API reference were reached."]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A purple brand on a mix of white, light grey and near-black sections, with pill buttons and long scrolling pages.",
+        "keyPoints": [
+          "Measured: accent #601ae5, pill buttons (radius 999px, 40px high), one in-house font family (qualtrics-text).",
+          "Home page is 9745px tall with 36 images and 251 inline SVGs.",
+          "Home h1 measured at 24px, smaller than the section headlines."
+        ],
+        "gaps": ["No screenshots were viewed, so layout and mobile were not assessed."]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Presented as the category owner with a data moat, and a stream of events and reports. The claims are about scale and data volume.",
+        "keyPoints": [
+          "\"Qualtrics has developed the world's largest database of experience data ever assembled.\"",
+          "Home cites 25 years of experience data.",
+          "Customer outcomes shown with names such as Samsara."
+        ],
+        "gaps": ["Leadership and funding were not on the surveyed pages."]
+      }
+    ]
+  },
+  "signupPath": "No self-serve signup was found. The capture found no signup button; every call to action is \"Request demo\" or \"Request pricing\", and the pricing page is a form asking for name, company, job title, email, phone and country. Nothing was submitted.",
+  "signupEnd": "Buttons seen: \"Request demo\", \"Request pricing\", \"Watch Now\". No account form, Google option or free trial was reached.",
+  "scores": {
+    "jtbd_fit": { "score": 4, "evidence": "Outcomes by team and industry: increase NPS/CSAT, decrease churn, reduce time to market.", "step": 1 },
+    "capability_visible": { "score": 3, "evidence": "A demo library and capability pages show the product, but nothing is usable logged out.", "step": 3 },
+    "pricing_transparency": { "score": 1, "evidence": "Pricing page is a request form; no figure appears.", "step": 2 },
+    "product_breadth": { "score": 4, "evidence": "Customer, employee and strategy areas, plus healthcare solutions and a marketplace.", "step": 4 },
+    "platform_depth": { "score": 3, "evidence": "Marketplace with partner-built solutions and integrations; no API docs surveyed.", "step": 4 },
+    "value_prop_clarity": { "score": 2, "evidence": "\"THE FUTURE OF XM\" and \"Turn insights into trusted outcomes\" lean on category vocabulary; the offer is clearer on the capability page.", "step": 1 },
+    "proof_quality": { "score": 3, "evidence": "Specific outcomes (30% fewer support tickets, $7M+ ROI) with a named customer, but most are unsourced.", "step": 5 },
+    "persuasion_integrity": { "score": 3, "evidence": "\"The most expensive problem in business\" is asserted, not shown.", "step": 1 },
+    "cta_logic": { "score": 3, "evidence": "Demo and pricing requests only; a watch-a-demo step softens it.", "step": 3 },
+    "company_narrative": { "score": 4, "evidence": "Same experience-gap story from home to capability page.", "step": 5 },
+    "offer_packaging": { "score": 2, "evidence": "One plan family named; units (interactions) are asked about in the FAQ but not defined in text.", "step": 2 },
+    "merchant_merch_tools": { "score": 2, "evidence": "Marketplace of templates and solutions; no catalogue or product merchandising.", "step": 4 }
+  },
+  "read": {
+    "summary": "An enterprise platform sold entirely through demos and sales, with proof stacked on every page. Useful as a model of outcome-led positioning and a demo library; a weak model for a small buyer.",
+    "pros": [
+      "A watch-a-demo library gives buyers a product look before a sales conversation.",
+      "Entry points are outcomes and industries, not features.",
+      "Outcome numbers sit next to a named customer."
+    ],
+    "cons": [
+      "No price and no self-serve route.",
+      "Pricing form asks for seven fields, including a phone number, before showing anything.",
+      "Headline vocabulary (XM, XMOS2) needs explaining."
+    ],
+    "howItSells": "Sells an executive problem (the experience gap), then proof of outcomes and a data-scale claim, ending in a demo request.",
+    "copy": [
+      "Offer a demo library so buyers can see the product before a call.",
+      "Pair each outcome number with a named customer."
+    ],
+    "avoid": [
+      "A seven-field pricing form with phone required.",
+      "House acronyms in the headline."
+    ],
+    "tactics": ["authority", "social_proof"],
+    "confidence": "low",
+    "unknowns": [
+      "What an interaction costs.",
+      "Whether any free or trial entry exists.",
+      "How the signup or demo flow continues."
+    ],
+    "hypothesis": {
+      "statement": "Showing a starting price range on the pricing page will cut low-fit demo requests without lowering qualified ones.",
+      "metric": "Qualified demo requests per 1,000 pricing-page visits",
+      "guardrail": "Total demo volume",
+      "decisionRule": "Ship if qualified requests hold over four weeks and sales time per qualified lead falls."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Proof-heavy and demo-led. The offer itself has no visible tiers.",
+        "pros": ["Demo library before the sales call.", "Outcome numbers with a named customer."],
+        "cons": ["No plan or unit price is visible."]
+      },
+      "design": {
+        "summary": "A consistent purple brand with pill buttons; screenshots not viewed.",
+        "pros": ["One accent and one button shape across home and pricing."],
+        "cons": ["Mobile and states not assessed."]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Qualtrics has developed the world's largest database of experience data ever assembled.",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "Enterprises, governments and healthcare run their most sensitive experience programs on Qualtrics.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

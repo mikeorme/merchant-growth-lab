@@ -1,0 +1,175 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Glimpse sells trend discovery built on search data: it takes Google Trends' relative index and turns it into absolute search volume, forecasts and alerts. A large content library about Google Trends does most of the acquisition work.",
+        "keyPoints": [
+          "Home h1: \"Discover trends before they’re trending\".",
+          "Pitch line: \"Unlock the power of search data and tap directly into the minds of consumers\".",
+          "Audience spans product teams, marketers, eCommerce sellers and investors; a testimonial from a culinary team lead shows the non-technical user.",
+          "The nav is mostly guides about Google Trends, which makes the product a next step for a reader already using Google Trends."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A web app with six features, a Chrome extension and an API.",
+        "keyPoints": [
+          "Features on the home page: Discover, People Also Search, Search Volume, Channel Breakdown, Trend Alerts, Trajectory + Forecasting.",
+          "Chrome extension listed with a 4.91 rating and 200,000+ users.",
+          "The API covers Interest Over Time and Search Volume Over Time, with five years of daily and weekly absolute volume."
+        ],
+        "table": {
+          "columns": ["Product", "What it does"],
+          "rows": [
+            ["Glimpse web app", "Find rising topics and see search volume, channels, alerts and forecasts"],
+            ["Chrome extension", "Adds absolute volume to Google Trends pages"],
+            ["API", "Programmatic access to absolute search volume and interest over time"]
+          ]
+        },
+        "gaps": ["Pricing and plan pages were not in the survey; feature depth by plan is unknown."]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No pricing page was reached. The home page says \"IT'S FREE\" beside Sign Up and also offers a demo.",
+        "keyPoints": [
+          "Free signup is the entry offer.",
+          "\"Book a demo\" and \"Get API Access\" are the routes for larger or technical buyers."
+        ],
+        "gaps": ["No plan, price or free-tier limit was found in the surveyed pages."]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Glimpse merchandises its own product through content: guides and a \"12 Google Trends Products to Sell in 2026\" article that doubles as a demonstration. For merchants it is a product-research tool.",
+        "keyPoints": [
+          "The article lists products with year-over-year growth, such as mouth tape at 134% and flat back earrings at 65%, which shows the product's output as content.",
+          "The home page shows a ticker of past trends each marked \"Predicted\", as proof that the forecast works.",
+          "A \"95%+ backtested accuracy\" claim sits next to the forecast feature.",
+          "Free signup is the main button, with a Chrome extension as a second low-commitment entry.",
+          "For merchants it supplies demand signals (search volume, channels, alerts); it has no storefront, catalogue or promotion tools."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "The API page is the most developed part of the site: a playground, a first-call guide and a reference, dated November 4, 2026.",
+        "keyPoints": [
+          "Pitch: other APIs \"often return malformed data\"; Glimpse claims zero malformed responses over the past 10 million API calls.",
+          "Converts Google Trends' relative 0 to 100 index into absolute search-volume estimates.",
+          "Site is built on Nuxt with Stripe.js loaded, so payment is handled in-product.",
+          "Served through Cloudflare; analytics are Plausible and Microsoft Clarity."
+        ],
+        "gaps": ["Rate limits and API pricing were not read."]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A light, spacious layout with very large type and a pale teal highlight.",
+        "keyPoints": [
+          "Measured: SF Pro Display and SF Pro Text; home h1 80px and body 24px; buttons radius 6px and 32px high.",
+          "Home page is 7911px tall; the header does not stay fixed.",
+          "Backgrounds are white and light greys with a teal block (#8dcdd8)."
+        ],
+        "gaps": ["No screenshots were viewed, so layout and mobile were not assessed."]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Scale is stated as reach and recognition: \"TRUSTED BY THOUSANDS OF COMPANIES IN 132+ COUNTRIES\", 38% of the Fortune 50 on the API page.",
+        "keyPoints": [
+          "Section titled \"Our data source: The Whole Internet\".",
+          "Testimonials come from named job roles at customers.",
+          "Resources include software comparison guides and a list of Google Trends alternatives."
+        ],
+        "gaps": ["Founders, funding and team were not on the surveyed pages."]
+      }
+    ]
+  },
+  "signupPath": "\"Sign Up\" on the home page leads to meetglimpse.com/sign-up, a page that shows the Chrome Web Store rating (4.91, 200,000+ users), a \"Sign up with Google\" button, an \"OR\" divider and a \"Sign up\" button, with a line saying that by signing up you agree to the Terms of Use and Privacy Policy. The Google button opens a standard Google sign-in page asking for an email or phone. Nothing was entered, so the fields behind the plain \"Sign up\" button were not seen.",
+  "signupEnd": "Button: \"Sign Up\" (home header and an \"IT'S FREE\" block). Led to an account page with Google as the lead option and an email route beneath it. A Google sign-in page followed when that button was clicked. Not reached: what a free account includes.",
+  "scores": {
+    "jtbd_fit": { "score": 4, "evidence": "Search volume, alerts and forecasts map to a clear job, finding demand before it peaks; product research page speaks to eCommerce.", "step": 1 },
+    "capability_visible": { "score": 3, "evidence": "Feature list and trend ticker on the home page and an API playground; product UI behind login.", "step": 3 },
+    "pricing_transparency": { "score": null, "evidence": "No pricing page was surveyed.", "step": null },
+    "product_breadth": { "score": 3, "evidence": "Web app, extension and API.", "step": 3 },
+    "platform_depth": { "score": 3, "evidence": "API page with playground, reference and dated update; no SDK or limits read.", "step": 3 },
+    "friction": { "score": 4, "evidence": "One click to a Google-first signup page with an email route.", "step": 5 },
+    "value_prop_clarity": { "score": 4, "evidence": "\"Discover trends before they’re trending\" plus a list of six features.", "step": 1 },
+    "proof_quality": { "score": 2, "evidence": "\"95%+ backtested accuracy\" and \"38% of the Fortune 50\" are stated without a source or method; a trend ticker is shown as proof.", "step": 1 },
+    "persuasion_integrity": { "score": 3, "evidence": "Forecast accuracy and the \"zero malformed responses\" claim are unevidenced on the page.", "step": 3 },
+    "cta_logic": { "score": 4, "evidence": "Sign Up It's Free is primary; Book a demo and Get API Access serve other buyers.", "step": 1 },
+    "company_narrative": { "score": 3, "evidence": "Scale and data-source story; little about the company.", "step": 1 },
+    "merchant_merch_tools": { "score": 3, "evidence": "Demand and trend signals for deciding what to sell; no catalogue or promotion tools.", "step": 4 }
+  },
+  "read": {
+    "summary": "A search-data trend tool that wins attention through guides about Google Trends and a \"products to sell\" article, then offers a free account. The content-as-demo move is the part worth copying.",
+    "pros": [
+      "Guides capture people already using Google Trends and point them at a better version.",
+      "The \"products to sell\" article shows the product's output with growth figures.",
+      "Signup is one click and Google-first, with a Chrome extension as a second entry."
+    ],
+    "cons": [
+      "Accuracy and scale claims have no method or source on the page.",
+      "No pricing was reachable in the survey.",
+      "Free-account limits are unknown."
+    ],
+    "howItSells": "Sells foresight: a ticker of trends it says it predicted, a forecasting feature with a backtest claim, and a free start.",
+    "copy": [
+      "Publish content that shows your product's output, such as a ranked list of rising products.",
+      "Offer a lightweight extension as a second way in."
+    ],
+    "avoid": [
+      "A backtested accuracy number with no method.",
+      "A trend ticker used as proof without showing how the prediction was scored."
+    ],
+    "tactics": ["reciprocity", "authority"],
+    "confidence": "low",
+    "unknowns": [
+      "Plans and prices.",
+      "What the free account includes.",
+      "How the forecasts were backtested."
+    ],
+    "hypothesis": {
+      "statement": "Adding a free sample of the \"products to sell\" list behind a Google sign-up will raise account creation from eCommerce readers.",
+      "metric": "Article readers who create an account",
+      "guardrail": "Return visits in the first 14 days",
+      "decisionRule": "Ship if account creation rises over two weeks and return visits hold."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Content does the merchandising: guides, a products article and a ticker that stand in for a demo.",
+        "pros": ["The products article shows output with figures.", "Free signup and extension give two entry points."],
+        "cons": ["No plans or prices were seen."]
+      },
+      "design": {
+        "summary": "Light and spacious with large type; not viewed in screenshots.",
+        "pros": ["Large headline and plain backgrounds."],
+        "cons": ["Mobile and states not assessed."]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Discover trends before they’re trending",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "TRUSTED BY THOUSANDS OF COMPANIES IN 132+ COUNTRIES",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "With zero malformed responses over the past 10 million API calls",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ]
+}

@@ -1,0 +1,1235 @@
+{
+  "id": "usertesting",
+  "name": "UserTesting",
+  "category": "market-research",
+  "url": "https://www.usertesting.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-11",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "pricing",
+    "clicked": "Get started"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "UserTesting Human Insight Platform | Customer Experience Insights",
+      "url": "https://www.usertesting.com/",
+      "screenshot": "shots/usertesting/step-1.webp",
+      "textFile": "data/captures/usertesting/page-1.txt",
+      "elapsedMs": 6506,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h2: Toggle",
+        "h2: Utility",
+        "h2: Sign in",
+        "h2: Main navigation",
+        "h1: When AI can build anything, knowing what to build is everything.",
+        "h2: From question to confident decision — in hours, not weeks",
+        "h3: \"No other solution makes it easier and faster to be customer first, regardless of what we’re building.\"",
+        "h2: Reach the people your decisions depend on",
+        "h3: The network advantage no one else can replicate",
+        "h2: The human insight engine for the enterprise",
+        "h2: Bring customer context into every workflow",
+        "h2: Every team delivers better when they hear from their customers",
+        "h2: Move the needle on the KPIs that you use to run your business",
+        "h2: Why enterprises choose us",
+        "h2: AI is changing what you build and how you build it. UserTesting is what keeps it all honest",
+        "h2: Social",
+        "h2: Quick Links",
+        "h2: Footer"
+      ],
+      "ctas": [
+        "Contact Us",
+        "Book a demo",
+        "Explore the platform",
+        "Facebook",
+        "Industry Reports"
+      ],
+      "prices": [
+        "le on the KPIs that you use to run your business +13% Mobile revenue Walmart increased loyalty and con"
+      ],
+      "description": "Improve digital, product, and customer experience decisions with real human insights from UserTesting’s platform.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Public Sans",
+            "body": "Public Sans",
+            "distinct": [
+              "Public Sans",
+              "Space Mono"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#eef8fb",
+            "#315cfd",
+            "#d7dce2"
+          ],
+          "accents": [
+            "#315cfd"
+          ],
+          "textColor": "#1d1d1d",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 119,
+          "videos": 3,
+          "svgs": 9,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11471,
+          "domNodes": 2785,
+          "domContentLoadedMs": 1026,
+          "loadMs": 1696
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 119
+        }
+      },
+      "mobileScreenshot": "shots/usertesting/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Plans",
+      "url": "https://www.usertesting.com/plans",
+      "screenshot": "shots/usertesting/step-2.webp",
+      "textFile": "data/captures/usertesting/page-2.txt",
+      "elapsedMs": 13183,
+      "clicks": 0,
+      "via": "nav: Pricing plans",
+      "headings": [
+        "h2: Toggle",
+        "h2: Utility",
+        "h2: Sign in",
+        "h2: Main navigation",
+        "h1: The #1 human insights engine for enterprises",
+        "h2: Plans",
+        "h2: Test-based Consumption",
+        "h2: Team-based Unlimited",
+        "h3: Feature comparison grid",
+        "h2: Trusted by the world’s leading enterprises",
+        "h2: Why enterprises choose UserTesting",
+        "h3: Uniquely designed for the demands of the enterprise",
+        "h3: Unlock your customer insight ROI",
+        "h2: Social",
+        "h2: Quick Links",
+        "h2: Footer"
+      ],
+      "ctas": [
+        "Contact Us",
+        "Book a demo",
+        "Get started",
+        "Learn more",
+        "Facebook",
+        "Industry Reports"
+      ],
+      "prices": [],
+      "description": "Compare UserTesting plans and choose the right solution to gather real insights that improve customer experiences.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Public Sans",
+            "body": "Public Sans",
+            "distinct": [
+              "Public Sans",
+              "Space Mono"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#010131",
+            "#315cfd",
+            "#d0e0f7"
+          ],
+          "accents": [
+            "#315cfd"
+          ],
+          "textColor": "#1d1d1d",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 81,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9580,
+          "domNodes": 2673,
+          "domContentLoadedMs": 218,
+          "loadMs": 783
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "POPULAR",
+            "add-on",
+            "included",
+            "coming soon"
+          ],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [],
+          "links": 102
+        }
+      },
+      "mobileScreenshot": "shots/usertesting/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "UserTesting October 2026 Release | AI-Powered Insights",
+      "url": "https://www.usertesting.com/october-product-release-2026",
+      "screenshot": "shots/usertesting/step-3.webp",
+      "textFile": "data/captures/usertesting/page-3.txt",
+      "elapsedMs": 20287,
+      "clicks": 0,
+      "via": "nav: Latest release",
+      "headings": [
+        "h2: Toggle",
+        "h2: Utility",
+        "h2: Sign in",
+        "h2: Main navigation",
+        "h1: Keep human insight at the center of AI-enabled work",
+        "h2: Customer understanding, wherever work happens",
+        "h3: Go deeper at unmoderated scale with AI Moderation",
+        "h3: Bring customer evidence into your AI workflows with MCP",
+        "h3: Understand how people relate to your AI experience with AI Relationship Quality",
+        "h3: More improvements across the platform",
+        "h2: Turn insights into action faster",
+        "h2: Social",
+        "h2: Quick Links",
+        "h2: Footer"
+      ],
+      "ctas": [
+        "Contact Us",
+        "Book a demo",
+        "Learn more",
+        "Explore UserTesting For Cursor",
+        "Explore what's new",
+        "Facebook",
+        "Industry Reports"
+      ],
+      "prices": [],
+      "description": "Our latest releases help teams deepen customer feedback at unmoderated scale, and bring customer context into AI-enabled workflows.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Public Sans",
+            "body": "Public Sans",
+            "distinct": [
+              "Public Sans",
+              "Space Mono"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#eef8fb",
+            "#315cfd",
+            "#d7dce2"
+          ],
+          "accents": [
+            "#315cfd"
+          ],
+          "textColor": "#1d1d1d",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 36,
+          "videos": 0,
+          "svgs": 12,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5507,
+          "domNodes": 2241,
+          "domContentLoadedMs": 387,
+          "loadMs": 929
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 67
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Integrations and Plugins | Software Integrations | UserTesting Plugins",
+      "url": "https://www.usertesting.com/solutions/integrations",
+      "screenshot": "shots/usertesting/step-4.webp",
+      "textFile": "data/captures/usertesting/page-4.txt",
+      "elapsedMs": 25553,
+      "clicks": 0,
+      "via": "nav: Integrations",
+      "headings": [
+        "h2: Toggle",
+        "h2: Utility",
+        "h2: Sign in",
+        "h2: Main navigation",
+        "h1: More powerful insights, together",
+        "h2: Ecosystem capabilities",
+        "h3: Quantitative studies",
+        "h3: UX design and prototyping",
+        "h3: Analytics",
+        "h2: Frequently Asked Questions",
+        "h3: What tools and apps does UserTesting integrate with?",
+        "h3: Does UserTesting integrate with Figma?",
+        "h3: How does UserTesting fit into existing product and design workflows?",
+        "h2: Social",
+        "h2: Quick Links",
+        "h2: Footer"
+      ],
+      "ctas": [
+        "Contact Us",
+        "Book a demo",
+        "Facebook",
+        "Industry Reports"
+      ],
+      "prices": [],
+      "description": "The UserTesting Platform lets you integrate with the tools you use the most to get the most out of our test data. Learn more about our integrations and plugins",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Public Sans",
+            "body": "Public Sans",
+            "distinct": [
+              "Public Sans",
+              "Space Mono"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#010131",
+            "#315cfd",
+            "#d7dce2"
+          ],
+          "accents": [
+            "#315cfd"
+          ],
+          "textColor": "#1d1d1d",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 51,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5708,
+          "domNodes": 1980,
+          "domContentLoadedMs": 282,
+          "loadMs": 585
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 75
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Human Insight Analytics & Visualizations | UserTesting",
+      "url": "https://www.usertesting.com/platform/analytics-visualizations",
+      "screenshot": "shots/usertesting/step-5.webp",
+      "textFile": "data/captures/usertesting/page-5.txt",
+      "elapsedMs": 31183,
+      "clicks": 0,
+      "via": "nav: Analyze",
+      "headings": [
+        "h2: Toggle",
+        "h2: Utility",
+        "h2: Sign in",
+        "h2: Main navigation",
+        "h1: Turn customer feedback into insight, faster",
+        "h2: Faster analysis with AI",
+        "h2: See and hear the full customer story",
+        "h2: Uncover what is slowing customers down",
+        "h2: Measure and benchmark your experience",
+        "h2: Connect the what to the why",
+        "h2: Analyze live conversations with AI-powered insights",
+        "h3: Capture every session automatically",
+        "h3: Back insights with real evidence",
+        "h3: Spot patterns across participants",
+        "h3: Ask questions, get instant answers",
+        "h3: Share insights easily",
+        "h2: Integrating customer insights across the organization",
+        "h3: Understand your customers. Build with confidence.",
+        "h2: Additional resources",
+        "h2: Frequently Asked Questions",
+        "h3: What types of analytics and visualizations does UserTesting provide?",
+        "h3: Can I get automated summaries of my user test results?",
+        "h3: Does UserTesting support sentiment analysis for user testing sessions?",
+        "h3: How do I visualize the paths users take during a test?",
+        "h3: Can UserTesting detect where users are getting frustrated or stuck?",
+        "h3: Can UserTesting help me analyze large amounts of qualitative data faster?",
+        "h2: Social",
+        "h2: Quick Links",
+        "h2: Footer"
+      ],
+      "ctas": [
+        "Contact Us",
+        "Book a demo",
+        "Learn more",
+        "Facebook",
+        "Industry Reports"
+      ],
+      "prices": [
+        "how to measure CX Forrester’s CX Index found that 72% of companies say improving customer experience is"
+      ],
+      "description": "Transform user feedback into actionable insight with AI-powered analytics, sentiment analysis, path flows, and visualizations that help teams make smarter decisions faster.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Public Sans",
+            "body": "Public Sans",
+            "distinct": [
+              "Public Sans",
+              "Space Mono"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#010131",
+            "#eef8fb",
+            "#315cfd"
+          ],
+          "accents": [
+            "#315cfd"
+          ],
+          "textColor": "#1d1d1d",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 45,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8336,
+          "domNodes": 1970,
+          "domContentLoadedMs": 234,
+          "loadMs": 611
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 77
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Get Paid to Test",
+      "href": "https://www.usertesting.com/get-paid-to-test",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://www.usertesting.com/contact-us",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Learn more",
+      "href": "https://www.usertesting.com/platform/network",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Get the Report",
+      "href": "https://www.usertesting.com/forrester-2026-wave-report",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Platform overview",
+      "href": "https://www.usertesting.com/platform",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Gather",
+      "href": "https://www.usertesting.com/platform/feedback-engine",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Analyze",
+      "href": "https://www.usertesting.com/platform/analytics-visualizations",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Amplify",
+      "href": "https://www.usertesting.com/platform/amplify-insights",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Pricing plans",
+      "href": "https://www.usertesting.com/plans",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Services overview",
+      "href": "https://www.usertesting.com/services",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Consulting Services",
+      "href": "https://www.usertesting.com/services/consulting",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Audience Services",
+      "href": "https://www.usertesting.com/services/audience",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Insights Services",
+      "href": "https://www.usertesting.com/services/insights",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Support Services",
+      "href": "https://www.usertesting.com/services/support",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "AI Relationship Benchmark",
+      "href": "https://www.usertesting.com/ai-relationship-quality",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "MCP Server",
+      "href": "https://www.usertesting.com/platform/mcp-server",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Advanced Targeting",
+      "href": "https://www.usertesting.com/usertesting-user-interviews-better-together",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Embedded Insights",
+      "href": "https://www.usertesting.com/solutions/teams/product-design/Figma",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "UserTesting AI",
+      "href": "https://www.usertesting.com/platform/AI",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "AI Moderation",
+      "href": "https://www.usertesting.com/platform/ai-moderation",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Insights Hub",
+      "href": "https://www.usertesting.com/insights-hub",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://www.usertesting.com/solutions/integrations",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Templates",
+      "href": "https://www.usertesting.com/resources/templates",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "See the UserTesting for Figma plugin",
+      "href": "https://www.usertesting.com/solutions/teams/product-design/figma",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI experiences",
+      "href": "https://www.usertesting.com/solutions/use-cases/ai-products-best-practices",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Audience insights",
+      "href": "https://www.usertesting.com/solutions/use-cases/audience-insights",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Mobile testing",
+      "href": "https://www.usertesting.com/solutions/use-cases/mobile-testing",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Pricing & packaging",
+      "href": "https://www.usertesting.com/solutions/use-cases/pricing-and-packaging",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Usability testing",
+      "href": "https://www.usertesting.com/solutions/use-cases/usability-and-digital-experience-testing",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "See other use cases",
+      "href": "https://www.usertesting.com/solutions/use-cases",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Customer experience",
+      "href": "https://www.usertesting.com/solutions/teams/customer-experience",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Design",
+      "href": "https://www.usertesting.com/solutions/teams/design",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Digital experience",
+      "href": "https://www.usertesting.com/solutions/teams/digital-experience",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketing",
+      "href": "https://www.usertesting.com/solutions/teams/marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product management",
+      "href": "https://www.usertesting.com/solutions/teams/product-management",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "UX research",
+      "href": "https://www.usertesting.com/solutions/teams/ux-research",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Retail",
+      "href": "https://www.usertesting.com/solutions/industry/retail",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "High-tech",
+      "href": "https://www.usertesting.com/solutions/industry/consumer-technology",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Fin-serv",
+      "href": "https://www.usertesting.com/solutions/industry/financial-services",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Media & entertainment",
+      "href": "https://www.usertesting.com/solutions/industry/media-entertainment",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Healthcare",
+      "href": "https://www.usertesting.com/solutions/industry/hospitals-and-healthcare-systems",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Travel & hospitality",
+      "href": "https://www.usertesting.com/solutions/industry/travel-hospitality",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Learn More",
+      "href": "https://www.usertesting.com/resources/customers/canva",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Learn more",
+      "href": "https://www.usertesting.com/resources/customers/adobe-usertesting",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "View all customer stories",
+      "href": "https://www.usertesting.com/resources/customers",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Ratings & Reviews",
+      "href": "https://www.usertesting.com/resources/customers/ratings-reviews",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Burberry",
+      "href": "https://www.usertesting.com/resources/customers/burberry",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Costa Coffee",
+      "href": "https://www.usertesting.com/resources/customers/costa-coffee-usertesting",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Panera Bread",
+      "href": "https://www.usertesting.com/resources/customers/panera-bread",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Customer Knowledge Base",
+      "href": "https://help.usertesting.com/hc/en-us",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "UserTesting University",
+      "href": "https://www.usertesting.com/learn",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "All resources",
+      "href": "https://www.usertesting.com/resources",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Insight+",
+      "href": "https://www.usertesting.com/insight-plus",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.usertesting.com/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Guides",
+      "href": "https://www.usertesting.com/resources/guides",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Industry reports",
+      "href": "https://www.usertesting.com/resources/reports",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Podcast",
+      "href": "https://www.usertesting.com/resources/podcast",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://www.usertesting.com/resources/webinars",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Demo center",
+      "href": "https://www.usertesting.com/resources/usertesting-demo-center",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Crafted",
+      "href": "https://events.usertesting.com/crafted",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Events",
+      "href": "https://www.usertesting.com/resources/events",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "What's new",
+      "href": "https://www.usertesting.com/resources/product-releases/whats-new",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Latest release",
+      "href": "https://www.usertesting.com/october-product-release-2026",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Previous releases",
+      "href": "https://www.usertesting.com/resources/product-releases",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Book a demo",
+      "href": "https://www.usertesting.com/contact-sales-form",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "ENEnglish",
+      "href": "https://www.usertesting.com/homepage",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "DEDeutsch",
+      "href": "https://www.usertesting.com/de/homepage",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "FRFrançais",
+      "href": "https://www.usertesting.com/fr/homepage",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.usertesting.com/about-us/careers",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "UserZoom UX Research Platform",
+      "href": "https://www.usertesting.com/platform/userzoom",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Partners",
+      "href": "https://www.usertesting.com/partners/agencies",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Mobile testing",
+      "href": "https://www.usertesting.com/solutions/mobile-testing",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Charitable giving program",
+      "href": "https://www.usertesting.com/company/programs-initiatives/charitable-giving",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Insights for Impact",
+      "href": "https://www.usertesting.com/company/insights-impact",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Education partner program",
+      "href": "https://www.usertesting.com/education-partner-program",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Usability Testing",
+      "href": "https://www.usertesting.com/resources/guides/usability-testing",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Product Design",
+      "href": "https://www.usertesting.com/resources/guides/product-design",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Podcasts",
+      "href": "https://www.usertesting.com/resources/library/podcast",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "UserTesting CommUnity",
+      "href": "https://community.usertesting.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Customer FAQ",
+      "href": "https://www.usertesting.com/faq",
+      "area": "header",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "ws-assets.zoominfo.com",
+      "cdn.claydar.com",
+      "www.googletagmanager.com",
+      "munchkin.marketo.net",
+      "cdn.calibermind.com",
+      "j.6sc.co",
+      "pixel.byspotify.com",
+      "connect.facebook.net",
+      "www.redditstatic.com",
+      "snap.licdn.com",
+      "api.consentjs.datagrail.io",
+      "cdn.rudderlabs.com",
+      "www.usertesting.com",
+      "client-registry.mutinycdn.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer",
+      "Segment analytics"
+    ],
+    "server": null,
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.usertesting.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "UserTesting has rewritten its pitch around AI: building is cheap, so knowing what to build is the bottleneck. It sells enterprise teams fast feedback from real people before they commit to a build.",
+        "keyPoints": [
+          "Home h1: \"When AI can build anything, knowing what to build is everything.\"",
+          "Process line: \"From question to confident decision — in hours, not weeks\", in three steps: Ask, Learn, Act.",
+          "Plans page calls it \"The #1 human insights engine for enterprises\"; the home page calls it \"The human insight engine for the enterprise\".",
+          "Entry points by role (product management, design, UX research, marketing), use case and industry (retail, high-tech, fin-serv, healthcare, travel and hospitality)."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A research platform plus panel access and services, with AI features being added each quarter.",
+        "keyPoints": [
+          "Platform stages named in the nav: Gather, Analyze, Amplify.",
+          "The October 2026 release adds AI Moderation, an MCP Server for customer evidence in AI workflows and AI Relationship Quality for evaluating AI experiences.",
+          "Services: consulting, audience services, insights services; Insight+ and Crafted are separate nav items.",
+          "Integrations include FigJam, Figma, Jira and Jira Product Discovery."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Gather",
+              "Run studies with real participants"
+            ],
+            [
+              "Analyze",
+              "AI summaries, themes, visualizations and metrics from any study"
+            ],
+            [
+              "AI Moderation",
+              "Asks follow-up questions during a Think Out Loud study"
+            ],
+            [
+              "MCP Server",
+              "Brings customer evidence into AI workflows"
+            ],
+            [
+              "Services",
+              "Consulting, audience and insights services"
+            ]
+          ]
+        },
+        "gaps": [
+          "Insight+, Crafted and UserZoom pages were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Two plan models, consumption or unlimited, with no price shown. The page explains how each charges and who it suits.",
+        "keyPoints": [
+          "Test-based Consumption: pay by test usage; unlimited users across the enterprise (no per-seat charges); best for teams getting started or with variable needs.",
+          "Team-based Unlimited: unlimited tests within a defined enterprise scope; predictable pricing across teams and geographies.",
+          "A feature comparison grid carries POPULAR, add-on, included and coming soon markers."
+        ],
+        "gaps": [
+          "No currency price anywhere on the pricing page."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The offer is packaged by how a team wants to be billed rather than by feature level, with a comparison grid to show what is included. Demo is the only visible route to a price.",
+        "keyPoints": [
+          "Billing model is the choice: pay per test, or buy unlimited tests for a defined scope.",
+          "\"No per-seat charges\" is used as a selling point against seat-based tools.",
+          "The grid tags capabilities as POPULAR, add-on, included or coming soon, which shows the upsell path.",
+          "Recent releases are announced quarterly with a webinar, which keeps a buyer returning.",
+          "Customer-facing tools are research tools only; no catalogue merchandising."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A workflow-integration story more than a developer one: plugins for design and project tools, and a new MCP server for AI tools.",
+        "keyPoints": [
+          "Integrations grouped by collaboration and design, digital optimization and analytics, CRM and productivity.",
+          "The Figma plugin links prototypes for higher-sample usability tests.",
+          "MCP Server brings customer evidence into AI workflows.",
+          "Site scripts include Segment, Marketo and several ad pixels."
+        ],
+        "gaps": [
+          "No public API reference was reached."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A bold blue and navy marketing site in Public Sans, long and image-rich.",
+        "keyPoints": [
+          "Measured: Public Sans, accent #315cfd, h1 64px, buttons radius 8px and 40px high.",
+          "Home page is 11471px tall with 119 images and 3 videos; pricing is 9580px.",
+          "The header stays fixed."
+        ],
+        "gaps": [
+          "No screenshots were viewed, so layout and mobile were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Scale and enterprise logos: \"TRUSTED BY 75 OF THE FORTUNE 100\" and customer stories with named brands.",
+        "keyPoints": [
+          "Named customers in the nav include Burberry, Costa Coffee and Panera Bread; Walmart is cited for a mobile revenue result.",
+          "Nav includes a Get Paid to Test link for the participant side of the marketplace.",
+          "Company items: Careers, a charitable giving program and Insights for Impact."
+        ],
+        "gaps": [
+          "Customer story pages were not opened."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup path was found in the capture. Every button on the surveyed pages is \"Book a demo\" or a learn-more link, and there is no free trial. Nothing was submitted.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Ask, Learn, Act framing, with role and industry entry points.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Analyze and release pages describe features; product UI not shown in text.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Two billing models explained, no price.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Gather, Analyze, Amplify, AI features, services and integrations.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Plugins for Figma, FigJam and Jira, plus an MCP server; no API reference surveyed.",
+      "step": 4
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "The AI-era bottleneck framing and the Ask, Learn, Act line are clear.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "75 of the Fortune 100 and named customers; \"The #1 human insights engine\" has no source.",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "\"#1\" on one page is \"The human insight engine\" on another.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Book a demo on every page; no lower-commitment step in the captured pages.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 4,
+      "evidence": "A single AI-bottleneck story runs through home and the October release.",
+      "step": 3
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Two billing models with a \"best for\" and a feature grid.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Research tools only; no catalogue or product merchandising.",
+      "step": 5
+    }
+  },
+  "read": {
+    "summary": "An enterprise research platform whose pitch is built around the AI moment and whose pricing is built around billing model rather than seats. The billing-model packaging is the part to copy.",
+    "pros": [
+      "Plans are chosen by how a team wants to pay, with a \"best for\" line.",
+      "\"No per-seat charges\" is a plain, specific differentiator.",
+      "A quarterly release page with a webinar gives buyers a reason to come back."
+    ],
+    "cons": [
+      "No price and no self-serve route.",
+      "The \"#1\" claim appears on one page and not another.",
+      "Every captured button is a demo."
+    ],
+    "howItSells": "Sells a timely problem (AI makes building cheap; knowing what to build is hard), then scale proof and a demo.",
+    "copy": [
+      "Offer a choice of billing model, usage or unlimited, and say who each suits.",
+      "Make the lack of per-seat charges explicit."
+    ],
+    "avoid": [
+      "A \"#1\" claim that is not repeated across pages.",
+      "A demo as the only route when the plan page already explains the models."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Plan prices.",
+      "Whether a trial or free test exists.",
+      "How the demo is qualified."
+    ],
+    "hypothesis": {
+      "statement": "Adding a worked cost example for the consumption plan (for example, a team running a set number of tests a month) will raise demo requests from teams starting out.",
+      "metric": "Demo requests per 1,000 plans-page visits",
+      "guardrail": "Share of requests from teams below the target size",
+      "decisionRule": "Ship if requests rise over two weeks and the mix holds."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Packaged by billing model with a feature grid, no price shown.",
+        "pros": [
+          "Billing-model choice with a \"best for\" line.",
+          "Feature grid shows upsell markers."
+        ],
+        "cons": [
+          "No price."
+        ]
+      },
+      "design": {
+        "summary": "Bold blue, one type family and long pages; not viewed in screenshots.",
+        "pros": [
+          "Consistent accent and button shape."
+        ],
+        "cons": [
+          "Mobile and states not assessed."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "TRUSTED BY 75 OF THE FORTUNE 100",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "The #1 human insights engine for enterprises",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Unlimited users across the enterprise (no per-seat charges)",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}
