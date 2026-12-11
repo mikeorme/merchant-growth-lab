@@ -1,0 +1,303 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Ocoya presents an AI 'social media copilot' that writes, designs, schedules and answers across social, SEO and email from one brand setup.",
+    "keyPoints": [
+     "Social page headline: 'Every feed, run by one copilot.'",
+     "Product areas: social media, SEO, emails, campaigns, publishing, inbox, brand, workflows, bio pages and Webflow.",
+     "The home page compares the plan price against an agency retainer of $2,500-$5,000 a month."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "A set of marketing jobs (posts, articles, emails, replies) on one credit balance, plus a developer layer: a public REST API and MCP connections to AI clients.",
+    "keyPoints": [
+     "Fourteen social and messaging destinations are listed, including Facebook, Instagram, X, LinkedIn, TikTok, YouTube Shorts, Google Business, Slack and Discord.",
+     "The SEO product picks keywords, writes full articles and publishes them to the customer's own site.",
+     "Credits pay for AI generation, publishing posts, automation runs and analytics exports."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Social media",
+       "Writes and schedules posts for the hours an audience is around"
+      ],
+      [
+       "SEO",
+       "Finds keywords and writes full articles published to your site"
+      ],
+      [
+       "Inbox",
+       "Answers DMs, comments and email replies in one place"
+      ],
+      [
+       "Workflows",
+       "Automates posting and replies visually"
+      ]
+     ]
+    },
+    "gaps": [
+     "Email, campaigns and bio pages were not opened."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Three plans (Starter $29, Team $79, Agency $199 a month, shown after a 25% festive discount) plus custom plans, with a monthly or yearly toggle where yearly is 'two months free'.",
+    "keyPoints": [
+     "Starter: 5 channels and 300 credits; list price $39.",
+     "Team ('Most popular'): 20 channels and 1,500 credits; list price $105.",
+     "Agency: 100 channels and 5,000 credits; list price $265.",
+     "Yearly billing: Starter is $290 a year instead of $348.",
+     "Every plan starts with a 7-day free trial; the card is required and the first payment is taken when the trial ends."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Price after 25% off",
+      "Includes"
+     ],
+     "rows": [
+      [
+       "Starter",
+       "$29 / month",
+       "5 channels, 300 credits"
+      ],
+      [
+       "Team",
+       "$79 / month",
+       "20 channels, 1,500 credits"
+      ],
+      [
+       "Agency",
+       "$199 / month",
+       "100 channels, 5,000 credits"
+      ]
+     ]
+    },
+    "gaps": [
+     "List prices of $39, $105 and $265 are shown struck through; the end of the festive offer was not confirmed."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "Ocoya merchandises with an agency-cost anchor, a countdown on a festive discount and a yearly toggle that sells months, not a percentage.",
+    "keyPoints": [
+     "A banner reading 'FESTIVE OFFER — 25% OFF' with a running clock appears at the top of every page surveyed.",
+     "The home page sets the plan price ('starting at $29') against 'Marketing agency per month, on average $3,000'.",
+     "Yearly billing is framed as 'you pay ten months for twelve'.",
+     "Credits and channels scale by plan; extra channels can be added as you grow."
+    ],
+    "gaps": [
+     "Whether the countdown resets was not tested."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "The most developer-friendly part of the site: a public API reference with try-it, API-key and bearer auth, rate-limit responses and code samples in five languages, plus MCP connections to Claude, ChatGPT and Cursor.",
+    "keyPoints": [
+     "API reference groups endpoints by account, channels, publishing, inbox, studio, email and workflows, with a changelog.",
+     "Requests use an X-API-Key header, and the documented responses include 200, 401, 429 and 500.",
+     "Code samples are shown in cURL, JavaScript, Python, PHP and Ruby."
+    ],
+    "gaps": [
+     "Pricing for API use was not seen."
+    ]
+   }
+  ]
+ },
+ "signupPath": "'Try free' opens a 'Login to continue' page on app.ocoya.com. It offers a magic link by email, a password, and 'Continue with Google', with a consent line for the Terms of Service, Privacy Policy and Cookie Policy. The pricing page says a card is needed to start the 7-day trial, but that step was not reached. Nothing was entered.",
+ "signupEnd": "Button 'Try free' led to a login page (magic link, password, Google), not an account form with fields. Not reached: card step, first post.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Product pages name each marketing job (posts, articles, emails, replies) and the buyer ('independent creators and small brands').",
+   "step": 3
+  },
+  "capability_visible": {
+   "score": 4,
+   "evidence": "Social, SEO and API pages show what is produced and how, and the API reference is public.",
+   "step": 5
+  },
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Three plans with channels and credits, plus list and sale prices, yearly terms and the card requirement for the trial are all on the pricing page.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 4,
+   "evidence": "Social, SEO, email, campaigns, inbox, workflows and bio pages.",
+   "step": 1
+  },
+  "platform_depth": {
+   "score": 4,
+   "evidence": "Public REST API reference with try-it, five code languages, auth and rate-limit responses, plus MCP.",
+   "step": 4
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "friction": {
+   "score": 3,
+   "evidence": "Login page offers a magic link, password or Google, but the card step before the trial was not reached.",
+   "step": 6
+  },
+  "trust": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "proof_quality": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "persuasion_integrity": {
+   "score": 2,
+   "evidence": "A running countdown on a 25% festive offer on every page, with struck-through list prices.",
+   "step": 2
+  },
+  "cta_logic": {
+   "score": 4,
+   "evidence": "'Try free' and 'Start free trial' are used consistently, and the card requirement is stated next to each plan button.",
+   "step": 2
+  },
+  "company_narrative": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Plans scale on channels and credits, with a custom lane above.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 4,
+   "evidence": "Starter to Team to Agency, with add-on channels and a yearly option.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  }
+ },
+ "read": {
+  "summary": "A small-business marketing tool with plain pricing and an unusually open developer layer, sold with an agency-cost anchor and a running countdown on a festive discount.",
+  "pros": [
+   "Each plan button states the trial terms ('7 days free, card required') beside it.",
+   "The yearly offer is stated as months ('you pay ten months for twelve') with the dollar figures for Starter.",
+   "A public API reference with five code languages and rate-limit responses."
+  ],
+  "cons": [
+   "A 25% discount with a running clock appears on every page, so the list prices ($39, $105, $265) may never be what anyone pays.",
+   "The 'Try free' button opens a login page and the card requirement is only on pricing."
+  ],
+  "howItSells": "Compares the plan price with an agency retainer, then closes with a time-limited discount and a trial that needs a card.",
+  "copy": [
+   "State the trial's card requirement beside each plan button.",
+   "Compare the price with the cost of the alternative the buyer already uses (an agency)."
+  ],
+  "avoid": [
+   "A countdown on every page when the list price is never charged."
+  ],
+  "tactics": [
+   "anchoring",
+   "scarcity",
+   "free_trial_with_card"
+  ],
+  "unknowns": [
+   "Card step before the trial.",
+   "Whether the countdown resets.",
+   "Output quality.",
+   "Mobile and visual design."
+  ],
+  "hypothesis": {
+   "statement": "Replacing the sitewide countdown with a fixed sale end date will keep paid conversion while raising trial-to-paid retention.",
+   "metric": "Trial-to-paid conversion and 90-day retention",
+   "guardrail": "Trial starts",
+   "decisionRule": "Ship if retention rises and trial starts fall by less than 10%."
+  },
+  "confidence": "low"
+ },
+ "claims": [
+  {
+   "text": "Every plan starts with a 7-day free trial.",
+   "verdict": "proven",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "7 days free, card required.",
+   "verdict": "proven",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "you pay ten months for twelve",
+   "verdict": "proven",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "Marketing agency per month, on average",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "Every feed, run by one copilot.",
+   "verdict": "unsupported",
+   "step": 3,
+   "evidenceStep": null
+  }
+ ]
+}

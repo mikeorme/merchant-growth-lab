@@ -1,0 +1,91 @@
+URL: https://docs.ocoya.com/api-reference/me
+TITLE: Me - Ocoya API Docs
+DESCRIPTION: Returns information about authenticated user, including `brands` (id and name of every owned brand). Use one of these ids as `brandId`.
+
+GET
+https://www.app.ocoya.com/api/_public/v1
+/
+me
+Try it
+Authorizations
+X-API-Key
+string
+header
+required
+
+Your API key. Create one in Ocoya. Authorization: Bearer <key> works too.
+
+Response
+200
+200
+401
+429
+500
+application/json
+
+Success
+
+id
+string
+
+User ID.
+
+Example:
+"clh49n2u300008kovd2wq1p8z"
+name
+string | null
+
+User name.
+
+Example:
+"Jane Doe"
+email
+string | null
+
+User email address.
+
+Example:
+"jane@example.com"
+brands
+object[]
+
+Every brand the user owns, the same list as GET /brands.
+
+Show child attributes
+Me
+cURL
+cURL
+JavaScript
+Python
+PHP
+Ruby
+curl --request GET \
+  --url https://www.app.ocoya.com/api/_public/v1/me \
+  --header 'X-API-Key: <api-key>'
+200
+401
+429
+500
+{
+  "id": "clh49n2u300008kovd2wq1p8z",
+  "name": "Jane Doe",
+  "email": "jane@example.com",
+  "brands": [
+    {
+      "id": "cmayvq3hk00017apshay5qezu",
+      "name": "Ocoya"
+    }
+  ]
+}
+
+Was this page helpful?
+
+Yes
+No
+
+Still need help?
+
+Ask the people who build Ocoya. We answer in the chat and by email.
+
+Chat with us
+Chat with us

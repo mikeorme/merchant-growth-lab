@@ -1,0 +1,1451 @@
+{
+  "id": "ocoya",
+  "name": "Ocoya",
+  "category": "ai-marketing",
+  "url": "https://www.ocoya.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-11",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://www.app.ocoya.com/auth?callbackUrl=%2Fsmm%2Fplanner%3F_gl%3D1*z7yq3t*_gcl_au*MTkxNjE3NTY2My4xNzk3MDEzMjE5",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "name@company.com"
+      }
+    ],
+    "alternatives": [
+      "Continue with Google"
+    ],
+    "submit": [
+      "Continue with Google"
+    ],
+    "consent": [
+      "Magic link Password Send magic link OR Continue with Google By continuing, you agree to the Terms of Service, Privacy Policy, and Cookie Policy"
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Your marketing copilot | Ocoya",
+      "url": "https://www.ocoya.com/",
+      "screenshot": "shots/ocoya/step-1.webp",
+      "textFile": "data/captures/ocoya/page-1.txt",
+      "elapsedMs": 7144,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Your social media copilot. Your SEO email email email copilot.",
+        "h2: Publish everywhere Drive it from any AI assistant",
+        "h2: Social.SEO.Email.",
+        "h2: One click in. Months of content out.",
+        "h3: Captions that convert",
+        "h3: Visuals in a click",
+        "h3: Months, auto-scheduled",
+        "h2: One copilot for social media, SEO and email.",
+        "h3: Social media",
+        "h3: Emails",
+        "h2: You get on with your day. Your copilot keeps going.",
+        "h2: Four steps. Zero busywork.",
+        "h3: Describe your brand",
+        "h3: Describe the post",
+        "h3: AI creates it on-brand",
+        "h3: Publish everywhere",
+        "h2: Everything your marketing needs — operable by AI",
+        "h3: Ready-to-publish content, not just drafts",
+        "h3: AI visuals",
+        "h3: Smart scheduling",
+        "h3: Brand identity",
+        "h3: Analytics",
+        "h3: Every network",
+        "h2: Legacy schedulers bolt on AI. We were built for it.",
+        "h3: Don't hire a marketing agency. Replace it — for a fraction of the price.",
+        "h2: Simple, honest pricing.",
+        "h3: Starter",
+        "h3: Agency",
+        "h3: Need more than Agency?",
+        "h2: What you actually get",
+        "h3: It learns your brand once",
+        "h3: Whole posts, not fragments",
+        "h3: Months of calendar in minutes",
+        "h3: Your AI assistant can run it",
+        "h3: One calendar, every network",
+        "h2: Prefer to let your AI drive? It can.",
+        "h3: Run your marketing from Claude or ChatGPT",
+        "h3: Build marketing automation into your product",
+        "h2: Give your AI the keys to your marketing"
+      ],
+      "ctas": [
+        "Try free",
+        "Facebook",
+        "Try it free",
+        "Learn more",
+        "See plans & pricing",
+        "Yearly (2 months free)",
+        "Start free trial",
+        "Explore MCP & API for developers",
+        "Start free",
+        "Book a demo",
+        "Join Facebook community →",
+        "Contact"
+      ],
+      "prices": [
+        "FESTIVE OFFER — 25% OFF 12d 05:39:35 FESTIVE OFFER — 25% OFF 12d 05:3",
+        "TIVE OFFER — 25% OFF 12d 05:39:35 FESTIVE OFFER — 25% OFF 12d 05:39:35 FESTIVE OFFER — 25% OFF 12d 05:3",
+        "TIVE OFFER — 25% OFF 12d 05:39:35 FESTIVE OFFER — 25% OFF 12d 05:39:35 Your social media copilot. Your",
+        "n what works. 12.4k Impressions · last 7 days +38% Every network Instagram, TikTok, LinkedIn, X and",
+        "ion of the price. A typical agency retainer runs $2,500–$5,000 a month for content, graphics and a postin",
+        "the price. A typical agency retainer runs $2,500–$5,000 a month for content, graphics and a posting sched",
+        "itten, designed and scheduled by AI — starting at $29. Marketing agency per month, on average $3,000 O",
+        "g at $29. Marketing agency per month, on average $3,000 Ocoya per month, to start $29 See plans & pricing",
+        "onth, on average $3,000 Ocoya per month, to start $29 See plans & pricing Simple, honest pricing. Comp",
+        "rter For independent creators and small brands. $39 $29 / month 25% off · billed monthly + VAT where",
+        "For independent creators and small brands. $39 $29 / month 25% off · billed monthly + VAT where applicable",
+        "dent creators and small brands. $39 $29 / month 25% off · billed monthly + VAT where applicable Star",
+        "r Team For growing teams managing a few brands. $105 $79 / month 25% off · billed monthly + VAT where",
+        "m For growing teams managing a few brands. $105 $79 / month 25% off · billed monthly + VAT where applicable",
+        "g teams managing a few brands. $105 $79 / month 25% off · billed monthly + VAT where applicable Star",
+        "gency For agencies managing many client brands. $265 $199 / month 25% off · billed monthly + VAT wher",
+        "For agencies managing many client brands. $265 $199 / month 25% off · billed monthly + VAT where applicable"
+      ],
+      "description": "The AI copilot for your marketing. It writes, designs, schedules and replies alongside you — across social media, SEO and email, always in your brand’s voice.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Plus Jakarta Sans",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Plus Jakarta Sans"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 14,
+          "bodyLineHeight": "16.5px",
+          "backgrounds": [
+            "#09090b",
+            "#f4f3f1",
+            "#ffffff",
+            "#18181b"
+          ],
+          "accents": [],
+          "textColor": "#71717a",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 36,
+          "images": 474,
+          "videos": 4,
+          "svgs": 229,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 15668,
+          "domNodes": 4094,
+          "domContentLoadedMs": 560,
+          "loadMs": 1415
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 8,
+          "badges": [
+            "Most popular"
+          ],
+          "billingToggles": [
+            "Monthly",
+            "Yearly (2 months free)"
+          ],
+          "tables": 0,
+          "promos": [
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF"
+          ],
+          "links": 183
+        }
+      },
+      "mobileScreenshot": "shots/ocoya/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing | Ocoya",
+      "url": "https://www.ocoya.com/pricing",
+      "screenshot": "shots/ocoya/step-2.webp",
+      "textFile": "data/captures/ocoya/page-2.txt",
+      "elapsedMs": 12262,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Simple, honest pricing.",
+        "h3: Starter",
+        "h3: Agency",
+        "h3: Need more than Agency?"
+      ],
+      "ctas": [
+        "Try free",
+        "Yearly (2 months free)",
+        "Start free trial",
+        "Facebook",
+        "Do you have a free trial? +",
+        "Join Facebook community →",
+        "Contact"
+      ],
+      "prices": [
+        "FESTIVE OFFER — 25% OFF 12d 05:39:30 FESTIVE OFFER — 25% OFF 12d 05:3",
+        "TIVE OFFER — 25% OFF 12d 05:39:30 FESTIVE OFFER — 25% OFF 12d 05:39:30 FESTIVE OFFER — 25% OFF 12d 05:3",
+        "TIVE OFFER — 25% OFF 12d 05:39:30 FESTIVE OFFER — 25% OFF 12d 05:39:30 PRICING Simple, honest pricing.",
+        "rter For independent creators and small brands. $39 $29 / month 25% off · billed monthly + VAT where",
+        "For independent creators and small brands. $39 $29 / month 25% off · billed monthly + VAT where applicable",
+        "dent creators and small brands. $39 $29 / month 25% off · billed monthly + VAT where applicable Star",
+        "r Team For growing teams managing a few brands. $105 $79 / month 25% off · billed monthly + VAT where",
+        "m For growing teams managing a few brands. $105 $79 / month 25% off · billed monthly + VAT where applicable",
+        "g teams managing a few brands. $105 $79 / month 25% off · billed monthly + VAT where applicable Star",
+        "gency For agencies managing many client brands. $265 $199 / month 25% off · billed monthly + VAT wher",
+        "For agencies managing many client brands. $265 $199 / month 25% off · billed monthly + VAT where applicable",
+        "managing many client brands. $265 $199 / month 25% off · billed monthly + VAT where applicable Star",
+        "free — you pay ten months for twelve. Starter is $290 a year instead of $348, Team is $790 instead of $",
+        "ths for twelve. Starter is $290 a year instead of $348, Team is $790 instead of $948, and Agency is $1,99",
+        ". Starter is $290 a year instead of $348, Team is $790 instead of $948, and Agency is $1,990 instead of",
+        "0 a year instead of $348, Team is $790 instead of $948, and Agency is $1,990 instead of $2,388. What cou",
+        "$348, Team is $790 instead of $948, and Agency is $1,990 instead of $2,388. What counts as a channel? +"
+      ],
+      "description": "Plans for all types of businesses — from marketing agencies to brands and freelancers. Try now with a 7-day free trial!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Plus Jakarta Sans",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Plus Jakarta Sans"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 14,
+          "bodyLineHeight": "16.5px",
+          "backgrounds": [
+            "#09090b",
+            "#18181b",
+            "#ffffff",
+            "#e9ecef"
+          ],
+          "accents": [],
+          "textColor": "#71717a",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 36,
+          "images": 151,
+          "videos": 0,
+          "svgs": 84,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3848,
+          "domNodes": 1720,
+          "domContentLoadedMs": 93,
+          "loadMs": 362
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 6,
+          "badges": [
+            "Most popular"
+          ],
+          "billingToggles": [
+            "Monthly",
+            "Yearly (2 months free)"
+          ],
+          "tables": 0,
+          "promos": [
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF"
+          ],
+          "links": 145
+        }
+      },
+      "mobileScreenshot": "shots/ocoya/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Social media | Ocoya",
+      "url": "https://www.ocoya.com/features/social",
+      "screenshot": "shots/ocoya/step-3.webp",
+      "textFile": "data/captures/ocoya/page-3.txt",
+      "elapsedMs": 19930,
+      "clicks": 0,
+      "via": "nav: Social mediaPosts on every network.",
+      "headings": [
+        "h1: Every feed, run by one copilot.",
+        "h2: Your whole social universe, in one orbit.",
+        "h2: One idea, shaped for every feed it lands in.",
+        "h2: Posts go out when your audience is around.",
+        "h2: Watching over every network, so you don’t have to.",
+        "h2: Every DM, comment and mention, answered from one place.",
+        "h2: One link in every bio, pointing to everything.",
+        "h2: Everything your social media needs.",
+        "h3: Publishing",
+        "h3: Inbox",
+        "h3: Bio pages",
+        "h3: Campaigns",
+        "h3: Design Studio",
+        "h3: Workflows",
+        "h3: Brand",
+        "h2: Social media, answered.",
+        "h3: mara.r 2h Which networks can I post to?",
+        "h3: tom.kay 3h Do I have to write a different post for each network?",
+        "h3: lena_s 5h How does Ocoya pick when to post?",
+        "h3: jo.okafor 8h Can Ocoya answer comments and DMs?",
+        "h3: ab.studio 1d Can it plan a whole month for me?",
+        "h3: nina_p 1d Will the posts sound like my brand?",
+        "h3: chris.h 2d Does a bio page cost extra?",
+        "h2: Hand your socials to a copilot."
+      ],
+      "ctas": [
+        "Try free",
+        "Explore campaigns",
+        "Explore the inbox",
+        "Explore bio pages",
+        "Join Facebook community →",
+        "Facebook",
+        "Contact"
+      ],
+      "prices": [
+        "FESTIVE OFFER — 25% OFF 12d 05:39:22 FESTIVE OFFER — 25% OFF 12d 05:3",
+        "TIVE OFFER — 25% OFF 12d 05:39:22 FESTIVE OFFER — 25% OFF 12d 05:39:22 FESTIVE OFFER — 25% OFF 12d 05:3",
+        "TIVE OFFER — 25% OFF 12d 05:39:22 FESTIVE OFFER — 25% OFF 12d 05:39:22 SOCIAL MEDIA Every feed, run by"
+      ],
+      "description": "Your social media copilot. Ocoya writes, designs and schedules posts for every network you use, picks the best times, and helps you answer DMs and comments from one inbox.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Plus Jakarta Sans",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Plus Jakarta Sans",
+              "system-ui"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 14,
+          "bodyLineHeight": "16.5px",
+          "backgrounds": [
+            "#09090b",
+            "#18181b",
+            "#141517",
+            "#4c1d95"
+          ],
+          "accents": [],
+          "textColor": "#71717a",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 36,
+          "images": 266,
+          "videos": 0,
+          "svgs": 213,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10724,
+          "domNodes": 3310,
+          "domContentLoadedMs": 448,
+          "loadMs": 638
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF"
+          ],
+          "links": 135
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Me - Ocoya API Docs",
+      "url": "https://docs.ocoya.com/api-reference/me",
+      "screenshot": "shots/ocoya/step-4.webp",
+      "textFile": "data/captures/ocoya/page-4.txt",
+      "elapsedMs": 25835,
+      "clicks": 0,
+      "via": "nav: API referenceEvery endpoint and schema",
+      "headings": [
+        "h3: Get Started",
+        "h3: Fundamentals",
+        "h3: Account",
+        "h3: Channels",
+        "h3: Publishing",
+        "h3: Inbox",
+        "h3: Studio",
+        "h3: Email",
+        "h3: Workflows",
+        "h3: Changelog"
+      ],
+      "ctas": [
+        "GET List contacts",
+        "POST Create a contact",
+        "GET Get contact",
+        "PATCH Update contact",
+        "DEL Delete contact",
+        "POST Import contacts",
+        "POST Change many contacts",
+        "GET List contact groups",
+        "POST Create a contact group",
+        "PATCH Rename a contact group",
+        "DEL Delete a contact group",
+        "Try it"
+      ],
+      "prices": [],
+      "description": "Returns information about authenticated user, including `brands` (id and name of every owned brand). Use one of these ids as `brandId`.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Paper Mono",
+              "Times"
+            ]
+          },
+          "h1Px": 30,
+          "bodyPx": 14,
+          "bodyLineHeight": "26px",
+          "backgrounds": [
+            "#f5f5f4",
+            "#ffffff",
+            "#f2f7f7",
+            "#eef2f2"
+          ],
+          "accents": [
+            "#0057ae",
+            "#2ab673"
+          ],
+          "textColor": "#575753",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 36,
+          "images": 2,
+          "videos": 0,
+          "svgs": 60,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 1264,
+          "domContentLoadedMs": 2332,
+          "loadMs": 2558
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 92
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "SEO articles | Ocoya",
+      "url": "https://www.ocoya.com/features/seo",
+      "screenshot": "shots/ocoya/step-5.webp",
+      "textFile": "data/captures/ocoya/page-5.txt",
+      "elapsedMs": 31328,
+      "clicks": 0,
+      "via": "nav: SEOArticles that rank.",
+      "headings": [
+        "h1: Articles that climb, published to your own site.",
+        "h2: It starts with what people actually search for.",
+        "h3: Seeded by your Brand",
+        "h3: Volume and difficulty",
+        "h3: One keyword, one article",
+        "h2: A full article, checked as it is written.",
+        "h2: Every article is written for the results page.",
+        "h2: Straight to the site you already have.",
+        "h2: When readers comment, you hear about it.",
+        "h2: The tools that do the SEO work together.",
+        "h3: Campaigns",
+        "h3: Brand",
+        "h3: Publishing",
+        "h3: Inbox",
+        "h3: Workflows",
+        "h2: Questions about SEO articles, answered. Questions about SEO arti",
+        "h3: Where do the keywords come from?",
+        "h3: How long are the articles?",
+        "h3: What is the SEO score?",
+        "h3: Where can I publish?",
+        "h3: Will my articles rank?",
+        "h3: Can I edit an article before it goes out?",
+        "h2: Start your first blog campaign."
+      ],
+      "ctas": [
+        "Try free",
+        "Learn more",
+        "Join Facebook community →",
+        "Facebook",
+        "Contact"
+      ],
+      "prices": [
+        "FESTIVE OFFER — 25% OFF 12d 05:39:11 FESTIVE OFFER — 25% OFF 12d 05:3",
+        "TIVE OFFER — 25% OFF 12d 05:39:11 FESTIVE OFFER — 25% OFF 12d 05:39:11 FESTIVE OFFER — 25% OFF 12d 05:3",
+        "TIVE OFFER — 25% OFF 12d 05:39:11 FESTIVE OFFER — 25% OFF 12d 05:39:11 SEO Articles that climb, publish"
+      ],
+      "description": "Ocoya researches the keywords worth writing for, writes full SEO articles in your voice, checks each one with an SEO score and publishes them to your own site.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Plus Jakarta Sans",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Plus Jakarta Sans",
+              "system-ui"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 14,
+          "bodyLineHeight": "16.5px",
+          "backgrounds": [
+            "#09090b",
+            "#18181b",
+            "#1f1405",
+            "#141517"
+          ],
+          "accents": [],
+          "textColor": "#71717a",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 36,
+          "images": 155,
+          "videos": 0,
+          "svgs": 137,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10265,
+          "domNodes": 2445,
+          "domContentLoadedMs": 208,
+          "loadMs": 731
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF",
+            "FESTIVE OFFER — 25% OFF"
+          ],
+          "links": 129
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Authenticate | Ocoya",
+      "url": "https://www.app.ocoya.com/auth?callbackUrl=%2Fsmm%2Fplanner%3F_gl%3D1*z7yq3t*_gcl_au*MTkxNjE3NTY2My4xNzk3MDEzMjE5",
+      "screenshot": "shots/ocoya/step-6.webp",
+      "textFile": "data/captures/ocoya/page-6.txt",
+      "elapsedMs": 4376,
+      "clicks": 1,
+      "via": "click: \"Try free\"",
+      "headings": [],
+      "ctas": [
+        "Sign up"
+      ],
+      "prices": [],
+      "description": "Ocoya is a free AI content automation tool for creating and posting attractive social media content such as posts, captions, blogs, and hashtags.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "-apple-system",
+            "distinct": [
+              "-apple-system"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 12,
+          "bodyLineHeight": "26.35px",
+          "backgrounds": [
+            "#242424",
+            "#1f1f1f",
+            "#141414",
+            "#2e2e2e"
+          ],
+          "accents": [],
+          "textColor": "#c9c9c9",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 6,
+          "videos": 0,
+          "svgs": 2,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 228,
+          "domContentLoadedMs": 356,
+          "loadMs": 572
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 3
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "name@company.com"
+          }
+        ],
+        "alternatives": [
+          "Continue with Google"
+        ],
+        "submit": [
+          "Continue with Google"
+        ],
+        "consent": [
+          "Magic link Password Send magic link OR Continue with Google By continuing, you agree to the Terms of Service, Privacy Policy, and Cookie Policy"
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Pricing",
+      "href": "https://www.ocoya.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Españoles",
+      "href": "https://www.ocoya.com/es",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Portuguêspt",
+      "href": "https://www.ocoya.com/pt",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Deutschde",
+      "href": "https://www.ocoya.com/de",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Françaisfr",
+      "href": "https://www.ocoya.com/fr",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Italianoit",
+      "href": "https://www.ocoya.com/it",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Polskipl",
+      "href": "https://www.ocoya.com/pl",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Lietuviųlt",
+      "href": "https://www.ocoya.com/lt",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Social mediaPosts on every network.",
+      "href": "https://www.ocoya.com/features/social",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "SEOArticles that rank.",
+      "href": "https://www.ocoya.com/features/seo",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "EmailsNewsletters and campaigns.",
+      "href": "https://www.ocoya.com/features/email",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "CampaignsOne idea, weeks of content.",
+      "href": "https://www.ocoya.com/features/campaigns",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "PublishingPosts, articles and emails, scheduled.",
+      "href": "https://www.ocoya.com/features/publish",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "InboxDMs, comments and email replies.",
+      "href": "https://www.ocoya.com/features/engage",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "BrandYour voice, set once.B",
+      "href": "https://www.ocoya.com/features/brand",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "WorkflowsAutomate posting and replies visually.",
+      "href": "https://www.ocoya.com/features/workflows",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Bio pagesOne link in bio page for every profile.",
+      "href": "https://www.ocoya.com/features/bio",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "FacebookPosts to your Pages.",
+      "href": "https://www.ocoya.com/integrations/facebook",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "InstagramFeed, Reels and Stories.",
+      "href": "https://www.ocoya.com/integrations/instagram",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "X (Twitter)Posts and full threads.",
+      "href": "https://www.ocoya.com/integrations/x",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "LinkedInProfiles and Pages.",
+      "href": "https://www.ocoya.com/integrations/linkedin",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "PinterestPins to the right boards.",
+      "href": "https://www.ocoya.com/integrations/pinterest",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "BlueskyPosts to the open network.",
+      "href": "https://www.ocoya.com/integrations/bluesky",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "ThreadsText-first updates.",
+      "href": "https://www.ocoya.com/integrations/threads",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "YouTube ShortsVertical video, scheduled.",
+      "href": "https://www.ocoya.com/integrations/youtube",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Google BusinessUpdates to your profile.",
+      "href": "https://www.ocoya.com/integrations/google-business",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "TikTokShort-form video.",
+      "href": "https://www.ocoya.com/integrations/tiktok",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "TelegramChannels and groups.",
+      "href": "https://www.ocoya.com/integrations/telegram",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "SlackPosts to your channels.",
+      "href": "https://www.ocoya.com/integrations/slack",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "DiscordServer announcements.",
+      "href": "https://www.ocoya.com/integrations/discord",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "MastodonAny server, one calendar.",
+      "href": "https://www.ocoya.com/integrations/mastodon",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "DribbbleShots, titles and tags.",
+      "href": "https://www.ocoya.com/integrations/dribbble",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "TumblrAny of your blogs.",
+      "href": "https://www.ocoya.com/integrations/tumblr",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "WordPressPosts to your own site.",
+      "href": "https://www.ocoya.com/integrations/wordpress",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "DEV.toArticles to your profile.",
+      "href": "https://www.ocoya.com/integrations/devto",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "WhopYour community forums.",
+      "href": "https://www.ocoya.com/integrations/whop",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "NotionPages, rows and triggers.",
+      "href": "https://www.ocoya.com/integrations/notion",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "AirtableRows in, posts out.",
+      "href": "https://www.ocoya.com/integrations/airtable",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "WebflowCMS items, in and out.",
+      "href": "https://www.ocoya.com/integrations/webflow",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "FramerArticles into your CMS.",
+      "href": "https://www.ocoya.com/integrations/framer",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "WixArticles to your blog.",
+      "href": "https://www.ocoya.com/integrations/wix",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "TwitchMessages to your chat.",
+      "href": "https://www.ocoya.com/integrations/twitch",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "KickPosts to your stream chat.",
+      "href": "https://www.ocoya.com/integrations/kick",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "CustomAny endpoint you own.",
+      "href": "https://www.ocoya.com/integrations/custom",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "View all integrations",
+      "href": "https://www.ocoya.com/integrations",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "API referenceEvery endpoint and schema",
+      "href": "https://docs.ocoya.com/api-reference",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "MCP referenceConnect an AI client to Ocoya",
+      "href": "https://docs.ocoya.com/mcp/get-started",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "CompareOcoya against the alternatives, honestly",
+      "href": "https://www.ocoya.com/compare",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AffiliatesEarn 30% on the accounts you refer",
+      "href": "https://www.ocoya.com/affiliates",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Design Studio",
+      "href": "https://www.ocoya.com/features/design",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "API",
+      "href": "https://www.ocoya.com/features/api",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "MCP",
+      "href": "https://www.ocoya.com/features/mcp",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Claude",
+      "href": "https://www.ocoya.com/agents/claude",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "ChatGPT",
+      "href": "https://www.ocoya.com/agents/chatgpt",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Perplexity Computer",
+      "href": "https://www.ocoya.com/agents/perplexity-computer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Claude Code",
+      "href": "https://www.ocoya.com/agents/claude-code",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Cursor",
+      "href": "https://www.ocoya.com/agents/cursor",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Codex",
+      "href": "https://www.ocoya.com/agents/codex",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Gemini CLI",
+      "href": "https://www.ocoya.com/agents/gemini-cli",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "VS Code",
+      "href": "https://www.ocoya.com/agents/vscode",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Windsurf",
+      "href": "https://www.ocoya.com/agents/windsurf",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Cline",
+      "href": "https://www.ocoya.com/agents/cline",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Grok Build",
+      "href": "https://www.ocoya.com/agents/grok-build",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "DeepSeek Harness",
+      "href": "https://www.ocoya.com/agents/deepseek",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Kimi Code CLI",
+      "href": "https://www.ocoya.com/agents/kimi-code",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Zed",
+      "href": "https://www.ocoya.com/agents/zed",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Warp",
+      "href": "https://www.ocoya.com/agents/warp",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "OpenCode",
+      "href": "https://www.ocoya.com/agents/opencode",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Kiro",
+      "href": "https://www.ocoya.com/agents/kiro",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Goose",
+      "href": "https://www.ocoya.com/agents/goose",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Manus",
+      "href": "https://www.ocoya.com/agents/manus",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "OpenClaw",
+      "href": "https://www.ocoya.com/agents/openclaw",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Claude Cowork",
+      "href": "https://www.ocoya.com/agents/claude-cowork",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Hermes Agent",
+      "href": "https://www.ocoya.com/agents/hermes-agent",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "NanoClaw",
+      "href": "https://www.ocoya.com/agents/nanoclaw",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "n8n",
+      "href": "https://www.ocoya.com/agents/n8n",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Paperclip",
+      "href": "https://www.ocoya.com/agents/paperclip",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Any agent",
+      "href": "https://www.ocoya.com/agents/skill",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "All AI agents →",
+      "href": "https://www.ocoya.com/agents",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Alternatives",
+      "href": "https://www.ocoya.com/alternatives",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "bat.bing.com",
+      "www.googletagmanager.com",
+      "connect.facebook.net",
+      "www.ocoya.com",
+      "googleads.g.doubleclick.net",
+      "r.wdfl.co"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "Vercel",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.ocoya.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Ocoya presents an AI 'social media copilot' that writes, designs, schedules and answers across social, SEO and email from one brand setup.",
+        "keyPoints": [
+          "Social page headline: 'Every feed, run by one copilot.'",
+          "Product areas: social media, SEO, emails, campaigns, publishing, inbox, brand, workflows, bio pages and Webflow.",
+          "The home page compares the plan price against an agency retainer of $2,500-$5,000 a month."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A set of marketing jobs (posts, articles, emails, replies) on one credit balance, plus a developer layer: a public REST API and MCP connections to AI clients.",
+        "keyPoints": [
+          "Fourteen social and messaging destinations are listed, including Facebook, Instagram, X, LinkedIn, TikTok, YouTube Shorts, Google Business, Slack and Discord.",
+          "The SEO product picks keywords, writes full articles and publishes them to the customer's own site.",
+          "Credits pay for AI generation, publishing posts, automation runs and analytics exports."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Social media",
+              "Writes and schedules posts for the hours an audience is around"
+            ],
+            [
+              "SEO",
+              "Finds keywords and writes full articles published to your site"
+            ],
+            [
+              "Inbox",
+              "Answers DMs, comments and email replies in one place"
+            ],
+            [
+              "Workflows",
+              "Automates posting and replies visually"
+            ]
+          ]
+        },
+        "gaps": [
+          "Email, campaigns and bio pages were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three plans (Starter $29, Team $79, Agency $199 a month, shown after a 25% festive discount) plus custom plans, with a monthly or yearly toggle where yearly is 'two months free'.",
+        "keyPoints": [
+          "Starter: 5 channels and 300 credits; list price $39.",
+          "Team ('Most popular'): 20 channels and 1,500 credits; list price $105.",
+          "Agency: 100 channels and 5,000 credits; list price $265.",
+          "Yearly billing: Starter is $290 a year instead of $348.",
+          "Every plan starts with a 7-day free trial; the card is required and the first payment is taken when the trial ends."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price after 25% off",
+            "Includes"
+          ],
+          "rows": [
+            [
+              "Starter",
+              "$29 / month",
+              "5 channels, 300 credits"
+            ],
+            [
+              "Team",
+              "$79 / month",
+              "20 channels, 1,500 credits"
+            ],
+            [
+              "Agency",
+              "$199 / month",
+              "100 channels, 5,000 credits"
+            ]
+          ]
+        },
+        "gaps": [
+          "List prices of $39, $105 and $265 are shown struck through; the end of the festive offer was not confirmed."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Ocoya merchandises with an agency-cost anchor, a countdown on a festive discount and a yearly toggle that sells months, not a percentage.",
+        "keyPoints": [
+          "A banner reading 'FESTIVE OFFER — 25% OFF' with a running clock appears at the top of every page surveyed.",
+          "The home page sets the plan price ('starting at $29') against 'Marketing agency per month, on average $3,000'.",
+          "Yearly billing is framed as 'you pay ten months for twelve'.",
+          "Credits and channels scale by plan; extra channels can be added as you grow."
+        ],
+        "gaps": [
+          "Whether the countdown resets was not tested."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "The most developer-friendly part of the site: a public API reference with try-it, API-key and bearer auth, rate-limit responses and code samples in five languages, plus MCP connections to Claude, ChatGPT and Cursor.",
+        "keyPoints": [
+          "API reference groups endpoints by account, channels, publishing, inbox, studio, email and workflows, with a changelog.",
+          "Requests use an X-API-Key header, and the documented responses include 200, 401, 429 and 500.",
+          "Code samples are shown in cURL, JavaScript, Python, PHP and Ruby."
+        ],
+        "gaps": [
+          "Pricing for API use was not seen."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Try free' opens a 'Login to continue' page on app.ocoya.com. It offers a magic link by email, a password, and 'Continue with Google', with a consent line for the Terms of Service, Privacy Policy and Cookie Policy. The pricing page says a card is needed to start the 7-day trial, but that step was not reached. Nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Product pages name each marketing job (posts, articles, emails, replies) and the buyer ('independent creators and small brands').",
+      "step": 3
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Social, SEO and API pages show what is produced and how, and the API reference is public.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three plans with channels and credits, plus list and sale prices, yearly terms and the card requirement for the trial are all on the pricing page.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Social, SEO, email, campaigns, inbox, workflows and bio pages.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public REST API reference with try-it, five code languages, auth and rate-limit responses, plus MCP.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "Login page offers a magic link, password or Google, but the card step before the trial was not reached.",
+      "step": 6
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": 2,
+      "evidence": "A running countdown on a 25% festive offer on every page, with struck-through list prices.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "'Try free' and 'Start free trial' are used consistently, and the card requirement is stated next to each plan button.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Plans scale on channels and credits, with a custom lane above.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Starter to Team to Agency, with add-on channels and a yearly option.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A small-business marketing tool with plain pricing and an unusually open developer layer, sold with an agency-cost anchor and a running countdown on a festive discount.",
+    "pros": [
+      "Each plan button states the trial terms ('7 days free, card required') beside it.",
+      "The yearly offer is stated as months ('you pay ten months for twelve') with the dollar figures for Starter.",
+      "A public API reference with five code languages and rate-limit responses."
+    ],
+    "cons": [
+      "A 25% discount with a running clock appears on every page, so the list prices ($39, $105, $265) may never be what anyone pays.",
+      "The 'Try free' button opens a login page and the card requirement is only on pricing."
+    ],
+    "howItSells": "Compares the plan price with an agency retainer, then closes with a time-limited discount and a trial that needs a card.",
+    "copy": [
+      "State the trial's card requirement beside each plan button.",
+      "Compare the price with the cost of the alternative the buyer already uses (an agency)."
+    ],
+    "avoid": [
+      "A countdown on every page when the list price is never charged."
+    ],
+    "tactics": [
+      "anchoring",
+      "scarcity",
+      "free_trial_with_card"
+    ],
+    "unknowns": [
+      "Card step before the trial.",
+      "Whether the countdown resets.",
+      "Output quality.",
+      "Mobile and visual design."
+    ],
+    "hypothesis": {
+      "statement": "Replacing the sitewide countdown with a fixed sale end date will keep paid conversion while raising trial-to-paid retention.",
+      "metric": "Trial-to-paid conversion and 90-day retention",
+      "guardrail": "Trial starts",
+      "decisionRule": "Ship if retention rises and trial starts fall by less than 10%."
+    },
+    "confidence": "low"
+  },
+  "claims": [
+    {
+      "text": "Every plan starts with a 7-day free trial.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "7 days free, card required.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "you pay ten months for twelve",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Marketing agency per month, on average",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Every feed, run by one copilot.",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

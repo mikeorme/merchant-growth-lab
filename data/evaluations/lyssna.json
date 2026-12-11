@@ -1,0 +1,301 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Lyssna sells one platform for user research (usability tests, surveys, interviews and participant recruitment) to designers, marketers, product managers and researchers.",
+    "keyPoints": [
+     "Home headline: 'All your user research. One platform.'",
+     "Three-step pitch: create a study in minutes, find your audience, get results to share.",
+     "Solutions pages target financial services, insurance, retail and eCommerce, software, travel and enterprise UX."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "A long list of single-purpose test types, each with its own page, on top of a recruitment panel and interviewing tools.",
+    "keyPoints": [
+     "Test types: card sorting, first click, five second, live website, mobile, preference, prototype, tree testing, surveys, recordings, user interviews.",
+     "Recruitment: a research panel, screeners and self-recruitment.",
+     "Integrations are narrow: Figma, Google Calendar, Google Meet, Microsoft Outlook, Microsoft Teams and Zoom."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "First click testing",
+       "Participants click where they would go to complete a task on a design"
+      ],
+      [
+       "Card sorting",
+       "Open, closed or hybrid card sorts on how users group content"
+      ],
+      [
+       "Research panel",
+       "690,000+ verified participants with filters and screeners"
+      ],
+      [
+       "User interviews",
+       "Scheduling and hosting through calendar and video integrations"
+      ]
+     ]
+    },
+    "gaps": [
+     "Surveys, interviews, tree testing and recordings pages were not opened."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Free, Growth at $166 a month and a sales-led Enterprise plan. The platform is priced separately from panel responses, which cost extra on every plan.",
+    "keyPoints": [
+     "Free: $0, unlimited quick studies, 3 seats and 15 self-recruited test and survey responses.",
+     "Growth: $166 USD a month with an annual or monthly toggle, 5 in-depth studies per month, 5 seats and unlimited self-recruited responses.",
+     "Enterprise: 'Talk to sales' with unlimited seats, SSO, a SOC2 report and custom contract terms.",
+     "Panel responses are 'priced separately on all plans', and the panel rate is not on the page."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Price",
+      "Limits"
+     ],
+     "rows": [
+      [
+       "Free",
+       "$0",
+       "3 seats, 15 self-recruited responses"
+      ],
+      [
+       "Growth",
+       "$166 USD / month",
+       "5 seats, 5 in-depth studies per month"
+      ],
+      [
+       "Enterprise",
+       "Talk to sales",
+       "Unlimited seats, custom in-depth studies"
+      ]
+     ]
+    },
+    "gaps": [
+     "Panel price per response is not shown.",
+     "The $166 figure sits next to an annual or monthly toggle; which one it reflects was not checked."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "A free tier that lets a small team run real studies, then a feature-gated Growth plan and a demo-led Enterprise plan.",
+    "keyPoints": [
+     "Free plan is the entry offer with 'No credit card required' repeated on the home page and every plan.",
+     "Growth unlocks live website testing, mobile testing, AI summaries and CSV exports.",
+     "The pricing page ends with a gallery of the test types, so the buyer sees the breadth after seeing the price."
+    ],
+    "gaps": [
+     "Merchant merchandising tools do not apply to this product."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "Served from Vercel, with Intercom chat and standard marketing pixels. A MCP server is listed as a Free-plan feature.",
+    "keyPoints": [
+     "MCP server is listed among the included features on the Free plan.",
+     "The site links an 'LLM info' page and a trust centre."
+    ],
+    "gaps": [
+     "No public API reference was seen."
+    ]
+   }
+  ]
+ },
+ "signupPath": "'Sign up for free' appears on the home page, pricing and every test-type page, next to 'Book a demo'. It opens a real account form on app.lyssna.com that asks for a name, work email, company name and a password, with a 'Sign up with Google' alternative and a consent line pointing to the Terms of Service and Privacy Policy. Nothing was entered.",
+ "signupEnd": "Button 'Sign up' led to a real account form: 'Create free account'. It asks for your name, work email, company name and password, offers Google, and says no credit card is required. Not reached: first study.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home and use-case pages name the job (usability tests, surveys, interviews, recruitment) and the audiences (designers, marketers, product managers, researchers).",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 4,
+   "evidence": "Each test type has its own page with an in-action demo section; the Growth feature list is itemised on pricing.",
+   "step": 2
+  },
+  "pricing_transparency": {
+   "score": 3,
+   "evidence": "Free and Growth prices are published, but panel responses are 'priced separately on all plans' with no rate; Enterprise is 'Talk to sales'.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 5,
+   "evidence": "Eleven test types plus panel, screeners and self-recruitment, each with its own page.",
+   "step": 2
+  },
+  "platform_depth": {
+   "score": 2,
+   "evidence": "Integrations are limited to Figma, calendars and video tools; no public API reference seen.",
+   "step": 4
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Signup form was reached but not completed, so first-study time is unknown.",
+   "step": null
+  },
+  "friction": {
+   "score": 3,
+   "evidence": "Signup form has four fields (name, work email, company, password) plus Google; no card needed.",
+   "step": 6
+  },
+  "trust": {
+   "score": 3,
+   "evidence": "Named customers with outcome claims ('FORM boosted engagement by 89%'), a 4.5/5 rating and a trust centre; counts are unsourced.",
+   "step": 1
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 4,
+   "evidence": "The h1 names the category and the one-platform promise; three steps explain the flow.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "Quoted outcomes are specific to named customers; the 87% first-click statistic has no source on the page.",
+   "step": 5
+  },
+  "persuasion_integrity": {
+   "score": 4,
+   "evidence": "No countdowns; limits of the Free plan are stated beside the button.",
+   "step": 2
+  },
+  "cta_logic": {
+   "score": 4,
+   "evidence": "Self-serve 'Sign up for free' and 'Book a demo' appear in pairs on each page, matching Free and Enterprise.",
+   "step": 2
+  },
+  "company_narrative": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Three plans with limits and an itemised feature list; panel cost left outside the plans.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 3,
+   "evidence": "Free to Growth to Enterprise is a clear ladder, but panel responses are a second meter that changes the real monthly cost.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  }
+ },
+ "read": {
+  "summary": "A free-to-start research tool with one published paid price and a second, unpublished meter for panel responses.",
+  "pros": [
+   "Free plan lets a team run unlimited quick studies with 3 seats and no card, so a buyer can use the product before talking to anyone.",
+   "Signup is a real account form with Google as an alternative.",
+   "One page per test type gives search-friendly entry points that each repeat the same two buttons."
+  ],
+  "cons": [
+   "Panel responses are priced separately on all plans and no rate is shown, so the $166 a month plan price is not the total cost.",
+   "Growth is the only published paid price, so a team that outgrows it has only 'Talk to sales'."
+  ],
+  "howItSells": "Sells breadth under one roof and a no-card start, then charges for the thing buyers cannot do themselves, finding participants.",
+  "copy": [
+   "Put 'No credit card required' beside every sign-up button, as Lyssna does.",
+   "Give every method its own page that ends in the same two buttons."
+  ],
+  "avoid": [
+   "Publishing a plan price while the largest variable cost (panel responses) sits off the page."
+  ],
+  "tactics": [
+   "free_entry",
+   "commitment_ladder",
+   "social_proof"
+  ],
+  "unknowns": [
+   "Panel price per response.",
+   "Which billing period the $166 figure reflects.",
+   "Time to first study.",
+   "Mobile and visual design."
+  ],
+  "hypothesis": {
+   "statement": "Showing a typical panel cost for a 10-person test on the pricing page will raise Growth upgrades from Free users.",
+   "metric": "Free-to-Growth conversion within 30 days",
+   "guardrail": "Support tickets about panel cost",
+   "decisionRule": "Ship if conversion rises and cost-related tickets do not."
+  },
+  "confidence": "low"
+ },
+ "claims": [
+  {
+   "text": "Trusted by 320,000+ designers, marketers, researchers, and product leaders to validate their decisions",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "690,000+ verified participants, with filters and screeners to reach exactly the users you need.",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "Collecting responses from our participant panel is priced separately on all plans.",
+   "verdict": "proven",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "Users are 87% more likely to succeed if they make the right first click.",
+   "verdict": "unsupported",
+   "step": 5,
+   "evidenceStep": null
+  },
+  {
+   "text": "Sign up for free. No credit card required.",
+   "verdict": "proven",
+   "step": 6,
+   "evidenceStep": 6
+  }
+ ]
+}

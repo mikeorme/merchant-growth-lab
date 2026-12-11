@@ -1,0 +1,306 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Wynter sells on-demand market research to B2B tech marketers: you pick a target buyer, run a test or survey, and get answers from verified people in that role.",
+    "keyPoints": [
+     "Home headline: 'Market research for B2B tech marketers'.",
+     "Four-step flow on the home page: define your ICP, set up your study, Wynter matches and verifies, answers in 12-48 hours.",
+     "Use cases are framed as decisions: validate what you are about to ship, figure out your buyer, know if brand marketing is working."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "A set of research methods on one panel of verified B2B respondents, plus a done-for-you tier.",
+    "keyPoints": [
+     "Methods named in navigation: surveys, message tests, preference tests, brand tracking, interviews, landing page testing, synthetic research.",
+     "An AI messaging grader and an AI sameness checker sit in the navigation alongside the paid tests.",
+     "The updates page shows steady shipping: competitor-change alerts and PDF summaries in Oct and Nov 2026."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Message tests",
+       "Buyers rate your copy and explain why"
+      ],
+      [
+       "Preference tests",
+       "Buyers choose between options and say why they picked one"
+      ],
+      [
+       "Brand tracking",
+       "Tracks awareness and familiarity against competitors"
+      ],
+      [
+       "Surveys and interviews",
+       "Questions put to verified B2B participants"
+      ]
+     ]
+    },
+    "gaps": [
+     "Message test, brand tracking and interview pages were not opened."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "A credit model at one credit per dollar, with subscription tiers that discount per-test prices and a pay-as-you-go lane that costs 50% more.",
+    "keyPoints": [
+     "Pro is $20,000 a year for 20,000 credits and saves 33% per test against pay-as-you-go; it is the 'Most popular' card.",
+     "Elite is $40,000 a year for 27,000 credits plus a dedicated research advisor, a private Slack channel and up to 6 managed projects.",
+     "Wynter Black is $100,000 a year for 70,000 credits, with Year 2 price-locked at $100K on a 2-year contract.",
+     "Pay-as-you-go needs no subscription; the site says tests cost 50% more without one.",
+     "Brand tracking starts at $15K a year."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Price",
+      "Includes"
+     ],
+     "rows": [
+      [
+       "Pay-as-you-go",
+       "Per test, priced in the app",
+       "No commitment"
+      ],
+      [
+       "Pro",
+       "$20,000 /yr",
+       "20,000 credits"
+      ],
+      [
+       "Elite",
+       "$40,000 /yr",
+       "27,000 credits, advisor, 6 managed projects"
+      ],
+      [
+       "Wynter Black",
+       "$100,000 /yr",
+       "70,000 credits, research strategist"
+      ]
+     ]
+    },
+    "gaps": [
+     "Per-test prices are inside the app; the home page quotes a message test at around $1-$2k."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "Wynter anchors the cheap-looking entry price high and uses the pay-as-you-go penalty to make the annual plan the sensible choice.",
+    "keyPoints": [
+     "Pro is badged 'Most popular' and the FAQ says 90% of customers choose it.",
+     "Pay-as-you-go is placed as a small trial lane ('Want to just try one test?') below the subscription cards.",
+     "The $100,000 tier carries a 2-year incentive: price lock and 10K bonus credits."
+    ],
+    "gaps": [
+     "Merchant merchandising tools do not apply to this product."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "Marketing site served through Cloudflare with HubSpot, Google Tag Manager and several ad pixels; the product runs on a separate app subdomain.",
+    "keyPoints": [
+     "No public API was seen in this survey.",
+     "A referral programme runs on Referral Rock."
+    ],
+    "gaps": [
+     "Developer or integration pages were not in the surveyed navigation."
+    ]
+   }
+  ]
+ },
+ "signupPath": "The home page and the preference-testing page both carry 'Sign up free' next to 'Book a demo'. The survey did not follow it, so the form and what it asks were not seen. On pricing, the pay-as-you-go card has its own 'Sign up' button, while Pro, Elite and Wynter Black lead to 'Book a demo'.",
+ "signupEnd": "Buttons 'Sign up free' and 'Sign up' were seen but not followed. Not reached: signup form, account creation, first test.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home organises the offer around decisions (validate what you ship, find your buyer, test brand marketing) for a named audience, B2B tech marketers.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Home shows mock results for surveys, message tests, preference tests and brand tracking, but real studies sit behind signup.",
+   "step": 1
+  },
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Pro, Elite and Black prices and credit counts are published, with a rule for pay-as-you-go (50% more); per-test prices need the app.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 3,
+   "evidence": "Several test types on one panel; this survey opened only the preference-testing page.",
+   "step": 4
+  },
+  "platform_depth": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "friction": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "trust": {
+   "score": 3,
+   "evidence": "Named customers (HubSpot, Intercom, Paddle, Cognism, Mercury) and counts of users and participants, but no source for the counts.",
+   "step": 2
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 4,
+   "evidence": "One-line promise and audience in the h1, with a four-step flow and a turnaround of 12-48 hours.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "persuasion_integrity": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "cta_logic": {
+   "score": 4,
+   "evidence": "Self-serve path (Sign up free) and sales path (Book a demo) sit side by side on home and product pages; on pricing the split follows the plan.",
+   "step": 2
+  },
+  "company_narrative": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Three subscription tiers plus pay-as-you-go, each with credits and a stated difference in service.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 4,
+   "evidence": "Pay-as-you-go to Pro to Elite to Black is a clear ladder, with a 33% saving at Pro as the first step.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  }
+ },
+ "read": {
+  "summary": "A research product priced like a service. Published annual prices and a stated 50% penalty for not subscribing push buyers off pay-as-you-go and onto Pro.",
+  "pros": [
+   "Prices for every subscription tier are on the page, which is rare for research tools.",
+   "Pay-as-you-go carries a stated 50% premium, so the saving from Pro is a number the buyer can check.",
+   "A single message test is quoted at around $1-$2k, a smaller first purchase than the annual plans."
+  ],
+  "cons": [
+   "The smallest subscription is $20,000 a year, and pay-as-you-go prices are only inside the app.",
+   "Elite gives 27,000 credits for $40,000, fewer credits per dollar than Pro; the extra money buys service, and the page leaves the buyer to work that out."
+  ],
+  "howItSells": "Sells speed (answers in 12-48 hours) and certainty about the buyer, then moves buyers up a ladder where each step adds a person (advisor, strategist) rather than a feature.",
+  "copy": [
+   "Say what going without the plan costs ('Tests cost 50% more without a subscription') so the annual price has a visible comparison.",
+   "Put a typical single-purchase cost on the home page so a buyer can size the commitment."
+  ],
+  "avoid": [
+   "A top tier that includes fewer credits per dollar than the tier below, without saying the difference is service."
+  ],
+  "tactics": [
+   "anchoring",
+   "social_proof",
+   "commitment_ladder"
+  ],
+  "unknowns": [
+   "Signup form and first-test time.",
+   "Per-test price list.",
+   "How the participant panel is verified.",
+   "Mobile and visual design."
+  ],
+  "hypothesis": {
+   "statement": "Showing a typical single-test price next to the Pro card will increase pay-as-you-go signups that later convert to Pro.",
+   "metric": "Share of pay-as-you-go accounts that buy Pro within 90 days",
+   "guardrail": "Pro purchases made directly without a trial test",
+   "decisionRule": "Ship if the 90-day conversion to Pro rises and direct Pro purchases fall by less than a tenth."
+  },
+  "confidence": "low"
+ },
+ "claims": [
+  {
+   "text": "Survey, test and interview verified B2B tech professionals in your ICP, with answers in 12-48 hours.",
+   "verdict": "plausible",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "Tests cost 50% more without a subscription.",
+   "verdict": "proven",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "Save 33% per test vs pay-as-you-go.",
+   "verdict": "plausible",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "90% of our customers choose to get on the Wynter Pro",
+   "verdict": "unsupported",
+   "step": 2,
+   "evidenceStep": null
+  },
+  {
+   "text": "Verified B2B participants",
+   "verdict": "unsupported",
+   "step": 2,
+   "evidenceStep": null
+  }
+ ]
+}

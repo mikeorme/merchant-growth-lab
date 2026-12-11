@@ -1960,7 +1960,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 151,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://wynter.com/"
@@ -1973,7 +1973,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 152,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.lyssna.com/"
@@ -1986,7 +1986,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 153,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.audiense.com/"
@@ -1999,7 +1999,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 154,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.copy.ai/"
@@ -2012,7 +2012,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 155,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://writer.com/"
@@ -2025,10 +2025,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 156,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.anyword.com/"
+      "finalUrl": "https://www.anyword.com/",
+      "blockedReason": "lite capture returned 1 page; signup CTA not clickable"
     },
     {
       "id": "typeface",
@@ -2038,10 +2039,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 157,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.typeface.ai/"
+      "finalUrl": "https://www.typeface.ai/",
+      "blockedReason": "lite capture returned 3 pages; no signup CTA found"
     },
     {
       "id": "persado",
@@ -2051,10 +2053,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 158,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.persado.com/"
+      "finalUrl": "https://www.persado.com/",
+      "blockedReason": "lite capture returned 2 pages"
     },
     {
       "id": "predis-ai",
@@ -2064,7 +2067,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 159,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://predis.ai/"
@@ -2077,7 +2080,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 160,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.ocoya.com/"

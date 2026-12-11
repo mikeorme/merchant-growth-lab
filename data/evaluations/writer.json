@@ -1,0 +1,254 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "WRITER sells an enterprise AI platform for marketing and revenue teams: agents that turn a top performer's process into a shared playbook, kept on-brand and compliant.",
+    "keyPoints": [
+     "Home headline: 'Reach the frontier of enterprise growth'.",
+     "The home page is organised as marketing and revenue use cases: agentic customer journeys, campaign optimisation, sales enablement and compliant assets at scale.",
+     "The Agent page contrasts itself with tools built for 'individual productivity'."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "WRITER Agent runs playbooks, skills and projects; underneath is a Control Center for IT teams to set models, data, guardrails and observability once.",
+    "keyPoints": [
+     "Playbooks turn a described process into a repeatable multi-step workflow.",
+     "WRITER Meet and WRITER for team chats extend the agent into meetings and chat.",
+     "Control Center covers guardrails, Agent Builder v2, knowledge graphs, chat completions and tool calling."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "WRITER Agent",
+       "Runs playbooks, skills and projects across marketing and revenue work"
+      ],
+      [
+       "Control Center",
+       "Lets IT and platform teams configure models, data and guardrails once"
+      ],
+      [
+       "Developer platform",
+       "Chat completions, knowledge graphs and tool calling through public docs"
+      ]
+     ]
+    },
+    "gaps": [
+     "No pricing or plan page was in the surveyed navigation."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "No price is published on the surveyed pages. Every button reads 'Request a demo' beside a work-email box.",
+    "keyPoints": [
+     "The developer docs include a 'Models and pricing' section that was not opened."
+    ],
+    "gaps": [
+     "No pricing page was reached in this lite survey."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "WRITER gives marketers a content hub as a free entry before any demo.",
+    "keyPoints": [
+     "A hub of 23 marketing playbooks is offered behind a form asking for first name, last name, work email, company name and job title.",
+     "The hub frames the playbooks as 'prompts evolved', a way to explain the product before selling it."
+    ],
+    "gaps": [
+     "Merchant merchandising tools do not apply to this product."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "Unusually open for an enterprise vendor: developer docs are public, with an llms.txt index for AI readers.",
+    "keyPoints": [
+     "dev.writer.com publishes getting-started, core concepts, Agent Builder v2, monitoring, models and pricing, data connections, chat completions, knowledge graphs and tool calling.",
+     "The docs page tells AI tools to fetch an index at /llms.txt."
+    ],
+    "gaps": [
+     "Rate limits and authentication details were not read."
+    ]
+   }
+  ]
+ },
+ "signupPath": "There is no self-serve signup on the surveyed pages. The home and Agent pages end in a work-email box with 'Request a demo'. The marketing-playbook hub asks for first name, last name, work email, company name and job title, with a consent line about emails and calls. The survey did not submit any form.",
+ "signupEnd": "Button 'Request a demo' was not followed (the capture reported the signup CTA not clickable). Not reached: any form result or trial.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home organises the offer into marketing and revenue jobs, each with a named agent behaviour.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Playbooks, skills and projects are described, and the developer docs are public, but the Agent itself is behind a demo.",
+   "step": 4
+  },
+  "pricing_transparency": {
+   "score": 1,
+   "evidence": "No price or plan on any surveyed page.",
+   "step": 1
+  },
+  "product_breadth": {
+   "score": 3,
+   "evidence": "Agent, Meet, team chat and Control Center; the survey opened only the Agent overview and docs.",
+   "step": 4
+  },
+  "platform_depth": {
+   "score": 4,
+   "evidence": "Public developer docs with chat completions, knowledge graphs, tool calling and a Control Center, plus an llms.txt index.",
+   "step": 3
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "friction": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "trust": {
+   "score": 3,
+   "evidence": "Named logos (KPMG, H&R Block and Vanguard) are shown on the hub page.",
+   "step": 2
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 3,
+   "evidence": "A strong category line, but the home h1 ('Reach the frontier of enterprise growth') says little about what the product does.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "persuasion_integrity": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "cta_logic": {
+   "score": 3,
+   "evidence": "One call to action, 'Request a demo', everywhere; the hub's form asks five fields for a content download.",
+   "step": 2
+  },
+  "company_narrative": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "offer_packaging": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "offer_architecture": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  }
+ },
+ "read": {
+  "summary": "A demo-only enterprise vendor that gives marketers a free playbook hub and publishes its developer docs openly, with no price on any surveyed page.",
+  "pros": [
+   "Public developer docs and an llms.txt index make the platform readable without a sales call.",
+   "The playbook hub explains the product's idea through usable examples."
+  ],
+  "cons": [
+   "No price or plan is visible; every path is a demo request.",
+   "The home headline names a goal ('enterprise growth') rather than a product."
+  ],
+  "howItSells": "Sells a change in how teams work (from individual prompts to shared playbooks) to enterprise buyers, and uses content to educate before the demo.",
+  "copy": [
+   "Use a content hub of working examples as the first step before a demo.",
+   "Publish developer docs openly with an index for AI tools."
+  ],
+  "avoid": [
+   "A headline that names a goal and not the product."
+  ],
+  "tactics": [
+   "content_led_entry",
+   "social_proof"
+  ],
+  "unknowns": [
+   "Any pricing.",
+   "What happens after 'Request a demo'.",
+   "Rate limits and auth in the docs.",
+   "Mobile and visual design."
+  ],
+  "hypothesis": {
+   "statement": "Putting a named price band on the demo page will cut unqualified demo requests without reducing qualified ones.",
+   "metric": "Share of demo requests that become qualified opportunities",
+   "guardrail": "Total qualified opportunities",
+   "decisionRule": "Ship if the qualified share rises and total qualified opportunities fall by less than a tenth."
+  },
+  "confidence": "low"
+ },
+ "claims": [
+  {
+   "text": "Trusted by marketing teams at KPMG, H&R Block, and Vanguard",
+   "verdict": "plausible",
+   "step": 2,
+   "evidenceStep": null
+  },
+  {
+   "text": "Most AI is built for individual productivity.",
+   "verdict": "unsupported",
+   "step": 4,
+   "evidenceStep": null
+  },
+  {
+   "text": "Playbooks are prompts evolved",
+   "verdict": "unsupported",
+   "step": 2,
+   "evidenceStep": null
+  }
+ ]
+}

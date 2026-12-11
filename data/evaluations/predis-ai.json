@@ -1,0 +1,302 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Predis.ai sells hands-off marketing to small businesses: paste a product link, a prompt or an image and get video ads, UGC ads and posts that publish automatically.",
+    "keyPoints": [
+     "Home headline: 'You run your business. Predis handles your marketing.'",
+     "Promise is 'Zero daily effort': ideas, designs, captions and a scheduled post each day.",
+     "Page claims '6.4M+ Users' and a 4.7/5 rating on G2."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "Generation (video, UGC, images, posts) plus scheduling, competitor analysis and an API, with a specific product-video flow for store owners.",
+    "keyPoints": [
+     "The e-commerce flow: paste a product link, Predis reads images, price and description off the page, writes the script and adds voiceover and captions.",
+     "The e-commerce page promises integration with the stores a seller already uses.",
+     "A text-to-video REST API takes a prompt and a Brand ID and returns branded videos with captions and music."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Product video maker",
+       "Turns a product link or photo into a product video"
+      ],
+      [
+       "Social media for e-commerce",
+       "Generates post content from a store's products"
+      ],
+      [
+       "Text to Video API",
+       "Returns branded video from a prompt, using templates called by ID"
+      ],
+      [
+       "Competitor runs",
+       "Analyses competitors, with a monthly allowance per plan"
+      ]
+     ]
+    },
+    "gaps": [
+     "Content approval and agency automation pages were not opened."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Three credit-based plans (Core $19, Rise $40, Enterprise+ $212 a month on annual billing) shown as a sale price beside a struck-through list price, with a $99 add-on pass.",
+    "keyPoints": [
+     "Core: $19/month ($32 list), 1,300 credits, 1 brand, publish to 10 channels, no auto posting.",
+     "Rise ('Most popular'): $40/month ($79 list), 3,200 credits, up to 4 brands, auto posting, publish to 20 channels.",
+     "Enterprise+: $212/month ($249 list), 10,000 credits, unlimited brands, publish to 60 channels.",
+     "Every plan starts with 3 days free, and the page says a card is taken at the start and charged when day 3 ends.",
+     "A 7-day Unlimited Pass costs $99 as an add-on, with 100 passes a week."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Annual-billing price",
+      "Includes"
+     ],
+     "rows": [
+      [
+       "Core",
+       "$19/month ($230 billed yearly)",
+       "1,300 credits, 1 brand"
+      ],
+      [
+       "Rise",
+       "$40/month ($474 billed yearly)",
+       "3,200 credits, up to 4 brands"
+      ],
+      [
+       "Enterprise+",
+       "$212/month ($2,540 billed yearly)",
+       "10,000 credits, unlimited brands"
+      ]
+     ]
+    },
+    "gaps": [
+     "The monthly price toggle was not read; the sale price shown is for annual billing."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "Predis merchandises by anchoring on the struck-through price, translating cost into a per-day figure and running a dated sale.",
+    "keyPoints": [
+     "Christmas sale 'ends Dec 26' with 'up to 50% off' annual plans; each card shows the discount (40% off, 50% off, 15% off) and 'You save' a yearly amount.",
+     "Each card frames cost per day: 'Less than $1/day', 'Under $2/day across 4 brands', 'Under $7/day for unlimited brands'.",
+     "A savings calculator on the pricing page ends with a dollar figure for what you would save against other tools.",
+     "Add-ons (extra brand $5/month, 40 social channels $25/month, extra credits $29/month) let the plan grow without a jump."
+    ],
+    "gaps": [
+     "Merchant merchandising tools apply only in the sense of generating product content; no catalogue tooling was seen."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "A public REST API for video and posts, with webhooks, templates called by ID and voiceover in over 19 languages.",
+    "keyPoints": [
+     "Three-step API setup: get an API key, add a webhook URL, send text to the REST API.",
+     "The site runs behind Cloudflare with Paddle billing and many ad and analytics pixels."
+    ],
+    "gaps": [
+     "No API reference with endpoints was opened."
+    ]
+   }
+  ]
+ },
+ "signupPath": "'Automate my marketing' on the home page and 'Create Posts with AI for FREE' on the e-commerce page lead toward a trial. The survey did not capture the signup page, so the form was not seen. The pricing page says every plan starts with 3 days free and a card is required at the start.",
+ "signupEnd": "No signup page was reached. Not reached: account form, card step, first creative.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "The job is stated for small-business owners ('You run your business. Predis handles your marketing.') and the e-commerce page starts from a product link.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Home shows what gets produced each day; real output sits behind the trial.",
+   "step": 1
+  },
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Three plans with credits, brands, channels and add-on prices are published; the trial's card requirement is stated on pricing.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 3,
+   "evidence": "Video, UGC, posts, scheduling, competitor analysis and an API.",
+   "step": 1
+  },
+  "platform_depth": {
+   "score": 3,
+   "evidence": "Public REST API with webhooks and template IDs; no reference was opened.",
+   "step": 4
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "friction": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "trust": {
+   "score": 3,
+   "evidence": "Large user count (6.4M+) and a 4.7/5 G2 rating are repeated, with no named customer in the surveyed text.",
+   "step": 1
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 4,
+   "evidence": "Home h1 gives the job and the buyer in one line.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "persuasion_integrity": {
+   "score": 2,
+   "evidence": "A dated sale, struck-through list prices and 'up to 50% off' framing, with '3 days free' on home and a card required at the start on pricing.",
+   "step": 2
+  },
+  "cta_logic": {
+   "score": 3,
+   "evidence": "Trial buttons are consistent across pages; the home page leads with '3 days free' while the card requirement sits on pricing.",
+   "step": 2
+  },
+  "company_narrative": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Plans scale by brands, channels, credits and competitor runs, with per-day cost on each card.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 4,
+   "evidence": "Three rungs with add-ons at each step and a $99 pass that sits outside the plan credits.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  }
+ },
+ "read": {
+  "summary": "An automation-first marketing tool for small shops that prices on credits and brands, discounts by a dated sale, and states the trial's card requirement only on the pricing page.",
+  "pros": [
+   "Each plan card translates the price into a cost per day, which small-business buyers can compare with ad spend.",
+   "Add-on prices (extra brand, channels, credits) are listed on each card.",
+   "The e-commerce flow starts from a product link, the data a merchant already has."
+  ],
+  "cons": [
+   "Home says '3 days free' and 'Cancel anytime' while the card requirement and charge on day 3 appear on the pricing page.",
+   "Dated sale discounts of 40%, 50% and 15% on three cards make it hard to see what the price is after the sale ends."
+  ],
+  "howItSells": "Sells time saved ('Zero daily effort') to owners, then closes with a per-day price and a countdown to the sale end.",
+  "copy": [
+   "Show a cost per day on each plan card.",
+   "Start a merchant flow from a product link."
+  ],
+  "avoid": [
+   "Showing '3 days free' on the home page and putting the card requirement three clicks later."
+  ],
+  "tactics": [
+   "anchoring",
+   "scarcity",
+   "price_reframing"
+  ],
+  "unknowns": [
+   "Signup form and card step.",
+   "Price after the Dec 26 sale ends.",
+   "Output quality.",
+   "Mobile and visual design."
+  ],
+  "hypothesis": {
+   "statement": "Moving 'card required, charged on day 3' next to the home page trial button will lower trial-to-refund requests without cutting trial starts by more than a small margin.",
+   "metric": "Refund and cancellation requests within 7 days of first charge",
+   "guardrail": "Trial starts from home",
+   "decisionRule": "Ship if refund requests fall and trial starts fall by less than 10%."
+  },
+  "confidence": "low"
+ },
+ "claims": [
+  {
+   "text": "Every plan starts with 3 days free.",
+   "verdict": "proven",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "We take a card to start the trial and charge it when day 3 ends, so cancel before then if it isn't for you.",
+   "verdict": "proven",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "Loved by 6.4M+ Users",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "Under $7/day for unlimited brands",
+   "verdict": "proven",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "Christmas Sale: up to 50% off annual plans. Ends Dec 26",
+   "verdict": "proven",
+   "step": 2,
+   "evidenceStep": 2
+  }
+ ]
+}

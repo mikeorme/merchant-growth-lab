@@ -1,0 +1,773 @@
+{
+  "id": "audiense",
+  "name": "Audiense",
+  "category": "market-research",
+  "url": "https://www.audiense.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-11",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Request a free trial"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Audience Intelligence Platform | Audiense",
+      "url": "https://www.audiense.com/",
+      "screenshot": "shots/audiense/step-1.webp",
+      "textFile": "data/captures/audiense/page-1.txt",
+      "elapsedMs": 9703,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: AUDIENCE INTELLIGENCE",
+        "h2: Know your audience — online, offline, and in between.",
+        "h2: Three leaders. One strong foundation for audience intelligence.",
+        "h2: Consumer brand growth starts with the audience.",
+        "h2: Know your audience (and your next move).",
+        "h2: See where our deeper audience intelligence can create value first.",
+        "h3: AI boosted campaign planning",
+        "h3: Audience knowledge building",
+        "h3: Consumer data enrichment",
+        "h3: Location strategies & store performance",
+        "h3: Omnichannel analytics",
+        "h3: Server-side tracking",
+        "h2: From insight to activation, explore the Audiense product suite.",
+        "h3: By Elevar. Accurate website performance and tracking for better targeting.",
+        "h2: Trusted by teams turning audience intelligence into a clear advantage.",
+        "h2: Capture and act on our wealth of audience and brand intelligence.",
+        "h2: Audience intelligence — insights, brands, and trends.",
+        "h3: A 32% increase in new email signups and record breaking holiday sales",
+        "h3: The ultimate guide to retail site selection",
+        "h3: Not all of your competitors' customers are worth chasing"
+      ],
+      "ctas": [
+        "Contact us Get in touch with Audiense",
+        "Request a free trial",
+        "Free trial",
+        "Explore solutions",
+        "Learn more about our brand story",
+        "Explore Audiense Action",
+        "Create free account",
+        "Explore Audiense Online",
+        "Explore Audiense Discover",
+        "Explore Audiense In-Person",
+        "Explore Audiense Data Services",
+        "Contact support",
+        "Contact us"
+      ],
+      "prices": [
+        "ith the audience. Consumer spending represents a $55 trillion opportunity. But capturing it requires",
+        "var in action Server-side tracking Capture nearly 100% of conversions 50+ destinations Including Meta an",
+        "e — insights, brands, and trends. Case studies A 32% increase in new email signups and record breaking",
+        "Elevar used simple tests to increase email signup 32% ahead of holidays. Read more Blog posts The ulti"
+      ],
+      "description": "Turn audience intelligence into smarter campaigns, location strategy, and AI-driven marketing. Audiense reveals the person behind every purchase.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "instrument-sans",
+            "body": "instrument-sans",
+            "distinct": [
+              "instrument-sans",
+              "Arial",
+              "teodor"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 18,
+          "bodyLineHeight": "27px",
+          "backgrounds": [
+            "#f8f3ee",
+            "#2b1818",
+            "#392727",
+            "#726565"
+          ],
+          "accents": [
+            "#2b1818"
+          ],
+          "textColor": "#726565",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 773,
+          "videos": 0,
+          "svgs": 34,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9549,
+          "domNodes": 2078,
+          "domContentLoadedMs": 729,
+          "loadMs": 827
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Request a free trial"
+          ],
+          "links": 78
+        }
+      },
+      "mobileScreenshot": "shots/audiense/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "First-Party Data Enrichment For Deeper Insights | Audiense",
+      "url": "https://www.audiense.com/products/audiense-data-services/",
+      "screenshot": "shots/audiense/step-2.webp",
+      "textFile": "data/captures/audiense/page-2.txt",
+      "elapsedMs": 16524,
+      "clicks": 0,
+      "via": "nav: Audiense Data Services Our data in your ecosystem",
+      "headings": [
+        "h1: AUDIENSE DATA SERVICES",
+        "h2: Benefit from Audiense’s proprietary data outside of our platforms.",
+        "h2: Designed to fit into mature environments and enrich the data you already have.",
+        "h2: Improve your consumer understanding.",
+        "h2: Then find more prospects just like them.",
+        "h2: Behavioral data beyond household assumptions.",
+        "h2: Direct connections into your systems and workflows",
+        "h3: Enrich your data with our appends and batch uploads",
+        "h2: Audiense data isn’t limited to a software dashboard.",
+        "h2: Bring Audiense data into your environment.",
+        "h2: More online innovation from Audiense.",
+        "h3: Audiense adds senior leaders as it positions for growth",
+        "h3: How millennials want to be marketed to on social media",
+        "h3: Types of consumer segmentation and when to use them"
+      ],
+      "ctas": [
+        "Contact us Get in touch with Audiense",
+        "Request a free trial",
+        "Talk to us",
+        "Contact support",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Enrich your first-party consumer data with direct access to Audiense's proprietary consumer database.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "instrument-sans",
+            "body": "instrument-sans",
+            "distinct": [
+              "instrument-sans",
+              "Arial",
+              "teodor"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 18,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#f8f3ee",
+            "#2b1818",
+            "#000000",
+            "#392727"
+          ],
+          "accents": [
+            "#2b1818"
+          ],
+          "textColor": "#726565",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 116,
+          "videos": 0,
+          "svgs": 23,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7721,
+          "domNodes": 993,
+          "domContentLoadedMs": 552,
+          "loadMs": 1000
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Request a free trial"
+          ],
+          "links": 66
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Partner Zone | Audiense",
+      "url": "https://www.audiense.com/about/partner-zone/",
+      "screenshot": "shots/audiense/step-3.webp",
+      "textFile": "data/captures/audiense/page-3.txt",
+      "elapsedMs": 21457,
+      "clicks": 0,
+      "via": "nav: Partner zone Partner Zone",
+      "headings": [
+        "h1: PARTNER ZONE",
+        "h2: Join Audiense’s partner network.",
+        "h2: Featured partners",
+        "h2: Become an Audiense partner and enhance your offer."
+      ],
+      "ctas": [
+        "Contact us Get in touch with Audiense",
+        "Request a free trial",
+        "Contact support",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Access resources, tools, and support designed to help Audiense partners grow and deliver more value to clients.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "instrument-sans",
+            "body": "instrument-sans",
+            "distinct": [
+              "instrument-sans",
+              "Arial",
+              "teodor"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 18,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#f8f3ee",
+            "#2b1818",
+            "#000000",
+            "#392727"
+          ],
+          "accents": [
+            "#2b1818"
+          ],
+          "textColor": "#726565",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 129,
+          "videos": 0,
+          "svgs": 14,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3926,
+          "domNodes": 1223,
+          "domContentLoadedMs": 280,
+          "loadMs": 717
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Request a free trial"
+          ],
+          "links": 57
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "Audiense Enrich: Behavioral Persona Enrichment | Audiense",
+      "url": "https://www.audiense.com/products/audiense-enrich/",
+      "screenshot": "shots/audiense/step-4.webp",
+      "textFile": "data/captures/audiense/page-4.txt",
+      "elapsedMs": 26854,
+      "clicks": 0,
+      "via": "nav: Audiense Enrich Behavioral personas for your data",
+      "headings": [
+        "h1: AUDIENSE ENRICH",
+        "h2: Append your data with our rich behavioral personas, and target more accurately.",
+        "h2: 150 Personas built from real signals",
+        "h2: Enriched data + persona intel = confidence not instinct",
+        "h2: Enrich, connect, create consistency",
+        "h2: A persona in practice. The Active Sporty.",
+        "h2: Make Audiense’s proprietary intelligence your superpower.",
+        "h2: Latest insights from Audiense",
+        "h3: How to win before the brief, the budget, and the launch",
+        "h3: Not all of your competitors' customers are worth chasing",
+        "h3: The difference between marketing instinct and a defensible campaign strategy"
+      ],
+      "ctas": [
+        "Contact us Get in touch with Audiense",
+        "Request a free trial",
+        "Explore more Audiense Data Services",
+        "Contact support",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Append behavioral personas to your U.S. customer data with Audiense Enrich. Improve segmentation, targeting and campaign planning.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "instrument-sans",
+            "body": "instrument-sans",
+            "distinct": [
+              "instrument-sans",
+              "Arial",
+              "teodor"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 18,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#f8f3ee",
+            "#2b1818",
+            "#000000",
+            "#392727"
+          ],
+          "accents": [
+            "#2b1818"
+          ],
+          "textColor": "#726565",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 94,
+          "videos": 0,
+          "svgs": 18,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6175,
+          "domNodes": 869,
+          "domContentLoadedMs": 394,
+          "loadMs": 869
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Request a free trial"
+          ],
+          "links": 66
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Audiense Data Services Our data in your ecosystem",
+      "href": "https://www.audiense.com/products/audiense-data-services/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Audiense Enrich Behavioral personas for your data",
+      "href": "https://www.audiense.com/products/audiense-enrich/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "View all Browse solutions by role or industry",
+      "href": "https://www.audiense.com/who-audiense-helps/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketers Plan sharper campaigns",
+      "href": "https://www.audiense.com/who-audiense-helps/marketers/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Agencies Drive more effective client outcomes",
+      "href": "https://www.audiense.com/who-audiense-helps/agencies/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "E-commerce Teams Target more precisely",
+      "href": "https://www.audiense.com/who-audiense-helps/e-commerce-teams/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Why Audiense? Learn what makes us different",
+      "href": "https://www.audiense.com/about/why-audiense/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Partner zone Partner Zone",
+      "href": "https://www.audiense.com/about/partner-zone/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Contact us Get in touch with Audiense",
+      "href": "https://www.audiense.com/contact/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "All resources See what’s new from Audiense",
+      "href": "https://www.audiense.com/resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Customer stories Customer stories and real results",
+      "href": "https://www.audiense.com/resources/case-studies/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "News Latest company updates",
+      "href": "https://www.audiense.com/resources/news/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Blog posts Thought leadership",
+      "href": "https://www.audiense.com/resources/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Ebooks Practical guides and actionable tips",
+      "href": "https://www.audiense.com/resources/ebooks/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Podcast See more. Sell more. Hear from experts.",
+      "href": "https://www.audiense.com/resources/podcast/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Events Meet us live and in person",
+      "href": "https://www.audiense.com/resources/events/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Webinars Expert-led & on-demand",
+      "href": "https://www.audiense.com/resources/webinars/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Request a free trial",
+      "href": "https://www.audiense.com/try-audiense/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Support",
+      "href": "https://www.audiense.com/support/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Audiense Action",
+      "href": "https://www.audiense.com/products/audiense-action/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Audiense Discover",
+      "href": "https://www.audiense.com/products/audiense-discover/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Audiense In-Person (Buxton)",
+      "href": "https://www.audiense.com/products/audiense-in-person/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Audiense Online (Elevar)",
+      "href": "https://www.audiense.com/products/audiense-online/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Our story",
+      "href": "https://www.audiense.com/about/",
+      "area": "footer",
+      "kind": "company"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "js.hs-banner.com",
+      "js.hubspot.com",
+      "js.hs-analytics.net",
+      "js.hscollectedforms.net",
+      "js.hsadspixel.net",
+      "capi-automation.s3.us-east-2.amazonaws.com",
+      "bat.bing.com",
+      "scripts.clarity.ms",
+      "snap.licdn.com",
+      "connect.facebook.net",
+      "www.clarity.ms",
+      "www.redditstatic.com",
+      "www.googletagmanager.com",
+      "www.gstatic.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "nginx",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.audiense.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Audiense presents itself as the combination of three businesses (Elevar, Buxton and the original Audiense) selling audience intelligence to consumer brands.",
+        "keyPoints": [
+          "Home headline: 'Know your audience — online, offline, and in between.'",
+          "The opening claim is that consumer spending represents a $55 trillion opportunity.",
+          "Home topics: AI boosted campaign planning, audience knowledge building, consumer data enrichment, location strategies and store performance."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Data products that sit inside a brand's own systems (appends, personas, API and MCP access) alongside the Elevar server-side tracking business that Shopify-style merchants use.",
+        "keyPoints": [
+          "Audiense Data Services: persona enrichment, API framework access, MCP-enabled workflows and batch appends into a CRM, CDP or warehouse.",
+          "Audiense Enrich: appends up to three ranked personas to U.S. household records, from around 150 personas.",
+          "Elevar server-side tracking: 'Capture nearly 100% of conversions' and 50+ destinations including Meta."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Audiense Data Services",
+              "Brings Audiense data into a customer's CRM, CDP, warehouse or AI tools"
+            ],
+            [
+              "Audiense Enrich",
+              "Adds behavioural personas to U.S. household data"
+            ],
+            [
+              "Elevar",
+              "Server-side tracking that sends conversions to ad and email destinations"
+            ]
+          ]
+        },
+        "gaps": [
+          "Buxton location products and the original Audiense social-audience tool were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No pricing was published on the surveyed pages. Calls to action are 'Free trial', 'Request a free trial', 'Chat to us' and 'Enrich a sample file'.",
+        "keyPoints": [
+          "The Enrich page offers a sample-file enrichment before any commitment."
+        ],
+        "gaps": [
+          "No pricing page was reached in the lite survey."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "The platform story is integrations: Meta as a core technology partner and Klaviyo for email and SMS journeys.",
+        "keyPoints": [
+          "Partner Zone invites agencies, service providers and technology partners.",
+          "Data Services lists API framework access and MCP-enabled workflows."
+        ],
+        "gaps": [
+          "No public API documentation was seen."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The home page offers 'Free trial' and 'Explore solutions'; elsewhere the buttons read 'Request a free trial', 'Find out more' and 'Chat to us'. The survey found no signup page and did not follow any of these, so what they ask for was not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 3,
+      "evidence": "Home lists use cases (campaign planning, enrichment, store performance), but the three-company merge leaves the first job vague.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Enrich page describes the product and shows a persona example; most others are described in prose only.",
+      "step": 4
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "No price or plan on any surveyed page.",
+      "step": 1
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Three company lines in one brand; only two product pages opened.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "'Know your audience' is clear, but the page mixes tracking, data and location products under one heading.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Specific case figure (a 32% increase in new email signups for Elevar) with a named case, but the lead claim of a $55 trillion opportunity has no source.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "The 'all-new Audiense' story explains a merger of three businesses, but the surveyed pages say little about how the products fit.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A rebrand that merges three data and tracking businesses. The pitch is a single audience-intelligence story, and the surveyed pages give a buyer no price and no obvious self-serve start.",
+    "pros": [
+      "Enrich offers a sample-file test, which lets a data buyer see the product on their own records.",
+      "The Elevar case study gives a named result (a 32% increase in new email signups) with the test method in the headline."
+    ],
+    "cons": [
+      "Three products with different buyers share one home page and one set of buttons.",
+      "No price, plan or trial terms were found, so a small merchant cannot tell whether the product is for them."
+    ],
+    "howItSells": "Sells scale ('$55 trillion opportunity') and the idea of one audience view across tracking, data and location, then routes every buyer to a conversation or sample file.",
+    "copy": [
+      "Offer a sample-file enrichment as the first step for a data product."
+    ],
+    "avoid": [
+      "Combining three acquired products under one headline before the pages explain which buyer each serves."
+    ],
+    "tactics": [
+      "sample_offer",
+      "social_proof"
+    ],
+    "unknowns": [
+      "Any pricing.",
+      "What 'Free trial' leads to.",
+      "How the three products connect for one buyer.",
+      "Mobile and visual design."
+    ],
+    "hypothesis": {
+      "statement": "Splitting the home page by buyer (merchant tracking, data teams, location) will raise clicks on the free trial and sample-file buttons.",
+      "metric": "Click-through from home to trial or sample request",
+      "guardrail": "Total qualified leads",
+      "decisionRule": "Ship if click-through rises and lead quality holds over four weeks."
+    },
+    "confidence": "low"
+  },
+  "claims": [
+    {
+      "text": "Consumer spending represents a $55 trillion opportunity.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Capture nearly 100% of conversions",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Elevar used simple tests to increase email signup 32% ahead of holidays.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

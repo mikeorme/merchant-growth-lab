@@ -1,0 +1,1101 @@
+{
+  "id": "copy-ai",
+  "name": "Copy.ai",
+  "category": "ai-marketing",
+  "url": "https://www.copy.ai",
+  "flow": "site survey",
+  "capturedAt": "2026-12-11",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "email-capture",
+    "url": "https://login.copy.ai/?client_id=client_01H9K5DP1DBFE11WNA648XCRPP&redirect_uri=https%3A%2F%2Fapp.copy.ai%2Flogin&state=%7B%22from%22%3A%22redirect%22%2C%22destination%22%3A%22%2Fcheckout%3Fplan%3Dmonthly%26tier%3D1%22%7D&authorization_session_id=01M9K56PQC5B7Z5YFRXKJM2FFQ",
+    "clicks": 1,
+    "from": "pricing",
+    "fields": [
+      {
+        "type": "email",
+        "label": "Email"
+      }
+    ],
+    "alternatives": [
+      "Continue with email",
+      "Continue with Google",
+      "Continue with Microsoft"
+    ],
+    "submit": [
+      "Continue with email"
+    ],
+    "consent": [
+      "Sign in Email Continue with email OR Continue with Google Continue with Microsoft Don't have an account? Sign up Terms of Service and Privacy Policy",
+      "Sign in Email Continue with email OR Continue with Google Continue with Microsoft Don't have an account? Sign up Terms of Service and Privacy Policy",
+      "Terms of Service and Privacy Policy"
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Future proof your business with GTM AI",
+      "url": "https://www.copy.ai/",
+      "screenshot": "shots/copy-ai/step-1.webp",
+      "textFile": "data/captures/copy-ai/page-1.txt",
+      "elapsedMs": 5446,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: GTM Platform",
+        "h2: Design Your GTM AI Playbook",
+        "h3: Prospecting Cockpit",
+        "h3: Content Creation",
+        "h3: Inbound Lead Processing",
+        "h3: Account Based Marketing",
+        "h3: Translation + Localization",
+        "h3: Deal Coaching + Forecasting",
+        "h2: “Thanks to Copy.ai, we’re generating 5x more meetings with our personalized, AI-powered GTM strategy.”",
+        "h2: “I didn't even know AI workflows were something that I was lacking until someone said, “Did you know you could do all of this with Copy.ai?”",
+        "h2: The anti-point solution platform",
+        "h3: GTM AI Platform",
+        "h3: Workflows",
+        "h3: 2,000+ Integrations",
+        "h3: LLM Model Agnostic",
+        "h2: Drive your GTM AI strategy",
+        "h3: AI Copilots & The Illusion of Progress",
+        "h3: Invest in Purpose-Built Solution, or DIY?",
+        "h3: GTM AI: A New Approach for Getting Rid of GTM Bloat",
+        "h3: How to Go from GTM Bloat to Velocity",
+        "h2: See the Copy.ai platform in action"
+      ],
+      "ctas": [
+        "Get a Demo Get a Demo",
+        "Get Demo",
+        "Learn more",
+        "Get a demo Get a demo Get a demo",
+        "Contact Support",
+        "Free Tools"
+      ],
+      "prices": [
+        "nds of dollars through agencies, they've saved us $16 million dollars this year alone.\" Roman Olney Hea"
+      ],
+      "description": "Introducing the first-ever GTM AI platform. Automate hundreds of tedious, repetitive tasks and empower your team to scale success like never before.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "ABC Normal",
+            "body": "ABC Normal",
+            "distinct": [
+              "Inter",
+              "ABC Normal"
+            ]
+          },
+          "h1Px": 88,
+          "bodyPx": 14,
+          "bodyLineHeight": "33.9999px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6fafb",
+            "#131516",
+            "#171717"
+          ],
+          "accents": [
+            "#3b0d96",
+            "#4514a6"
+          ],
+          "textColor": "#566b76",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 47,
+          "images": 59,
+          "videos": 0,
+          "svgs": 108,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6436,
+          "domNodes": 1705,
+          "domContentLoadedMs": 617,
+          "loadMs": 1052
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 71
+        }
+      },
+      "mobileScreenshot": "shots/copy-ai/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Plans & Pricing | Copy.ai",
+      "url": "https://www.copy.ai/prices",
+      "screenshot": "shots/copy-ai/step-2.webp",
+      "textFile": "data/captures/copy-ai/page-2.txt",
+      "elapsedMs": 10938,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Copy.ai pricing",
+        "h2: Guided implementation",
+        "h2: Fortune 500 companies are adopting Copy.ai with fast, tangible results",
+        "h3: Driving personalized sales enablement across $650m partner sales channel",
+        "h3: Driving accurate content generation across 100,000+ product review catalog sites",
+        "h2: Frequently asked questions",
+        "h3: What are Workflows?",
+        "h3: What are Workflow credits?",
+        "h3: What is a credit worth?",
+        "h3: How much does a Workflow run cost?",
+        "h3: Can I add credits later?",
+        "h3: For self-serve users: Can I change my plan later?",
+        "h2: See the Copy.ai platform in action"
+      ],
+      "ctas": [
+        "Get a Demo Get a Demo",
+        "Get started Get started",
+        "Contact Support",
+        "Free Tools"
+      ],
+      "prices": [
+        "Anthropic, and Gemini models Monthly | Annually 20% SAVING $29/mo Billed monthly Get started Get star",
+        "and Gemini models Monthly | Annually 20% SAVING $29/mo Billed monthly Get started Get started Trusted b",
+        "TION Driving personalized sales enablement across $650m partner sales channel “The value of our AI appl",
+        "to brainstorm ideas and start on new use cases.” $2.6M in cost savings $650M partner sales channel",
+        "start on new use cases.” $2.6M in cost savings $650M partner sales channel MARKETING CONTENT CREATI",
+        "for. Now we have a content system that scales.” 80% cut operational costs 300% improved coverage",
+        "system that scales.” 80% cut operational costs 300% improved coverage Frequently asked questions Wh"
+      ],
+      "description": "Explore Copy.ai pricing plans. Compare features, seat tiers, and enterprise options to find the right AI workflow solution for your team.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "ABC Normal",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "ABC Normal"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "22px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6fafb",
+            "#fbfbfc",
+            "#171717"
+          ],
+          "accents": [
+            "#693edf"
+          ],
+          "textColor": "#566b76",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 47,
+          "images": 26,
+          "videos": 0,
+          "svgs": 135,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5200,
+          "domNodes": 1863,
+          "domContentLoadedMs": 301,
+          "loadMs": 317
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 46
+        }
+      },
+      "mobileScreenshot": "shots/copy-ai/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "How It Works: Why Copilots and AI SDRs Are NOT the Solution",
+      "url": "https://www.copy.ai/platform/how-it-works",
+      "screenshot": "shots/copy-ai/step-3.webp",
+      "textFile": "data/captures/copy-ai/page-3.txt",
+      "elapsedMs": 17468,
+      "clicks": 0,
+      "via": "nav: How it Works",
+      "headings": [
+        "h1: How it Works",
+        "h2: Codifies Your GTM Playbook",
+        "h2: Creates Your GTM Data Foundation",
+        "h2: No LLM Vendor Lock-In",
+        "h2: Usage-Based Pricing",
+        "h2: See the Copy.ai platform in action"
+      ],
+      "ctas": [
+        "Get a Demo Get a Demo",
+        "Contact Support",
+        "Free Tools"
+      ],
+      "prices": [],
+      "description": "Streamline processes, unify data, and optimize performance across your revenue lifecycle. Leverage intelligent workflows, multi-LLM integration, and usage-based pricing to drive efficiency.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "ABC Normal",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "ABC Normal"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6fafb",
+            "#171717",
+            "#693edf"
+          ],
+          "accents": [
+            "#693edf"
+          ],
+          "textColor": "#5d5d5d",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 47,
+          "images": 17,
+          "videos": 0,
+          "svgs": 117,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4911,
+          "domNodes": 1539,
+          "domContentLoadedMs": 80,
+          "loadMs": 217
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 50
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "GTM Systems Integrations - Use Cases - GTM AI Platform",
+      "url": "https://www.copy.ai/use-cases/gtm-systems-integrations",
+      "screenshot": "shots/copy-ai/step-4.webp",
+      "textFile": "data/captures/copy-ai/page-4.txt",
+      "elapsedMs": 22172,
+      "clicks": 0,
+      "via": "nav: GTM Systems Integrations",
+      "headings": [
+        "h1: GTM Systems Integrations",
+        "h2: Power Your Sales Engagement Platform",
+        "h2: Unlock Value from Conversational Intelligence",
+        "h2: Supercharge Your Productivity Tools",
+        "h2: Connect with Popular Automation Tools",
+        "h2: See the Copy.ai platform in action"
+      ],
+      "ctas": [
+        "Get a Demo Get a Demo",
+        "Get a demo Get a demo",
+        "Learn more Learn more",
+        "Contact Support",
+        "Free Tools"
+      ],
+      "prices": [],
+      "description": "Seamlessly incorporate Copy.ai outputs into your existing workflows and systems. Elevate your sales engagement and transform static templates into dynamic, personalized touch points for every customer interaction. By leveraging conversational intelligence and connecting with popular productivity and",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "ABC Normal",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "ABC Normal"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 14,
+          "bodyLineHeight": "22px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6fafb",
+            "#171717",
+            "#131516"
+          ],
+          "accents": [
+            "#693edf"
+          ],
+          "textColor": "#5d5d5d",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 47,
+          "images": 17,
+          "videos": 0,
+          "svgs": 117,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5006,
+          "domNodes": 1532,
+          "domContentLoadedMs": 99,
+          "loadMs": 458
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 50
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "What Are Workflows? Everything You Need to Know to Unlock AI",
+      "url": "https://www.copy.ai/platform/what-are-workflows",
+      "screenshot": "shots/copy-ai/step-5.webp",
+      "textFile": "data/captures/copy-ai/page-5.txt",
+      "elapsedMs": 26794,
+      "clicks": 0,
+      "via": "nav: What are Workflows?",
+      "headings": [
+        "h1: What are Workflows?",
+        "h2: GTM Workflow Automation",
+        "h2: Customizable GTM Workflows",
+        "h2: Embed AI Agents in Workflows",
+        "h2: Unified Data Foundation for Intelligent Workflows",
+        "h2: See the Copy.ai platform in action"
+      ],
+      "ctas": [
+        "Get a Demo Get a Demo",
+        "Get a demo Get a demo",
+        "Contact Support",
+        "Free Tools"
+      ],
+      "prices": [],
+      "description": "Discover Copy.ai's GTM Workflow Automation with embedded AI agents and a unified data foundation. Supercharge your sales and marketing teams' revenue engine.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "ABC Normal",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "ABC Normal"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6fafb",
+            "#171717",
+            "#693edf"
+          ],
+          "accents": [
+            "#693edf"
+          ],
+          "textColor": "#5d5d5d",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 47,
+          "images": 17,
+          "videos": 0,
+          "svgs": 117,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4881,
+          "domNodes": 1539,
+          "domContentLoadedMs": 67,
+          "loadMs": 444
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 50
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Sign in",
+      "url": "https://login.copy.ai/?client_id=client_01H9K5DP1DBFE11WNA648XCRPP&redirect_uri=https%3A%2F%2Fapp.copy.ai%2Flogin&state=%7B%22from%22%3A%22redirect%22%2C%22destination%22%3A%22%2Fcheckout%3Fplan%3Dmonthly%26tier%3D1%22%7D&authorization_session_id=01M9K56PQC5B7Z5YFRXKJM2FFQ",
+      "screenshot": "shots/copy-ai/step-6.webp",
+      "textFile": "data/captures/copy-ai/page-6.txt",
+      "elapsedMs": 10341,
+      "clicks": 1,
+      "via": "click: \"Get started Get started\"",
+      "headings": [
+        "h1: Sign in"
+      ],
+      "ctas": [
+        "Sign up"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "interFont",
+            "body": "interFont",
+            "distinct": [
+              "interFont"
+            ]
+          },
+          "h1Px": 24,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#fcfcfc",
+            "#ffffff",
+            "#693ee0"
+          ],
+          "accents": [
+            "#693ee0"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 2,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 103,
+          "domContentLoadedMs": 871,
+          "loadMs": 1147
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 5
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "email",
+            "label": "Email"
+          }
+        ],
+        "alternatives": [
+          "Continue with email",
+          "Continue with Google",
+          "Continue with Microsoft"
+        ],
+        "submit": [
+          "Continue with email"
+        ],
+        "consent": [
+          "Sign in Email Continue with email OR Continue with Google Continue with Microsoft Don't have an account? Sign up Terms of Service and Privacy Policy",
+          "Sign in Email Continue with email OR Continue with Google Continue with Microsoft Don't have an account? Sign up Terms of Service and Privacy Policy",
+          "Terms of Service and Privacy Policy"
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "How it Works",
+      "href": "https://www.copy.ai/platform/how-it-works",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Platform Components",
+      "href": "https://www.copy.ai/platform/platform-components",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Powering GTM AI",
+      "href": "https://www.copy.ai/platform/powering-gtm-ai",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "What are Workflows?",
+      "href": "https://www.copy.ai/platform/what-are-workflows",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Building Workflows",
+      "href": "https://www.copy.ai/platform/building-workflows",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Copy Agents",
+      "href": "https://www.copy.ai/platform/copy-agents",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Tables",
+      "href": "https://www.copy.ai/platform/tables",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Actions",
+      "href": "https://www.copy.ai/platform/actions",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Brand Voice",
+      "href": "https://www.copy.ai/platform/brand-voice",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Prospecting Cockpit",
+      "href": "https://www.copy.ai/use-cases/prospecting-cockpit",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Inbound Lead Processing",
+      "href": "https://www.copy.ai/use-cases/inbound-lead-processing",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Deal Coaching & Forecasting",
+      "href": "https://www.copy.ai/use-cases/deal-management-forecasting",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Account Based Marketing",
+      "href": "https://www.copy.ai/use-cases/account-based-marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Content Creation",
+      "href": "https://www.copy.ai/use-cases/content-creation",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Translation & Localization",
+      "href": "https://www.copy.ai/use-cases/localization-translation",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Lead + Account Intelligence",
+      "href": "https://www.copy.ai/use-cases/lead-account-intelligence",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "CRM Enrichment",
+      "href": "https://www.copy.ai/use-cases/crm-enrichment",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "GTM Systems Integrations",
+      "href": "https://www.copy.ai/use-cases/gtm-systems-integrations",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Cold Email Best Practices Guide: 2025 Edition",
+      "href": "https://www.copy.ai/blog/cold-email-best-practices-guide-2024-edition",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "How to Prospect for Sales in an AI-Driven World",
+      "href": "https://www.copy.ai/blog/how-to-prospect-for-sales",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Marketing",
+      "href": "https://www.copy.ai/resources/marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Sales",
+      "href": "https://www.copy.ai/resources/sales",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Operations",
+      "href": "https://www.copy.ai/resources/operations",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.copy.ai/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "For The Enterprise",
+      "href": "https://www.copy.ai/enterprise",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Trust Center",
+      "href": "https://trust.copy.ai/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://www.copy.ai/webinars",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Contact Support",
+      "href": "https://www.copy.ai/contact-us",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Changelog",
+      "href": "https://www.copy.ai/changelog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.copy.ai/prices",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Marketing",
+      "href": "https://www.copy.ai/planning/marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Sales",
+      "href": "https://www.copy.ai/planning/sales",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Operations",
+      "href": "https://www.copy.ai/planning/operations",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Sales Development",
+      "href": "https://www.copy.ai/planning/sales-development",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Why GTM AI",
+      "href": "https://www.copy.ai/gtm-ai",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Goodbye, Copilots",
+      "href": "https://www.copy.ai/goodbye-copilots",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "The Problem with AI SDRs",
+      "href": "https://www.copy.ai/injured",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "How to Go from GTM Bloat to Velocity",
+      "href": "https://www.copy.ai/blog/introducing-gtm-ai",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "AI Copilots & The Illusion of Progress",
+      "href": "https://www.copy.ai/blog/the-illusion-of-progress-the-marginal-gains-from-ai-copilots",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Get a DemoGet a Demo",
+      "href": "https://www.copy.ai/request-a-demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Infobase",
+      "href": "https://www.copy.ai/features/infobase",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Chat",
+      "href": "https://www.copy.ai/chat",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Marketing",
+      "href": "https://www.copy.ai/archive/email-marketers-old",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Free Tools",
+      "href": "https://www.copy.ai/tools",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Podcasts",
+      "href": "https://www.copy.ai/podcasts",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "scripts.clarity.ms",
+      "public.profitwell.com",
+      "www.googletagmanager.com",
+      "www.clarity.ms",
+      "cdn.segment.com",
+      "snap.licdn.com",
+      "connect.facebook.net",
+      "go.copy.ai",
+      "js-na2.hscollectedforms.net",
+      "js-na2.hs-analytics.net",
+      "js-na2.hs-banner.com",
+      "js-na2.hsadspixel.net",
+      "ajax.googleapis.com",
+      "app.spara.co"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer",
+      "Segment analytics"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.copy.ai"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Copy.ai has moved from AI writing to a 'GTM Platform': one product to run sales and marketing workflows, sold against 'dozens of copilots and point solutions'.",
+        "keyPoints": [
+          "Home headline: 'GTM Platform', with 'The First AI-Native GTM Platform' and 'Goodbye AI Copilots / Goodbye Point Solutions'.",
+          "Use cases: prospecting cockpit, content creation, inbound lead processing, account based marketing, translation and localisation, deal coaching and forecasting.",
+          "The company claims to be 'Trusted by 17 million users at leading companies'."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Workflows are the product: modular actions chained into multi-step processes with AI agents, run on a shared data foundation.",
+        "keyPoints": [
+          "Workflows codify a team's go-to-market process and can embed AI agents.",
+          "The platform is not tied to one model; the self-serve plan lists OpenAI, Anthropic and Gemini models.",
+          "Integrations pages cover sales engagement, conversational intelligence, productivity and automation tools."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Workflows",
+              "Chain actions into reusable multi-step GTM processes"
+            ],
+            [
+              "Chat",
+              "Chat with several models, with unlimited chat projects"
+            ],
+            [
+              "Prospecting Cockpit",
+              "Researches accounts and drafts outreach"
+            ]
+          ]
+        },
+        "gaps": [
+          "Individual use-case pages were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A single self-serve Chat plan at $29 a month and an Enterprise lane priced on usage through Workflow credits.",
+        "keyPoints": [
+          "Chat: $29/mo billed monthly, annual billing shown as a 20% saving; 5 seats, unlimited words in Chat, unlimited chat projects.",
+          "Enterprise: usage-based pricing through Workflow credits, with guided implementation, and a 'Get a Demo' button.",
+          "FAQ headings ask what Workflows, Workflow credits and a credit are worth, but the credit rates were not read."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Includes"
+          ],
+          "rows": [
+            [
+              "Self-Serve Chat",
+              "$29/mo billed monthly",
+              "5 seats, unlimited words in Chat"
+            ],
+            [
+              "Enterprise",
+              "Usage-based",
+              "Workflow credits, guided implementation"
+            ]
+          ]
+        },
+        "gaps": [
+          "Workflow credit prices and run costs sit in FAQ answers that were not opened."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The cheap plan sells the old product (chat), while the new platform is sold only through demos.",
+        "keyPoints": [
+          "The $29 plan's feature list does not mention Workflows, the product the home page leads with.",
+          "The pricing page repeats named results: $2.6M in cost savings on a $650M partner sales channel, and a content system for 100,000+ product review catalog sites."
+        ],
+        "gaps": [
+          "Merchant merchandising tools do not apply to this product."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Positioning rests on model neutrality: 'No LLM Vendor Lock-In' is a section of the How it Works page.",
+        "keyPoints": [
+          "Sign-in is handled on a separate login domain with Google and Microsoft options.",
+          "Usage-based pricing is described as a platform feature on the How it Works page."
+        ],
+        "gaps": [
+          "No public API reference was seen."
+        ]
+      }
+    ]
+  },
+  "signupPath": "On pricing, the Chat plan's 'Get started' button opens a sign-in page on login.copy.ai whose redirect target is a checkout step for a monthly plan. The page asks for an email and offers Google and Microsoft, with a 'Don't have an account? Sign up' link and a Terms of Service and Privacy Policy line. Nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names six go-to-market jobs, each with its own use-case card.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Platform pages describe Workflows and actions but real use sits behind a demo.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Only the $29 Chat plan has a price; Enterprise is usage-based and the credit rates are in unopened FAQ answers.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Six use cases built on one Workflows engine.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Model-neutral workflows and integration pages, but no API reference seen.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "The signup path is a sign-in screen with email, Google and Microsoft; account details beyond that were not reached.",
+      "step": 6
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named results with dollar figures and a 17 million user count, but the count is unsourced and the case studies are anonymous Fortune 500 companies.",
+      "step": 2
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "The platform claim is strong, but the only self-serve plan is chat.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Home and platform pages push 'Get a Demo'; the pricing page's self-serve button leads to a sign-in page.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "A move from writing tool to GTM platform is stated on the home page, but the self-serve plan still sells chat.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Two lanes: one $29 chat plan and a usage-priced Enterprise lane.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 2,
+      "evidence": "No step between the $29 chat plan and a demo-led platform.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A company that has repositioned from AI writing to a go-to-market platform, with a pricing page that still sells the chat product as the only self-serve option.",
+    "pros": [
+      "Usage-based pricing is explained as a feature rather than hidden.",
+      "Customer results are given as dollar figures and percentages."
+    ],
+    "cons": [
+      "The only published plan ($29 a month) lists chat features, not the platform the home page leads with.",
+      "'Goodbye AI Copilots' sits above a pricing page that sells a chat plan.",
+      "There is no step between $29 and a demo."
+    ],
+    "howItSells": "Sells consolidation (one platform instead of many copilots) to revenue teams, and routes everything to demos while keeping a $29 plan as a low-cost entry.",
+    "copy": [
+      "Explain usage-based pricing as a benefit on the how-it-works page."
+    ],
+    "avoid": [
+      "A self-serve plan that lists a product category the home page tells buyers to leave behind.",
+      "A pricing ladder with a $29 rung and a demo, nothing between."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "unknowns": [
+      "Workflow credit prices.",
+      "What the checkout step asks for.",
+      "Mobile and visual design."
+    ],
+    "hypothesis": {
+      "statement": "Adding a published team plan built around Workflows will raise self-serve paid signups without cutting demo requests.",
+      "metric": "Self-serve paid signups per 1,000 pricing visits",
+      "guardrail": "Enterprise demo requests",
+      "decisionRule": "Ship if paid signups rise and demo requests stay within 10% of the baseline."
+    },
+    "confidence": "low"
+  },
+  "claims": [
+    {
+      "text": "Trusted by 17 million users at leading companies",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Driving personalized sales enablement across $650m partner sales channel",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Access to OpenAI, Anthropic, and Gemini models",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Don't have an account? Sign up",
+      "verdict": "proven",
+      "step": 6,
+      "evidenceStep": 6
+    }
+  ],
+  "focus": "whole-site survey"
+}

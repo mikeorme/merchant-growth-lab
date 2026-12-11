@@ -1,0 +1,49 @@
+URL: https://dev.writer.com/home/introduction
+TITLE: Writer Control Center - Writer AI Studio
+DESCRIPTION: Use Control Center to configure models, data, guardrails, and observability, and build agents that run on Writer
+
+Documentation Index
+
+Fetch the complete documentation index at: /llms.txt
+
+Use this file to discover all available pages before exploring further.
+
+Skip to main content
+Writer Control Center is a full-stack platform and control plane for AI. Platform and IT teams configure models, data, guardrails, and observability once, and the teams they support build agents and applications on top of those controls. This page shows what you can configure and govern in Control Center, and the paths available for building on it.
+Configure and govern your platform
+Control Center centralizes the controls IT and platform teams use to run AI safely across the organization. Configure these once and they apply to every agent and application built on Writer.
+Guardrails
+Enforce content safety, PII protection, and compliance policies across your AI agents.
+Observability
+Monitor agent activity with event logs, agent performance metrics, and session logs.
+Encryption
+Manage your own encryption keys to control how Writer protects your data at rest.
+Models
+Configure Writer’s Palmyra models and connect external models from providers like AWS Bedrock and OpenRouter.
+Connect your data
+Connect data sources through prebuilt connectors, MCP, and knowledge graphs.
+Usage and spend
+Track organization-wide token consumption, costs, and spending trends.
+Choose how you build
+Developers build on Control Center through two paths: full-code deployment with Agent Builder v2, or direct API access with the Writer API and SDKs.
+Agent Builder v2
+Deploy your own dockerized applications to Writer and run them under platform controls.
+API and SDKs
+Integrate chat completions, knowledge graphs, and tool calling into your own stack.
+→ See Development options for the developer build paths.
+Integrate with your stack
+Writer works with popular frameworks and observability tools.
+Framework integrations
+Use Writer with LangChain, AWS Strands, Instructor, and more.
+Observability exports
+Export telemetry data to your existing observability tools via OpenLLMetry.
+Where to go for help
+Help center
+Need help with billing, account management, or enterprise support? Visit our help center.
+Developer feedback
+Stuck on something? Have feedback on the docs? Send us an email.
+
+Was this page helpful?
+
+Yes
+No

@@ -1,0 +1,909 @@
+{
+  "id": "writer",
+  "name": "Writer",
+  "category": "ai-marketing",
+  "url": "https://writer.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-11",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "WRITER - Reach the frontier of enterprise growth",
+      "url": "https://writer.com/",
+      "screenshot": "shots/writer/step-1.webp",
+      "textFile": "data/captures/writer/page-1.txt",
+      "elapsedMs": 7752,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Reach the frontier of enterprise growth",
+        "h2: Turn on agentic customer journeys",
+        "h3: Real-time signals power continuous campaign execution",
+        "h3: Make every seller your best seller",
+        "h3: Ship compliant assets at scale",
+        "h2: Measurable outcomes from enterprise growth leaders",
+        "h2: Your top performer’s process becomes a team workflow",
+        "h3: Playbooks",
+        "h3: Skills",
+        "h3: Projects",
+        "h3: Connectors",
+        "h2: Own your advantage",
+        "h2: Experience fiduciary-grade control",
+        "h3: AI governance at scale",
+        "h3: AI spend made predictable",
+        "h3: AI research built for enterprises",
+        "h2: Build a frontier marketing and revenue org",
+        "h3: Manage and scale AI across your team",
+        "h3: Get partners in transformation",
+        "h2: Everything your marketing team needs to go AI native",
+        "h3: WRITER Academy",
+        "h3: How to create an AI-native marketing engine",
+        "h3: Product launch: Build the system behind the customer journey",
+        "h3: The three pillars of AI-native marketing",
+        "h3: How to maintain and scale your brand DNA",
+        "h2: Your AI transformation journey starts today.",
+        "h2: Product",
+        "h2: Resources",
+        "h2: Company",
+        "h2: Support",
+        "h2: Get the latest updates about enterprise AI"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Learn more",
+        "Learn more about Enterprise Brain",
+        "Learn more →",
+        "Explore certifications",
+        "Try for free",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "WRITER is the AI platform that turns market signals and enterprise intelligence into new ways to grow revenue.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins",
+              "Arial"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "22.4px",
+          "backgrounds": [
+            "#000000",
+            "#09090b",
+            "#ffffff",
+            "#18181b"
+          ],
+          "accents": [
+            "#5551ff"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "60px",
+          "buttonHeightPx": 45,
+          "images": 74,
+          "videos": 0,
+          "svgs": 23,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8865,
+          "domNodes": 1033,
+          "domContentLoadedMs": 856,
+          "loadMs": 1088
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 50
+        }
+      },
+      "mobileScreenshot": "shots/writer/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "The AI playbooks that 10x marketers run | WRITER",
+      "url": "https://go.writer.com/marketing-playbooks?",
+      "screenshot": "shots/writer/step-2.webp",
+      "textFile": "data/captures/writer/page-2.txt",
+      "elapsedMs": 15368,
+      "clicks": 0,
+      "via": "nav: Explore the hub →",
+      "headings": [
+        "h1: AI playbooks your marketing team can run",
+        "h3: 23 marketing playbooks to scale output 10x",
+        "h3: Watch all the playbooks in action",
+        "h2: 3 playbooks every marketer should run",
+        "h3: From SEO to GEO",
+        "h3: 5 rules for avoiding work slop",
+        "h3: Analyze and report key pipeline trends",
+        "h2: Content",
+        "h3: From generic AI output to nailing your brand tone",
+        "h3: 5 rules for avoiding work slop",
+        "h3: Instant product launch analysis",
+        "h3: Automate your entire podcast workflow",
+        "h3: Automated blog SEO daily",
+        "h3: Detect and destroy AI-isms",
+        "h3: Google Docs to Wordpress in seconds",
+        "h2: Demand gen",
+        "h3: From messy data to revenue opportunity",
+        "h3: Lead to conversion ROI agent",
+        "h3: Campaign performance analysis agent",
+        "h3: Pipeline on autopilot",
+        "h3: Win-back campaigns in 15 minutes",
+        "h2: SEO - GEO",
+        "h3: From SEO to GEO",
+        "h3: From SEO to FAQ + Schema",
+        "h3: Turning keywords to natural language queries",
+        "h2: Field",
+        "h3: Instant look book generator",
+        "h3: Swag tracker",
+        "h3: Calendar wizard",
+        "h2: Brand",
+        "h3: Automate regulatory compliance",
+        "h3: Brand compliance QA agent",
+        "h2: Marketing ops",
+        "h3: Your digital chief of staff",
+        "h3: From messy whiteboard to executive dashboard",
+        "h3: Build a research agent that avoids hallucinations",
+        "h2: Ready to run these marketing playbooks?"
+      ],
+      "ctas": [
+        "Talk to a specialist"
+      ],
+      "prices": [],
+      "description": "Move beyond marketing prompts to scalable AI playbooks. Production-ready workflows for content, campaigns, SEO/GEO, brand, and demand generation teams.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins",
+              "Graphik"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "25.6px",
+          "backgrounds": [
+            "#000000",
+            "#ffffff",
+            "#f3f5ff",
+            "#f5f5f9"
+          ],
+          "accents": [],
+          "textColor": "#e4e7ed",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 6,
+          "videos": 0,
+          "svgs": 70,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12095,
+          "domNodes": 1107,
+          "domContentLoadedMs": 782,
+          "loadMs": 1504
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 24
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Writer Control Center - Writer AI Studio",
+      "url": "https://dev.writer.com/home/introduction",
+      "screenshot": "shots/writer/step-3.webp",
+      "textFile": "data/captures/writer/page-3.txt",
+      "elapsedMs": 20439,
+      "clicks": 0,
+      "via": "nav: Developer docs",
+      "headings": [
+        "h2: Documentation Index",
+        "h3: Getting started",
+        "h3: Core concepts",
+        "h3: Agent Builder v2",
+        "h3: Monitor and manage",
+        "h3: Models and pricing",
+        "h3: Connect to your data",
+        "h3: Chat completions",
+        "h3: Knowledge Graphs",
+        "h3: Tool calling",
+        "h3: Additional capabilities",
+        "h3: Integrations",
+        "h3: Security and compliance",
+        "h3: Resources",
+        "h1: Writer Control Center",
+        "h2: Configure and govern your platform",
+        "h2: Guardrails",
+        "h2: Observability",
+        "h2: Encryption",
+        "h2: Models",
+        "h2: Connect your data",
+        "h2: Usage and spend",
+        "h2: Choose how you build",
+        "h2: Agent Builder v2",
+        "h2: API and SDKs",
+        "h2: Integrate with your stack",
+        "h2: Framework integrations",
+        "h2: Observability exports",
+        "h2: Where to go for help",
+        "h2: Help center",
+        "h2: Developer feedback"
+      ],
+      "ctas": [
+        "Quickstart",
+        "Cookbooks",
+        "Using Writer with OpenLLMetry"
+      ],
+      "prices": [],
+      "description": "Use Control Center to configure models, data, guardrails, and observability, and build agents that run on Writer",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Graphik",
+            "distinct": [
+              "Poppins",
+              "Graphik"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#bfcbff",
+            "#5551ff",
+            "#fafafa"
+          ],
+          "accents": [
+            "#5551ff",
+            "#bfcbff"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 82,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2447,
+          "domNodes": 940,
+          "domContentLoadedMs": 817,
+          "loadMs": 1448
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 66
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "WRITER Agent - WRITER",
+      "url": "https://writer.com/product/writer-agent/?",
+      "screenshot": "shots/writer/step-4.webp",
+      "textFile": "data/captures/writer/page-4.txt",
+      "elapsedMs": 25962,
+      "clicks": 0,
+      "via": "nav: Overview",
+      "headings": [
+        "h1: Agents built for how marketing and revenue operate",
+        "h2: Delegate complex work end to end. And expect it done right.",
+        "h3: Turns defined processes into playbooks",
+        "h3: Captures what your experts know",
+        "h3: Stays on-brand and compliant",
+        "h3: Ship compliant assets at scale",
+        "h2: Agents that work across your whole stack",
+        "h2: Turn team discussions into action",
+        "h3: WRITER Meet",
+        "h3: WRITER for team chats",
+        "h2: Grow your team’s capacity with full visibility",
+        "h3: Track adoption",
+        "h3: Scale what works",
+        "h3: Stay in control",
+        "h2: Your AI transformation journey starts today.",
+        "h2: Product",
+        "h2: Resources",
+        "h2: Company",
+        "h2: Support",
+        "h2: Get the latest updates about enterprise AI"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Learn more →",
+        "Learn more",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "WRITER Agent Agents built for how marketing and revenue operate Most AI is built for individual productivity. WRITER Agent turns your best work into everyone’s playbook, so teams work from a single source of truth and learnings compound. World-class enterprises trust WRITER How it works Delegate com",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins",
+              "Arial"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "22.4px",
+          "backgrounds": [
+            "#000000",
+            "#ffffff",
+            "#18181b",
+            "#09090b"
+          ],
+          "accents": [
+            "#5551ff"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "60px",
+          "buttonHeightPx": 45,
+          "images": 53,
+          "videos": 2,
+          "svgs": 16,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7018,
+          "domNodes": 871,
+          "domContentLoadedMs": 454,
+          "loadMs": 631
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 45
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Request a demo",
+      "href": "https://go.writer.com/demo?",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Explore the hub →",
+      "href": "https://go.writer.com/marketing-playbooks?",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Overview",
+      "href": "https://writer.com/product/writer-agent/?",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Agent orchestration",
+      "href": "https://writer.com/product/playbooks/?",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Agent management",
+      "href": "https://writer.com/product/control-center/?",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Connectors",
+      "href": "https://writer.com/product/connectors/?",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Enterprise Brain",
+      "href": "https://writer.com/product/enterprise-brain/?",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Models",
+      "href": "https://writer.com/models/?",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Security",
+      "href": "https://writer.com/trust/?",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Download now →",
+      "href": "https://go.writer.com/adopting-agentic-ai-2026?",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Financial services",
+      "href": "https://writer.com/solutions/financial-services/?",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Healthcare & life sciences",
+      "href": "https://writer.com/solutions/healthcare/?",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Retail & consumer goods",
+      "href": "https://writer.com/solutions/retail/?",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Technology",
+      "href": "https://writer.com/solutions/technology/?",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketing",
+      "href": "https://writer.com/solutions/marketing/?",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Sales",
+      "href": "https://writer.com/solutions/sales/?",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Support",
+      "href": "https://writer.com/solutions/support/?",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Research",
+      "href": "https://research.writer.com/?",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Plans",
+      "href": "https://writer.com/plans/?",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Customers",
+      "href": "https://writer.com/customers/?",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Writer’s Room blog",
+      "href": "https://writer.com/blog/?",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Engineering blog",
+      "href": "https://writer.com/engineering/?",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Guides",
+      "href": "https://writer.com/guides/?",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Podcast: Humans of AI",
+      "href": "https://writer.com/blog/category/humans-in-the-loop/?",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Events & webinars",
+      "href": "https://writer.com/events/?",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "AI ROI calculator",
+      "href": "https://writer.com/ai-roi-calculator/?",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "WRITER Academy",
+      "href": "https://academy.writer.com/?",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "WRITER for Slack",
+      "href": "https://writer.com/product/slack/?",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI marketing consultation",
+      "href": "https://go.writer.com/ai-marketing-consultation?",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "SEO AEO GEO",
+      "href": "https://writer.com/blog/geo-aeo-optimization/?",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Enterprise AI agents",
+      "href": "https://writer.com/blog/ai-agents/?",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "About",
+      "href": "https://writer.com/company/about/?",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Partners",
+      "href": "https://writer.com/partners/?",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Newsroom",
+      "href": "https://writer.com/newsroom/?",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://writer.com/company/contact/?",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Help center",
+      "href": "https://support.writer.com/?",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Trust center",
+      "href": "https://trustcenter.writer.com/?",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Developer docs",
+      "href": "https://dev.writer.com/?",
+      "area": "footer",
+      "kind": "platform"
+    }
+  ],
+  "stack": {
+    "generator": "WordPress 7.2",
+    "scriptHosts": [
+      "snap.licdn.com",
+      "connect.facebook.net",
+      "js.hs-banner.com",
+      "js.hs-analytics.net",
+      "js.hsadspixel.net",
+      "edge.fullstory.com",
+      "www.googletagmanager.com",
+      "cdn.segment.com",
+      "cdn.dreamdata.cloud",
+      "writer.com",
+      "eu.accelerate.altis.cloud",
+      "cdn.cookielaw.org",
+      "tracking.g2crowd.com",
+      "cdn.metadata.io"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer",
+      "Segment analytics"
+    ],
+    "server": "cloudflare",
+    "poweredBy": "WordPress VIP <https://wpvip.com>"
+  },
+  "sources": [
+    "https://writer.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "WRITER sells an enterprise AI platform for marketing and revenue teams: agents that turn a top performer's process into a shared playbook, kept on-brand and compliant.",
+        "keyPoints": [
+          "Home headline: 'Reach the frontier of enterprise growth'.",
+          "The home page is organised as marketing and revenue use cases: agentic customer journeys, campaign optimisation, sales enablement and compliant assets at scale.",
+          "The Agent page contrasts itself with tools built for 'individual productivity'."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "WRITER Agent runs playbooks, skills and projects; underneath is a Control Center for IT teams to set models, data, guardrails and observability once.",
+        "keyPoints": [
+          "Playbooks turn a described process into a repeatable multi-step workflow.",
+          "WRITER Meet and WRITER for team chats extend the agent into meetings and chat.",
+          "Control Center covers guardrails, Agent Builder v2, knowledge graphs, chat completions and tool calling."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "WRITER Agent",
+              "Runs playbooks, skills and projects across marketing and revenue work"
+            ],
+            [
+              "Control Center",
+              "Lets IT and platform teams configure models, data and guardrails once"
+            ],
+            [
+              "Developer platform",
+              "Chat completions, knowledge graphs and tool calling through public docs"
+            ]
+          ]
+        },
+        "gaps": [
+          "No pricing or plan page was in the surveyed navigation."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price is published on the surveyed pages. Every button reads 'Request a demo' beside a work-email box.",
+        "keyPoints": [
+          "The developer docs include a 'Models and pricing' section that was not opened."
+        ],
+        "gaps": [
+          "No pricing page was reached in this lite survey."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "WRITER gives marketers a content hub as a free entry before any demo.",
+        "keyPoints": [
+          "A hub of 23 marketing playbooks is offered behind a form asking for first name, last name, work email, company name and job title.",
+          "The hub frames the playbooks as 'prompts evolved', a way to explain the product before selling it."
+        ],
+        "gaps": [
+          "Merchant merchandising tools do not apply to this product."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Unusually open for an enterprise vendor: developer docs are public, with an llms.txt index for AI readers.",
+        "keyPoints": [
+          "dev.writer.com publishes getting-started, core concepts, Agent Builder v2, monitoring, models and pricing, data connections, chat completions, knowledge graphs and tool calling.",
+          "The docs page tells AI tools to fetch an index at /llms.txt."
+        ],
+        "gaps": [
+          "Rate limits and authentication details were not read."
+        ]
+      }
+    ]
+  },
+  "signupPath": "There is no self-serve signup on the surveyed pages. The home and Agent pages end in a work-email box with 'Request a demo'. The marketing-playbook hub asks for first name, last name, work email, company name and job title, with a consent line about emails and calls. The survey did not submit any form.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home organises the offer into marketing and revenue jobs, each with a named agent behaviour.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Playbooks, skills and projects are described, and the developer docs are public, but the Agent itself is behind a demo.",
+      "step": 4
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "No price or plan on any surveyed page.",
+      "step": 1
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Agent, Meet, team chat and Control Center; the survey opened only the Agent overview and docs.",
+      "step": 4
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public developer docs with chat completions, knowledge graphs, tool calling and a Control Center, plus an llms.txt index.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named logos (KPMG, H&R Block and Vanguard) are shown on the hub page.",
+      "step": 2
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "A strong category line, but the home h1 ('Reach the frontier of enterprise growth') says little about what the product does.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "One call to action, 'Request a demo', everywhere; the hub's form asks five fields for a content download.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A demo-only enterprise vendor that gives marketers a free playbook hub and publishes its developer docs openly, with no price on any surveyed page.",
+    "pros": [
+      "Public developer docs and an llms.txt index make the platform readable without a sales call.",
+      "The playbook hub explains the product's idea through usable examples."
+    ],
+    "cons": [
+      "No price or plan is visible; every path is a demo request.",
+      "The home headline names a goal ('enterprise growth') rather than a product."
+    ],
+    "howItSells": "Sells a change in how teams work (from individual prompts to shared playbooks) to enterprise buyers, and uses content to educate before the demo.",
+    "copy": [
+      "Use a content hub of working examples as the first step before a demo.",
+      "Publish developer docs openly with an index for AI tools."
+    ],
+    "avoid": [
+      "A headline that names a goal and not the product."
+    ],
+    "tactics": [
+      "content_led_entry",
+      "social_proof"
+    ],
+    "unknowns": [
+      "Any pricing.",
+      "What happens after 'Request a demo'.",
+      "Rate limits and auth in the docs.",
+      "Mobile and visual design."
+    ],
+    "hypothesis": {
+      "statement": "Putting a named price band on the demo page will cut unqualified demo requests without reducing qualified ones.",
+      "metric": "Share of demo requests that become qualified opportunities",
+      "guardrail": "Total qualified opportunities",
+      "decisionRule": "Ship if the qualified share rises and total qualified opportunities fall by less than a tenth."
+    },
+    "confidence": "low"
+  },
+  "claims": [
+    {
+      "text": "Trusted by marketing teams at KPMG, H&R Block, and Vanguard",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Most AI is built for individual productivity.",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    },
+    {
+      "text": "Playbooks are prompts evolved",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

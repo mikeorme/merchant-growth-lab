@@ -1,0 +1,281 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Copy.ai has moved from AI writing to a 'GTM Platform': one product to run sales and marketing workflows, sold against 'dozens of copilots and point solutions'.",
+    "keyPoints": [
+     "Home headline: 'GTM Platform', with 'The First AI-Native GTM Platform' and 'Goodbye AI Copilots / Goodbye Point Solutions'.",
+     "Use cases: prospecting cockpit, content creation, inbound lead processing, account based marketing, translation and localisation, deal coaching and forecasting.",
+     "The company claims to be 'Trusted by 17 million users at leading companies'."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "Workflows are the product: modular actions chained into multi-step processes with AI agents, run on a shared data foundation.",
+    "keyPoints": [
+     "Workflows codify a team's go-to-market process and can embed AI agents.",
+     "The platform is not tied to one model; the self-serve plan lists OpenAI, Anthropic and Gemini models.",
+     "Integrations pages cover sales engagement, conversational intelligence, productivity and automation tools."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Workflows",
+       "Chain actions into reusable multi-step GTM processes"
+      ],
+      [
+       "Chat",
+       "Chat with several models, with unlimited chat projects"
+      ],
+      [
+       "Prospecting Cockpit",
+       "Researches accounts and drafts outreach"
+      ]
+     ]
+    },
+    "gaps": [
+     "Individual use-case pages were not opened."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "A single self-serve Chat plan at $29 a month and an Enterprise lane priced on usage through Workflow credits.",
+    "keyPoints": [
+     "Chat: $29/mo billed monthly, annual billing shown as a 20% saving; 5 seats, unlimited words in Chat, unlimited chat projects.",
+     "Enterprise: usage-based pricing through Workflow credits, with guided implementation, and a 'Get a Demo' button.",
+     "FAQ headings ask what Workflows, Workflow credits and a credit are worth, but the credit rates were not read."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Price",
+      "Includes"
+     ],
+     "rows": [
+      [
+       "Self-Serve Chat",
+       "$29/mo billed monthly",
+       "5 seats, unlimited words in Chat"
+      ],
+      [
+       "Enterprise",
+       "Usage-based",
+       "Workflow credits, guided implementation"
+      ]
+     ]
+    },
+    "gaps": [
+     "Workflow credit prices and run costs sit in FAQ answers that were not opened."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "The cheap plan sells the old product (chat), while the new platform is sold only through demos.",
+    "keyPoints": [
+     "The $29 plan's feature list does not mention Workflows, the product the home page leads with.",
+     "The pricing page repeats named results: $2.6M in cost savings on a $650M partner sales channel, and a content system for 100,000+ product review catalog sites."
+    ],
+    "gaps": [
+     "Merchant merchandising tools do not apply to this product."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "Positioning rests on model neutrality: 'No LLM Vendor Lock-In' is a section of the How it Works page.",
+    "keyPoints": [
+     "Sign-in is handled on a separate login domain with Google and Microsoft options.",
+     "Usage-based pricing is described as a platform feature on the How it Works page."
+    ],
+    "gaps": [
+     "No public API reference was seen."
+    ]
+   }
+  ]
+ },
+ "signupPath": "On pricing, the Chat plan's 'Get started' button opens a sign-in page on login.copy.ai whose redirect target is a checkout step for a monthly plan. The page asks for an email and offers Google and Microsoft, with a 'Don't have an account? Sign up' link and a Terms of Service and Privacy Policy line. Nothing was entered.",
+ "signupEnd": "Button 'Get started' led to a 'Sign in' page: an email box ('Continue with email'), Google and Microsoft options, and a consent line. It is a sign-in screen, not an account form; payment screens were not reached.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home names six go-to-market jobs, each with its own use-case card.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Platform pages describe Workflows and actions but real use sits behind a demo.",
+   "step": 5
+  },
+  "pricing_transparency": {
+   "score": 2,
+   "evidence": "Only the $29 Chat plan has a price; Enterprise is usage-based and the credit rates are in unopened FAQ answers.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 3,
+   "evidence": "Six use cases built on one Workflows engine.",
+   "step": 1
+  },
+  "platform_depth": {
+   "score": 3,
+   "evidence": "Model-neutral workflows and integration pages, but no API reference seen.",
+   "step": 4
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "friction": {
+   "score": 3,
+   "evidence": "The signup path is a sign-in screen with email, Google and Microsoft; account details beyond that were not reached.",
+   "step": 6
+  },
+  "trust": {
+   "score": 3,
+   "evidence": "Named results with dollar figures and a 17 million user count, but the count is unsourced and the case studies are anonymous Fortune 500 companies.",
+   "step": 2
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 3,
+   "evidence": "The platform claim is strong, but the only self-serve plan is chat.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "persuasion_integrity": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "cta_logic": {
+   "score": 3,
+   "evidence": "Home and platform pages push 'Get a Demo'; the pricing page's self-serve button leads to a sign-in page.",
+   "step": 2
+  },
+  "company_narrative": {
+   "score": 3,
+   "evidence": "A move from writing tool to GTM platform is stated on the home page, but the self-serve plan still sells chat.",
+   "step": 1
+  },
+  "offer_packaging": {
+   "score": 3,
+   "evidence": "Two lanes: one $29 chat plan and a usage-priced Enterprise lane.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 2,
+   "evidence": "No step between the $29 chat plan and a demo-led platform.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not surveyed or not evidenced in this lite survey.",
+   "step": null
+  }
+ },
+ "read": {
+  "summary": "A company that has repositioned from AI writing to a go-to-market platform, with a pricing page that still sells the chat product as the only self-serve option.",
+  "pros": [
+   "Usage-based pricing is explained as a feature rather than hidden.",
+   "Customer results are given as dollar figures and percentages."
+  ],
+  "cons": [
+   "The only published plan ($29 a month) lists chat features, not the platform the home page leads with.",
+   "'Goodbye AI Copilots' sits above a pricing page that sells a chat plan.",
+   "There is no step between $29 and a demo."
+  ],
+  "howItSells": "Sells consolidation (one platform instead of many copilots) to revenue teams, and routes everything to demos while keeping a $29 plan as a low-cost entry.",
+  "copy": [
+   "Explain usage-based pricing as a benefit on the how-it-works page."
+  ],
+  "avoid": [
+   "A self-serve plan that lists a product category the home page tells buyers to leave behind.",
+   "A pricing ladder with a $29 rung and a demo, nothing between."
+  ],
+  "tactics": [
+   "social_proof",
+   "commitment_ladder"
+  ],
+  "unknowns": [
+   "Workflow credit prices.",
+   "What the checkout step asks for.",
+   "Mobile and visual design."
+  ],
+  "hypothesis": {
+   "statement": "Adding a published team plan built around Workflows will raise self-serve paid signups without cutting demo requests.",
+   "metric": "Self-serve paid signups per 1,000 pricing visits",
+   "guardrail": "Enterprise demo requests",
+   "decisionRule": "Ship if paid signups rise and demo requests stay within 10% of the baseline."
+  },
+  "confidence": "low"
+ },
+ "claims": [
+  {
+   "text": "Trusted by 17 million users at leading companies",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "Driving personalized sales enablement across $650m partner sales channel",
+   "verdict": "plausible",
+   "step": 2,
+   "evidenceStep": null
+  },
+  {
+   "text": "Access to OpenAI, Anthropic, and Gemini models",
+   "verdict": "proven",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "Don't have an account? Sign up",
+   "verdict": "proven",
+   "step": 6,
+   "evidenceStep": 6
+  }
+ ]
+}

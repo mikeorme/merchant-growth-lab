@@ -1,0 +1,1373 @@
+{
+  "id": "lyssna",
+  "name": "Lyssna",
+  "category": "market-research",
+  "url": "https://www.lyssna.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-11",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://app.lyssna.com/users/sign_up",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "Your name"
+      },
+      {
+        "type": "email",
+        "label": "Your work email"
+      },
+      {
+        "type": "text",
+        "label": "Your company name"
+      },
+      {
+        "type": "password",
+        "label": "Password"
+      }
+    ],
+    "alternatives": [],
+    "submit": [
+      "Create free account"
+    ],
+    "consent": [
+      "Already have a Lyssna account? Sign in By signing up, you agree to Lyssna’s Terms of Service and Privacy Policy.",
+      "By signing up, you agree to Lyssna’s Terms of Service and Privacy Policy."
+    ],
+    "pageHeightPx": 986,
+    "passwordAsked": true
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "User Research & Usability Testing Platform | Lyssna",
+      "url": "https://www.lyssna.com/",
+      "screenshot": "shots/lyssna/step-1.webp",
+      "textFile": "data/captures/lyssna/page-1.txt",
+      "elapsedMs": 9375,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: All your user research. One platform.",
+        "h2: How it works",
+        "h3: Create your study in minutes",
+        "h3: Find your target audience with ease",
+        "h3: Get actionable results to share",
+        "h2: User insight, at every stage",
+        "h2: Trusted by leading teams",
+        "h2: Solutions tailored for designers designers marketers product managers researchers",
+        "h2: Skip starting from scratch",
+        "h2: Security & compliance your CTO will love",
+        "h3: Team management",
+        "h3: SOC 2 compliant",
+        "h3: GDPR compliant",
+        "h3: Single sign-on",
+        "h3: Custom password policy",
+        "h3: Agreements & oversight",
+        "h2: Wondering what your users will say? Just ask"
+      ],
+      "ctas": [
+        "Explore platform",
+        "Sign up Sign up",
+        "Sign up for free Sign up for free",
+        "Book a demo Book a demo",
+        "Learn more Learn more",
+        "Gaming industry",
+        "Travel industry",
+        "Book demo",
+        "Contact us"
+      ],
+      "prices": [
+        "ranslated into sales.” FORM boosted engagement by 89% Blaze Jemc Director of eCommerce at FORM “It’s",
+        "t a matter of hours.” Nuna cut onboarding time by 80% Ali Maggioncalda Lead Product Manager “After c",
+        "t a matter of hours.” Nuna cut onboarding time by 80% Ali Maggioncalda Lead Product Manager Solution"
+      ],
+      "description": "Lyssna is your go-to user research and usability testing platform. The best teams use Lyssna so they can deeply understand their audience and move in the right direction – faster. Get started for free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "GrenettePro-59491dde564b7ff5",
+            "body": "GrenettePro-59491dde564b7ff5",
+            "distinct": [
+              "MintGrotesk-606ffdc570cb3ecf",
+              "GrenettePro-59491dde564b7ff5"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 16,
+          "bodyLineHeight": "23px",
+          "backgrounds": [
+            "#ffffff",
+            "#fffded",
+            "#006e75",
+            "#b9ffe8"
+          ],
+          "accents": [
+            "#0b978e",
+            "#006e75"
+          ],
+          "textColor": "#061d29",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 45,
+          "images": 245,
+          "videos": 0,
+          "svgs": 106,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9655,
+          "domNodes": 2598,
+          "domContentLoadedMs": 630,
+          "loadMs": 632
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card required",
+            "No credit card required"
+          ],
+          "links": 162
+        }
+      },
+      "mobileScreenshot": "shots/lyssna/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Lyssna Pricing & Plans | Lyssna",
+      "url": "https://www.lyssna.com/pricing/",
+      "screenshot": "shots/lyssna/step-2.webp",
+      "textFile": "data/captures/lyssna/page-2.txt",
+      "elapsedMs": 15268,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Plans and pricing",
+        "h2: Growth",
+        "h2: Enterprise",
+        "h2: Access our full research suite",
+        "h2: Card sorting",
+        "h2: First click testing",
+        "h2: Five second testing",
+        "h2: Live website testing",
+        "h2: Preference testing",
+        "h2: Prototype testing",
+        "h2: Recordings",
+        "h2: Research panel",
+        "h2: Screeners",
+        "h2: Surveys",
+        "h2: Tree Testing",
+        "h2: User interviews",
+        "h2: Compare our plans",
+        "h2: Features",
+        "h2: Growth",
+        "h2: Enterprise",
+        "h2: Frequently asked questions",
+        "h2: Trusted by industry leaders",
+        "h2: Lyssna for all",
+        "h2: For students and educators",
+        "h2: For non-profits and charities",
+        "h2: Human insights for every decision"
+      ],
+      "ctas": [
+        "Explore platform",
+        "Sign up Sign up",
+        "Sign up for free Sign up for free",
+        "Book a demo Book a demo",
+        "Talk to sales Talk to sales",
+        "Gaming industry",
+        "Travel industry",
+        "Book demo",
+        "Contact us"
+      ],
+      "prices": [
+        "ll plans. Billed Annually Billed Monthly Free $0 USD / month For small teams starting their expe",
+        "r Panel access Spaces User interviews Growth $166 USD / month For teams scaling research across t",
+        "ompare our plans Features Free Growth Enterprise $0 Sign up for free Sign up for free No credit car",
+        "r free Sign up for free No credit card required $166 USD / month Get started for free Get started for",
+        "ing for alternatives.” Reduced onboarding time by 80% Michelle Loa Kum Cheung UX designer “Not only",
+        "ranslated into sales.” FORM boosted engagement by 89% Blaze Jemc Director of eCommerce at FORM “It's",
+        "t a matter of hours.” Nuna cut onboarding time by 80% Ali Maggioncalda Lead Product Manager “After c",
+        "e of research in design education so we provide a 25% discount on our subscriptions for all students an",
+        "part of that we offer charities and non-profits a 25% discount on our subscriptions. Talk to sales Tal"
+      ],
+      "description": "Our platform is priced to suit teams of all sizes. Collecting responses from our participant panel is priced separately on all plans.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "GrenettePro-59491dde564b7ff5",
+            "body": "GrenettePro-59491dde564b7ff5",
+            "distinct": [
+              "MintGrotesk-606ffdc570cb3ecf",
+              "GrenettePro-59491dde564b7ff5"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 16,
+          "bodyLineHeight": "23px",
+          "backgrounds": [
+            "#ffffff",
+            "#f5fafe",
+            "#006e75",
+            "#d6fff3"
+          ],
+          "accents": [
+            "#006e75",
+            "#0b978e"
+          ],
+          "textColor": "#061d29",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 45,
+          "images": 202,
+          "videos": 0,
+          "svgs": 199,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12499,
+          "domNodes": 4309,
+          "domContentLoadedMs": 92,
+          "loadMs": 93
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 3,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 8,
+          "promos": [
+            "No credit card required",
+            "No credit card required",
+            "No credit card required",
+            "No credit card required",
+            "No credit card required"
+          ],
+          "links": 166
+        }
+      },
+      "mobileScreenshot": "shots/lyssna/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Card sorting software | Lyssna",
+      "url": "https://www.lyssna.com/features/card-sorting-software/",
+      "screenshot": "shots/lyssna/step-3.webp",
+      "textFile": "data/captures/lyssna/page-3.txt",
+      "elapsedMs": 22410,
+      "clicks": 0,
+      "via": "nav: Card sorting",
+      "headings": [
+        "h1: CARD SORTING SOFTWARE",
+        "h2: Design navigation your users can find their way around",
+        "h2: See our card sorting software in action",
+        "h2: Improve your information architecture with card sorting",
+        "h2: Understand how users group information",
+        "h2: Deliver an experience everyone will love",
+        "h2: Analyze to find insights you can act on",
+        "h2: Get feedback in minutes",
+        "h2: See card sorting in action",
+        "h2: No participants? No problem",
+        "h2: Quality guaranteed",
+        "h2: Precision targeting",
+        "h2: Global reach",
+        "h2: Fast, on-demand recruitment",
+        "h2: Built for B2B and B2C",
+        "h2: Real people, better data",
+        "h2: Find out why users love us",
+        "h2: Get started with our resources for card sorting",
+        "h2: Card sorting guide",
+        "h2: How to optimize your IA with card sorting",
+        "h2: Tree testing vs card sorting",
+        "h2: Frequently asked questions",
+        "h2: Try card sorting"
+      ],
+      "ctas": [
+        "Explore platform",
+        "Sign up Sign up",
+        "Sign up for free Sign up for free",
+        "Book a demo Book a demo",
+        "Gaming industry",
+        "Travel industry",
+        "Book demo",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Improve user experience with card sorting. Organize content effectively and boost user engagement by understanding how your audience categorizes and labels information. Sign up for free now!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "MintGrotesk-606ffdc570cb3ecf",
+            "body": "GrenettePro-59491dde564b7ff5",
+            "distinct": [
+              "MintGrotesk-606ffdc570cb3ecf",
+              "GrenettePro-59491dde564b7ff5"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 16,
+          "bodyLineHeight": "23px",
+          "backgrounds": [
+            "#ffffff",
+            "#fffded",
+            "#006e75",
+            "#000000"
+          ],
+          "accents": [
+            "#0b978e",
+            "#006e75"
+          ],
+          "textColor": "#061d29",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 45,
+          "images": 90,
+          "videos": 0,
+          "svgs": 42,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12115,
+          "domNodes": 1146,
+          "domContentLoadedMs": 104,
+          "loadMs": 1174
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card required"
+          ],
+          "links": 138
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Lyssna Integrations | Lyssna",
+      "url": "https://www.lyssna.com/integrations/",
+      "screenshot": "shots/lyssna/step-4.webp",
+      "textFile": "data/captures/lyssna/page-4.txt",
+      "elapsedMs": 26784,
+      "clicks": 0,
+      "via": "nav: Integrations",
+      "headings": [
+        "h1: Easily connect your existing tools",
+        "h2: Can’t find the integration you’re looking for?",
+        "h2: Google Meet integration",
+        "h2: Microsoft Outlook integration",
+        "h2: Google Calendar integration",
+        "h2: Figma integration",
+        "h2: Microsoft Teams integration",
+        "h2: Zoom integration",
+        "h2: Try for free today"
+      ],
+      "ctas": [
+        "Explore platform",
+        "Sign up Sign up",
+        "Sign up for free Sign up for free",
+        "Book a demo Book a demo",
+        "Gaming industry",
+        "Travel industry",
+        "Book demo",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Lyssna helps simplify your research experience by connecting with the tools in your tech stack.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "GrenettePro-59491dde564b7ff5",
+            "body": "GrenettePro-59491dde564b7ff5",
+            "distinct": [
+              "MintGrotesk-606ffdc570cb3ecf",
+              "GrenettePro-59491dde564b7ff5"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 16,
+          "bodyLineHeight": "23px",
+          "backgrounds": [
+            "#ffffff",
+            "#006e75",
+            "#fffded",
+            "#d6fff3"
+          ],
+          "accents": [
+            "#0b978e",
+            "#006e75"
+          ],
+          "textColor": "#061d29",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 45,
+          "images": 70,
+          "videos": 0,
+          "svgs": 31,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3402,
+          "domNodes": 943,
+          "domContentLoadedMs": 99,
+          "loadMs": 103
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card required"
+          ],
+          "links": 139
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "First click testing software | Lyssna",
+      "url": "https://www.lyssna.com/features/first-click-testing-software/",
+      "screenshot": "shots/lyssna/step-5.webp",
+      "textFile": "data/captures/lyssna/page-5.txt",
+      "elapsedMs": 32377,
+      "clicks": 0,
+      "via": "nav: First click testing",
+      "headings": [
+        "h1: FIRST CLICK TESTING SOFTWARE",
+        "h2: Know where users click – before you build",
+        "h2: See first click testing in action",
+        "h2: The first click tells you everything",
+        "h2: Understand what users expect to find, and where",
+        "h2: Turn click data into confident design decisions",
+        "h2: Build layouts users can actually navigate",
+        "h2: Reach the right participants – in hours, not days",
+        "h2: 690,000+ vetted participants",
+        "h2: Same day results for most studies",
+        "h2: B2B + B2C panel coverage",
+        "h2: Trusted by industry leaders",
+        "h2: Get the most from first click testing",
+        "h2: How to evaluate website UI intuitiveness",
+        "h2: First click testing",
+        "h2: First click testing guide",
+        "h2: Frequently asked questions",
+        "h2: Run your first study today"
+      ],
+      "ctas": [
+        "Explore platform",
+        "Sign up Sign up",
+        "Sign up for free Sign up for free",
+        "Book a demo Book a demo",
+        "Gaming industry",
+        "Travel industry",
+        "Book demo",
+        "Contact us"
+      ],
+      "prices": [
+        "w where users click – before you build Users are 87% more likely to succeed if they make the right fir",
+        "ing for alternatives.” Reduced onboarding time by 80% Michelle Loa Kum Cheung UX designer “Not only",
+        "ranslated into sales.” FORM boosted engagement by 89% Blaze Jemc Director of eCommerce at FORM “It's",
+        "t a matter of hours.” Nuna cut onboarding time by 80% Ali Maggioncalda Lead Product Manager “After c"
+      ],
+      "description": "First click testing is a method used to measure the usability of a website, app, or design. Test your designs with Lyssna to find out how users complete a given task. Sign up for free today!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "MintGrotesk-606ffdc570cb3ecf",
+            "body": "GrenettePro-59491dde564b7ff5",
+            "distinct": [
+              "MintGrotesk-606ffdc570cb3ecf",
+              "GrenettePro-59491dde564b7ff5"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 16,
+          "bodyLineHeight": "23px",
+          "backgrounds": [
+            "#ffffff",
+            "#fffded",
+            "#006e75",
+            "#4d0037"
+          ],
+          "accents": [
+            "#0b978e",
+            "#006e75"
+          ],
+          "textColor": "#061d29",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 45,
+          "images": 165,
+          "videos": 0,
+          "svgs": 96,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10948,
+          "domNodes": 2342,
+          "domContentLoadedMs": 179,
+          "loadMs": 732
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card required"
+          ],
+          "links": 162
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "The remote user research platform for human insights",
+      "url": "https://app.lyssna.com/users/sign_up",
+      "screenshot": "shots/lyssna/step-6.webp",
+      "textFile": "data/captures/lyssna/page-6.txt",
+      "elapsedMs": 4308,
+      "clicks": 1,
+      "via": "click: \"Sign up Sign up\"",
+      "headings": [
+        "h2: Sign up for free. No credit card required."
+      ],
+      "ctas": [
+        "Create free account"
+      ],
+      "prices": [],
+      "description": "Lyssna is your go-to user research platform. The best teams use Lyssna so they can deeply understand their audience and move in the right direction – faster. Get started for free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Inter",
+            "distinct": [
+              "Grenette Pro",
+              "Inter",
+              "Mint Grotesk"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "15.996px",
+          "backgrounds": [
+            "#f7f9fa",
+            "#ffffff",
+            "#006e75",
+            "#2e3135"
+          ],
+          "accents": [
+            "#006e75"
+          ],
+          "textColor": "#2e3135",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 7,
+          "videos": 0,
+          "svgs": 6,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 986,
+          "domNodes": 469,
+          "domContentLoadedMs": 701,
+          "loadMs": 995
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Sign up for free. No credit card required."
+          ],
+          "links": 3
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "Your name"
+          },
+          {
+            "type": "email",
+            "label": "Your work email"
+          },
+          {
+            "type": "text",
+            "label": "Your company name"
+          },
+          {
+            "type": "password",
+            "label": "Password"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "Create free account"
+        ],
+        "consent": [
+          "Already have a Lyssna account? Sign in By signing up, you agree to Lyssna’s Terms of Service and Privacy Policy.",
+          "By signing up, you agree to Lyssna’s Terms of Service and Privacy Policy."
+        ],
+        "pageHeightPx": 986,
+        "passwordAsked": true
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Customers",
+      "href": "https://www.lyssna.com/customers/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.lyssna.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Card sorting",
+      "href": "https://www.lyssna.com/features/card-sorting-software/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "First click testing",
+      "href": "https://www.lyssna.com/features/first-click-testing-software/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Five second testing",
+      "href": "https://www.lyssna.com/features/five-second-testing-software/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Live website testing",
+      "href": "https://www.lyssna.com/features/live-website-testing-software/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Mobile testing",
+      "href": "https://www.lyssna.com/features/mobile-testing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Preference testing",
+      "href": "https://www.lyssna.com/features/preference-testing-software/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Prototype testing",
+      "href": "https://www.lyssna.com/features/prototype-testing-software/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Recordings",
+      "href": "https://www.lyssna.com/features/think-aloud-software/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Surveys",
+      "href": "https://www.lyssna.com/features/survey-software/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Tree testing",
+      "href": "https://www.lyssna.com/features/tree-testing-software/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "User interviews",
+      "href": "https://www.lyssna.com/features/user-interviews-software/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Research panel",
+      "href": "https://www.lyssna.com/features/research-panel/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Screeners",
+      "href": "https://www.lyssna.com/features/screener-survey-software/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Self recruitment",
+      "href": "https://www.lyssna.com/features/self-recruitment/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Analysis features",
+      "href": "https://www.lyssna.com/features/analysis/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://www.lyssna.com/integrations/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "MCP server",
+      "href": "https://www.lyssna.com/features/mcp-server/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Research AI",
+      "href": "https://www.lyssna.com/research-ai/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Spaces & wallets",
+      "href": "https://www.lyssna.com/features/spaces-wallets/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Explore platform",
+      "href": "https://www.lyssna.com/platform/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Marketers",
+      "href": "https://www.lyssna.com/solutions/user-research-for-marketing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product designers",
+      "href": "https://www.lyssna.com/solutions/user-research-for-product-designers/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product managers",
+      "href": "https://www.lyssna.com/solutions/user-research-for-product-managers/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "UX researchers",
+      "href": "https://www.lyssna.com/solutions/user-researchers/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Financial services",
+      "href": "https://www.lyssna.com/solutions/user-research-for-financial-services/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Gaming",
+      "href": "https://www.lyssna.com/solutions/user-research-for-gaming-products/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Insurance",
+      "href": "https://www.lyssna.com/solutions/user-research-for-insurance/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Retail & eCommerce",
+      "href": "https://www.lyssna.com/solutions/user-research-for-retail/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Software & SaaS",
+      "href": "https://www.lyssna.com/solutions/ux-software-testing/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Travel",
+      "href": "https://www.lyssna.com/solutions/ux-research-for-travel-software/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Concept testing",
+      "href": "https://www.lyssna.com/solutions/concept-testing/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Desirability testing",
+      "href": "https://www.lyssna.com/solutions/desirability-testing/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Enterprise UX",
+      "href": "https://www.lyssna.com/solutions/enterprise-ux/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Market research",
+      "href": "https://www.lyssna.com/features/market-research/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Usability testing",
+      "href": "https://www.lyssna.com/usability-testing/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "User research",
+      "href": "https://www.lyssna.com/user-research/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.lyssna.com/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Events",
+      "href": "https://www.lyssna.com/events/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Guides",
+      "href": "https://www.lyssna.com/guides/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Reports",
+      "href": "https://www.lyssna.com/reports/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Videos",
+      "href": "https://www.lyssna.com/videos/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Help center",
+      "href": "https://help.lyssna.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "AI skills",
+      "href": "https://www.lyssna.com/ai-skills/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Sample size calculator",
+      "href": "https://www.lyssna.com/tools/sample-size-calculator/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Templates",
+      "href": "https://www.lyssna.com/templates/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Discover all resources",
+      "href": "https://www.lyssna.com/resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Sign upSign up",
+      "href": "https://app.lyssna.com/users/sign_up",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "About us",
+      "href": "https://www.lyssna.com/about/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "LLM info",
+      "href": "https://www.lyssna.com/llms.txt",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Security information",
+      "href": "https://app.lyssna.com/security",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Trust centre",
+      "href": "https://trust.lyssna.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Figma",
+      "href": "https://www.lyssna.com/integrations/figma/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Google Calendar",
+      "href": "https://www.lyssna.com/integrations/google-calendar/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Google Meet",
+      "href": "https://www.lyssna.com/integrations/google-meet/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Microsoft Outlook",
+      "href": "https://www.lyssna.com/integrations/microsoft-outlook/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Microsoft Teams",
+      "href": "https://www.lyssna.com/integrations/microsoft-teams/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Zoom",
+      "href": "https://www.lyssna.com/integrations/zoom/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Observer rooms",
+      "href": "https://www.lyssna.com/features/observer-rooms/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Book demo",
+      "href": "https://www.lyssna.com/book-demo/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://www.lyssna.com/contact/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Professional Services",
+      "href": "https://www.lyssna.com/features/professional-services/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Changelog",
+      "href": "https://www.lyssna.com/changelog/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Lyssna vs Dscout",
+      "href": "https://www.lyssna.com/compare/lyssna-vs-dscout/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Lyssna vs Lookback",
+      "href": "https://www.lyssna.com/compare/lyssna-vs-lookback/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Lyssna vs Maze",
+      "href": "https://www.lyssna.com/compare/lyssna-vs-maze/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Lyssna vs Optimal Workshop",
+      "href": "https://www.lyssna.com/compare/lyssna-vs-optimal-workshop/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Lyssna vs Userlytics",
+      "href": "https://www.lyssna.com/compare/lyssna-vs-userlytics/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Lyssna vs UserTesting",
+      "href": "https://www.lyssna.com/compare/lyssna-vs-usertesting/",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "widget.intercom.io",
+      "capi-automation.s3.us-east-2.amazonaws.com",
+      "bat.bing.com",
+      "www.googletagmanager.com",
+      "www.redditstatic.com",
+      "connect.facebook.net",
+      "track.usabilityhub.com",
+      "www.lyssna.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "Vercel",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.lyssna.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Lyssna sells one platform for user research (usability tests, surveys, interviews and participant recruitment) to designers, marketers, product managers and researchers.",
+        "keyPoints": [
+          "Home headline: 'All your user research. One platform.'",
+          "Three-step pitch: create a study in minutes, find your audience, get results to share.",
+          "Solutions pages target financial services, insurance, retail and eCommerce, software, travel and enterprise UX."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A long list of single-purpose test types, each with its own page, on top of a recruitment panel and interviewing tools.",
+        "keyPoints": [
+          "Test types: card sorting, first click, five second, live website, mobile, preference, prototype, tree testing, surveys, recordings, user interviews.",
+          "Recruitment: a research panel, screeners and self-recruitment.",
+          "Integrations are narrow: Figma, Google Calendar, Google Meet, Microsoft Outlook, Microsoft Teams and Zoom."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "First click testing",
+              "Participants click where they would go to complete a task on a design"
+            ],
+            [
+              "Card sorting",
+              "Open, closed or hybrid card sorts on how users group content"
+            ],
+            [
+              "Research panel",
+              "690,000+ verified participants with filters and screeners"
+            ],
+            [
+              "User interviews",
+              "Scheduling and hosting through calendar and video integrations"
+            ]
+          ]
+        },
+        "gaps": [
+          "Surveys, interviews, tree testing and recordings pages were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Free, Growth at $166 a month and a sales-led Enterprise plan. The platform is priced separately from panel responses, which cost extra on every plan.",
+        "keyPoints": [
+          "Free: $0, unlimited quick studies, 3 seats and 15 self-recruited test and survey responses.",
+          "Growth: $166 USD a month with an annual or monthly toggle, 5 in-depth studies per month, 5 seats and unlimited self-recruited responses.",
+          "Enterprise: 'Talk to sales' with unlimited seats, SSO, a SOC2 report and custom contract terms.",
+          "Panel responses are 'priced separately on all plans', and the panel rate is not on the page."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Limits"
+          ],
+          "rows": [
+            [
+              "Free",
+              "$0",
+              "3 seats, 15 self-recruited responses"
+            ],
+            [
+              "Growth",
+              "$166 USD / month",
+              "5 seats, 5 in-depth studies per month"
+            ],
+            [
+              "Enterprise",
+              "Talk to sales",
+              "Unlimited seats, custom in-depth studies"
+            ]
+          ]
+        },
+        "gaps": [
+          "Panel price per response is not shown.",
+          "The $166 figure sits next to an annual or monthly toggle; which one it reflects was not checked."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A free tier that lets a small team run real studies, then a feature-gated Growth plan and a demo-led Enterprise plan.",
+        "keyPoints": [
+          "Free plan is the entry offer with 'No credit card required' repeated on the home page and every plan.",
+          "Growth unlocks live website testing, mobile testing, AI summaries and CSV exports.",
+          "The pricing page ends with a gallery of the test types, so the buyer sees the breadth after seeing the price."
+        ],
+        "gaps": [
+          "Merchant merchandising tools do not apply to this product."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Served from Vercel, with Intercom chat and standard marketing pixels. A MCP server is listed as a Free-plan feature.",
+        "keyPoints": [
+          "MCP server is listed among the included features on the Free plan.",
+          "The site links an 'LLM info' page and a trust centre."
+        ],
+        "gaps": [
+          "No public API reference was seen."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Sign up for free' appears on the home page, pricing and every test-type page, next to 'Book a demo'. It opens a real account form on app.lyssna.com that asks for a name, work email, company name and a password, with a 'Sign up with Google' alternative and a consent line pointing to the Terms of Service and Privacy Policy. Nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and use-case pages name the job (usability tests, surveys, interviews, recruitment) and the audiences (designers, marketers, product managers, researchers).",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Each test type has its own page with an in-action demo section; the Growth feature list is itemised on pricing.",
+      "step": 2
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Free and Growth prices are published, but panel responses are 'priced separately on all plans' with no rate; Enterprise is 'Talk to sales'.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 5,
+      "evidence": "Eleven test types plus panel, screeners and self-recruitment, each with its own page.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 2,
+      "evidence": "Integrations are limited to Figma, calendars and video tools; no public API reference seen.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup form was reached but not completed, so first-study time is unknown.",
+      "step": null
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "Signup form has four fields (name, work email, company, password) plus Google; no card needed.",
+      "step": 6
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named customers with outcome claims ('FORM boosted engagement by 89%'), a 4.5/5 rating and a trust centre; counts are unsourced.",
+      "step": 1
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "The h1 names the category and the one-platform promise; three steps explain the flow.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Quoted outcomes are specific to named customers; the 87% first-click statistic has no source on the page.",
+      "step": 5
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "No countdowns; limits of the Free plan are stated beside the button.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Self-serve 'Sign up for free' and 'Book a demo' appear in pairs on each page, matching Free and Enterprise.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three plans with limits and an itemised feature list; panel cost left outside the plans.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Free to Growth to Enterprise is a clear ladder, but panel responses are a second meter that changes the real monthly cost.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not surveyed or not evidenced in this lite survey.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A free-to-start research tool with one published paid price and a second, unpublished meter for panel responses.",
+    "pros": [
+      "Free plan lets a team run unlimited quick studies with 3 seats and no card, so a buyer can use the product before talking to anyone.",
+      "Signup is a real account form with Google as an alternative.",
+      "One page per test type gives search-friendly entry points that each repeat the same two buttons."
+    ],
+    "cons": [
+      "Panel responses are priced separately on all plans and no rate is shown, so the $166 a month plan price is not the total cost.",
+      "Growth is the only published paid price, so a team that outgrows it has only 'Talk to sales'."
+    ],
+    "howItSells": "Sells breadth under one roof and a no-card start, then charges for the thing buyers cannot do themselves, finding participants.",
+    "copy": [
+      "Put 'No credit card required' beside every sign-up button, as Lyssna does.",
+      "Give every method its own page that ends in the same two buttons."
+    ],
+    "avoid": [
+      "Publishing a plan price while the largest variable cost (panel responses) sits off the page."
+    ],
+    "tactics": [
+      "free_entry",
+      "commitment_ladder",
+      "social_proof"
+    ],
+    "unknowns": [
+      "Panel price per response.",
+      "Which billing period the $166 figure reflects.",
+      "Time to first study.",
+      "Mobile and visual design."
+    ],
+    "hypothesis": {
+      "statement": "Showing a typical panel cost for a 10-person test on the pricing page will raise Growth upgrades from Free users.",
+      "metric": "Free-to-Growth conversion within 30 days",
+      "guardrail": "Support tickets about panel cost",
+      "decisionRule": "Ship if conversion rises and cost-related tickets do not."
+    },
+    "confidence": "low"
+  },
+  "claims": [
+    {
+      "text": "Trusted by 320,000+ designers, marketers, researchers, and product leaders to validate their decisions",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "690,000+ verified participants, with filters and screeners to reach exactly the users you need.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Collecting responses from our participant panel is priced separately on all plans.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Users are 87% more likely to succeed if they make the right first click.",
+      "verdict": "unsupported",
+      "step": 5,
+      "evidenceStep": null
+    },
+    {
+      "text": "Sign up for free. No credit card required.",
+      "verdict": "proven",
+      "step": 6,
+      "evidenceStep": 6
+    }
+  ],
+  "focus": "whole-site survey"
+}
