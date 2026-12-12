@@ -1,0 +1,224 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Flair sells an AI design tool for product photoshoots, aimed at brands, agencies and retailers who want on-brand imagery without a physical shoot.",
+        "keyPoints": [
+          "Home headline frames it as the AI design tool for product photoshoots.",
+          "Teams and Enterprise page names three audiences: Retailers, Agencies and Distributors.",
+          "Product pages repeat one promise: skip expensive photoshoots."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Four self-serve monthly tiers from a free plan to $38 a month, plus a custom Enterprise lane. Limits are counted in generated images, custom models and video generations.",
+        "keyPoints": [
+          "Free is $0 with 5 generated images.",
+          "Pro is $8 a month and Pro+ is $26 a month with 80 generated images.",
+          "Scale is $38 a month with 150 generated images.",
+          "Instant image generation and ad generation cost 4x the image quota."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Image quota"
+          ],
+          "rows": [
+            [
+              "Free",
+              "$0",
+              "5 generated images"
+            ],
+            [
+              "Pro",
+              "$8 per month",
+              "not stated"
+            ],
+            [
+              "Pro+",
+              "$26 per month",
+              "80 generated images"
+            ],
+            [
+              "Scale",
+              "$38 per month",
+              "150 generated images"
+            ]
+          ]
+        },
+        "gaps": [
+          "Enterprise price is custom; Pro image quota was not in the page text."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Flair packages its own offer as a quota ladder with an annual discount toggle. For merchants it makes the visuals, not the catalogue tools.",
+        "keyPoints": [
+          "Pricing page shows an Annual discount control and a Free plan marked as the current plan.",
+          "Commercial licence and API early access are held back for the higher tiers.",
+          "No catalogue, collections, search or recommendation tooling was seen."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The 'Get Started- It's Free' button opened app.flair.ai/login, a sign-in page shown over a sample generated chair image. It offers Continue with Google or an email box with Continue with email, and mentions an invite code for free credits. It is an entry point, not a full account form; nothing was entered and what follows was not reached.",
+  "signupEnd": "Button 'Get Started- It's Free' led to a login page with Google and an email box, no password or other fields shown, plus an invite-code line for free credits. Not reached: anything after email entry.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job (AI product photoshoots) and the Enterprise page names three audiences.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Feature pages explain three-step flows, but no product UI beyond a sample image is public.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Four tiers with prices and image quotas published; Pro quota and Enterprise price are not.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click from home to a login with Google or email.",
+      "step": 9
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "One clear promise repeated across home and feature pages.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "'Thousands of brands' appears with no named outcomes in the surveyed text.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Quota ladder with annual toggle and a 4x cost rule for instant generation.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A cheap, clearly priced AI product-photo tool. The price ladder is easy to read; the proof is thin.",
+    "pros": [
+      "Prices and quotas are public.",
+      "One-click path to Google or email signup."
+    ],
+    "cons": [
+      "Social proof is a count with no named customer outcomes.",
+      "Instant and ad generation cost 4x the quota, which is easy to miss."
+    ],
+    "howItSells": "Sells the end of the expensive photoshoot, then a low-priced ladder with a free entry point.",
+    "copy": [
+      "Show the quota maths next to each plan."
+    ],
+    "avoid": [
+      "A customer count with no names."
+    ],
+    "tactics": [
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Quality of output",
+      "Enterprise pricing",
+      "Mobile experience"
+    ],
+    "hypothesis": {
+      "statement": "Showing the effective image count for instant and ad generation beside each plan will raise paid conversion from the free plan.",
+      "metric": "Free-to-paid conversion within 14 days",
+      "guardrail": "Refund and support-ticket rate about quotas",
+      "decisionRule": "Ship if conversion rises over two weeks without a rise in quota-related tickets."
+    }
+  },
+  "claims": [
+    {
+      "text": "Join thousands of brands using Flair.ai to create stunning on-model imagery without expensive photoshoots.",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ]
+}

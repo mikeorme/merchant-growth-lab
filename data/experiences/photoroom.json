@@ -1,0 +1,1322 @@
+{
+  "id": "photoroom",
+  "name": "Photoroom",
+  "category": "ai-marketing",
+  "url": "https://www.photoroom.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-12",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://app.photoroom.com/create?_gl=1*u836uc*_gcl_au*MTg1Mzk1MjU4NS4xNzk3MDc3Njg0LjE3Njk5NzEwMzkuMTc5NzA3NzY4NS4xNzk3MDc3NzIy*_ga*MjA5NDU1MjA3MC4xNzk3MDc3Njg1*_ga_JBZP7ETRKK*czE3OTcwNzc2ODQkbzEkZzEkdDE3OTcwNzc3MjUkajYwJGwwJGgw&universalSource=%2Fu%2Fcreate",
+    "clicks": 2,
+    "from": "home",
+    "fields": [],
+    "alternatives": [
+      "Continue with Google",
+      "Continue with Facebook",
+      "Continue with Apple",
+      "Continue with email"
+    ],
+    "submit": [
+      "Start from a photo",
+      "Create a video",
+      "Create a video ad",
+      "Continue with Google"
+    ],
+    "consent": [
+      "By signing up, you agree to our Terms of Service and Privacy Policy."
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "The AI Photo and Video Editor for E‑commerce | Photoroom",
+      "url": "https://www.photoroom.com/",
+      "screenshot": "shots/photoroom/step-1.webp",
+      "textFile": "data/captures/photoroom/page-1.txt",
+      "elapsedMs": 8393,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Sell at first sight",
+        "h2: The full AI photo and video solution for e‑commerce",
+        "h2: Built for businesses that sell",
+        "h3: Growing brands",
+        "h3: Scaling businesses",
+        "h3: Enterprise",
+        "h2: Video ideas for every product and every season",
+        "h2: Trusted by the brands selling at first sight",
+        "h3: 99% cost reduction per image",
+        "h2: Want to increase your conversion rate by 50%?",
+        "h2: Built for visual production at scale",
+        "h3: 01 Thousands of images live in minutes, not launch cycles",
+        "h3: 02 Accurate to the product, consistent to the brand, every image",
+        "h3: 03 The best model on your stack, no vendor lock-in",
+        "h2: See what Photoroom can do",
+        "h2: Enterprise-grade security",
+        "h2: Resources for e‑commerce growth",
+        "h3: Start selling at first sight",
+        "h3: Explore our apps"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Start creating",
+        "Learn more",
+        "Start for free",
+        "Rate product page Free",
+        "Start free trial",
+        "Industry reports",
+        "Contact support"
+      ],
+      "prices": [
+        "the brands selling at first sight See all stories 99% cost reduction per image \"Without Photoroom, we",
+        "he story Want to increase your conversion rate by 50%? Enter your product page and we'll tell you what"
+      ],
+      "description": "Photoroom turns your product photos into listing images and videos that help you sell, from product page videos to video ads.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "TT Photoroom",
+            "body": "TT Photoroom",
+            "distinct": [
+              "TT Photoroom"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 14,
+          "bodyLineHeight": "18.2px",
+          "backgrounds": [
+            "#f5f4f0",
+            "#000000",
+            "#ffffff",
+            "#1a1a1a"
+          ],
+          "accents": [
+            "#492ffb"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "10px",
+          "buttonHeightPx": 40,
+          "images": 75,
+          "videos": 14,
+          "svgs": 24,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12517,
+          "domNodes": 1321,
+          "domContentLoadedMs": 2109,
+          "loadMs": 2110
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "Free",
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial"
+          ],
+          "links": 134
+        }
+      },
+      "mobileScreenshot": "shots/photoroom/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Photoroom Pricing: Pro, Max, Ultra & Enterprise Plans | Photoroom",
+      "url": "https://www.photoroom.com/pricing",
+      "screenshot": "shots/photoroom/step-2.webp",
+      "textFile": "data/captures/photoroom/page-2.txt",
+      "elapsedMs": 17473,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Plans and pricing",
+        "h3: Ultra",
+        "h2: Compare our plans",
+        "h2: Frequently asked questions",
+        "h3: Start selling at first sight",
+        "h3: Explore our apps"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Start creating",
+        "Start free trial",
+        "Get started",
+        "Talk to sales →",
+        "Industry reports",
+        "Contact support"
+      ],
+      "prices": [
+        "w clicks. Make my video ad Compare our plans Pro $7.50 Per month , billed yearly Start free trial Max $20.99 Per m",
+        "50 Per month , billed yearly Start free trial Max $20.99 Per month , billed yearly Start free trial Ultra $82.50 Per",
+        "Per month , billed yearly Start free trial Ultra $82.50 Per month , billed yearly Get started Credits & limits AI c"
+      ],
+      "description": "Find the right Photoroom plan for your product volume. Compare prices and features for Pro, Max, Ultra and Enterprise.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "TT Photoroom",
+            "body": "TT Photoroom",
+            "distinct": [
+              "TT Photoroom"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 17,
+          "bodyLineHeight": "18.2px",
+          "backgrounds": [
+            "#ffffff",
+            "#f5f4f0",
+            "#492ffb",
+            "#1a1a1a"
+          ],
+          "accents": [
+            "#492ffb"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "10px",
+          "buttonHeightPx": 40,
+          "images": 21,
+          "videos": 0,
+          "svgs": 180,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7592,
+          "domNodes": 2061,
+          "domContentLoadedMs": 617,
+          "loadMs": 1636
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 9,
+          "badges": [
+            "Most popular",
+            "Included",
+            "New"
+          ],
+          "billingToggles": [
+            "Monthly / Yearly"
+          ],
+          "tables": 0,
+          "promos": [
+            "Save up to 42%",
+            "Start free trial",
+            "Start free trial",
+            "Start free trial",
+            "Start free trial",
+            "Start free trial"
+          ],
+          "links": 98
+        }
+      },
+      "mobileScreenshot": "shots/photoroom/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Photo editing API for product images at scale | Photoroom",
+      "url": "https://www.photoroom.com/api",
+      "screenshot": "shots/photoroom/step-3.webp",
+      "textFile": "data/captures/photoroom/page-3.txt",
+      "elapsedMs": 25688,
+      "clicks": 0,
+      "via": "nav: APIBuild your own workflows",
+      "headings": [
+        "h1: Transform product images at scale with one image editing API",
+        "h2: Transform your product catalog and ad creatives in seconds",
+        "h2: One photo editing and image manipulation API, 20+ solutions",
+        "h2: Chain edits into one product image workflow",
+        "h2: See how Photoroom compares to Remove.bg, Clipdrop and Azure",
+        "h2: The ROI teams using Photoroom already see",
+        "h2: Guaranteed quality, Visual QA, video and Visual Agents",
+        "h2: Trusted by the brands selling at first sight",
+        "h3: 35,000 images processed across markets in a 3-month rollout",
+        "h2: Get your API key in minutes, no credit card needed",
+        "h2: Frequently asked questions",
+        "h3: You might also be interested in",
+        "h3: Start selling at first sight",
+        "h3: Explore our apps"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Start creating",
+        "Get free API key",
+        "Learn more",
+        "Explore Visual QA",
+        "Explore Image to Video API",
+        "Explore Visual Agents",
+        "Marketplace API Demo",
+        "Try API free",
+        "Industry reports",
+        "Contact support"
+      ],
+      "prices": [
+        "already see 4x faster market rollouts Decathlon 89% lower image processing costs Selency 56% higher",
+        "thlon 89% lower image processing costs Selency 56% higher conversion on listings Label Emmaüs 236%",
+        "56% higher conversion on listings Label Emmaüs 236% increase in average order value Smartly Exclusi",
+        "Photoroom API Partner plan Startup pricing API - 100% discount possible API Pricing You pay for the end"
+      ],
+      "description": "One photo editing API for product images: background removal, AI backgrounds, virtual models, upscaling and 20+ more edits. 3M+ images a day.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "TT Photoroom",
+            "body": "TT Photoroom",
+            "distinct": [
+              "TT Photoroom"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 17,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#ffffff",
+            "#f5f4f0",
+            "#000000",
+            "#f9f9f9"
+          ],
+          "accents": [
+            "#492ffb"
+          ],
+          "textColor": "#6b6b6b",
+          "buttonRadius": "10px",
+          "buttonHeightPx": 40,
+          "images": 76,
+          "videos": 3,
+          "svgs": 55,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12907,
+          "domNodes": 1376,
+          "domContentLoadedMs": 442,
+          "loadMs": 2782
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Get your API key in minutes, no credit card needed",
+            "Startup pricing API - 100% discount possible"
+          ],
+          "links": 155
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Introduction | Photoroom API Documentation",
+      "url": "https://docs.photoroom.com/",
+      "screenshot": "shots/photoroom/step-4.webp",
+      "textFile": "data/captures/photoroom/page-4.txt",
+      "elapsedMs": 32026,
+      "clicks": 0,
+      "via": "nav: API documentation",
+      "headings": [
+        "h1: Introduction",
+        "h3: Live webinar: Enhance, Don't Invent",
+        "h2: How does the API work?",
+        "h2: Which API should I use?",
+        "h3: Enterprise APIs",
+        "h2: Which AI features are available in the API?",
+        "h2: Which use cases does the API enable?",
+        "h2: Will the API make alterations to my products?",
+        "h3: Features that alter the framing or geometry of the image",
+        "h3: Features that alter the content of the image using an AI model",
+        "h2: How can I get my API key?",
+        "h2: How do I make my first API call?",
+        "h2: How do I integrate the API into my project?",
+        "h2: Recommended workflows by use case"
+      ],
+      "ctas": [
+        "GETTING STARTED",
+        "Quickstart Guide",
+        "Virtual Try-On",
+        "Powered by GitBook",
+        "Getting Started",
+        "contact our team to book a demo",
+        "contact our support"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#f7f7f7",
+            "#fff5ec",
+            "#fff2ef"
+          ],
+          "accents": [
+            "#4d3de3"
+          ],
+          "textColor": "#60626e",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 7,
+          "videos": 0,
+          "svgs": 77,
+          "stickyHeader": true,
+          "colorSchemeMeta": "light",
+          "pageHeightPx": 9549,
+          "domNodes": 1677,
+          "domContentLoadedMs": 920,
+          "loadMs": 2337
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 265
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "AI Product Staging: Add Real-Life Scenes to Product Photos | Photoroom",
+      "url": "https://www.photoroom.com/tools/product-staging",
+      "screenshot": "shots/photoroom/step-5.webp",
+      "textFile": "data/captures/photoroom/page-5.txt",
+      "elapsedMs": 37845,
+      "clicks": 0,
+      "via": "nav: Product Staging",
+      "headings": [
+        "h1: Bring your catalog to life with AI Product Staging",
+        "h2: Put your product in the perfect context",
+        "h2: Visualize your product in everyday use",
+        "h2: Boost conversions with realistic visuals",
+        "h2: Generate high-quality visuals with AI efficiency",
+        "h2: How to use Product Staging",
+        "h3: Create an account",
+        "h3: Test different ideas",
+        "h3: Download your image",
+        "h2: Your complete AI solution",
+        "h2: Frequently asked questions",
+        "h2: More tools for your product visuals",
+        "h3: Start selling at first sight",
+        "h3: Explore our apps"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Start creating",
+        "Try Product Staging",
+        "Start free trial",
+        "Industry reports",
+        "Contact support"
+      ],
+      "prices": [],
+      "description": "Instantly place your product in realistic, AI-generated lifestyle scenes that showcase real-world use and drive conversions.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "TT Photoroom",
+            "body": "TT Photoroom",
+            "distinct": [
+              "TT Photoroom"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 14,
+          "bodyLineHeight": "18.2px",
+          "backgrounds": [
+            "#ffffff",
+            "#f9f9f9",
+            "#000000",
+            "#f5f4f0"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": "10px",
+          "buttonHeightPx": 40,
+          "images": 38,
+          "videos": 2,
+          "svgs": 39,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9119,
+          "domNodes": 879,
+          "domContentLoadedMs": 317,
+          "loadMs": 2020
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial"
+          ],
+          "links": 124
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Home - Photoroom",
+      "url": "https://app.photoroom.com/create?_gl=1*1kb5r1m*_gcl_au*MTg1Mzk1MjU4NS4xNzk3MDc3Njg0LjE3Njk5NzEwMzkuMTc5NzA3NzY4NS4xNzk3MDc3NzIy*_ga*MjA5NDU1MjA3MC4xNzk3MDc3Njg1*_ga_JBZP7ETRKK*czE3OTcwNzc2ODQkbzEkZzEkdDE3OTcwNzc3MjIkajU5JGwwJGgw&universalSource=%2Fu%2Fcreate",
+      "screenshot": "shots/photoroom/step-6.webp",
+      "textFile": "data/captures/photoroom/page-6.txt",
+      "elapsedMs": 10396,
+      "clicks": 1,
+      "via": "click: \"Start for free\"",
+      "headings": [
+        "h2: Get started",
+        "h2: Create a video",
+        "h2: Classic",
+        "h2: Studio",
+        "h2: Essentials",
+        "h2: Create and edit your designs for free"
+      ],
+      "ctas": [
+        "Explore",
+        "Start from a photo",
+        "Continue with Facebook"
+      ],
+      "prices": [],
+      "description": "The future-ready product visual solution for e-commerce.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "TT Photoroom",
+            "distinct": [
+              "TT Photoroom"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 12,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#492ffb",
+            "#474747"
+          ],
+          "accents": [
+            "#492ffb"
+          ],
+          "textColor": "#6b6b6b",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 66,
+          "images": 24,
+          "videos": 8,
+          "svgs": 46,
+          "stickyHeader": false,
+          "colorSchemeMeta": "light",
+          "pageHeightPx": 900,
+          "domNodes": 826,
+          "domContentLoadedMs": 975,
+          "loadMs": 981
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 12
+        }
+      },
+      "form": {
+        "fields": [],
+        "alternatives": [
+          "Continue with Google",
+          "Continue with Facebook",
+          "Continue with Apple",
+          "Continue with email"
+        ],
+        "submit": [
+          "Start from a photo",
+          "Create a video",
+          "Create a video ad",
+          "Continue with Google"
+        ],
+        "consent": [
+          "By signing up, you agree to our Terms of Service and Privacy Policy."
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    },
+    {
+      "n": 7,
+      "kind": "signup",
+      "title": "Home - Photoroom",
+      "url": "https://app.photoroom.com/create?_gl=1*u836uc*_gcl_au*MTg1Mzk1MjU4NS4xNzk3MDc3Njg0LjE3Njk5NzEwMzkuMTc5NzA3NzY4NS4xNzk3MDc3NzIy*_ga*MjA5NDU1MjA3MC4xNzk3MDc3Njg1*_ga_JBZP7ETRKK*czE3OTcwNzc2ODQkbzEkZzEkdDE3OTcwNzc3MjUkajYwJGwwJGgw&universalSource=%2Fu%2Fcreate",
+      "screenshot": "shots/photoroom/step-7.webp",
+      "textFile": "data/captures/photoroom/page-7.txt",
+      "elapsedMs": 15193,
+      "clicks": 2,
+      "via": "click: \"Start free trial\"",
+      "headings": [
+        "h2: Get started",
+        "h2: Create a video",
+        "h2: Classic",
+        "h2: Studio",
+        "h2: Essentials",
+        "h2: Create and edit your designs for free"
+      ],
+      "ctas": [
+        "Explore",
+        "Continue with Facebook"
+      ],
+      "prices": [],
+      "description": "The future-ready product visual solution for e-commerce.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "TT Photoroom",
+            "distinct": [
+              "TT Photoroom"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 12,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#492ffb",
+            "#474747"
+          ],
+          "accents": [
+            "#492ffb"
+          ],
+          "textColor": "#6b6b6b",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 66,
+          "images": 24,
+          "videos": 8,
+          "svgs": 46,
+          "stickyHeader": false,
+          "colorSchemeMeta": "light",
+          "pageHeightPx": 900,
+          "domNodes": 826,
+          "domContentLoadedMs": 930,
+          "loadMs": 937
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 12
+        }
+      },
+      "form": {
+        "fields": [],
+        "alternatives": [
+          "Continue with Google",
+          "Continue with Facebook",
+          "Continue with Apple",
+          "Continue with email"
+        ],
+        "submit": [
+          "Start from a photo",
+          "Create a video",
+          "Create a video ad",
+          "Continue with Google"
+        ],
+        "consent": [
+          "By signing up, you agree to our Terms of Service and Privacy Policy."
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Enterprise",
+      "href": "https://www.photoroom.com/enterprise",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.photoroom.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Contact sales",
+      "href": "https://www.photoroom.com/contact-sales",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Product Staging",
+      "href": "https://www.photoroom.com/tools/product-staging",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Fashion Models",
+      "href": "https://www.photoroom.com/tools/virtual-model",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Ghost Mannequin",
+      "href": "https://www.photoroom.com/tools/ghost-mannequin",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Flat Lay",
+      "href": "https://www.photoroom.com/tools/flat-lay",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Product Beautifier",
+      "href": "https://www.photoroom.com/tools/product-beautifier",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Unwrinkle clothes",
+      "href": "https://www.photoroom.com/tools/remove-wrinkles-clothes",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Shadows",
+      "href": "https://www.photoroom.com/tools/instant-shadows",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Edit with AI",
+      "href": "https://www.photoroom.com/tools/edit-with-ai",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "White Background",
+      "href": "https://www.photoroom.com/tools/white-background",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Blur Background",
+      "href": "https://www.photoroom.com/tools/blur-background",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Background Generator",
+      "href": "https://www.photoroom.com/tools/instant-backgrounds",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Background Remover",
+      "href": "https://www.photoroom.com/tools/background-remover",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Product Video Generator",
+      "href": "https://www.photoroom.com/tools/video-generator",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Video Ad MakerNew",
+      "href": "https://www.photoroom.com/tools/video-generator/ad-maker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Remove objects",
+      "href": "https://www.photoroom.com/tools/remove-object-from-photo",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Recolor clothing",
+      "href": "https://www.photoroom.com/tools/recolor",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Product page rater",
+      "href": "https://www.photoroom.com/tools/product-page-rater",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Transparent background",
+      "href": "https://www.photoroom.com/tools/transparent-background",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Shot ListNew",
+      "href": "https://www.photoroom.com/tools/ai-shot-list",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Faster product listings",
+      "href": "https://www.photoroom.com/use-cases/product-listing",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Catalog at scale",
+      "href": "https://www.photoroom.com/use-cases/catalog-images",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Visuals that sell",
+      "href": "https://www.photoroom.com/use-cases/sell-online",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Scale ads",
+      "href": "https://www.photoroom.com/use-cases/ads-at-scale",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Increase brand visibility",
+      "href": "https://www.photoroom.com/use-cases/promote-your-business",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Multichannel image optimisation",
+      "href": "https://www.photoroom.com/use-cases/multichannel-product-image-optimization",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "E‑commerce",
+      "href": "https://www.photoroom.com/ai-product-photography/e-commerce",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Food",
+      "href": "https://www.photoroom.com/ai-product-photography/food",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Skincare",
+      "href": "https://www.photoroom.com/ai-product-photography/skincare",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Jewelry",
+      "href": "https://www.photoroom.com/ai-product-photography/jewelry",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Beauty",
+      "href": "https://www.photoroom.com/ai-product-photography/beauty",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Clothing",
+      "href": "https://www.photoroom.com/ai-product-photography/clothing",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "For Amazon",
+      "href": "https://www.photoroom.com/ai-product-photography/amazon",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Furniture",
+      "href": "https://www.photoroom.com/ai-product-photography/furniture",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Food & delivery",
+      "href": "https://www.photoroom.com/industry/delivery/food",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Fashion & apparel",
+      "href": "https://www.photoroom.com/industry/clothing-and-apparel",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketplaces",
+      "href": "https://www.photoroom.com/industry/marketplaces",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Home & furniture",
+      "href": "https://www.photoroom.com/industry/furniture",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Beauty",
+      "href": "https://www.photoroom.com/industry/beauty",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Automotive",
+      "href": "https://www.photoroom.com/industry/automotive",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "APIBuild your own workflows",
+      "href": "https://www.photoroom.com/api",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Batch editing",
+      "href": "https://www.photoroom.com/batch",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Bulk resizing",
+      "href": "https://www.photoroom.com/tools/bulk-resize-images",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Bulk background removal",
+      "href": "https://www.photoroom.com/batch/background-remover",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Bulk positioning",
+      "href": "https://www.photoroom.com/batch/align-product-photos",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Bulk converting",
+      "href": "https://www.photoroom.com/batch/convert-to-webp",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "API documentation",
+      "href": "https://docs.photoroom.com/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Photoroom MCP",
+      "href": "https://www.photoroom.com/mcp",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "About us",
+      "href": "https://www.photoroom.com/about",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Media",
+      "href": "https://www.photoroom.com/media",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Press Kit",
+      "href": "https://photoroom.notion.site/PhotoRoom-Press-Kit-45a669f7b47a4089bd3019fa0797a476",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.photoroom.com/blog",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Company news",
+      "href": "https://www.photoroom.com/inside-photoroom",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Customer StoriesHow leading brands scaled visuals",
+      "href": "https://www.photoroom.com/customer-stories",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Impact & Sustainability",
+      "href": "https://www.photoroom.com/impact-and-sustainability",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Industry reports",
+      "href": "https://www.photoroom.com/industry-trends",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Glossary",
+      "href": "https://www.photoroom.com/glossary",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Contact support",
+      "href": "https://help.photoroom.com/en/articles/8210523-contact-photoroom",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Join our user research",
+      "href": "https://www.photoroom.com/user-research",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "API pricing",
+      "href": "https://www.photoroom.com/api/pricing",
+      "area": "footer",
+      "kind": "pricing"
+    },
+    {
+      "label": "Enterprise GuaranteeEnd-to-end coverage",
+      "href": "https://www.photoroom.com/enterprise/guarantee",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Security & ComplianceSSO with Google, GDPR, SOC 2",
+      "href": "https://www.photoroom.com/platform/security",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Custom SLA & SupportDedicated success team",
+      "href": "https://www.photoroom.com/platform/custom-sla",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Team ManagementRoles, permissions & admin",
+      "href": "https://www.photoroom.com/platform/team-management",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "ComparisonsSee why teams choose Photoroom",
+      "href": "https://www.photoroom.com/comparisons",
+      "area": "header",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "snap.licdn.com",
+      "js-eu1.hs-scripts.com",
+      "cdn.snitcher.com",
+      "analytics.tiktok.com",
+      "www.clarity.ms",
+      "snid.snitcher.com",
+      "js-eu1.hs-analytics.net",
+      "js-eu1.hubspot.com",
+      "js-eu1.hs-banner.com",
+      "js-eu1.hsadspixel.net",
+      "scripts.clarity.ms",
+      "bat.bing.net",
+      "www.dwin1.com",
+      "ddwl4m2hdecbv.cloudfront.net"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.photoroom.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Photoroom sells an AI photo and video suite for e-commerce sellers, from a first listing to millions of SKUs, with an API and enterprise tier behind it.",
+        "keyPoints": [
+          "Home headline: Sell at first sight.",
+          "Three segments on home: Growing brands, Scaling businesses, Enterprise.",
+          "Banner pushes a new Video Ad Maker for Meta, TikTok and YouTube."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three paid tiers priced per month billed yearly, with credits and export limits as the main levers and a Monthly / Yearly toggle.",
+        "keyPoints": [
+          "Pro $7.50 a month, Max $20.99 a month, Ultra $82.50 a month, all billed yearly.",
+          "AI credits: 8,000, 25,000 and 75,000 a month.",
+          "Pricing page advertises savings of up to 42% and a free trial on Pro and Max."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price (billed yearly)",
+            "AI credits a month"
+          ],
+          "rows": [
+            [
+              "Pro",
+              "$7.50",
+              "8,000"
+            ],
+            [
+              "Max",
+              "$20.99",
+              "25,000"
+            ],
+            [
+              "Ultra",
+              "$82.50",
+              "75,000"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The offer is a three-tier ladder with a Most popular badge and a yearly discount. Merchants get brand and catalogue tooling aimed at consistent imagery.",
+        "keyPoints": [
+          "Most popular badge and Monthly / Yearly toggle on the plans.",
+          "Brand library locks colours, logos and layouts.",
+          "The app lists Batch and Shopify Products areas."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Start for free' opened app.photoroom.com/create, which dropped straight into the editor with a tool menu, a Sign in link and an Upgrade to Pro item rather than an account form. 'Start free trial' on pricing led to the same page. Nothing was entered; whether an account is needed to export was not reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 5,
+      "evidence": "Home addresses first listing through millions of SKUs, with segment cards.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Product pages and a public API reference show the tools; the app opens without a form.",
+      "step": 6
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three prices and credit limits public; API pricing sits on a separate page.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "20+ API solutions, public docs with llms.txt and changelog, MCP connector.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "friction": {
+      "score": 5,
+      "evidence": "Start for free landed in the editor with no form.",
+      "step": 6
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "1M+ businesses and a 99% cost-reduction headline; named outcomes on the API page.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three tiers with credits, badge and yearly toggle.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Brand library, batch editing and Shopify Products area noted; no storefront tooling.",
+      "step": 1
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A broad AI imaging suite with a public API and a no-form first run. The headline numbers deserve a source.",
+    "pros": [
+      "Start for free drops into the editor with no form.",
+      "Public API docs and a stated MCP connector.",
+      "Credits and exports are stated per tier."
+    ],
+    "cons": [
+      "'99% cost reduction per image' has no basis shown on the page.",
+      "API pricing is on a separate page from the app plans."
+    ],
+    "howItSells": "Sells speed and scale with big counts, then a low-priced ladder and a free entry.",
+    "copy": [
+      "Let the first click land in the product."
+    ],
+    "avoid": [
+      "A savings percentage with no baseline."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Output quality",
+      "Mobile experience",
+      "What blocks export without an account"
+    ],
+    "hypothesis": {
+      "statement": "Pairing the no-form editor landing with a credits meter that previews tier limits will raise trial-to-paid conversion.",
+      "metric": "Trial-to-paid conversion rate",
+      "guardrail": "Export volume per free user and support contacts",
+      "decisionRule": "Ship if conversion rises over two weeks and free export cost stays within budget."
+    }
+  },
+  "claims": [
+    {
+      "text": "Join 1M+ businesses selling more with Photoroom",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "99% cost reduction per image",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

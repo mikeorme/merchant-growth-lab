@@ -2093,7 +2093,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 161,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://flair.ai/"
@@ -2106,10 +2106,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 162,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://pebblely.com/"
+      "finalUrl": "https://pebblely.com/",
+      "blockedReason": "Capture returned only the home page after one retry"
     },
     {
       "id": "photoroom",
@@ -2119,7 +2120,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 163,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.photoroom.com/"

@@ -1,0 +1,223 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Photoroom sells an AI photo and video suite for e-commerce sellers, from a first listing to millions of SKUs, with an API and enterprise tier behind it.",
+        "keyPoints": [
+          "Home headline: Sell at first sight.",
+          "Three segments on home: Growing brands, Scaling businesses, Enterprise.",
+          "Banner pushes a new Video Ad Maker for Meta, TikTok and YouTube."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three paid tiers priced per month billed yearly, with credits and export limits as the main levers and a Monthly / Yearly toggle.",
+        "keyPoints": [
+          "Pro $7.50 a month, Max $20.99 a month, Ultra $82.50 a month, all billed yearly.",
+          "AI credits: 8,000, 25,000 and 75,000 a month.",
+          "Pricing page advertises savings of up to 42% and a free trial on Pro and Max."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price (billed yearly)",
+            "AI credits a month"
+          ],
+          "rows": [
+            [
+              "Pro",
+              "$7.50",
+              "8,000"
+            ],
+            [
+              "Max",
+              "$20.99",
+              "25,000"
+            ],
+            [
+              "Ultra",
+              "$82.50",
+              "75,000"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The offer is a three-tier ladder with a Most popular badge and a yearly discount. Merchants get brand and catalogue tooling aimed at consistent imagery.",
+        "keyPoints": [
+          "Most popular badge and Monthly / Yearly toggle on the plans.",
+          "Brand library locks colours, logos and layouts.",
+          "The app lists Batch and Shopify Products areas."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Start for free' opened app.photoroom.com/create, which dropped straight into the editor with a tool menu, a Sign in link and an Upgrade to Pro item rather than an account form. 'Start free trial' on pricing led to the same page. Nothing was entered; whether an account is needed to export was not reached.",
+  "signupEnd": "Button 'Start for free' led to the app's create page (editor with tools), not an account form. Asked for nothing visible. Not reached: any account creation or trial billing step.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 5,
+      "evidence": "Home addresses first listing through millions of SKUs, with segment cards.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Product pages and a public API reference show the tools; the app opens without a form.",
+      "step": 6
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three prices and credit limits public; API pricing sits on a separate page.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "20+ API solutions, public docs with llms.txt and changelog, MCP connector.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "friction": {
+      "score": 5,
+      "evidence": "Start for free landed in the editor with no form.",
+      "step": 6
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "1M+ businesses and a 99% cost-reduction headline; named outcomes on the API page.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three tiers with credits, badge and yearly toggle.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Brand library, batch editing and Shopify Products area noted; no storefront tooling.",
+      "step": 1
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A broad AI imaging suite with a public API and a no-form first run. The headline numbers deserve a source.",
+    "pros": [
+      "Start for free drops into the editor with no form.",
+      "Public API docs and a stated MCP connector.",
+      "Credits and exports are stated per tier."
+    ],
+    "cons": [
+      "'99% cost reduction per image' has no basis shown on the page.",
+      "API pricing is on a separate page from the app plans."
+    ],
+    "howItSells": "Sells speed and scale with big counts, then a low-priced ladder and a free entry.",
+    "copy": [
+      "Let the first click land in the product."
+    ],
+    "avoid": [
+      "A savings percentage with no baseline."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Output quality",
+      "Mobile experience",
+      "What blocks export without an account"
+    ],
+    "hypothesis": {
+      "statement": "Pairing the no-form editor landing with a credits meter that previews tier limits will raise trial-to-paid conversion.",
+      "metric": "Trial-to-paid conversion rate",
+      "guardrail": "Export volume per free user and support contacts",
+      "decisionRule": "Ship if conversion rises over two weeks and free export cost stays within budget."
+    }
+  },
+  "claims": [
+    {
+      "text": "Join 1M+ businesses selling more with Photoroom",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "99% cost reduction per image",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+URL: https://docs.photoroom.com/
+TITLE: Introduction | Photoroom API Documentation
+DESCRIPTION: 
+
+For the complete documentation index, see llms.txt. Markdown versions of documentation pages are available by appending .md to page URLs.
+Skip to content
+Upcoming Webinar – Enhance, Don’t Invent: How To Sell More with AI Photos That Stay True to the Product 👉Register Now!
+🔑
+Get your API key
+🙋
+Get Support via our API Community
+✅
+API Status
+GETTING STARTED
+Introduction
+How to migrate from Remove.bg API before it shuts down
+Integrating with Claude Code, Codex or Cursor
+Pricing
+Support
+Frequently Asked Questions
+Troubleshooting
+Changelog
+What we're working on
+API Reference (OpenAPI)
+TUTORIALS · MARKETPLACES
+How to improve images for second-hand C2C marketplaces
+How to correct the perspective of trading cards in a marketplace app
+How to standardize listing images for furniture and home goods
+TUTORIALS · E-COMMERCE
+How to create e-commerce images with consistent brand guidelines
+How to create compliant product images for Google Shopping
+TUTORIALS · FOOD DELIVERY
+How to improve images for food delivery apps
+How to create food delivery images with consistent brand guidelines
+How to create short product videos for food delivery and restaurant menus
+TUTORIALS · FASHION & APPAREL
+How to create listing images for clothing and apparel
+How to add a Virtual Try-On to an e-commerce app
+How to improve images for second-hand fashion marketplaces
+TUTORIALS · CREATIVE APPS
+How to create sticker images
+How to create a selfie generator
+VISUAL AGENT API (ENTERPRISE PLAN)
+Overview
+VISUAL QA API (ENTERPRISE PLAN)
+Overview
+Product Fidelity
+AI Image Detection
+VIDEO API (ENTERPRISE PLAN)
+Overview
+IMAGE EDITING API (PLUS PLAN)
+Quickstart Guide
+Pricing
+File size, resolution and format
+Preserve metadata
+Content Credentials (C2PA)
+Output Size
+Keep existing transparency
+HD Background Removal
+Pixel Density (DPI)
+Sandbox Mode
+Uncertainty score
+Positioning
+Perspective Correction
+Smart Cropping
+Static Background
+Background Blur
+Subject Outline
+Create Any Image
+Edit With AI
+Flat Lay
+Ghost Mannequin
+Product Staging
+Virtual Model
+Virtual Try-On
+AI Beautifier
+AI Backgrounds
+AI Expand
+AI Ironing
+AI Relight
+AI Shadows
+AI Text Removal
+AI Uncrop
+[Preview] AI Upscale
+[Preview] Text-Guided Segmentation
+[Preview] Templating mode
+REMOVE BACKGROUND API (BASIC PLAN)
+Quickstart Guide
+Pricing
+File size, resolution and format
+Content Credentials (C2PA)
+Download the segmentation mask
+Sandbox Mode
+Uncertainty score
+Green screen despill
+Background Color, Size and Crop
+Remove.bg compatibility
+Code Samples
+INTEGRATIONS
+How to process images from a local directory
+How to process images from Google Drive
+How to process images from Google Sheets
+How to process images from an Excel spreadsheet
+How to process images from Google Drive using Zapier
+How to process images from Google Drive using Make.com
+How to process images using an iOS or macOS Shortcut
+RESOURCES
+AI Backgrounds Competitors Benchmark (Claid.ai, Phot.ai, Bria.ai)
+Remove Background Competitors Benchmark (Remove.bg, Clipdrop, SAM, Azure)
+Grocery Delivery Image API Benchmark (Claid.ai, Picsart)
+Powered by GitBook
+ON THIS PAGE
+Live webinar: Enhance, Don't Invent
+How does the API work?
+Which API should I use?
+Enterprise APIs
+Which AI features are available in the API?
+Which use cases does the API enable?
+Will the API make alterations to my products?
+Features that alter the framing or geometry of the image
+Features that alter the content of the image using an AI model
+How can I get my API key?
+How do I make my first API call?
+How do I integrate the API into my project?
+Recommended workflows by use case
+
+Was this helpful?
+
+You can download the API Reference (OpenAPI specification), which contains the full list of endpoints, parameters and authentication here.
+
+Live webinar: Enhance, Don't Invent
+
+How to sell more with AI photos that stay true to the product, with examples from Depop, Vestiaire Collective and Mercari.
+
+December 15, 2026 · 10am EST / 4pm CET
+
+Register now
+
+How does the API work?
+
+The Photoroom API enables you to easily create high-quality images.
+
+It allows you to separate a subject from its background, re-light this subject, add a realistic shadow, generate a new background, resize to given requirements, and more.
+
+Our models are specialized in photo editing using AI.
+
+The API was designed with the goal of being extremely easy to use and integrate.
+
+All endpoints follow the same logic: they take an image as their input, apply edits to it, and return their result as a new edited image.
+
+Which API should I use?
+
+The Photoroom API is made up of several APIs. Two of them are self-serve, available in two different plans, and cover most image editing needs.
+
+If you want to apply edits to your image, such as resizing, replacing the background, re-lighting the subject or adding a realistic shadow, then you'll want to call the Image Editing API:
+
+Image Editing API (Plus plan)
+
+However, if you only need to remove the background from an image and don't need to perform any additional edits, then you'll want to call the Remove Background API:
+
+Remove Background API (Basic plan)
+
+Please keep in mind that 1 call to the Image Editing API is worth 5 calls to the Remove Background API.
+
+More details about how API calls are billed is available here.
+
+Enterprise APIs
+
+For more advanced needs, three additional APIs are available on Enterprise plans:
+
+Visual Agent API: tailored AI workflows that create, check and fix product visuals at catalog scale, scoring every output against the original product. It's the best fit when producing an image takes several steps, or when your team checks AI visuals by hand today.
+
+Visual QA API: automatically checks images, either to score how true an AI-edited product stays to the original (Product Fidelity), or to flag photos that were generated or edited with AI (AI Image Detection).
+
+Video API: turns one or several product images into a video.
+
+If you're interested in one of these APIs, please contact our team to book a demo.
+
+Which AI features are available in the API?
+
+The Photoroom API enables you to create great looking images through a collection of state-of-the-art AI features.
+
+Here's a list of all the AI features that are available in the Photoroom API:
+
+Background and scene
+
+AI Background Removal (available in both the Remove Background API and the Image Editing API)
+
+AI Shadows (available in the Image Editing API)
+
+AI Backgrounds (available in the Image Editing API)
+
+AI Relight (available in the Image Editing API)
+
+Create Any Image (available in the Image Editing API)
+
+Framing and geometry
+
+Positioning (available in the Image Editing API)
+
+Smart Cropping (available in the Image Editing API)
+
+Perspective Correction (available in the Image Editing API, Enterprise plans only)
+
+Image edits
+
+AI Text Removal (available in the Image Editing API)
+
+AI Uncrop (available in the Image Editing API)
+
+AI Expand (available in the Image Editing API)
+
+AI Upscale (available in the Image Editing API)
+
+AI Beautifier (available in the Image Editing API)
+
+Edit With AI (available in the Image Editing API)
+
+Clothing and fashion
+
+AI Ironing (available in the Image Editing API)
+
+Virtual Model (available in the Image Editing API)
+
+Virtual Try-On (available in the Image Editing API)
+
+Flat Lay (available in the Image Editing API)
+
+Ghost Mannequin (available in the Image Editing API)
+
+Which use cases does the API enable?
+
+Here are some of the use cases that the Photoroom API enables, grouped by industry.
+
+This list is by no means exhaustive: the features above can be combined in many other ways to fit your own use case.
+
+Food Delivery
+
+Turn the photos uploaded by restaurants into high-quality menu images (tutorial) that follow consistent brand guidelines (tutorial)
+
+Create short product videos for menus (tutorial, Video API)
+
+Check that edited dishes stay true to the original, with no ingredients added or removed (Visual QA API, Visual Agent API)
+
+Flag AI-generated or AI-edited photos submitted as proof in refund claims (Visual QA API)
+
+Fashion & Apparel
+
+Create listing images for clothing (tutorial), including Flat Lay and Ghost Mannequin images, and remove wrinkles with AI Ironing
+
+Correct the perspective and rotation of garments photographed at an angle with Perspective Correction (examples)
+
+Show garments on a Virtual Model, or let shoppers try them on with Virtual Try-On (tutorial)
+
+Catch hallucinations on fine details such as logos, prints and labels (Visual QA API, Visual Agent API)
+
+Create product videos from garment photos (Video API)
+
+Marketplaces
+
+Improve the photos uploaded by sellers of second-hand items (tutorial) and second-hand fashion (tutorial)
+
+Straighten photos of rectangular products such as trading cards with Perspective Correction (tutorial)
+
+Flag AI-generated or AI-edited photos submitted as proof in return claims (Visual QA API)
+
+E-commerce & Retail
+
+Create product images that follow consistent brand guidelines (tutorial)
+
+Create product images that comply with Google Shopping requirements (tutorial)
+
+Turn product images into videos (Video API)
+
+Automotive
+
+Turn photos of a car into a video (Video API)
+
+Creative Apps
+
+Create sticker images (tutorial)
+
+Build a selfie generator (tutorial)
+
+Will the API make alterations to my products?
+
+No, for most use cases the API will not make alterations to your products.
+
+By default, the API will:
+
+Remove the background of the original image to isolate its main subject.
+
+Reposition and add effects around that main subject.
+
+With this approach, it's simply not possible to introduce alterations, such as modifying a logo or a brand name.
+
+The API does offer some features that can, however, introduce alterations.
+
+Here's their exhaustive list.
+
+Features that alter the framing or geometry of the image
+
+No generative AI is involved, so hallucinations are impossible by design.
+
+Positioning, which can crop the edges of the main subject when scaling is set to fill
+
+Smart Cropping, which crops the original image around its main subject
+
+Perspective Co

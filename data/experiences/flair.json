@@ -1,0 +1,1117 @@
+{
+  "id": "flair",
+  "name": "Flair",
+  "category": "ai-marketing",
+  "url": "https://flair.ai",
+  "flow": "site survey",
+  "capturedAt": "2026-12-12",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "email-capture",
+    "url": "https://app.flair.ai/login?redirectTo=%2F",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "email",
+        "label": "Email"
+      }
+    ],
+    "alternatives": [
+      "Continue with Google",
+      "Continue with email"
+    ],
+    "submit": [
+      "Continue with Google",
+      "Continue with email"
+    ],
+    "consent": [],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "AI Product Photo Generator & Editor | Create E-Commerce Images | Flair.ai",
+      "url": "https://flair.ai/",
+      "screenshot": "shots/flair/step-1.webp",
+      "textFile": "data/captures/flair/page-1.txt",
+      "elapsedMs": 6599,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h2: How does Flair compare?",
+        "h3: Company",
+        "h3: Key Features",
+        "h3: Product Categories",
+        "h3: Editing Tools"
+      ],
+      "ctas": [
+        "Try Flair AI for free",
+        "Get Started- It's Free",
+        "Book a Demo",
+        "Start with templates",
+        "Try AI Fashion for Free",
+        "Get Started",
+        "Virtual Try On"
+      ],
+      "prices": [],
+      "description": "Create studio-quality e-commerce photoshoots in seconds with our drag-and-drop AI editor. Try it free today.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "__fontMuoto_4d9027",
+            "distinct": [
+              "__fontMuoto_4d9027",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "30.8px",
+          "backgrounds": [
+            "#bef264",
+            "#161616",
+            "#18181b",
+            "#84cc16"
+          ],
+          "accents": [
+            "#84cc16"
+          ],
+          "textColor": "#52525b",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 38,
+          "images": 49,
+          "videos": 2,
+          "svgs": 67,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9813,
+          "domNodes": 1080,
+          "domContentLoadedMs": 1490,
+          "loadMs": 1493
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [],
+          "links": 65
+        }
+      },
+      "mobileScreenshot": "shots/flair/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing Plans | AI Photo Editing Software | Flair.ai | Flair.ai",
+      "url": "https://flair.ai/pricing",
+      "screenshot": "shots/flair/step-2.webp",
+      "textFile": "data/captures/flair/page-2.txt",
+      "elapsedMs": 12157,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h3: Company",
+        "h3: Key Features",
+        "h3: Product Categories",
+        "h3: Editing Tools"
+      ],
+      "ctas": [
+        "Try Flair AI for free",
+        "Contact us",
+        "Contact sales",
+        "Virtual Try On"
+      ],
+      "prices": [
+        "ources Try Flair AI for free Annual discount Free $0 Forever Your Current Plan Features: 1 Custom Mode",
+        "the generated image quota 1 video generation Pro $8 Per month Get Pro Features: 2 video generations Faster Rend",
+        "dering Speed Image Upscales Image Variations Pro+ $26 Per month Get Pro+ Features: Up to 8 Standard or 2 Fast Cus",
+        "Image Variations Company Commercial License Scale $38 Per month Tier 1 Get Scale Tier 1 Features: Up to 15 Standa"
+      ],
+      "description": "View Flair.ai's affordable pricing plans for AI-powered product photography. Choose from starter, professional and enterprise options.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "__fontMuoto_4d9027",
+            "distinct": [
+              "__fontMuoto_4d9027",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#161616",
+            "#27272a",
+            "#84cc16",
+            "#3f3f46"
+          ],
+          "accents": [
+            "#84cc16"
+          ],
+          "textColor": "#71717a",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 38,
+          "images": 1,
+          "videos": 0,
+          "svgs": 40,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2425,
+          "domNodes": 447,
+          "domContentLoadedMs": 276,
+          "loadMs": 282
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 4,
+          "badges": [
+            "Free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Annual discount"
+          ],
+          "links": 43
+        }
+      },
+      "mobileScreenshot": "shots/flair/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Bulk Content Generation | Flair.ai",
+      "url": "https://flair.ai/key-features/bulk-content-generation",
+      "screenshot": "shots/flair/step-3.webp",
+      "textFile": "data/captures/flair/page-3.txt",
+      "elapsedMs": 18655,
+      "clicks": 0,
+      "via": "nav: Bulk Content Generation",
+      "headings": [
+        "h1: Bulk Content Generation",
+        "h2: How It Works",
+        "h3: Upload your product images",
+        "h3: Select content types",
+        "h3: Generate content",
+        "h2: Ready to generate on brand content at scale?",
+        "h3: Company",
+        "h3: Key Features",
+        "h3: Product Categories",
+        "h3: Editing Tools"
+      ],
+      "ctas": [
+        "Try Flair AI for free",
+        "Start Creating Now",
+        "Virtual Try On"
+      ],
+      "prices": [],
+      "description": "Generate multiple content types at once, including images, videos, and text.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "__fontMuoto_4d9027",
+            "body": "__fontMuoto_4d9027",
+            "distinct": [
+              "__fontMuoto_4d9027",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 18,
+          "bodyLineHeight": "32.5px",
+          "backgrounds": [
+            "#161616",
+            "#18181b",
+            "#84cc16"
+          ],
+          "accents": [
+            "#84cc16"
+          ],
+          "textColor": "#a1a1aa",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 38,
+          "images": 1,
+          "videos": 0,
+          "svgs": 10,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2313,
+          "domNodes": 261,
+          "domContentLoadedMs": 226,
+          "loadMs": 354
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 39
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "solutions",
+      "title": "Enterprise AI Photo Solutions | Flair.ai for Business | Flair.ai",
+      "url": "https://flair.ai/enterprise",
+      "screenshot": "shots/flair/step-4.webp",
+      "textFile": "data/captures/flair/page-4.txt",
+      "elapsedMs": 23421,
+      "clicks": 0,
+      "via": "nav: Enterprise",
+      "headings": [
+        "h3: Company",
+        "h3: Key Features",
+        "h3: Product Categories",
+        "h3: Editing Tools"
+      ],
+      "ctas": [
+        "Try Flair AI for free",
+        "Book a Demo",
+        "Virtual Try On"
+      ],
+      "prices": [],
+      "description": "Scale your product photography with Flair.ai's enterprise solutions. Custom AI workflows for e-commerce teams and large businesses.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "__fontMuoto_4d9027",
+            "distinct": [
+              "__fontMuoto_4d9027",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#161616",
+            "#bef264",
+            "#3f3f46",
+            "#84cc16"
+          ],
+          "accents": [
+            "#84cc16"
+          ],
+          "textColor": "#71717a",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 38,
+          "images": 4,
+          "videos": 1,
+          "svgs": 18,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3518,
+          "domNodes": 668,
+          "domContentLoadedMs": 204,
+          "loadMs": 793
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 42
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "resources",
+      "title": "Blog | Flair AI",
+      "url": "https://flair.ai/resources/blog",
+      "screenshot": "shots/flair/step-5.webp",
+      "textFile": "data/captures/flair/page-5.txt",
+      "elapsedMs": 27785,
+      "clicks": 0,
+      "via": "nav: Blog",
+      "headings": [
+        "h1: How Can AI Help Build Your Shopify Store?",
+        "h2: How to Use AI for Model Diversity",
+        "h2: How to Edit Images with AI",
+        "h2: How to Build Your Own Human Model",
+        "h2: How to Create Product Photos with AI",
+        "h2: How to Make Video Ads with AI",
+        "h2: How to Resell Clothes with AI",
+        "h3: Company",
+        "h3: Key Features",
+        "h3: Product Categories",
+        "h3: Editing Tools"
+      ],
+      "ctas": [
+        "Try Flair AI for free",
+        "Virtual Try On"
+      ],
+      "prices": [],
+      "description": "Learn about AI-powered design and product photography with Flair.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "__fontMuoto_4d9027",
+            "body": "__fontMuoto_4d9027",
+            "distinct": [
+              "__fontMuoto_4d9027",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 14,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#161616",
+            "#18181b",
+            "#27272a",
+            "#84cc16"
+          ],
+          "accents": [
+            "#84cc16"
+          ],
+          "textColor": "#a1a1aa",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 38,
+          "images": 8,
+          "videos": 0,
+          "svgs": 10,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2240,
+          "domNodes": 298,
+          "domContentLoadedMs": 179,
+          "loadMs": 179
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 45
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "product",
+      "title": "On Model Photography | Flair.ai",
+      "url": "https://flair.ai/key-features/on-model-photography",
+      "screenshot": "shots/flair/step-6.webp",
+      "textFile": "data/captures/flair/page-6.txt",
+      "elapsedMs": 32053,
+      "clicks": 0,
+      "via": "nav: On Model Photography",
+      "headings": [
+        "h1: On Model Photography",
+        "h2: How It Works",
+        "h3: Upload your product images",
+        "h3: Select model attributes",
+        "h3: Customize the setting",
+        "h3: Generate and refine",
+        "h2: Ready to transform your product photography?",
+        "h3: Company",
+        "h3: Key Features",
+        "h3: Product Categories",
+        "h3: Editing Tools"
+      ],
+      "ctas": [
+        "Try Flair AI for free",
+        "Start Creating Now",
+        "Virtual Try On"
+      ],
+      "prices": [],
+      "description": "Generate high-quality product photos on diverse models without expensive photo shoots.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "__fontMuoto_4d9027",
+            "body": "__fontMuoto_4d9027",
+            "distinct": [
+              "__fontMuoto_4d9027",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 18,
+          "bodyLineHeight": "32.5px",
+          "backgrounds": [
+            "#161616",
+            "#18181b",
+            "#84cc16"
+          ],
+          "accents": [
+            "#84cc16"
+          ],
+          "textColor": "#a1a1aa",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 38,
+          "images": 1,
+          "videos": 0,
+          "svgs": 10,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2569,
+          "domNodes": 267,
+          "domContentLoadedMs": 170,
+          "loadMs": 174
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 39
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "product",
+      "title": "AI Product Videos | Flair.ai",
+      "url": "https://flair.ai/key-features/ai-product-videos",
+      "screenshot": "shots/flair/step-7.webp",
+      "textFile": "data/captures/flair/page-7.txt",
+      "elapsedMs": 36336,
+      "clicks": 0,
+      "via": "nav: AI Product Videos",
+      "headings": [
+        "h1: AI Product Videos",
+        "h2: How It Works",
+        "h3: Start with a product image",
+        "h3: Choose your video style",
+        "h3: Generate and export",
+        "h2: Ready to bring your products to life?",
+        "h3: Company",
+        "h3: Key Features",
+        "h3: Product Categories",
+        "h3: Editing Tools"
+      ],
+      "ctas": [
+        "Try Flair AI for free",
+        "Virtual Try On"
+      ],
+      "prices": [],
+      "description": "Create professional product videos and animations in seconds without video equipment or editing skills.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "__fontMuoto_4d9027",
+            "body": "__fontMuoto_4d9027",
+            "distinct": [
+              "__fontMuoto_4d9027",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 18,
+          "bodyLineHeight": "32.5px",
+          "backgrounds": [
+            "#161616",
+            "#18181b",
+            "#84cc16"
+          ],
+          "accents": [
+            "#84cc16"
+          ],
+          "textColor": "#a1a1aa",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 38,
+          "images": 0,
+          "videos": 1,
+          "svgs": 10,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2342,
+          "domNodes": 260,
+          "domContentLoadedMs": 193,
+          "loadMs": 529
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 39
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "product",
+      "title": "AI Marketing & Ads | Flair.ai",
+      "url": "https://flair.ai/key-features/ai-marketing-and-ads",
+      "screenshot": "shots/flair/step-8.webp",
+      "textFile": "data/captures/flair/page-8.txt",
+      "elapsedMs": 40760,
+      "clicks": 0,
+      "via": "nav: AI Marketing & Ads",
+      "headings": [
+        "h1: AI Marketing & Ads",
+        "h2: How It Works",
+        "h3: Upload product assets",
+        "h3: Select ad formats and styles",
+        "h3: Generate and optimize",
+        "h2: Ready to transform your marketing?",
+        "h3: Company",
+        "h3: Key Features",
+        "h3: Product Categories",
+        "h3: Editing Tools"
+      ],
+      "ctas": [
+        "Try Flair AI for free",
+        "Start Creating Ads",
+        "Virtual Try On"
+      ],
+      "prices": [],
+      "description": "Create product content for marketing campaigns and advertisements across various platforms and formats.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "__fontMuoto_4d9027",
+            "body": "__fontMuoto_4d9027",
+            "distinct": [
+              "__fontMuoto_4d9027",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 18,
+          "bodyLineHeight": "32.5px",
+          "backgrounds": [
+            "#161616",
+            "#18181b",
+            "#84cc16"
+          ],
+          "accents": [
+            "#84cc16"
+          ],
+          "textColor": "#a1a1aa",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 38,
+          "images": 1,
+          "videos": 0,
+          "svgs": 10,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2342,
+          "domNodes": 261,
+          "domContentLoadedMs": 311,
+          "loadMs": 459
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 39
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "signup",
+      "title": "Flair",
+      "url": "https://app.flair.ai/login?redirectTo=%2F",
+      "screenshot": "shots/flair/step-9.webp",
+      "textFile": "data/captures/flair/page-9.txt",
+      "elapsedMs": 4664,
+      "clicks": 1,
+      "via": "click: \"Get Started- It's Free\"",
+      "headings": [],
+      "ctas": [],
+      "prices": [],
+      "description": "An AI-powered visual editor for product photography. Drag and drop to create high-quality ecommerce photoshoots in seconds. Try it for free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "-apple-system",
+            "distinct": [
+              "-apple-system"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#18181b",
+            "#27272a",
+            "#71717a"
+          ],
+          "accents": [],
+          "textColor": "#000000",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 2,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 73,
+          "domContentLoadedMs": 950,
+          "loadMs": 951
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 1
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "email",
+            "label": "Email"
+          }
+        ],
+        "alternatives": [
+          "Continue with Google",
+          "Continue with email"
+        ],
+        "submit": [
+          "Continue with Google",
+          "Continue with email"
+        ],
+        "consent": [],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Pricing",
+      "href": "https://flair.ai/pricing",
+      "area": "footer",
+      "kind": "pricing"
+    },
+    {
+      "label": "Enterprise",
+      "href": "https://flair.ai/enterprise",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Careers",
+      "href": "https://flair.ai/careers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://flair.ai/resources/blog",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "FAQ",
+      "href": "https://flair.ai/resources/faq",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Bulk Content Generation",
+      "href": "https://flair.ai/key-features/bulk-content-generation",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "On Model Photography",
+      "href": "https://flair.ai/key-features/on-model-photography",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Product Videos",
+      "href": "https://flair.ai/key-features/ai-product-videos",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Marketing & Ads",
+      "href": "https://flair.ai/key-features/ai-marketing-and-ads",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Human Builder",
+      "href": "https://flair.ai/key-features/ai-human-builder",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Flair API",
+      "href": "https://flair.ai/key-features/flair-api",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Beauty",
+      "href": "https://flair.ai/product-category-features/beauty",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Consumer Packaged Goods",
+      "href": "https://flair.ai/product-category-features/consumer-packaged-goods",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Jewelry",
+      "href": "https://flair.ai/product-category-features/jewelry",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Fashion Models",
+      "href": "https://flair.ai/product-category-features/fashion-models",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Furniture",
+      "href": "https://flair.ai/product-category-features/furniture",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Technology",
+      "href": "https://flair.ai/product-category-features/tech",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Handbags",
+      "href": "https://flair.ai/product-category-features/handbags",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Food",
+      "href": "https://flair.ai/product-category-features/food",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Regenerate Product",
+      "href": "https://flair.ai/editing-tool-features/regenerate-product",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Regenerate Human",
+      "href": "https://flair.ai/editing-tool-features/regenerate-human",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Magic Erase",
+      "href": "https://flair.ai/editing-tool-features/magic-erase",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Upscale",
+      "href": "https://flair.ai/editing-tool-features/upscale",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Virtual Try On",
+      "href": "https://flair.ai/editing-tool-features/virtual-try-on",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Enhance Image Resolution",
+      "href": "https://flair.ai/editing-tool-features/enhance-resolution",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Generate Variations",
+      "href": "https://flair.ai/editing-tool-features/variations",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Extend Image Dimensions",
+      "href": "https://flair.ai/editing-tool-features/extend-image",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "View all tools",
+      "href": "https://flair.ai/editing-tool-features/all-editing-tools",
+      "area": "footer",
+      "kind": "product"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "flair.ai",
+      "static.cloudflareinsights.com",
+      "www.googletagmanager.com",
+      "r.wdfl.co"
+    ],
+    "signals": [
+      "Next.js",
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://flair.ai"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Flair sells an AI design tool for product photoshoots, aimed at brands, agencies and retailers who want on-brand imagery without a physical shoot.",
+        "keyPoints": [
+          "Home headline frames it as the AI design tool for product photoshoots.",
+          "Teams and Enterprise page names three audiences: Retailers, Agencies and Distributors.",
+          "Product pages repeat one promise: skip expensive photoshoots."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Four self-serve monthly tiers from a free plan to $38 a month, plus a custom Enterprise lane. Limits are counted in generated images, custom models and video generations.",
+        "keyPoints": [
+          "Free is $0 with 5 generated images.",
+          "Pro is $8 a month and Pro+ is $26 a month with 80 generated images.",
+          "Scale is $38 a month with 150 generated images.",
+          "Instant image generation and ad generation cost 4x the image quota."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Image quota"
+          ],
+          "rows": [
+            [
+              "Free",
+              "$0",
+              "5 generated images"
+            ],
+            [
+              "Pro",
+              "$8 per month",
+              "not stated"
+            ],
+            [
+              "Pro+",
+              "$26 per month",
+              "80 generated images"
+            ],
+            [
+              "Scale",
+              "$38 per month",
+              "150 generated images"
+            ]
+          ]
+        },
+        "gaps": [
+          "Enterprise price is custom; Pro image quota was not in the page text."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Flair packages its own offer as a quota ladder with an annual discount toggle. For merchants it makes the visuals, not the catalogue tools.",
+        "keyPoints": [
+          "Pricing page shows an Annual discount control and a Free plan marked as the current plan.",
+          "Commercial licence and API early access are held back for the higher tiers.",
+          "No catalogue, collections, search or recommendation tooling was seen."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The 'Get Started- It's Free' button opened app.flair.ai/login, a sign-in page shown over a sample generated chair image. It offers Continue with Google or an email box with Continue with email, and mentions an invite code for free credits. It is an entry point, not a full account form; nothing was entered and what follows was not reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job (AI product photoshoots) and the Enterprise page names three audiences.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Feature pages explain three-step flows, but no product UI beyond a sample image is public.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Four tiers with prices and image quotas published; Pro quota and Enterprise price are not.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click from home to a login with Google or email.",
+      "step": 9
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "One clear promise repeated across home and feature pages.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "'Thousands of brands' appears with no named outcomes in the surveyed text.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Quota ladder with annual toggle and a 4x cost rule for instant generation.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Surveyed pages cannot tell.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A cheap, clearly priced AI product-photo tool. The price ladder is easy to read; the proof is thin.",
+    "pros": [
+      "Prices and quotas are public.",
+      "One-click path to Google or email signup."
+    ],
+    "cons": [
+      "Social proof is a count with no named customer outcomes.",
+      "Instant and ad generation cost 4x the quota, which is easy to miss."
+    ],
+    "howItSells": "Sells the end of the expensive photoshoot, then a low-priced ladder with a free entry point.",
+    "copy": [
+      "Show the quota maths next to each plan."
+    ],
+    "avoid": [
+      "A customer count with no names."
+    ],
+    "tactics": [
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Quality of output",
+      "Enterprise pricing",
+      "Mobile experience"
+    ],
+    "hypothesis": {
+      "statement": "Showing the effective image count for instant and ad generation beside each plan will raise paid conversion from the free plan.",
+      "metric": "Free-to-paid conversion within 14 days",
+      "guardrail": "Refund and support-ticket rate about quotas",
+      "decisionRule": "Ship if conversion rises over two weeks without a rise in quota-related tickets."
+    }
+  },
+  "claims": [
+    {
+      "text": "Join thousands of brands using Flair.ai to create stunning on-model imagery without expensive photoshoots.",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}
