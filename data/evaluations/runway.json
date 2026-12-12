@@ -1,0 +1,139 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Runway presents itself as a research company building world models, with three platforms on top: Creative, Dev and MCP. The message is aimed at studios and brands more than at small sellers.",
+        "keyPoints": [
+          "Homepage headline: 'Intelligent tools for scaling content and teams.'",
+          "Three platforms built on the same models: Runway Creative, Runway Dev and Runway MCP.",
+          "Nav also lists an ads product, a product reshoot tool and an app builder, which are the parts most relevant to merchants."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Credit plans with a free tier of 125 one-time credits and paid individual plans from $12 a month billed yearly; separate team and API lanes.",
+        "keyPoints": [
+          "Free: 125 one-time credits and 5GB asset storage.",
+          "Standard is $15 struck through to $12 a month billed annually; Pro is $35 struck through to $28 a month.",
+          "Max is $95 struck through to $76 a month and is badged 'Best value'.",
+          "A yearly toggle is labelled '-20% off'."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Yearly price"
+          ],
+          "rows": [
+            [
+              "Standard",
+              "$12 per month"
+            ],
+            [
+              "Pro",
+              "$28 per month"
+            ],
+            [
+              "Max",
+              "$76 per month"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "signupPath": "'Sign up' on the guest workspace opens auth.runwayml.com's register page, a single 'Enter your email' step with Google, Apple and SSO options, beside a 'One-click product reshoot' panel. The guest workspace before that shows 125 credits and already lets a visitor browse tools. No email was entered.",
+  "signupEnd": "Button 'Sign up' led to an email box with Google, Apple and SSO alternatives; it is a sign-in and register page, not a full account form. Not reached: account creation, first generation.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 3,
+      "evidence": "Home speaks to studios and brands; the product reshoot panel on the signup page is the clearest merchant job.",
+      "step": 7
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "A guest workspace shows tools and 125 credits before an account exists.",
+      "step": 6
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Individual plans, credits and yearly savings are listed; team and API tabs are separate.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Nav lists dozens of models and tools with research and creative products mixed together.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Dev platform, MCP page with connection steps for ChatGPT, Claude, Cursor and others, and an app builder.",
+      "step": 5
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Capture ends at the register page.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "Guest workspace first, then a single email box with Google and Apple.",
+      "step": 7
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "One-time free credits, four-tier individual ladder with a yearly discount, enterprise promotion.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A frontier video-model company that lets a visitor use a guest workspace with free credits before signup, and sells a clean credit ladder. It is not written for small merchants, but its product reshoot and ads tools are.",
+    "pros": [
+      "A guest workspace with credits lets a visitor try the tool before giving an email.",
+      "The MCP page lists the exact steps to connect from ChatGPT or Claude.",
+      "The pricing page separates individual, team and API buyers."
+    ],
+    "cons": [
+      "Home page language ('Real-World Intelligence') does not say what a seller can make.",
+      "The merchant-relevant tools are in the nav, not the homepage."
+    ],
+    "howItSells": "Sells model quality and breadth, then lets the visitor try it as a guest. The credit plans do the converting.",
+    "copy": [
+      "Let a visitor use the product as a guest with free credits before asking for an email.",
+      "One-click product reshoot beside the signup box."
+    ],
+    "avoid": [
+      "Leading with research vocabulary when the buyer is a seller."
+    ],
+    "tactics": [
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "How much 125 credits produce.",
+      "Whether the ads product works for a small store."
+    ],
+    "hypothesis": {
+      "statement": "Putting the product reshoot tool on the home page will lift guest-workspace use among small sellers.",
+      "metric": "Home page to guest-workspace start rate",
+      "guardrail": "Share of guest sessions that end in signup",
+      "decisionRule": "Ship if the metric rises by the agreed margin over four weeks while the guardrail holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Intelligent tools for scaling",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Used by 60M+ users globally - try today and cancel anytime",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ]
+}

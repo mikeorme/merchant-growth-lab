@@ -1,0 +1,1113 @@
+{
+  "id": "synthesia",
+  "name": "Synthesia",
+  "category": "ai-marketing",
+  "url": "https://www.synthesia.io",
+  "flow": "site survey",
+  "capturedAt": "2026-12-12",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Get started"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Synthesia: #1 AI Video Platform for Business",
+      "url": "https://www.synthesia.io/",
+      "screenshot": "shots/synthesia/step-1.webp",
+      "textFile": "data/captures/synthesia/page-1.txt",
+      "elapsedMs": 1132899,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: AI video platform for business",
+        "h2: One platform for your entire video workflow",
+        "h3: Easily generate videos from docs, PowerPoints, or links",
+        "h3: Automatically translate your videos into 140+ languages",
+        "h3: Keep your videos consistent and control what gets shared",
+        "h3: Publish your video as a link, embed, or SCORM",
+        "h3: See how your videos perform with built-in analytics",
+        "h3: Put your video workflows on autopilot",
+        "h2: Interactive Avatars that coach and interview 24/7",
+        "h3: Practice hard conversations before they happen",
+        "h3: Understand what people really like, want or need",
+        "h2: Build your own AI Video experiences with our APIs",
+        "h3: Interactive Avatars",
+        "h3: Dubbing",
+        "h3: AI Video",
+        "h2: Trusted by leading enterprises and developers",
+        "h2: Loved by users. Approved by legal. Signed off by CFOs",
+        "h2: Get the skills, insights, and support to help you scale",
+        "h2: You’ve likely got a few questions",
+        "h3: Is Synthesia free?",
+        "h3: What can I do with Synthesia?",
+        "h3: Can I create an AI avatar of myself?",
+        "h3: Can I translate and dub my videos into other languages?",
+        "h3: What are Sessions?",
+        "h3: Can I customize AI videos to add brand identity?",
+        "h3: Does Synthesia integrate with my LMS?",
+        "h3: Is it safe for businesses to create AI videos in Synthesia?",
+        "h2: Ready to try Synthesia?"
+      ],
+      "ctas": [
+        "Book demo",
+        "Get started",
+        "Get started for free",
+        "Learn more",
+        "Explore docs",
+        "Learn more about all features",
+        "Learn more about security",
+        "Learn more about pricing",
+        "Learn more about services",
+        "free AI video generator",
+        "Free AI Video Generator",
+        "Free AI Image Generator",
+        "Contact Sales"
+      ],
+      "prices": [
+        "S AI video platform for business Trusted by over 90% of Fortune 100 companies VIDEO One platform for",
+        "go from idea to finished video, fast. Save up to 90% of time and cost on video production. Get starte",
+        "Book demo INTERNAL COMMUNICATIONS \"We are over 50% faster in video creation compared to traditional",
+        "uching the LMS.” Play story TECHNICAL TRAINING “50% faster content. Without sacrificing quality.” Pl",
+        "le now.” Play story EMPLOYEE TRAINING \"We saved $56K and hit 100+ custom videos.\" Play story EMPLOYE",
+        "o No video editing skills or equipment required. 90% of users publish their first video without needin",
+        "ocked down. Passed ironclad compliance audits at 90% of the Fortune 100. Built to satisfy the toughest"
+      ],
+      "description": "Official Synthesia site. The AI video platform trusted by 90%+ of the Fortune 100 to communicate, train, and upskill teams in 140+ languages.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Basiersquare Webfont",
+            "body": "Basiersquare Webfont",
+            "distinct": [
+              "Basiersquare Webfont"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "22px",
+          "backgrounds": [
+            "#ffffff",
+            "#f7f7f7",
+            "#090b22",
+            "#0d0f2c"
+          ],
+          "accents": [
+            "#0d0f2c",
+            "#090b22"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 38,
+          "images": 210,
+          "videos": 24,
+          "svgs": 83,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12854,
+          "domNodes": 2544,
+          "domContentLoadedMs": 971,
+          "loadMs": 1758
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Save on Pro and Team plans. Limited time offer.",
+            "Everything you need to go from idea to finished video, fast. Save up to 90% of time and cost on video production."
+          ],
+          "links": 117
+        }
+      },
+      "mobileScreenshot": "shots/synthesia/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Synthesia Pricing - Compare Free and Paid Plans",
+      "url": "https://www.synthesia.io/pricing",
+      "screenshot": "shots/synthesia/step-2.webp",
+      "textFile": "data/captures/synthesia/page-2.txt",
+      "elapsedMs": 1141422,
+      "clicks": 0,
+      "via": "nav: API Pricing",
+      "headings": [
+        "h1: Pricing that scales with your needs",
+        "h2: Compare plans",
+        "h2: Synthesia Enterprise",
+        "h2: See why people like you choose Synthesia",
+        "h2: Frequently asked questions about AI video.",
+        "h3: Can I use Synthesia for free?",
+        "h3: How can I test Synthesia?",
+        "h3: How much does Synthesia cost?",
+        "h3: What happens if I go over my plan's monthly limit?",
+        "h3: Do unused credits roll over into the next month?",
+        "h3: How and when are credits consumed?",
+        "h3: Can I upgrade my account at any time?",
+        "h3: Can I cancel Synthesia at any time?",
+        "h3: Is Synthesia a one-time payment?",
+        "h3: Can I pay per video?",
+        "h3: How much is a custom avatar?",
+        "h3: Can I see more customer reviews of Synthesia?",
+        "h2: Ready to try Synthesia?"
+      ],
+      "ctas": [
+        "Get started",
+        "Explore API pricing",
+        "Book demo",
+        "generate an AI video for free here",
+        "Get started for free",
+        "Free AI Video Generator",
+        "Free AI Image Generator",
+        "Contact Sales"
+      ],
+      "prices": [
+        "HOLIDAY SEASON Get Pro from $19, or Team from $29 Ends in 8D 21:43:13 Pricing th",
+        "HOLIDAY SEASON Get Pro from $19, or Team from $29 Ends in 8D 21:43:13 Pricing that scales with yo",
+        "cing that scales with your needs Trusted by over 90% of Fortune 100 companies INDIVIDUAL TEAM & ENTER",
+        "00 companies INDIVIDUAL TEAM & ENTERPRISE Basic $0 /month 500 CREDITS / MONTH Get started Free allowance S",
+        "ia watermark See all features MONTHLY YEARLY Save 26% Starter $19 $14 /month $168 billed yearly 15,00",
+        "See all features MONTHLY YEARLY Save 26% Starter $19 $14 /month $168 billed yearly 15,000 CREDITS /",
+        "all features MONTHLY YEARLY Save 26% Starter $19 $14 /month $168 billed yearly 15,000 CREDITS / YEAR Get st",
+        "s MONTHLY YEARLY Save 26% Starter $19 $14 /month $168 billed yearly 15,000 CREDITS / YEAR Get started",
+        "SEASON · Ends in 8D 21:43:13 MONTHLY YEARLY Save 51% Pro LIMITED TIME $89 $44 /month $528 billed year",
+        "21:43:13 MONTHLY YEARLY Save 51% Pro LIMITED TIME $89 $44 /month $528 billed yearly 72,000 CREDITS /",
+        "3:13 MONTHLY YEARLY Save 51% Pro LIMITED TIME $89 $44 /month $528 billed yearly 72,000 CREDITS / YEAR Get Pr",
+        "YEARLY Save 51% Pro LIMITED TIME $89 $44 /month $528 billed yearly 72,000 CREDITS / YEAR Get Pro See",
+        "features Explore API pricing Compare plans Basic $0/mo try for free Get started Starter $14/mo $168/y",
+        "s Basic $0/mo try for free Get started Starter $14/mo $168/yr, billed yearly Get started Pro $44/mo",
+        "$0/mo try for free Get started Starter $14/mo $168/yr, billed yearly Get started Pro $44/mo $528/yr,",
+        "$14/mo $168/yr, billed yearly Get started Pro $44/mo $528/yr, billed yearly Get started Workspaces S",
+        "$168/yr, billed yearly Get started Pro $44/mo $528/yr, billed yearly Get started Workspaces Seats 1 e",
+        "5 personal avatars Studio Avatars Paid add-on ($1,000/year) Paid add-on ($1,000/year) Dialogue Customizabl",
+        "Avatars Paid add-on ($1,000/year) Paid add-on ($1,000/year) Dialogue Customizable Avatars Languages & Voice"
+      ],
+      "description": "Find a plan that's suitable for you and your team. See official Synthesia pricing for Basic, Starter, Creator and Enterprise plans.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Basiersquare Webfont",
+            "body": "Basiersquare Webfont",
+            "distinct": [
+              "Basiersquare Webfont"
+            ]
+          },
+          "h1Px": 44,
+          "bodyPx": 16,
+          "bodyLineHeight": "22px",
+          "backgrounds": [
+            "#ffffff",
+            "#f7f7f7",
+            "#090b22",
+            "#e9e9eb"
+          ],
+          "accents": [
+            "#090b22"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "10px",
+          "buttonHeightPx": 48,
+          "images": 882,
+          "videos": 1,
+          "svgs": 256,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11954,
+          "domNodes": 7616,
+          "domContentLoadedMs": 412,
+          "loadMs": 862
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 14,
+          "badges": [
+            "NEW",
+            "LIMITED TIME"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "1,000 credits, limited time only",
+            "1,500 credits, limited time only",
+            "1,500 credits, limited time only"
+          ],
+          "links": 89
+        }
+      },
+      "mobileScreenshot": "shots/synthesia/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Discover Synthesia's AI Video Platform Features",
+      "url": "https://www.synthesia.io/video",
+      "screenshot": "shots/synthesia/step-3.webp",
+      "textFile": "data/captures/synthesia/page-3.txt",
+      "elapsedMs": 1148860,
+      "clicks": 0,
+      "via": "nav: Product Overview",
+      "headings": [
+        "h1: All-in-one AI Video platform for business",
+        "h2: Expressive Avatars",
+        "h2: 1-Click Translation",
+        "h2: Dubbing",
+        "h2: AI Voices",
+        "h2: Live Collaboration",
+        "h2: Video Analytics",
+        "h2: AI Video Assistant",
+        "h2: Create engaging, interactive videos",
+        "h2: “Updating 10,000 courses? Totally doable now.”",
+        "h2: Translate any video: old or new",
+        "h3: 1-Click Translation",
+        "h3: AI Dubbing",
+        "h3: Multilingual Video Player",
+        "h2: \"180 videos. 5 languages. 0 hassle.\"",
+        "h2: Manage content, roles, and assets",
+        "h3: Brand Kits",
+        "h3: Organization",
+        "h3: Live Collaboration",
+        "h2: “We push updates without touching the LMS.”",
+        "h2: Publish videos with one click",
+        "h2: \"What used to take 4 hours now takes 30 minutes.\"",
+        "h2: Engage with every viewer",
+        "h3: Interactivity",
+        "h2: “Interactive video is redefining training for us.”",
+        "h2: Train, market and sell like a Fortune 100 company",
+        "h2: Built for how enterprises actually work",
+        "h2: Templates designed for scale",
+        "h2: Ready to try our AI video platform?"
+      ],
+      "ctas": [
+        "Book demo",
+        "Get started",
+        "Get started for free",
+        "Learn more",
+        "Learn more about security",
+        "Learn more about pricing",
+        "Learn more about AI Ethics",
+        "Free AI Video Generator",
+        "Free AI Image Generator",
+        "Contact Sales"
+      ],
+      "prices": [
+        "Book demo INTERNAL COMMUNICATIONS \"We are over 50% faster in video creation compared to traditional",
+        "uching the LMS.” Play story TECHNICAL TRAINING “50% faster content. Without sacrificing quality.” Pl",
+        "le now.” Play story EMPLOYEE TRAINING \"We saved $56K and hit 100+ custom videos.\" Play story EMPLOYE"
+      ],
+      "description": "Create engaging videos with AI avatars, voices, and translation in 140+ languages. Save up to 90% on production with Synthesia's AI video platform.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Basiersquare Webfont",
+            "body": "Basiersquare Webfont",
+            "distinct": [
+              "Basiersquare Webfont"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "22px",
+          "backgrounds": [
+            "#ffffff",
+            "#090b22",
+            "#f7f7f7",
+            "#0d0f2c"
+          ],
+          "accents": [
+            "#0d0f2c",
+            "#090b22"
+          ],
+          "textColor": "#090b22",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 38,
+          "images": 244,
+          "videos": 30,
+          "svgs": 68,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12622,
+          "domNodes": 2597,
+          "domContentLoadedMs": 111,
+          "loadMs": 387
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Create studio-quality videos with AI avatars and voiceovers in 140+ languages. Save up to 90% of time and cost on video production."
+          ],
+          "links": 111
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "Create Marketing Videos and Product Explainers | Synthesia",
+      "url": "https://www.synthesia.io/marketing",
+      "screenshot": "shots/synthesia/step-4.webp",
+      "textFile": "data/captures/synthesia/page-4.txt",
+      "elapsedMs": 1161999,
+      "clicks": 0,
+      "via": "nav: Marketing",
+      "headings": [
+        "h1: Create polished marketing videos in minutes",
+        "h2: More video, less production",
+        "h3: Without Synthesia",
+        "h3: With Synthesia",
+        "h2: Everything a marketing team needs to ship video faster",
+        "h3: Turn existing materials into marketing videos",
+        "h3: Create custom B-roll with leading AI video models",
+        "h3: Translate your videos into 140+ languages",
+        "h3: Dub your existing video library with AI",
+        "h3: The smartest screen recorder you'll ever use",
+        "h2: Try out our free AI Video Generator",
+        "h2: You’ll get your video via email in minutes",
+        "h2: Even more tools to make marketing videos",
+        "h3: Customizable AI Avatars",
+        "h3: Video Analytics",
+        "h3: Brand Kits",
+        "h3: Easy updates",
+        "h3: Templates",
+        "h2: Why global marketing teams choose Synthesia",
+        "h2: Book your 30-minute Synthesia demo",
+        "h2: Built for global marketing teams",
+        "h3: Brand governance",
+        "h3: Access controls",
+        "h3: Security and compliance",
+        "h3: Onboarding and support",
+        "h2: Ready to try our AI video platform?"
+      ],
+      "ctas": [
+        "Book demo",
+        "Get started",
+        "Get started for FREE",
+        "Create free AI video",
+        "Free AI Video Generator",
+        "Free AI Image Generator",
+        "Contact Sales"
+      ],
+      "prices": [
+        "n about pricing for your use case Trusted by over 90% of Fortune 100 companies First name Last name Wor"
+      ],
+      "description": "Create high-quality product explainers as easily as a slide deck. Show your product’s unique capabilities with high-quality AI videos in 140+ languages.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Basiersquare Webfont",
+            "body": "Basiersquare Webfont",
+            "distinct": [
+              "Basiersquare Webfont"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f2f4fd",
+            "#0d0f2c",
+            "#3e57da"
+          ],
+          "accents": [
+            "#3e57da",
+            "#0d0f2c"
+          ],
+          "textColor": "#0d0f2c",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 38,
+          "images": 104,
+          "videos": 15,
+          "svgs": 160,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11333,
+          "domNodes": 3935,
+          "domContentLoadedMs": 434,
+          "loadMs": 1234
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 85
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Product Overview",
+      "href": "https://www.synthesia.io/video",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI Avatars",
+      "href": "https://www.synthesia.io/features/avatars",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI Video Generator",
+      "href": "https://www.synthesia.io/features/ai-video-generator",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "MCP",
+      "href": "https://www.synthesia.io/mcp",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Video Dubbing",
+      "href": "https://www.synthesia.io/features/ai-dubbing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI Video Translation",
+      "href": "https://www.synthesia.io/features/video-translator",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI Screen Recorder",
+      "href": "https://www.synthesia.io/features/ai-screen-recorder",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI Motion Graphics",
+      "href": "https://www.synthesia.io/tools/ai-motion-graphics",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Learning & Development",
+      "href": "https://www.synthesia.io/learning-and-development",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Human Resources",
+      "href": "https://www.synthesia.io/human-resources",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Sales Enablement",
+      "href": "https://www.synthesia.io/sales-enablement",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Marketing",
+      "href": "https://www.synthesia.io/marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "IT & Cybersecurity",
+      "href": "https://www.synthesia.io/information-technology",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Knowledge Management",
+      "href": "https://www.synthesia.io/knowledge-managers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Manufacturing",
+      "href": "https://www.synthesia.io/industries/manufacturing",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Tech & Software",
+      "href": "https://www.synthesia.io/industries/tech",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Healthcare",
+      "href": "https://www.synthesia.io/industries/healthcare",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Financial Services",
+      "href": "https://www.synthesia.io/industries/financial-services",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Professional Services",
+      "href": "https://www.synthesia.io/industries/professional-services",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Retail",
+      "href": "https://www.synthesia.io/industries/retail",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Technical Training",
+      "href": "https://www.synthesia.io/use-case/technical-training",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Compliance Training",
+      "href": "https://www.synthesia.io/use-case/compliance-training",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Sales Training",
+      "href": "https://www.synthesia.io/use-case/sales-training-enablement",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Employee Development",
+      "href": "https://www.synthesia.io/use-case/employee-development",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "SOP Videos",
+      "href": "https://www.synthesia.io/use-case/sop",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Product Videos",
+      "href": "https://www.synthesia.io/use-case/product-video",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product Overview",
+      "href": "https://www.synthesia.io/sessions",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Roleplay Sessions",
+      "href": "https://www.synthesia.io/sessions/roleplays",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Survey Sessions",
+      "href": "https://www.synthesia.io/sessions/surveys",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Sales Roleplay",
+      "href": "https://www.synthesia.io/sessions/roleplays/sales-roleplay",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Discovery Call",
+      "href": "https://www.synthesia.io/sessions/roleplays/discovery-call",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Cold Call",
+      "href": "https://www.synthesia.io/sessions/roleplays/cold-call",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Manager Training",
+      "href": "https://www.synthesia.io/sessions/roleplays/manager-training",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Employee Insights",
+      "href": "https://www.synthesia.io/sessions/surveys/employee-insights",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Customer Insights",
+      "href": "https://www.synthesia.io/sessions/surveys/customer-insights",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Lead Qualification",
+      "href": "https://www.synthesia.io/sessions/surveys/lead-qualification",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Product Overview",
+      "href": "https://www.synthesia.io/api",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Interactive Avatars",
+      "href": "https://www.synthesia.io/features/avatars/interactive-avatars",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "API Pricing",
+      "href": "https://www.synthesia.io/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Interactive Avatars API Documentation",
+      "href": "https://developers.synthesia.io/docs/interactive-avatars",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Dubbing API Documentation",
+      "href": "https://developers.synthesia.io/docs/create-a-dubbing-project",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "AI Video Assistant API Documentation",
+      "href": "https://developers.synthesia.io/docs/videos",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "MCP Documentation",
+      "href": "https://developers.synthesia.io/docs/synthesia-mcp",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Video Templates",
+      "href": "https://www.synthesia.io/video-templates",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Synthesia Blog",
+      "href": "https://www.synthesia.io/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://www.synthesia.io/case-studies",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Customer Reviews",
+      "href": "https://www.synthesia.io/reviews",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Synthesia Academy",
+      "href": "https://academy.synthesia.io/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Live sessions",
+      "href": "https://academy.synthesia.io/pages/live-sessions",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://help.synthesia.io/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.synthesia.io/careers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Responsible AI",
+      "href": "https://www.synthesia.io/responsible-ai",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Research",
+      "href": "https://www.synthesia.io/research",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Enterprise",
+      "href": "https://www.synthesia.io/enterprise",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "fr",
+      "href": "https://www.synthesia.io/fr",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "de",
+      "href": "https://www.synthesia.io/de",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "es",
+      "href": "https://www.synthesia.io/es",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "pt-BR",
+      "href": "https://www.synthesia.io/pt-br",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "svSvenska",
+      "href": "https://www.synthesia.io/sv",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "itItaliano",
+      "href": "https://www.synthesia.io/it",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "nlNederlands",
+      "href": "https://www.synthesia.io/nl",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "ja日本語",
+      "href": "https://www.synthesia.io/ja",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Book demo",
+      "href": "https://www.synthesia.io/book-a-demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "PowerPoint to Video",
+      "href": "https://www.synthesia.io/powerpoint-to-video",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Custom Avatars",
+      "href": "https://www.synthesia.io/features/custom-avatar",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Free AI Image Generator",
+      "href": "https://www.synthesia.io/tools/ai-image-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Video Editor",
+      "href": "https://www.synthesia.io/tools/ai-video-editor",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Voice Generator",
+      "href": "https://www.synthesia.io/features/ai-voice-generator",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Voice Cloning",
+      "href": "https://www.synthesia.io/features/ai-voice-cloning",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Text to Video",
+      "href": "https://www.synthesia.io/features/text-to-video",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Script to Video",
+      "href": "https://www.synthesia.io/tools/script-to-video-maker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Synthesia Tools",
+      "href": "https://www.synthesia.io/tools",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Script Generator",
+      "href": "https://www.synthesia.io/features/ai-script-generator",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Customer Service",
+      "href": "https://www.synthesia.io/customer-service",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Explainer Videos",
+      "href": "https://www.synthesia.io/post/explainer-videos",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Training Videos",
+      "href": "https://www.synthesia.io/post/training-videos",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Internal Communications",
+      "href": "https://www.synthesia.io/post/internal-communication-videos",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Onboarding Videos",
+      "href": "https://www.synthesia.io/post/onboarding-videos",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://help.synthesia.io/en/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "API Documentation",
+      "href": "https://developers.synthesia.io/docs",
+      "area": "footer",
+      "kind": "platform"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "scripts.clarity.ms",
+      "www.clarity.ms",
+      "cdn.amplitude.com",
+      "snap.licdn.com",
+      "bat.bing.com",
+      "connect.facebook.net",
+      "www.googletagmanager.com",
+      "js.hs-analytics.net",
+      "js.hubspot.com",
+      "js.hs-banner.com",
+      "js.hscollectedforms.net",
+      "cdn.intellimize.co",
+      "webcdn.synthesia.io",
+      "cdn.eu.amplitude.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.synthesia.io"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Synthesia sells an AI video platform to companies for training, communications and marketing, not to individual creators. Enterprise proof leads the page.",
+        "keyPoints": [
+          "Homepage headline: 'AI video platform for business', with 'Trusted by over 90% of Fortune 100 companies'.",
+          "One platform covers create, translate, govern, publish and analytics, with 140+ languages for translation.",
+          "Use cases run through training, sales enablement and compliance rather than ads."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A free Basic plan of 500 credits a month, paid individual plans with a monthly or yearly toggle, and a team and enterprise lane. A holiday promotion with a countdown sits above the page.",
+        "keyPoints": [
+          "Basic is $0 a month with 500 credits and a Synthesia watermark.",
+          "Starter shows $19 struck through to $14 a month on a yearly plan, with a 'Save 26%' label.",
+          "Pro shows $89 struck through to $44 a month, with a 'Save 51%' label and a 'LIMITED TIME' badge.",
+          "Banner: 'Get Pro from $19, or Team from $29', with a countdown."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Basic",
+              "$0 per month"
+            ],
+            [
+              "Starter",
+              "$14 per month, $168 billed yearly"
+            ],
+            [
+              "Pro",
+              "$44 per month, $528 billed yearly"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "signupPath": "The signup page was not captured in this survey; the home page offers 'Get started for free' and 'Book demo' side by side.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Marketing page contrasts 'Days or weeks to produce a single marketing video' with 'Script to published video in minutes, not weeks'.",
+      "step": 4
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product page describes avatars, dubbing, voices and an assistant, with case-story videos; no logged-out trial of the editor was seen.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Plan prices are shown with credits, but monthly and yearly prices differ and the headline banner prices ('from $19') do not match the plan cards.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Nav lists more than twenty products and use cases from avatars to survey sessions.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Nav lists API documentation for interactive avatars, dubbing, the video assistant and MCP.",
+      "step": 1
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Fortune 100 claim, 2,000+ reviews and case stories with named outcomes such as 'We saved $56K and hit 100+ custom videos.'",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Countdown timer and struck-through prices on the pricing page.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free tier with watermark, entry plan, discounted yearly Pro and a team and enterprise lane.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A business-video platform that sells to training and communications teams with enterprise logos and a free watermarked plan, and uses a holiday countdown to push yearly plans.",
+    "pros": [
+      "The free plan is a real entry offer: 500 credits a month, watermarked.",
+      "Marketing page frames the sale as before and after, with concrete contrasts.",
+      "API documentation is linked for several products."
+    ],
+    "cons": [
+      "Banner price ('from $19') and the card prices ($14, $44) are different numbers on one page.",
+      "Many products and use cases in the navigation."
+    ],
+    "howItSells": "Sells safety through scale (Fortune 100) and savings (up to 90% of time and cost), then moves a buyer from free to yearly with a limited-time discount.",
+    "copy": [
+      "A watermark as the price of the free plan.",
+      "Before and after table in the buyer's own terms."
+    ],
+    "avoid": [
+      "A banner price that is not the price on any plan card."
+    ],
+    "tactics": [
+      "authority",
+      "scarcity",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What signup asks for.",
+      "How credits convert to minutes of video."
+    ],
+    "hypothesis": {
+      "statement": "Making the banner price match a plan card price will raise Starter checkout starts.",
+      "metric": "Pricing page to checkout-start rate",
+      "guardrail": "Support tickets about price differences",
+      "decisionRule": "Ship if the metric rises by the agreed margin over four weeks while the guardrail holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Trusted by over 90% of Fortune 100 companies",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Save up to 90% of time and cost on video production.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

@@ -1,0 +1,856 @@
+{
+  "id": "arcads",
+  "name": "Arcads",
+  "category": "ai-marketing",
+  "url": "https://www.arcads.ai",
+  "flow": "site survey",
+  "capturedAt": "2026-12-12",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://app.arcads.ai/login?_gl=1*1otsoph*_gcl_au*MTIxOTQ1NzY4NC4xNzk3MDc2NTc1*_ga*MTk4MzI4NDQ5Mi4xNzk3MDc2NTc2*_ga_LKZ2J2TY4H*czE3OTcwNzY1NzUkbzEkZzEkdDE3OTcwNzY2MDckajI4JGwwJGgyMTE2ODA1NTM3*_fplc*dThXbFEwTVMlMkIxM2UlMkZiR0xwcUkwMGR5RkZKRWc2QWRscWZ6MkllNmlEWWozZiUyRkRJajFvRDMxUkpUVk41dHg2cVBxN0N4T0ZkZk51YXp6SWhqNmhlRklaS1ljRGtoT1ZtSk82RW51MFBtMTN2NEc5RnV1ZXFReFNFQjBqclNnJTNEJTNE",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "Enter email"
+      }
+    ],
+    "alternatives": [
+      "Continue with Google",
+      "Continue with Apple"
+    ],
+    "submit": [
+      "Continue with Google",
+      "Continue with Apple",
+      "Continue"
+    ],
+    "consent": [
+      "By clicking \"Continue\" or \"Continue with Google or Apple\", you agree to our Terms of use & Privacy Policy."
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Arcads - Create winning ads with AI",
+      "url": "https://www.arcads.ai/",
+      "screenshot": "shots/arcads/step-1.webp",
+      "textFile": "data/captures/arcads/page-1.txt",
+      "elapsedMs": 6342,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Create winning ads with AI",
+        "h2: Create better video ads with AI",
+        "h3: New in Arcads, ‍Create Workflow.",
+        "h2: Used by millions of the best marketers",
+        "h2: Recommended by thought leaders",
+        "h3: The most realistic and captivating AI Actors",
+        "h3: Build your own AI Agent for marketing",
+        "h3: Ready to dominate your category?"
+      ],
+      "ctas": [
+        "Login or Sign up Login or Sign up",
+        "Contact us",
+        "AI Facebook Ad Generator",
+        "AI Facebook Video Ad Generator",
+        "Facebook Ad Creative Testing"
+      ],
+      "prices": [
+        "s of the best marketers Fast growing D2C brands, $1B mobile app studios, top marketing agencies Glam",
+        "professional photoshoot with AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Learna AC",
+        "t with AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Learna ACTIVE 📸 Transform your",
+        "AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Learna ACTIVE 📸 Transform your photo",
+        "fessional photoshoot withGlam AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "thGlam AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Build it. Animate i",
+        "AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Build it. Animate it. Own",
+        "est Glam feature lets you create... Views 15,1K +4% REVENUES GENERATED $18K +14% Sponsored Glam ACTIV",
+        "you create... Views 15,1K +4% REVENUES GENERATED $18K +14% Sponsored Glam ACTIVE Adorable trend ❤️ tr",
+        "eate... Views 15,1K +4% REVENUES GENERATED $18K +14% Sponsored Glam ACTIVE Adorable trend ❤️ try it n",
+        "VE Adorable trend ❤️ try it now 🤩 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "ry it now 🤩 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Want a visual like",
+        "now 🤩 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Want a visual like this fo",
+        "product?Here’s your step-by-step 👇 Views 11,8K +18% REVENUES GENERATED $19K +17% Sponsored Glam ACTIV",
+        "p-by-step 👇 Views 11,8K +18% REVENUES GENERATED $19K +17% Sponsored Glam ACTIVE Make your brand pop",
+        "tep 👇 Views 11,8K +18% REVENUES GENERATED $19K +17% Sponsored Glam ACTIVE Make your brand pop with #",
+        "Make your brand pop with #glamai 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "h #glamai 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Adorable trend ❤️ t",
+        "mai 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Adorable trend ❤️ try it n",
+        "TIVE Adorable trend ❤️ try it now 🤩 Views 28K +70% REVENUES GENERATED $27K +95% Sponsored Glam ACTIV",
+        "try it now 🤩 Views 28K +70% REVENUES GENERATED $27K +95% Sponsored Glam ACTIVE Build it. Animate it",
+        "t now 🤩 Views 28K +70% REVENUES GENERATED $27K +95% Sponsored Glam ACTIVE Build it. Animate it. Own",
+        "est Glam feature lets you create... Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "ou create... Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Make your brand pop",
+        "ate... Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Make your brand pop with #"
+      ],
+      "description": "Generate AI UGC videos and images to win attention. Arcads is the #1 gen AI platform for marketing teams.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Sohne Kraftig",
+            "body": "Sohne",
+            "distinct": [
+              "Sohne",
+              "Sohne Kraftig"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 11,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#121212",
+            "#ededed",
+            "#000000",
+            "#ffffff"
+          ],
+          "accents": [],
+          "textColor": "#545454",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 192,
+          "videos": 32,
+          "svgs": 70,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10536,
+          "domNodes": 2405,
+          "domContentLoadedMs": 842,
+          "loadMs": 0
+        },
+        "merch": {
+          "planCards": 5,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Free trial available"
+          ],
+          "links": 48
+        }
+      },
+      "mobileScreenshot": "shots/arcads/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "AI UGC Video Generator for Ads | Arcads",
+      "url": "https://www.arcads.ai/features/ai-ugc-video",
+      "screenshot": "shots/arcads/step-2.webp",
+      "textFile": "data/captures/arcads/page-2.txt",
+      "elapsedMs": 17469,
+      "clicks": 0,
+      "via": "nav: AI UGC Generator",
+      "headings": [
+        "h1: Create Authentic Ads with AI UGC Video Generator",
+        "h2: How it works",
+        "h3: New in Arcads, ‍Create Workflow.",
+        "h2: Used by millions of the best marketers",
+        "h2: Recommended by thought leaders",
+        "h3: The most realistic and captivating AI Actors",
+        "h3: Build your own AI Agent for marketing",
+        "h2: Frequently asked questions",
+        "h3: Ready to dominate your category?"
+      ],
+      "ctas": [
+        "Login or Sign up Login or Sign up",
+        "Contact us",
+        "AI Facebook Ad Generator",
+        "AI Facebook Video Ad Generator",
+        "Facebook Ad Creative Testing"
+      ],
+      "prices": [
+        "s of the best marketers Fast growing D2C brands, $1B mobile app studios, top marketing agencies Glam",
+        "professional photoshoot with AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Learna AC",
+        "t with AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Learna ACTIVE 📸 Transform your",
+        "AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Learna ACTIVE 📸 Transform your photo",
+        "fessional photoshoot withGlam AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "thGlam AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Build it. Animate i",
+        "AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Build it. Animate it. Own",
+        "est Glam feature lets you create... Views 15,1K +4% REVENUES GENERATED $18K +14% Sponsored Glam ACTIV",
+        "you create... Views 15,1K +4% REVENUES GENERATED $18K +14% Sponsored Glam ACTIVE Adorable trend ❤️ tr",
+        "eate... Views 15,1K +4% REVENUES GENERATED $18K +14% Sponsored Glam ACTIVE Adorable trend ❤️ try it n",
+        "VE Adorable trend ❤️ try it now 🤩 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "ry it now 🤩 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Want a visual like",
+        "now 🤩 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Want a visual like this fo",
+        "product?Here’s your step-by-step 👇 Views 11,8K +18% REVENUES GENERATED $19K +17% Sponsored Glam ACTIV",
+        "p-by-step 👇 Views 11,8K +18% REVENUES GENERATED $19K +17% Sponsored Glam ACTIVE Make your brand pop",
+        "tep 👇 Views 11,8K +18% REVENUES GENERATED $19K +17% Sponsored Glam ACTIVE Make your brand pop with #",
+        "Make your brand pop with #glamai 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "h #glamai 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Adorable trend ❤️ t",
+        "mai 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Adorable trend ❤️ try it n",
+        "TIVE Adorable trend ❤️ try it now 🤩 Views 28K +70% REVENUES GENERATED $27K +95% Sponsored Glam ACTIV",
+        "try it now 🤩 Views 28K +70% REVENUES GENERATED $27K +95% Sponsored Glam ACTIVE Build it. Animate it",
+        "t now 🤩 Views 28K +70% REVENUES GENERATED $27K +95% Sponsored Glam ACTIVE Build it. Animate it. Own",
+        "est Glam feature lets you create... Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "ou create... Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Make your brand pop",
+        "ate... Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Make your brand pop with #"
+      ],
+      "description": "Create UGC-style ads with Arcads AI actors. Write a script, choose a presenter, show your product and make variations for TikTok, Instagram and Facebook.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Sohne Kraftig",
+            "body": "Sohne",
+            "distinct": [
+              "Sohne",
+              "Sohne Kraftig"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 11,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#121212",
+            "#ededed",
+            "#000000",
+            "#ffffff"
+          ],
+          "accents": [],
+          "textColor": "#545454",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 181,
+          "videos": 32,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10981,
+          "domNodes": 1864,
+          "domContentLoadedMs": 783,
+          "loadMs": 1818
+        },
+        "merch": {
+          "planCards": 5,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 47
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "AI App Install Video Ads for Mobile Apps | Arcads",
+      "url": "https://www.arcads.ai/industries/mobile-apps",
+      "screenshot": "shots/arcads/step-3.webp",
+      "textFile": "data/captures/arcads/page-3.txt",
+      "elapsedMs": 24643,
+      "clicks": 0,
+      "via": "nav: Mobile Apps",
+      "headings": [
+        "h1: High-Converting AI UGC Ads for Mobile Apps",
+        "h3: New in Arcads, ‍Create Workflow.",
+        "h2: Used by millions of the best marketers",
+        "h2: Recommended by thought leaders",
+        "h3: The most realistic and captivating AI Actors",
+        "h3: Build your own AI Agent for marketing",
+        "h3: Ready to dominate your category?"
+      ],
+      "ctas": [
+        "Login or Sign up Login or Sign up",
+        "Contact us",
+        "AI Facebook Ad Generator",
+        "AI Facebook Video Ad Generator",
+        "Facebook Ad Creative Testing"
+      ],
+      "prices": [
+        "s of the best marketers Fast growing D2C brands, $1B mobile app studios, top marketing agencies Glam",
+        "professional photoshoot with AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Learna AC",
+        "t with AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Learna ACTIVE 📸 Transform your",
+        "AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Learna ACTIVE 📸 Transform your photo",
+        "fessional photoshoot withGlam AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "thGlam AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Build it. Animate i",
+        "AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Build it. Animate it. Own",
+        "est Glam feature lets you create... Views 15,1K +4% REVENUES GENERATED $18K +14% Sponsored Glam ACTIV",
+        "you create... Views 15,1K +4% REVENUES GENERATED $18K +14% Sponsored Glam ACTIVE Adorable trend ❤️ tr",
+        "eate... Views 15,1K +4% REVENUES GENERATED $18K +14% Sponsored Glam ACTIVE Adorable trend ❤️ try it n",
+        "VE Adorable trend ❤️ try it now 🤩 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "ry it now 🤩 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Want a visual like",
+        "now 🤩 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Want a visual like this fo",
+        "product?Here’s your step-by-step 👇 Views 11,8K +18% REVENUES GENERATED $19K +17% Sponsored Glam ACTIV",
+        "p-by-step 👇 Views 11,8K +18% REVENUES GENERATED $19K +17% Sponsored Glam ACTIVE Make your brand pop",
+        "tep 👇 Views 11,8K +18% REVENUES GENERATED $19K +17% Sponsored Glam ACTIVE Make your brand pop with #",
+        "Make your brand pop with #glamai 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "h #glamai 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Adorable trend ❤️ t",
+        "mai 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Adorable trend ❤️ try it n",
+        "TIVE Adorable trend ❤️ try it now 🤩 Views 28K +70% REVENUES GENERATED $27K +95% Sponsored Glam ACTIV",
+        "try it now 🤩 Views 28K +70% REVENUES GENERATED $27K +95% Sponsored Glam ACTIVE Build it. Animate it",
+        "t now 🤩 Views 28K +70% REVENUES GENERATED $27K +95% Sponsored Glam ACTIVE Build it. Animate it. Own",
+        "est Glam feature lets you create... Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "ou create... Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Make your brand pop",
+        "ate... Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Make your brand pop with #"
+      ],
+      "description": "Make app install ads with AI actors and your app on screen, and test hooks, actors and languages at volume.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Sohne Kraftig",
+            "body": "Sohne",
+            "distinct": [
+              "Sohne",
+              "Sohne Kraftig"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 11,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#121212",
+            "#ededed",
+            "#000000",
+            "#ffffff"
+          ],
+          "accents": [],
+          "textColor": "#545454",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 181,
+          "videos": 32,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9520,
+          "domNodes": 1816,
+          "domContentLoadedMs": 506,
+          "loadMs": 1390
+        },
+        "merch": {
+          "planCards": 5,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 47
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "AI Avatar Video Generator for Ads | Arcads",
+      "url": "https://www.arcads.ai/features/ai-avatars",
+      "screenshot": "shots/arcads/step-4.webp",
+      "textFile": "data/captures/arcads/page-4.txt",
+      "elapsedMs": 31735,
+      "clicks": 0,
+      "via": "nav: AI Avatars",
+      "headings": [
+        "h1: Pick or Create Your Own AI Avatars for Video Ads",
+        "h2: How it works",
+        "h3: New in Arcads, ‍Create Workflow.",
+        "h2: Used by millions of the best marketers",
+        "h2: Recommended by thought leaders",
+        "h3: The most realistic and captivating AI Actors",
+        "h3: Build your own AI Agent for marketing",
+        "h2: Frequently asked questions",
+        "h3: Ready to dominate your category?"
+      ],
+      "ctas": [
+        "Login or Sign up Login or Sign up",
+        "Contact us",
+        "AI Facebook Ad Generator",
+        "AI Facebook Video Ad Generator",
+        "Facebook Ad Creative Testing"
+      ],
+      "prices": [
+        "s of the best marketers Fast growing D2C brands, $1B mobile app studios, top marketing agencies Glam",
+        "professional photoshoot with AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Learna AC",
+        "t with AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Learna ACTIVE 📸 Transform your",
+        "AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Learna ACTIVE 📸 Transform your photo",
+        "fessional photoshoot withGlam AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "thGlam AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Build it. Animate i",
+        "AI 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Build it. Animate it. Own",
+        "est Glam feature lets you create... Views 15,1K +4% REVENUES GENERATED $18K +14% Sponsored Glam ACTIV",
+        "you create... Views 15,1K +4% REVENUES GENERATED $18K +14% Sponsored Glam ACTIVE Adorable trend ❤️ tr",
+        "eate... Views 15,1K +4% REVENUES GENERATED $18K +14% Sponsored Glam ACTIVE Adorable trend ❤️ try it n",
+        "VE Adorable trend ❤️ try it now 🤩 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "ry it now 🤩 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Want a visual like",
+        "now 🤩 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Want a visual like this fo",
+        "product?Here’s your step-by-step 👇 Views 11,8K +18% REVENUES GENERATED $19K +17% Sponsored Glam ACTIV",
+        "p-by-step 👇 Views 11,8K +18% REVENUES GENERATED $19K +17% Sponsored Glam ACTIVE Make your brand pop",
+        "tep 👇 Views 11,8K +18% REVENUES GENERATED $19K +17% Sponsored Glam ACTIVE Make your brand pop with #",
+        "Make your brand pop with #glamai 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "h #glamai 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Adorable trend ❤️ t",
+        "mai 😍 Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Adorable trend ❤️ try it n",
+        "TIVE Adorable trend ❤️ try it now 🤩 Views 28K +70% REVENUES GENERATED $27K +95% Sponsored Glam ACTIV",
+        "try it now 🤩 Views 28K +70% REVENUES GENERATED $27K +95% Sponsored Glam ACTIVE Build it. Animate it",
+        "t now 🤩 Views 28K +70% REVENUES GENERATED $27K +95% Sponsored Glam ACTIVE Build it. Animate it. Own",
+        "est Glam feature lets you create... Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTI",
+        "ou create... Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Make your brand pop",
+        "ate... Views 12,6K +45% REVENUES GENERATED $16K +195% Sponsored Glam ACTIVE Make your brand pop with #"
+      ],
+      "description": "Create a custom AI avatar or choose an Arcads actor to present your script. Add your product or app, direct the delivery and make videos for marketing.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Sohne Kraftig",
+            "body": "Sohne",
+            "distinct": [
+              "Sohne",
+              "Sohne Kraftig"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 11,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#121212",
+            "#ededed",
+            "#000000",
+            "#ffffff"
+          ],
+          "accents": [],
+          "textColor": "#545454",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 181,
+          "videos": 32,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10914,
+          "domNodes": 1865,
+          "domContentLoadedMs": 750,
+          "loadMs": 1704
+        },
+        "merch": {
+          "planCards": 5,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 47
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "signup",
+      "title": "Arcads",
+      "url": "https://app.arcads.ai/login?_gl=1*1otsoph*_gcl_au*MTIxOTQ1NzY4NC4xNzk3MDc2NTc1*_ga*MTk4MzI4NDQ5Mi4xNzk3MDc2NTc2*_ga_LKZ2J2TY4H*czE3OTcwNzY1NzUkbzEkZzEkdDE3OTcwNzY2MDckajI4JGwwJGgyMTE2ODA1NTM3*_fplc*dThXbFEwTVMlMkIxM2UlMkZiR0xwcUkwMGR5RkZKRWc2QWRscWZ6MkllNmlEWWozZiUyRkRJajFvRDMxUkpUVk41dHg2cVBxN0N4T0ZkZk51YXp6SWhqNmhlRklaS1ljRGtoT1ZtSk82RW51MFBtMTN2NEc5RnV1ZXFReFNFQjBqclNnJTNEJTNE",
+      "screenshot": "shots/arcads/step-5.webp",
+      "textFile": "data/captures/arcads/page-5.txt",
+      "elapsedMs": 5107,
+      "clicks": 1,
+      "via": "click: \"Login or Sign up Login or Sign up\"",
+      "headings": [],
+      "ctas": [],
+      "prices": [],
+      "description": "Generate ADS with AI",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Roboto",
+            "distinct": [
+              "Roboto",
+              "Arial",
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 15,
+          "bodyLineHeight": "22.5px",
+          "backgrounds": [
+            "#000000",
+            "#ffffff",
+            "#f2f2f2",
+            "#e5e7eb"
+          ],
+          "accents": [],
+          "textColor": "#000000",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 2,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 182,
+          "domContentLoadedMs": 727,
+          "loadMs": 2256
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 2
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "Enter email"
+          }
+        ],
+        "alternatives": [
+          "Continue with Google",
+          "Continue with Apple"
+        ],
+        "submit": [
+          "Continue with Google",
+          "Continue with Apple",
+          "Continue"
+        ],
+        "consent": [
+          "By clicking \"Continue\" or \"Continue with Google or Apple\", you agree to our Terms of use & Privacy Policy."
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "AI UGC Generator",
+      "href": "https://www.arcads.ai/features/ai-ugc-video",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Avatars",
+      "href": "https://www.arcads.ai/features/ai-avatars",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Text to speech",
+      "href": "https://www.arcads.ai/features/text-to-speech",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Facebook Ad Generator",
+      "href": "https://www.arcads.ai/features/facebook-ai-ads-generator",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Tik-Tok Ad Generator",
+      "href": "https://www.arcads.ai/features/ai-tik-tok-ads-generator",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Lip-sync",
+      "href": "https://www.arcads.ai/features/ai-lipsync",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Product Video Generator",
+      "href": "https://www.arcads.ai/features/ai-product-video-generator",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Actors",
+      "href": "https://www.arcads.ai/features/ai-actors",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Ads",
+      "href": "https://www.arcads.ai/features/ai-ads",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Ad Video Generator",
+      "href": "https://www.arcads.ai/features/ai-video-generator",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Shorts Generator",
+      "href": "https://www.arcads.ai/features/ai-shorts-generator",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Content Generator",
+      "href": "https://www.arcads.ai/features/ai-content-generator",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Video API",
+      "href": "https://www.arcads.ai/features/ai-video-api",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI for Affiliate",
+      "href": "https://www.arcads.ai/features/ai-for-affiliate",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Talking AI Avatar",
+      "href": "https://www.arcads.ai/features/talking-avatar-ai",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "E-Commerce",
+      "href": "https://www.arcads.ai/industries/e-commerce",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "SaaS",
+      "href": "https://www.arcads.ai/industries/saas",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Mobile Apps",
+      "href": "https://www.arcads.ai/industries/mobile-apps",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Lead Generation",
+      "href": "https://www.arcads.ai/industries/lead-gen",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketing Agencies",
+      "href": "https://www.arcads.ai/industries/marketing-agencies",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Insurance",
+      "href": "https://www.arcads.ai/industries/insurance",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Real Estate Agencies",
+      "href": "https://www.arcads.ai/industries/real-estate-agencies",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Law Firm",
+      "href": "https://www.arcads.ai/industries/law-firms",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "AI Hook Generator",
+      "href": "https://get.arcads.ai/hook-generator?_gl=1*iucui2*_gcl_au*Njk2OTY4OTI4LjE3NjA5OTA1MDA.",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI YouTube Video Generator",
+      "href": "https://www.arcads.ai/use-cases/ai-youtube-video-generator",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "AI Tik-Tok Video Generator",
+      "href": "https://www.arcads.ai/use-cases/ai-tik-tok-video-generator",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "AI Facebook Video Ad Generator",
+      "href": "https://www.arcads.ai/use-cases/ai-facebook-video-ad-generator",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Facebook Ad Creative Testing",
+      "href": "https://www.arcads.ai/use-cases/ad-creative-testing",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Usecases",
+      "href": "https://www.arcads.ai/usecases",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.arcads.ai/blog",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Compare",
+      "href": "https://www.arcads.ai/compare",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Alternatives",
+      "href": "https://www.arcads.ai/alternatives",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Guides & Support",
+      "href": "https://help.arcads.ai/en/",
+      "area": "footer",
+      "kind": "resources"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "analytics.tiktok.com",
+      "js-eu1.hs-analytics.net",
+      "js-eu1.hs-banner.com",
+      "snap.licdn.com",
+      "load.tss.arcads.ai",
+      "privacy.arcads.ai",
+      "cdn.amplitude.com",
+      "data.arcads.ai",
+      "r.wdfl.co",
+      "player.vimeo.com",
+      "googleads.g.doubleclick.net",
+      "d3e54v103j8qbb.cloudfront.net",
+      "cdn.prod.website-files.com",
+      "cdnjs.cloudflare.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.arcads.ai"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Arcads sells AI actors that read a script into a UGC-style video ad, aimed at performance marketers, D2C brands and app studios.",
+        "keyPoints": [
+          "Homepage headline: 'Create winning ads with AI', with a library of 1,000+ AI actors.",
+          "Landing pages are organised by ad channel (Facebook, TikTok) and by industry (e-commerce, SaaS, real estate, law firm).",
+          "A newly announced 'Create Workflow' canvas brings tools and ad workflows into one place for a team."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Login or Sign up' opens app.arcads.ai/login, a welcome screen reading '3-day free trial included. Cancel anytime.' with Google and Apple buttons and an email 'Continue' button, plus a consent line for the terms and privacy policy. It is a combined login and signup. Nothing was entered, and pricing was not on a captured page.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Feature pages state the job: turn a written script into a UGC-style video ad for TikTok, Meta and YouTube.",
+      "step": 2
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Pages describe a four-step flow; feature names are listed but output was not tested.",
+      "step": 2
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "No pricing page was found in the surveyed navigation; the only price-like statement is a free trial.",
+      "step": 1
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Fourteen product and generator pages in the nav, many near duplicates of the same tool for different ad networks.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "An AI Video API is listed in the nav but not opened.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click to a login with Google, Apple or email; no card shown.",
+      "step": 5
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Claims 'Used by millions of the best marketers' with sample ad cards showing views and revenue numbers.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "Sample ads show 'REVENUES GENERATED $16K +195%' for named apps without method or source.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "A narrow, clearly-pitched ad tool that builds many search-friendly landing pages, one per channel and industry, and hides its price until after signup.",
+    "pros": [
+      "Each landing page repeats a short four-step how-it-works for one ad type.",
+      "The login page puts the free trial terms ahead of the buttons.",
+      "Industry pages let a buyer see their own market."
+    ],
+    "cons": [
+      "No pricing in the surveyed navigation.",
+      "Revenue figures on sample ads have no source."
+    ],
+    "howItSells": "Sells a cheap replacement for hiring creators, then moves the buyer to a trial through repeated 'Create Your AI Ad' buttons.",
+    "copy": [
+      "One landing page per channel and industry with the same simple steps.",
+      "State the trial length at the signup step."
+    ],
+    "avoid": [
+      "Showing revenue numbers on sample ads with no source.",
+      "Leaving price out of the navigation."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Price per video or plan.",
+      "What the trial requires, such as a card."
+    ],
+    "hypothesis": {
+      "statement": "Adding a public pricing page to the main navigation will raise trial starts from visitors who now leave without a price.",
+      "metric": "Landing-page to trial-start rate",
+      "guardrail": "Trial-to-paid conversion",
+      "decisionRule": "Ship if the metric rises by the agreed margin over four weeks while the guardrail holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Create winning ads with AI",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Used by millions of the best marketers",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

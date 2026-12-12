@@ -1,0 +1,1306 @@
+{
+  "id": "runway",
+  "name": "Runway",
+  "category": "ai-marketing",
+  "url": "https://runwayml.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-12",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "email-capture",
+    "url": "https://auth.runwayml.com/interaction/of9zKpvX7XLFhl8klPotdDgU877ApNofJHJB85C81nV/register",
+    "clicks": 2,
+    "from": "pricing",
+    "fields": [
+      {
+        "type": "email",
+        "label": "Email"
+      }
+    ],
+    "alternatives": [
+      "Continue with Google",
+      "Continue with Apple",
+      "Continue with Single Sign-On (SSO)"
+    ],
+    "submit": [
+      "Create Images & Videos",
+      "Continue with Google",
+      "Continue with Apple",
+      "Continue"
+    ],
+    "consent": [],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Runway | Intelligent tools for scaling content and teams.",
+      "url": "https://runway.com/",
+      "screenshot": "shots/runway/step-1.webp",
+      "textFile": "data/captures/runway/page-1.txt",
+      "elapsedMs": 62885,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Intelligent tools for scaling content and teams.",
+        "h2: Three platforms built on-top of the same Real-World Intelligence models",
+        "h3: Runway Creative",
+        "h3: Runway Dev",
+        "h3: Runway MCP"
+      ],
+      "ctas": [
+        "Try Runway",
+        "Contact sales",
+        "Try Runway for free",
+        "Try now",
+        "Learn more",
+        "Contact Sales"
+      ],
+      "prices": [],
+      "description": "Runway is building foundational Real-World Intelligence that is changing how the world’s top brands, companies, agencies and studios are able to tell their stories.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "abcNormal",
+            "body": "abcNormal",
+            "distinct": [
+              "abcNormal"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 14,
+          "bodyLineHeight": "18.0004px",
+          "backgrounds": [
+            "#0c0c0c",
+            "#ffffff",
+            "#000000",
+            "#2b22fa"
+          ],
+          "accents": [],
+          "textColor": "#0c0c0c",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 32,
+          "images": 13,
+          "videos": 1,
+          "svgs": 61,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5123,
+          "domNodes": 1494,
+          "domContentLoadedMs": 478,
+          "loadMs": 1714
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 111
+        }
+      },
+      "mobileScreenshot": "shots/runway/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Runway Pricing",
+      "url": "https://runway.com/pricing",
+      "screenshot": "shots/runway/step-2.webp",
+      "textFile": "data/captures/runway/page-2.txt",
+      "elapsedMs": 69327,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Choose the Right Plan for You",
+        "h3: Compare models across plans"
+      ],
+      "ctas": [
+        "Try Runway",
+        "Contact sales",
+        "Start Free",
+        "Contact Sales"
+      ],
+      "prices": [
+        "Individual Team & Enterprise API Monthly Yearly -20% off Free Free forever. For people looking to expl",
+        ". For people looking to explore Runway's AI Tools $0 /month 125 credits 125 one-time credits to explore Runwa",
+        "5GB asset storage Standard Billed annually. Save $36/year. For curious creators trying AI video $15 $12 /mo",
+        "ve $36/year. For curious creators trying AI video $15 $12 /month 625 credits /mo 625 credits monthly =",
+        "36/year. For curious creators trying AI video $15 $12 /month 625 credits /mo 625 credits monthly = 52s of Gen-",
+        "na Pro and more Popular Pro Billed annually. Save $84/year. For creators leveling up their craft $35 $28 /mo",
+        "ve $84/year. For creators leveling up their craft $35 $28 /month 2250 credits /mo 2250 credits monthly",
+        "84/year. For creators leveling up their craft $35 $28 /month 2250 credits /mo 2250 credits monthly = 187s of G",
+        "Max Credits roll over 1 mo. Billed annually. Save $228/year. Best value for heavy solo usage $95 $76 /month 9",
+        ". Save $228/year. Best value for heavy solo usage $95 $76 /month 9500 credits /mo 9500 credits = 791s o",
+        "ve $228/year. Best value for heavy solo usage $95 $76 /month 9500 credits /mo 9500 credits = 791s of Gen-4.5,",
+        "more Compare models across plans Monthly Yearly -20% off Generations per year Standard $12 /month 7,5",
+        "ly Yearly -20% off Generations per year Standard $12 /month 7,500 credits/year Get Standard Pro $28 /month 2",
+        "d $12 /month 7,500 credits/year Get Standard Pro $28 /month 27,000 credits/year Get Pro Max $76 /month 114,0",
+        "Pro $28 /month 27,000 credits/year Get Pro Max $76 /month 114,000 credits/year Get Max AI video Gen-4.5 6"
+      ],
+      "description": "Compare Runway pricing plans for AI video generation. Choose from Free, Standard, Pro and Max plans with flexible credits and features.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "abcNormal",
+            "body": "abcNormal",
+            "distinct": [
+              "abcNormal"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "18.0004px",
+          "backgrounds": [
+            "#ffffff",
+            "#404040",
+            "#2b22fa",
+            "#575b6b"
+          ],
+          "accents": [
+            "#2c22fa"
+          ],
+          "textColor": "#0c0c0c",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 32,
+          "images": 9,
+          "videos": 0,
+          "svgs": 115,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4689,
+          "domNodes": 2153,
+          "domContentLoadedMs": 176,
+          "loadMs": 494
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 10,
+          "badges": [
+            "Free",
+            "New",
+            "Popular",
+            "Best value"
+          ],
+          "billingToggles": [
+            "Monthly",
+            "Yearly",
+            "Yearly -20% off",
+            "Monthly"
+          ],
+          "tables": 1,
+          "promos": [],
+          "links": 90
+        }
+      },
+      "mobileScreenshot": "shots/runway/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Runway | AI Image and Video Generator",
+      "url": "https://runway.com/product",
+      "screenshot": "shots/runway/step-3.webp",
+      "textFile": "data/captures/runway/page-3.txt",
+      "elapsedMs": 77026,
+      "clicks": 0,
+      "via": "nav: Creative",
+      "headings": [
+        "h1: A new frontier for video generation.",
+        "h2: Every model you need to make anything you want.",
+        "h2: A new kind of creative toolkit with everything you need to generate any video, image or piece of content you want.",
+        "h2: Our latest models and tools",
+        "h3: Runway Plugins",
+        "h3: Runway MCP",
+        "h3: Aleph 2.0 & Edit Studio",
+        "h3: Runway Agent",
+        "h3: Characters: Real-time Video Agents",
+        "h3: Seedance 2.5",
+        "h3: Multi-Shot Video App",
+        "h3: Gen-4.5: Frontier Video Generation",
+        "h2: Dozens of tools. Endless ways to create.",
+        "h3: Edit, Transform and Generate Video",
+        "h2: How the world's leading organizations and artists are using Runway.",
+        "h3: How “House of David” Used Runway to Become Amazon’s Latest Hit Series",
+        "h3: How Eggplant Picture & Sound transformed History Channel's \"Life After People\" with Runway",
+        "h3: Behind the Scenes of an Under Armour TV Commercial, Powered by Runway",
+        "h2: Explore other apps",
+        "h3: Remove from Video",
+        "h3: Reshoot Product",
+        "h3: Upscale Video",
+        "h3: Add Dialogue",
+        "h3: Change Image Style",
+        "h3: Add Performance",
+        "h3: Change Backdrop",
+        "h3: Change Time of Day",
+        "h3: Relight Scene",
+        "h2: Build the Workflows That Work for You.",
+        "h3: Runway Joins the OpenAI Marketplace",
+        "h3: How Chime Used Runway to Produce Their Latest National TV Spot",
+        "h3: The AI Media Report: Cost, Speed and What Comes Next"
+      ],
+      "ctas": [
+        "Try Runway",
+        "Contact sales",
+        "Get Started",
+        "Learn more",
+        "Virtual Try-On",
+        "Learn more about Workflows",
+        "Contact Sales"
+      ],
+      "prices": [
+        "broadcast-ready TV campaign using Runway, saving $200K on a single clip. Read more Company News The"
+      ],
+      "description": "Generate images and video with AI. Text to video, image to video, plus more. Runway's AI image and video generation tools trusted by millions worldwide",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "abcNormal",
+            "body": "abcNormal",
+            "distinct": [
+              "abcNormal",
+              "ui-monospace"
+            ]
+          },
+          "h1Px": 80,
+          "bodyPx": 14,
+          "bodyLineHeight": "18.0004px",
+          "backgrounds": [
+            "#0c0c0c",
+            "#ffffff",
+            "#f7f7f7",
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#0c0c0c",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 32,
+          "images": 26,
+          "videos": 1,
+          "svgs": 93,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8724,
+          "domNodes": 1846,
+          "domContentLoadedMs": 136,
+          "loadMs": 316
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 116
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "App Studio: Build your own creative apps | Runway",
+      "url": "https://runway.com/product/app-studio",
+      "screenshot": "shots/runway/step-4.webp",
+      "textFile": "data/captures/runway/page-4.txt",
+      "elapsedMs": 82647,
+      "clicks": 0,
+      "via": "nav: App StudioNew↗Build your own creative apps",
+      "headings": [
+        "h1: Make an app to make anything.",
+        "h2: Make apps shaped to your craft",
+        "h3: Build the app for work that no software covers",
+        "h3: Make every variation without starting over",
+        "h3: Connect every stage of production",
+        "h3: Give your whole team creative range",
+        "h2: Available Apps",
+        "h2: How it works",
+        "h3: Describe it",
+        "h3: Shape it",
+        "h3: Share it",
+        "h2: Apps for everything",
+        "h3: Version one spot for every market",
+        "h3: Go from script to previz",
+        "h3: Bridge your 3D pipeline",
+        "h2: Simple to start, ready to scale",
+        "h3: Included in every paid plan",
+        "h3: Share on your terms",
+        "h3: Admins stay in control",
+        "h2: Explore other apps",
+        "h3: Remove from Video",
+        "h3: Reshoot Product",
+        "h3: Upscale Video",
+        "h3: Add Dialogue",
+        "h3: Change Image Style",
+        "h3: Add Performance",
+        "h3: Change Backdrop",
+        "h3: Change Time of Day",
+        "h3: Relight Scene"
+      ],
+      "ctas": [
+        "Try Runway",
+        "Contact sales",
+        "Try Now",
+        "Contact Sales"
+      ],
+      "prices": [],
+      "description": "Describe the creative app you need and App Studio builds and hosts it with Runway’s image, video and audio models. Run it yourself or share it with your team.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "abcNormal",
+            "body": "abcNormal",
+            "distinct": [
+              "abcNormal"
+            ]
+          },
+          "h1Px": 80,
+          "bodyPx": 16,
+          "bodyLineHeight": "18.0004px",
+          "backgrounds": [
+            "#0c0c0c",
+            "#ffffff",
+            "#f7f7f7",
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#0c0c0c",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 32,
+          "images": 22,
+          "videos": 5,
+          "svgs": 20,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7423,
+          "domNodes": 1124,
+          "domContentLoadedMs": 299,
+          "loadMs": 299
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 95
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Runway MCP | Generate video in ChatGPT, Claude and Cursor",
+      "url": "https://runway.com/mcp",
+      "screenshot": "shots/runway/step-5.webp",
+      "textFile": "data/captures/runway/page-5.txt",
+      "elapsedMs": 88439,
+      "clicks": 0,
+      "via": "nav: MCPConnect Runway to your agents",
+      "headings": [
+        "h1: Runway MCP",
+        "h2: Connect Runway in seconds",
+        "h3: Open Plugins in ChatGPT",
+        "h3: Install and sign in",
+        "h3: Start creating",
+        "h2: Start with a standout workflow",
+        "h3: Product shot to finished commercial",
+        "h2: Explore all examples",
+        "h3: Product shot to finished commercial",
+        "h3: Five-shot brand film from one cup",
+        "h3: Animated story with consistent characters",
+        "h3: UGC-style product video",
+        "h3: Product page to tech commercial",
+        "h3: Product sheet to brand spot",
+        "h3: Animated comedy scene",
+        "h3: UGC unboxing video",
+        "h3: Product page to luxury sequence",
+        "h3: Comedy product ad",
+        "h3: Animated dialogue scene",
+        "h3: UGC demo video",
+        "h3: Product page to cinematic spot",
+        "h3: Character sheet to animated short",
+        "h3: Product page to comedy spot",
+        "h3: Creative product ad",
+        "h3: Image to product ad",
+        "h3: Product image to dialogue ad",
+        "h3: Product URL to marketing video",
+        "h3: Build a 2D roguelike",
+        "h3: Build a 3D game",
+        "h2: A complete generation studio, inside your agent.",
+        "h3: Turn one product shot into a finished commercial",
+        "h3: Generate images and videos",
+        "h3: Create marketing content from a link",
+        "h3: Make dialogue-driven ads",
+        "h3: Add stunning product imagery to your site",
+        "h2: Access to the latest state-of-the-art models",
+        "h2: Get high-quality images and videos right from where you're already working."
+      ],
+      "ctas": [
+        "Try Runway",
+        "Contact sales",
+        "Start with examples",
+        "Try in ChatGPT",
+        "Contact Sales"
+      ],
+      "prices": [],
+      "description": "Generate high-quality images and videos right from where you're already working. Add Runway to ChatGPT, Claude, Cursor and other MCP-compatible agents. No API key required.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "abcNormal",
+            "body": "abcNormal",
+            "distinct": [
+              "abcNormal",
+              "ui-monospace"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 12,
+          "bodyLineHeight": "18.0004px",
+          "backgrounds": [
+            "#ffffff",
+            "#e4e5e6",
+            "#000000",
+            "#f6f6f6"
+          ],
+          "accents": [],
+          "textColor": "#0c0c0c",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 32,
+          "images": 60,
+          "videos": 3,
+          "svgs": 96,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12257,
+          "domNodes": 1877,
+          "domContentLoadedMs": 250,
+          "loadMs": 617
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 127
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Home | Runway AI",
+      "url": "https://app.runwayml.com/video-tools/teams/guest/ai-tools/generate?_gl=1*dmfvrv*_gcl_au*NDU5NzI0MDkwLjE3OTcwNzc4NDIuMTA3MjIzODEzMy4xNzk3MDc3ODQyLjE3OTcwNzc5MzU.*_ga*ODI5NjM3NTgzLjE3OTcwNzc4NDI.*_ga_CPKYPL7M14*czE3OTcwNzc4NDEkbzEkZzEkdDE3OTcwNzc5MzUkajMxJGwwJGgw&CookieConsent=%7Bstamp%3A%27-1%27%2Cnecessary%3Atrue%2Cpreferences%3Atrue%2Cstatistics%3Atrue%2Cmarketing%3Atrue%2Cmethod%3A%27implied%27%2Cver%3A1%2Cutc%3A1797077841657%2Cregion%3A%27US-49%27%7D&visitor_id=ae9c3781-1dce-4ce5-ba8e-a17f6057a039&rw_exp=%7B%22useCaseOnboarding%22%3A%22control%22%2C%22homepageMcpCard%22%3A%22variant-b%22%7D&rw_attribution=%7B%22v%22%3A1%2C%22first_touch%22%3A%7B%22referring_domain%22%3Anull%2C%22referrer_url%22%3Anull%2C%22landing_page%22%3A%22%2F%22%2C%22utm_source%22%3Anull%2C%22utm_medium%22%3Anull%2C%22utm_campaign%22%3Anull%2C%22utm_content%22%3Anull%2C%22utm_term%22%3Anull%2C%22channel_group%22%3A%22Direct%22%2C%22channel%22%3A%22Direct%22%2C%22timestamp%22%3A%222026-12-12T12%3A17%3A21.331Z%22%7D%2C%22last_touch%22%3A%7B%22referring_domain%22%3Anull%2C%22referrer_url%22%3Anull%2C%22landing_page%22%3A%22%2F%22%2C%22utm_source%22%3Anull%2C%22utm_medium%22%3Anull%2C%22utm_campaign%22%3Anull%2C%22utm_content%22%3Anull%2C%22utm_term%22%3Anull%2C%22channel_group%22%3A%22Direct%22%2C%22channel%22%3A%22Direct%22%2C%22timestamp%22%3A%222026-12-12T12%3A17%3A21.331Z%22%7D%2C%22device_type%22%3A%22desktop%22%7D&mp_distinct_id=%24device%3A6739177f-d9ff-4859-8590-3eac11980930",
+      "screenshot": "shots/runway/step-6.webp",
+      "textFile": "data/captures/runway/page-6.txt",
+      "elapsedMs": 4944,
+      "clicks": 1,
+      "via": "click: \"Start Free\"",
+      "headings": [
+        "h1: What will you create today?",
+        "h2: For your next generation",
+        "h2: New at Runway",
+        "h2: Get started with Apps"
+      ],
+      "ctas": [
+        "Sign up",
+        "Try MCP"
+      ],
+      "prices": [],
+      "description": "Everything you need to make anything you want.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Normal",
+            "body": "Normal",
+            "distinct": [
+              "Normal"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6f6f8",
+            "#f0f2f5",
+            "#dee4ec"
+          ],
+          "accents": [
+            "#000737",
+            "#2c22fa"
+          ],
+          "textColor": "#31323f",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 28,
+          "images": 26,
+          "videos": 8,
+          "svgs": 65,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 867,
+          "domContentLoadedMs": 345,
+          "loadMs": 2006
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New",
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 26
+        }
+      },
+      "form": {
+        "fields": [],
+        "alternatives": [],
+        "submit": [],
+        "consent": [],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    },
+    {
+      "n": 7,
+      "kind": "signup",
+      "title": "Sign In - Runway",
+      "url": "https://auth.runwayml.com/interaction/of9zKpvX7XLFhl8klPotdDgU877ApNofJHJB85C81nV/register",
+      "screenshot": "shots/runway/step-7.webp",
+      "textFile": "data/captures/runway/page-7.txt",
+      "elapsedMs": 7678,
+      "clicks": 2,
+      "via": "click: \"Sign up\"",
+      "headings": [
+        "h1: One-click product reshoot",
+        "h2: Enter your email"
+      ],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Normal",
+            "body": "Normal",
+            "distinct": [
+              "Normal"
+            ]
+          },
+          "h1Px": 32,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#131314",
+            "#2c22fa"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 26,
+          "videos": 1,
+          "svgs": 2,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 90,
+          "domContentLoadedMs": 836,
+          "loadMs": 836
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 2
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "email",
+            "label": "Email"
+          }
+        ],
+        "alternatives": [
+          "Continue with Google",
+          "Continue with Apple",
+          "Continue with Single Sign-On (SSO)"
+        ],
+        "submit": [
+          "Create Images & Videos",
+          "Continue with Google",
+          "Continue with Apple",
+          "Continue"
+        ],
+        "consent": [],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Creative",
+      "href": "https://runway.com/product",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Dev",
+      "href": "https://dev.runwayml.com/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Robotics",
+      "href": "https://runway.com/product/robotics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Research",
+      "href": "https://runway.com/research",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Resources",
+      "href": "https://runway.com/resources",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Enterprise",
+      "href": "https://runway.com/enterprise",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://runway.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "AgentYour 24/7 creative agent",
+      "href": "https://runway.com/product/agent",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Runway AdsNewPerformance marketing engine",
+      "href": "https://runway.com/product/ads",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "App StudioNew↗Build your own creative apps",
+      "href": "https://runway.com/app-studio",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "ChatGPT pluginCreate from ChatGPT",
+      "href": "https://runway.com/mcp/chatgpt",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "MCPConnect Runway to your agents",
+      "href": "https://runway.com/mcp",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "PluginsRunway in your creative tools",
+      "href": "https://runway.com/plugins",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Text to videoGenerate video from a prompt",
+      "href": "https://runway.com/product/ai-video-generator",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Text to imageGenerate any image from a prompt",
+      "href": "https://runway.com/product/ai-image-generator",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Expand imagesExtend beyond the frame",
+      "href": "https://runway.com/product/ai-photo-editor",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product reshootRestage any product photo",
+      "href": "https://runway.com/apps/reshoot-product",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Convert to HDRGrade SDR video into true HDR",
+      "href": "https://runway.com/product/ruby",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Upscale videoSharpen and enhance footage",
+      "href": "https://runway.com/apps/upscale-video",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "PricingUsage-based",
+      "href": "https://runway.com/pricing?tab=dev",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Documentation↗",
+      "href": "https://docs.dev.runwayml.com/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Praxis-1Open-weight frontier world action model",
+      "href": "https://runway.com/product/praxis",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Announcement",
+      "href": "https://runway.com/news/company-news/praxis-1-is-now-available",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Technical blog",
+      "href": "https://runway.com/research/praxis-1-video-pretraining-to-robot-control",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Research News",
+      "href": "https://runway.com/news/research",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Publications",
+      "href": "https://runway.com/research/publications",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "RNA Sessions",
+      "href": "https://runway.com/research/rna-sessions",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Optimization",
+      "href": "https://runway.com/optimization",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Gen-4.5Video generation",
+      "href": "https://runway.com/research/introducing-runway-gen-4.5",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Aleph 2.0Video modification",
+      "href": "https://runway.com/product/aleph-2",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Act-TwoMotion capture",
+      "href": "https://runway.com/research/introducing-act-one",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "SolarisRealtime interactive interfaces",
+      "href": "https://runway.com/news/research/introducing-solaris",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "CharactersRealtime video agents",
+      "href": "https://runway.com/product/characters",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "World SimulationInteractive worlds",
+      "href": "https://runway.com/research/introducing-gwm-worlds-2",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Academy↗",
+      "href": "https://academy.runwayml.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Help Center↗",
+      "href": "https://help.runwayml.com/hc/en-us",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Ways to Use Runway↗",
+      "href": "https://academy.runwayml.com/ways-to-use-runway",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "News",
+      "href": "https://runway.com/news",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Changelog",
+      "href": "https://runway.com/changelog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "AI Festival↗",
+      "href": "https://aif.runwayml.com/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Summit↗",
+      "href": "https://summit.runwayml.com/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "About Us",
+      "href": "https://runway.com/about",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Careers",
+      "href": "https://runway.com/careers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Safety",
+      "href": "https://runway.com/safety",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Verify Content Credentials",
+      "href": "https://runway.com/safety/verify",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "App Studio",
+      "href": "https://runway.com/product/app-studio",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Media and entertainment",
+      "href": "https://runway.com/solutions/industry/media-entertainment",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketing and advertising",
+      "href": "https://runway.com/solutions/industry/marketing-advertising",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product and design",
+      "href": "https://runway.com/solutions/industry/product-design",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Gaming and interactive",
+      "href": "https://runway.com/solutions/industry/gaming-interactive",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Professional services",
+      "href": "https://runway.com/solutions/industry/professional-services",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Ideation and concepting",
+      "href": "https://runway.com/solutions/use-cases/ideation-concepting",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Content creation",
+      "href": "https://runway.com/solutions/use-cases/content-creation",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Enhancement and editing",
+      "href": "https://runway.com/solutions/use-cases/enhancement-editing",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketing and distribution",
+      "href": "https://runway.com/solutions/use-cases/marketing-distribution",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Security and Admin",
+      "href": "https://runway.com/data-security",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Model licensing",
+      "href": "https://runway.com/model-licensing",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Customer stories",
+      "href": "https://runway.com/news/customers",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Enterprise Sales",
+      "href": "https://runway.com/enterprise-contact",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Try Runway",
+      "href": "https://app.runwayml.com/?channel=Direct&channel_group=Direct",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Use Cases",
+      "href": "https://runway.com/use-cases",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Team Plan",
+      "href": "https://runway.com/team-plan",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Models ↗",
+      "href": "https://dev.runwayml.com/models",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Model Router ↗",
+      "href": "https://docs.dev.runwayml.com/model-routers/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Workflows",
+      "href": "https://runway.com/workflows",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Recipes ↗",
+      "href": "https://dev.runwayml.com/recipes/product_ad",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Get Access",
+      "href": "https://runway.com/product/robotics/contact",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "For Education",
+      "href": "https://runway.com/educators",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Articles",
+      "href": "https://runway.com/articles",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Meetups ↗",
+      "href": "https://academy.runwayml.com/meetups",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Video Editor",
+      "href": "https://runway.com/product/ai-video-editor",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Compare",
+      "href": "https://runway.com/compare",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Gen:48",
+      "href": "https://gen48.runwayml.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Studios",
+      "href": "https://runway.com/studios",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Creative Partners Program",
+      "href": "https://runway.com/creative-partners-program",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Runway Builders",
+      "href": "https://runway.com/product/builders",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Runway Rewards",
+      "href": "https://runway.com/rewards",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Talent Network ↗",
+      "href": "https://talent.runwayml.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Brand Guidelines",
+      "href": "https://runway.com/brand-guidelines",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Code of Conduct",
+      "href": "https://runway.com/coc",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "capi-automation.s3.us-east-2.amazonaws.com",
+      "cdn.claydar.com",
+      "tr.snapchat.com",
+      "bzrcdn.openai.com",
+      "bat.bing.com",
+      "sc-static.net",
+      "snap.licdn.com",
+      "www.redditstatic.com",
+      "connect.facebook.net",
+      "www.googletagmanager.com",
+      "consent.cookiebot.com",
+      "consentcdn.cookiebot.com",
+      "runway.com",
+      "p.conversion.ai"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "Vercel",
+    "poweredBy": "Next.js"
+  },
+  "sources": [
+    "https://runwayml.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Runway presents itself as a research company building world models, with three platforms on top: Creative, Dev and MCP. The message is aimed at studios and brands more than at small sellers.",
+        "keyPoints": [
+          "Homepage headline: 'Intelligent tools for scaling content and teams.'",
+          "Three platforms built on the same models: Runway Creative, Runway Dev and Runway MCP.",
+          "Nav also lists an ads product, a product reshoot tool and an app builder, which are the parts most relevant to merchants."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Credit plans with a free tier of 125 one-time credits and paid individual plans from $12 a month billed yearly; separate team and API lanes.",
+        "keyPoints": [
+          "Free: 125 one-time credits and 5GB asset storage.",
+          "Standard is $15 struck through to $12 a month billed annually; Pro is $35 struck through to $28 a month.",
+          "Max is $95 struck through to $76 a month and is badged 'Best value'.",
+          "A yearly toggle is labelled '-20% off'."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Yearly price"
+          ],
+          "rows": [
+            [
+              "Standard",
+              "$12 per month"
+            ],
+            [
+              "Pro",
+              "$28 per month"
+            ],
+            [
+              "Max",
+              "$76 per month"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "signupPath": "'Sign up' on the guest workspace opens auth.runwayml.com's register page, a single 'Enter your email' step with Google, Apple and SSO options, beside a 'One-click product reshoot' panel. The guest workspace before that shows 125 credits and already lets a visitor browse tools. No email was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 3,
+      "evidence": "Home speaks to studios and brands; the product reshoot panel on the signup page is the clearest merchant job.",
+      "step": 7
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "A guest workspace shows tools and 125 credits before an account exists.",
+      "step": 6
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Individual plans, credits and yearly savings are listed; team and API tabs are separate.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Nav lists dozens of models and tools with research and creative products mixed together.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Dev platform, MCP page with connection steps for ChatGPT, Claude, Cursor and others, and an app builder.",
+      "step": 5
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Capture ends at the register page.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "Guest workspace first, then a single email box with Google and Apple.",
+      "step": 7
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "One-time free credits, four-tier individual ladder with a yearly discount, enterprise promotion.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A frontier video-model company that lets a visitor use a guest workspace with free credits before signup, and sells a clean credit ladder. It is not written for small merchants, but its product reshoot and ads tools are.",
+    "pros": [
+      "A guest workspace with credits lets a visitor try the tool before giving an email.",
+      "The MCP page lists the exact steps to connect from ChatGPT or Claude.",
+      "The pricing page separates individual, team and API buyers."
+    ],
+    "cons": [
+      "Home page language ('Real-World Intelligence') does not say what a seller can make.",
+      "The merchant-relevant tools are in the nav, not the homepage."
+    ],
+    "howItSells": "Sells model quality and breadth, then lets the visitor try it as a guest. The credit plans do the converting.",
+    "copy": [
+      "Let a visitor use the product as a guest with free credits before asking for an email.",
+      "One-click product reshoot beside the signup box."
+    ],
+    "avoid": [
+      "Leading with research vocabulary when the buyer is a seller."
+    ],
+    "tactics": [
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "How much 125 credits produce.",
+      "Whether the ads product works for a small store."
+    ],
+    "hypothesis": {
+      "statement": "Putting the product reshoot tool on the home page will lift guest-workspace use among small sellers.",
+      "metric": "Home page to guest-workspace start rate",
+      "guardrail": "Share of guest sessions that end in signup",
+      "decisionRule": "Ship if the metric rises by the agreed margin over four weeks while the guardrail holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Intelligent tools for scaling",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Used by 60M+ users globally - try today and cancel anytime",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

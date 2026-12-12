@@ -1,0 +1,140 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "HeyGen sells AI avatar video to individuals and businesses, with a personal-avatar angle ('starring you') and a marketing page aimed at small teams.",
+        "keyPoints": [
+          "Homepage headline: 'AI videos starring you, made in minutes'.",
+          "Social proof: G2 rating of 4.8 / 5 from 1,000+ reviews and 'Forbes AI 50 Company'.",
+          "The marketing page asks 'What are you marketing this week?' and offers jobs such as ads, launches, offers and testimonials."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Individual plans from free to $49 a month with a yearly toggle, an add-on for voice cloning, and a separate lane for businesses and the API.",
+        "keyPoints": [
+          "Free: 3 videos a month, watermarked, up to 1 minute each.",
+          "Creator is $29 a month, or $24 a month paid annually; Pro starts at $49 a month and is badged 'Most Popular'.",
+          "The yearly toggle is labelled '2 months free'.",
+          "A Voice Clone add-on is $29 a month."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Free",
+              "$0 per month"
+            ],
+            [
+              "Creator",
+              "$29 per month"
+            ],
+            [
+              "Pro",
+              "from $49 per month"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "signupPath": "'Get started for free' opens auth.heygen.com, a sign-in page with Google, Apple, email and SSO options and links to terms and privacy. There is no password form or plan choice on that page. Nothing was entered.",
+  "signupEnd": "Button 'Get started for free' led to a combined sign-in page with Google, Apple, email and SSO options. Not reached: account creation, first video.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Marketing page lists post targets (TikTok & Reels, LinkedIn, YouTube) and video jobs (ads, launch, offer, testimonial).",
+      "step": 3
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Interactive card on the marketing page drafts an ad around an offer; it asks to sign up before rendering.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Plan prices, monthly and yearly toggle, add-on price and FAQ on credits and rollover.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Nav has about fifteen product pages for the same avatar engine.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 5,
+      "evidence": "Developer docs with API reference, MCP, skills, CLI and changelog, plus a documentation index in llms.txt.",
+      "step": 4
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click from home to Google, Apple, email or SSO sign-in; no card on the page.",
+      "step": 5
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "G2 and Forbes badges and an ARR news item; claims are unsourced on the page.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Watermarked free tier, $29 Creator, $49 Pro with higher tiers, yearly discount and a paid add-on.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A mature avatar-video product with a clear free-to-paid ladder and an unusually complete developer surface. The marketing page is the part to copy for small sellers.",
+    "pros": [
+      "Free plan limits are stated plainly: 3 videos, watermarked, 1 minute each.",
+      "Developer docs publish a documentation index for agents.",
+      "Marketing page starts from the seller's job, not the technology."
+    ],
+    "cons": [
+      "The home page leads with the avatar model, not the seller's goal.",
+      "Pricing has several overlapping lanes (individual, business, API)."
+    ],
+    "howItSells": "Sells identity ('starring you') and proof, then converts through a free watermarked plan and a most-popular middle tier.",
+    "copy": [
+      "A first-screen question that names the seller's job.",
+      "A free plan whose limits are stated in plain numbers."
+    ],
+    "avoid": [
+      "Several price lanes for one engine, without a single page that shows them side by side."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What a credit buys in finished video.",
+      "Business plan prices."
+    ],
+    "hypothesis": {
+      "statement": "Opening the marketing page's ad draft card to guests before sign-in will raise signup rate from small sellers.",
+      "metric": "Marketing page visit to account-created rate",
+      "guardrail": "Spam and abuse reports",
+      "decisionRule": "Ship if the metric rises by the agreed margin over four weeks while the guardrail holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "AI videos starring you, made in minutes",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Market in your voice without filming every video.",
+      "verdict": "plausible",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Creatify sells AI video and image ads for performance marketers, led by an ad agent called Max and a paste-a-link flow.",
+        "keyPoints": [
+          "Homepage headline: 'AI Ads that win.'",
+          "Creatify Max is described as an AI ad agent that researches, creates, launches and optimizes ads; 'You approve every change.'",
+          "Scale claims: 15M+ ads created, $1B+ ad spend, 18,000+ brands and agencies."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Credit plans for individuals, businesses and API users, with a holiday sale of up to 50% off annual plans and a countdown timer.",
+        "keyPoints": [
+          "Standard is shown as $15 struck through to $10 a month with 55 credits.",
+          "Pro is shown as $55 struck through to $33 a month with 280 credits and a 'RECOMMENDED' badge.",
+          "The sale ends Dec 31, 11:59 PM PT and applies to new subscriptions; the first-year price then renews at the regular yearly price.",
+          "A 7-day free generations offer applies to the Ultra plan."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Sale price",
+            "Credits"
+          ],
+          "rows": [
+            [
+              "Standard",
+              "$10 / month billed yearly",
+              "55 credits / month"
+            ],
+            [
+              "Pro",
+              "$33 / month billed yearly",
+              "280 credits / month"
+            ],
+            [
+              "Ultra",
+              "$47 / month billed yearly",
+              "730 credits / month"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "signupPath": "The signup page was not reached in this lite survey. Product pages offer 'GENERATE YOUR FIRST AI AD' with 'No credit card required' beneath it.",
+  "signupEnd": "No signup page was captured. Not reached: account form, first ad.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Paste a product link and get a video ad in under 60 seconds is a clear job.",
+      "step": 3
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "URL to video demo box and sample-link option on the product page; output quality not assessed.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Plan names, sale and regular prices, credits per month and the sale end date are all on the page.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Nav lists many products (Studio, Ad Launcher, Agent, Competitor tracker, MCP) without a clear order.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "An API page lists five capabilities and the nav lists MCP, but docs were not opened.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Capture does not reach signup.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup not reached.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": 2,
+      "evidence": "A live countdown timer sits on the home and pricing pages for a sale that runs to Dec 31, and the strike-through price is shown beside the sale price.",
+      "step": 2
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Home lists 73% ROAS improvement and 28% decrease in cost per lead from named teams; no baselines.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Three tiers across Individual, Business and API tabs, with plan names changing between views.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "A discounted annual lane, a recommended middle tier, a best-value top tier and a 7-day trial on Ultra.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A fast-moving ad generator that sells an agent, a library of models and a credit plan together. The pricing page leans hard on a countdown and a struck-through price.",
+    "pros": [
+      "Plans show the credit count next to the price.",
+      "The sale terms are stated: new subscriptions only, first-year price, then the regular yearly price.",
+      "A 'paste a link' demo makes the job concrete."
+    ],
+    "cons": [
+      "A countdown timer on both the home and pricing pages pushes the buyer to decide.",
+      "The product list in the navigation is long and its entries overlap."
+    ],
+    "howItSells": "Sells speed and the promise that an agent runs the ad cycle for you, then converts with a time-limited discount on annual plans and a trial of the top tier.",
+    "copy": [
+      "State sale terms (who it applies to, what it renews at) on the same page as the price.",
+      "Put the credit count beside the plan price."
+    ],
+    "avoid": [
+      "Countdown timers on a sale that runs for weeks."
+    ],
+    "tactics": [
+      "scarcity",
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What an account asks for.",
+      "Output quality for a small merchant's own product."
+    ],
+    "hypothesis": {
+      "statement": "Ending the countdown timer and stating the sale end date once will keep annual conversion while lifting trust.",
+      "metric": "Annual plan conversion rate",
+      "guardrail": "Refund requests in the first 30 days",
+      "decisionRule": "Ship if the metric rises by the agreed margin over four weeks while the guardrail holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Creatify Max, your AI ad agent, researches, creates, launches and optimizes your ads. You approve every change.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Paste a product link. Creatify pulls your assets, writes the script, and delivers a ready-to-run video ad in under 60 seconds.",
+      "verdict": "plausible",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ]
+}

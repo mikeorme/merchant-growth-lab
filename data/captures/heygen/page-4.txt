@@ -1,0 +1,143 @@
+URL: https://developers.heygen.com/docs/quick-start
+TITLE: Quick Start - HeyGen Documentation
+DESCRIPTION: Generate your first AI video with the HeyGen API in minutes: authenticate, send one request, and get back an MP4.
+
+Documentation Index
+
+Fetch the complete documentation index at: /llms.txt
+
+Use this file to discover all available pages before exploring further.
+
+Skip to main content
+Developer Guide
+API Reference
+MCP
+Skills
+CLI
+Changelog
+Get help
+What you can build
+Start from your own media
+Send a prompt, photo, recording or text straight to the latest HeyGen model. Nothing to set up in HeyGen first.
+Video
+HeyGen Video 1. Prompt or image to video with sound.
+Avatar
+HeyGen Avatar 6. Photo and voice to a talking video.
+Voice
+HeyGen Voice 1. Speech from text or a recording.
+Image
+HeyGen Image 1. One identity, any scene.
+Build on what you set up in HeyGen
+Reuse your avatars, voices, brand kits and templates, referenced by ID.
+Video
+Avatar video, Video Agent, Studio, Templates.
+Avatar and Voice
+Your avatars and voice clones.
+Brand
+Brand kits and glossaries.
+Realtime Video
+Live, conversational avatars.
+Video Translation
+175+ languages with lip-sync.
+Lipsync
+New audio on an existing video.
+Tools
+Music, sound effects, clipping, cleanup.
+Batches
+Up to 100 requests in one call.
+Start with your agent
+Paste this into Claude Code, Codex, or Cursor. It reads the whole API, sets up your key, and makes your first video with you.
+Prompt for your agent
+I want to build with the HeyGen API. Run the commands for me where you can, explain each step in one plain sentence, and when I have to do something myself tell me exactly what and wait for me.
+
+Read these first and follow them exactly:
+- https://developers.heygen.com/llms.txt (index of every guide and endpoint)
+- https://developers.heygen.com/docs/for-ai-agents.md (rules for agents)
+
+Then:
+1. API key. Look for HEYGEN_API_KEY in my environment. If it is missing, send me to https://platform.heygen.com/api-keys to create one and have me export it in my terminal myself. Never ask me to paste the key into this chat. Confirm it works with GET /v3/users/me.
+2. Ask me what I want to make and what I already have, then pick the endpoint by input (the "Choose an endpoint" list in llms.txt):
+   - A talking video from a photo of a person and a script or voice recording: HeyGen Avatar 6, POST /v3/models/avatars, poll GET /v3/models/videos/{video_id}. For a script, first generate the speech with POST /v3/models/audio/tts and pass its audio_url.
+   - A video from a prompt or an image, including cartoon or mascot characters: HeyGen Video, POST /v3/models/videos, poll GET /v3/models/videos/{video_id}
+   - Speech from text: HeyGen Voice, POST /v3/models/audio/tts
+   - One person in a new scene: HeyGen Image, POST /v3/models/images with 1 to 5 identity photos plus a text prompt, one scene reference image, or both
+   - My own avatar, voice clone or template: POST /v3/videos, Video Agent or templates, referenced by ID
+3. Make the first call, poll until it finishes, and give me the result URL.
+
+Your first video
+Get your API key
+Create a key in the API dashboard. Every request below needs it.
+Try it in the Playground
+Fire a real request from your browser before writing any code.
+Base URL https://api.heygen.com · Auth header X-Api-Key: <your-key>
+
+Authenticate
+
+Create a key in the API keys page. For key rotation, see the API Key guide.
+export HEYGEN_API_KEY="your-api-key-here"
+
+Create a video
+
+Call a model directly. Pass public URLs for your photo and recording, or upload them and pass an asset_id.
+HeyGen Avatar 6
+HeyGen Video
+A photo and a voice recording become a talking video. See HeyGen Avatar 6.
+curl -X POST "https://api.heygen.com/v3/models/avatars" \
+  -H "X-Api-Key: $HEYGEN_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "heygen-avatar-6",
+    "reference_images": [{ "type": "url", "url": "https://example.com/photo.jpg" }],
+    "audio": { "type": "url", "url": "https://example.com/speech.wav" }
+  }'
+
+Response
+{ "data": { "video_id": "VIDEO_ID", "status": "pending" } }
+
+Get the result
+
+Both models return their video on GET /v3/models/videos/{video_id}. Poll until status is completed, then download video_url.
+Python
+curl
+import os, time, requests
+
+HEADERS = {"X-Api-Key": os.environ["HEYGEN_API_KEY"]}
+video_id = "VIDEO_ID"  # from the create response
+
+while True:
+    video = requests.get(
+        f"https://api.heygen.com/v3/models/videos/{video_id}",
+        headers=HEADERS,
+    ).json()["data"]
+    if video["status"] in ("completed", "failed", "cancelled"):
+        break
+    time.sleep(10)
+
+print(video.get("video_url") or video.get("failure_message"))
+
+Response (completed)
+{ "data": { "video_id": "VIDEO_ID", "status": "completed", "video_url": "https://resource2.heygen.ai/videos/.../VIDEO.mp4", "duration": 5 } }
+
+Ready to reuse your own avatar or voice? Create an avatar once, then render it by avatar_id with POST /v3/videos.
+Working from an agent or terminal?
+Skip the raw HTTP. Both surfaces wrap the same API.
+MCP Server
+Plug HeyGen into Claude, Cursor, or any MCP-capable agent. It handles the calls for you.
+CLI
+heygen video create, heygen video download. Scriptable from any shell or CI job.
+Build with your stack
+Webhooks
+Authentication
+Usage Limits
+Still calling v1/v2? Those endpoints passed their October 31, 2026 sunset and are being removed. Calls to them may fail intermittently, so move to v3: see the version comparison.
+Troubleshooting
+
+Video status is failed
+
+401 Unauthorized
+
+429 Too Many Requests
+
+400 download_failed
+
+⌘I

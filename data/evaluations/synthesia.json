@@ -1,0 +1,151 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Synthesia sells an AI video platform to companies for training, communications and marketing, not to individual creators. Enterprise proof leads the page.",
+        "keyPoints": [
+          "Homepage headline: 'AI video platform for business', with 'Trusted by over 90% of Fortune 100 companies'.",
+          "One platform covers create, translate, govern, publish and analytics, with 140+ languages for translation.",
+          "Use cases run through training, sales enablement and compliance rather than ads."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A free Basic plan of 500 credits a month, paid individual plans with a monthly or yearly toggle, and a team and enterprise lane. A holiday promotion with a countdown sits above the page.",
+        "keyPoints": [
+          "Basic is $0 a month with 500 credits and a Synthesia watermark.",
+          "Starter shows $19 struck through to $14 a month on a yearly plan, with a 'Save 26%' label.",
+          "Pro shows $89 struck through to $44 a month, with a 'Save 51%' label and a 'LIMITED TIME' badge.",
+          "Banner: 'Get Pro from $19, or Team from $29', with a countdown."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Basic",
+              "$0 per month"
+            ],
+            [
+              "Starter",
+              "$14 per month, $168 billed yearly"
+            ],
+            [
+              "Pro",
+              "$44 per month, $528 billed yearly"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "signupPath": "The signup page was not captured in this survey; the home page offers 'Get started for free' and 'Book demo' side by side.",
+  "signupEnd": "No signup page captured. Not reached: account form, first video.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Marketing page contrasts 'Days or weeks to produce a single marketing video' with 'Script to published video in minutes, not weeks'.",
+      "step": 4
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product page describes avatars, dubbing, voices and an assistant, with case-story videos; no logged-out trial of the editor was seen.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Plan prices are shown with credits, but monthly and yearly prices differ and the headline banner prices ('from $19') do not match the plan cards.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Nav lists more than twenty products and use cases from avatars to survey sessions.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Nav lists API documentation for interactive avatars, dubbing, the video assistant and MCP.",
+      "step": 1
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Fortune 100 claim, 2,000+ reviews and case stories with named outcomes such as 'We saved $56K and hit 100+ custom videos.'",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Countdown timer and struck-through prices on the pricing page.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free tier with watermark, entry plan, discounted yearly Pro and a team and enterprise lane.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A business-video platform that sells to training and communications teams with enterprise logos and a free watermarked plan, and uses a holiday countdown to push yearly plans.",
+    "pros": [
+      "The free plan is a real entry offer: 500 credits a month, watermarked.",
+      "Marketing page frames the sale as before and after, with concrete contrasts.",
+      "API documentation is linked for several products."
+    ],
+    "cons": [
+      "Banner price ('from $19') and the card prices ($14, $44) are different numbers on one page.",
+      "Many products and use cases in the navigation."
+    ],
+    "howItSells": "Sells safety through scale (Fortune 100) and savings (up to 90% of time and cost), then moves a buyer from free to yearly with a limited-time discount.",
+    "copy": [
+      "A watermark as the price of the free plan.",
+      "Before and after table in the buyer's own terms."
+    ],
+    "avoid": [
+      "A banner price that is not the price on any plan card."
+    ],
+    "tactics": [
+      "authority",
+      "scarcity",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What signup asks for.",
+      "How credits convert to minutes of video."
+    ],
+    "hypothesis": {
+      "statement": "Making the banner price match a plan card price will raise Starter checkout starts.",
+      "metric": "Pricing page to checkout-start rate",
+      "guardrail": "Support tickets about price differences",
+      "decisionRule": "Ship if the metric rises by the agreed margin over four weeks while the guardrail holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Trusted by over 90% of Fortune 100 companies",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Save up to 90% of time and cost on video production.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

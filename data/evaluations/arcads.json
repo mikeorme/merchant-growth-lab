@@ -1,0 +1,110 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Arcads sells AI actors that read a script into a UGC-style video ad, aimed at performance marketers, D2C brands and app studios.",
+        "keyPoints": [
+          "Homepage headline: 'Create winning ads with AI', with a library of 1,000+ AI actors.",
+          "Landing pages are organised by ad channel (Facebook, TikTok) and by industry (e-commerce, SaaS, real estate, law firm).",
+          "A newly announced 'Create Workflow' canvas brings tools and ad workflows into one place for a team."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Login or Sign up' opens app.arcads.ai/login, a welcome screen reading '3-day free trial included. Cancel anytime.' with Google and Apple buttons and an email 'Continue' button, plus a consent line for the terms and privacy policy. It is a combined login and signup. Nothing was entered, and pricing was not on a captured page.",
+  "signupEnd": "Button 'Login or Sign up' led to a welcome screen with Google, Apple and email options and a 3-day free trial line. Not reached: account creation, trial terms, pricing.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Feature pages state the job: turn a written script into a UGC-style video ad for TikTok, Meta and YouTube.",
+      "step": 2
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Pages describe a four-step flow; feature names are listed but output was not tested.",
+      "step": 2
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "No pricing page was found in the surveyed navigation; the only price-like statement is a free trial.",
+      "step": 1
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Fourteen product and generator pages in the nav, many near duplicates of the same tool for different ad networks.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "An AI Video API is listed in the nav but not opened.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click to a login with Google, Apple or email; no card shown.",
+      "step": 5
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Claims 'Used by millions of the best marketers' with sample ad cards showing views and revenue numbers.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "Sample ads show 'REVENUES GENERATED $16K +195%' for named apps without method or source.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "A narrow, clearly-pitched ad tool that builds many search-friendly landing pages, one per channel and industry, and hides its price until after signup.",
+    "pros": [
+      "Each landing page repeats a short four-step how-it-works for one ad type.",
+      "The login page puts the free trial terms ahead of the buttons.",
+      "Industry pages let a buyer see their own market."
+    ],
+    "cons": [
+      "No pricing in the surveyed navigation.",
+      "Revenue figures on sample ads have no source."
+    ],
+    "howItSells": "Sells a cheap replacement for hiring creators, then moves the buyer to a trial through repeated 'Create Your AI Ad' buttons.",
+    "copy": [
+      "One landing page per channel and industry with the same simple steps.",
+      "State the trial length at the signup step."
+    ],
+    "avoid": [
+      "Showing revenue numbers on sample ads with no source.",
+      "Leaving price out of the navigation."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Price per video or plan.",
+      "What the trial requires, such as a card."
+    ],
+    "hypothesis": {
+      "statement": "Adding a public pricing page to the main navigation will raise trial starts from visitors who now leave without a price.",
+      "metric": "Landing-page to trial-start rate",
+      "guardrail": "Trial-to-paid conversion",
+      "decisionRule": "Ship if the metric rises by the agreed margin over four weeks while the guardrail holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Create winning ads with AI",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Used by millions of the best marketers",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

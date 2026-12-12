@@ -1,0 +1,168 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Claid sells AI product and fashion photography as a web studio for small sellers and as an API for marketplaces, with one toolset behind both.",
+        "keyPoints": [
+          "Homepage promise: 'AI product and fashion photos that actually look real'.",
+          "The same tools appear as a web editor and as APIs, and the product page says 'Need to run this at scale? The same tools are available as an API'.",
+          "Scale claims on the home page: 10k+ customers, 200M+ images edited, 8+ years building AI."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Credit-based web plans from free to $35 a month, with a separate API price page and a monthly or yearly toggle.",
+        "keyPoints": [
+          "Free: 50 credits and 50 API credits to explore the API.",
+          "Essentials is $9 a month for 500 credits; Pro is $35 a month for 2,000 credits and is badged 'Most Popular'.",
+          "A yearly toggle shows 'Save $120'; volume discounts are mentioned for larger users."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Credits"
+          ],
+          "rows": [
+            [
+              "Free",
+              "Free trial",
+              "50 credits"
+            ],
+            [
+              "Essentials",
+              "$9 / month",
+              "500 credits"
+            ],
+            [
+              "Pro",
+              "$35 / month",
+              "2,000 credits"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "signupPath": "'Get started for free' opens claid.ai/signup, a real account form headed 'Create your account': Google sign-in, email and a password with three stated rules, a 'Create account' button, and a line agreeing to the Privacy Policy and Terms. There is also an opt-in line for news and discounts. Nothing was entered.",
+  "signupEnd": "Button 'Get started for free' led to a real account form asking for email and password, with Google as an alternative and a terms consent line. Not reached: first image, credit use.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Photoshoot, fashion model, background and upscale tools each name a seller job.",
+      "step": 3
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product page explains each tool; real output was not tested logged out.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three web plans with prices and credit counts, plus a separate API price page.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Nine tools listed on the product page, each with a short job statement.",
+      "step": 3
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Eleven named APIs, API workflows with chaining and batch jobs, a Zapier integration in the nav and documentation link.",
+      "step": 5
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Capture ends at the account form.",
+      "step": null
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "One click to a form that asks for email and a password that meets three rules; Google is the shortcut.",
+      "step": 6
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Named case studies with specific figures: Mixam 78% fewer quality-related complaints, Kasta 3x faster processing.",
+      "step": 5
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Headline names the output (photos that look real) and lists the tools in one line.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Case study figures are named and specific; the home page testimonial says 'saved 42% of time on editing' with no method.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Credits work on any operation, which keeps three plans simple across many tools.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free trial credits, a $9 entry plan, a popular Pro plan, volume discounts and an API lane.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Image tools for listings and catalogues, consistent fashion models across a catalogue; no storefront tools.",
+      "step": 3
+    }
+  },
+  "read": {
+    "summary": "One credit currency across a wide set of image tools, sold to small sellers on the web and to marketplaces through an API. The proof is strongest on the API side.",
+    "pros": [
+      "Credits work on any operation, so plan choice does not depend on which tool you use.",
+      "The API page leads with named customer outcomes rather than adjectives.",
+      "A free tier with API credits lets a developer test without talking to anyone."
+    ],
+    "cons": [
+      "The home page testimonials use round figures with no method behind them.",
+      "Credit cost per operation is not on the price page text, so the real allowance is hard to compute."
+    ],
+    "howItSells": "Sells a studio replacement for a small seller and a workflow engine for a marketplace, from one set of tools. The ladder runs from free credits to $9 to $35 to volume pricing.",
+    "copy": [
+      "One credit currency that works on every tool.",
+      "Case study figures with the customer's size next to them."
+    ],
+    "avoid": [
+      "Testimonial percentages with no baseline."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "How many credits each operation costs.",
+      "Quality of output compared with Photoroom, which the signup footer names."
+    ],
+    "hypothesis": {
+      "statement": "Showing credits used per operation beside each plan will raise Essentials-to-Pro upgrades.",
+      "metric": "Essentials-to-Pro upgrade rate within 30 days",
+      "guardrail": "Support tickets about credit use",
+      "decisionRule": "Ship if the metric rises by the agreed margin over four weeks while the guardrail holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "AI product and fashion photos that actually look real",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Need to run this at scale? The same tools are available as an API, with custom workflows for teams that need more.",
+      "verdict": "proven",
+      "step": 3,
+      "evidenceStep": 4
+    }
+  ]
+}

@@ -1,0 +1,998 @@
+{
+  "id": "heygen",
+  "name": "HeyGen",
+  "category": "ai-marketing",
+  "url": "https://www.heygen.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-12",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://auth.heygen.com/",
+    "clicks": 1,
+    "from": "home",
+    "fields": [],
+    "alternatives": [
+      "Sign in with Apple"
+    ],
+    "submit": [],
+    "consent": [
+      "Skip to main content English Sign in with Google Sign in with Apple Use email · Use SSO Terms of Service· Privacy Policy· Your Privacy Choices",
+      "Sign in with Google Sign in with Apple Use email · Use SSO Terms of Service· Privacy Policy· Your Privacy Choices",
+      "Sign in with Google Sign in with Apple Use email · Use SSO Terms of Service· Privacy Policy· Your Privacy Choices"
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "HeyGen: Create AI Videos with Your Personal Avatar",
+      "url": "https://www.heygen.com/",
+      "screenshot": "shots/heygen/step-1.webp",
+      "textFile": "data/captures/heygen/page-1.txt",
+      "elapsedMs": 10565,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: AI videos starring you, made in minutes",
+        "h2: The most lifelike avatars in AI video",
+        "h3: Character consistency",
+        "h3: Trained on your behavior",
+        "h3: Multiple angles",
+        "h3: Accurate lip-sync",
+        "h3: Voice-synced emotion",
+        "h2: Avatar 6: Talking Avatars That Are More Like You",
+        "h2: From idea to finished video with just a prompt",
+        "h3: Fully editable",
+        "h3: Visuals that connect",
+        "h3: Lifelike A-roll",
+        "h2: All your creative needs in one environment",
+        "h3: Script-driven control",
+        "h3: Studio-grade realism",
+        "h3: Team-ready workflow",
+        "h2: Break language barriers in one click",
+        "h3: Effortless translation",
+        "h3: Perfect lip-sync",
+        "h3: Built for global scale",
+        "h2: Powerful AI tools for any creator",
+        "h3: Text to Video",
+        "h3: Image to Video",
+        "h3: Audio to Video",
+        "h3: AI Video Generator",
+        "h3: AI Avatars",
+        "h3: PPT/PDF to Video",
+        "h2: Built on verification, grounded in trust",
+        "h3: Verified identity, every avatar",
+        "h3: Moderation that holds up",
+        "h3: Security, stress-tested",
+        "h2: What's new at HeyGen",
+        "h3: Avatar 6, our smartest, most powerful model yet",
+        "h3: HeyGen doubles to $200M ARR in eight months",
+        "h3: Meet HyperFrames, a new way of prompting",
+        "h3: Introducing HeyGen for Developers",
+        "h3: Seedance 2.0 is now inside HeyGen",
+        "h2: HeyGen Community",
+        "h2: Powering ambitious teams worldwide",
+        "h3: How to create an AI video of yourself?"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Get started for free",
+        "Explore Avatar 6 : Multiple angles →",
+        "Explore Avatar 6 : Accurate lip-sync →",
+        "Explore Video Agent : Fully editable →",
+        "Explore Video Agent : Lifelike A-roll →",
+        "Explore Tool : Text to Video →",
+        "Explore Tool : Image to Video →",
+        "Explore Tool : Audio to Video →",
+        "Explore Tool : AI Video Generator →",
+        "Explore Tool : AI Avatars →",
+        "Explore Tool : PPT/PDF to Video →",
+        "Learn more",
+        "Contact Sales"
+      ],
+      "prices": [
+        "most realistic on G2 1,000+ reviews. Trusted by 85% of the Fortune 100 Get started for free HeyGen R",
+        "most realistic on G2 1,000+ reviews. Trusted by 85% of the Fortune 100 Get started for free AI Studi",
+        "most realistic on G2 1,000+ reviews. Trusted by 85% of the Fortune 100 Get started for free Video Tr",
+        "most realistic on G2 1,000+ reviews. Trusted by 85% of the Fortune 100 Get started for free AI Tools",
+        "ns. Learn more → June 25, 2026 HeyGen doubles to $200M ARR in eight months More than 30 million users,",
+        "stomers across 196 countries, and adoption across 85% of the Fortune 100 signal the rise of identity-fi",
+        "was watched video time, which increased by about 40%. And then we also saw completion rates go up by 2",
+        "%. And then we also saw completion rates go up by 25%. This showed us that, you know, it's not just del",
+        "n fit well with your product or your experience. 40% increase in video watch time 25% boost in course",
+        "our experience. 40% increase in video watch time 25% boost in course completion rates \"This space mov"
+      ],
+      "description": "Be your best self, every time. Create clear, confident AI videos with your Personal Avatar—your face and voice, without filming every video. Try it free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "ABC Solar Display",
+            "body": "TT Norms Pro",
+            "distinct": [
+              "TT Norms Pro",
+              "ABC Solar Display"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 16,
+          "bodyLineHeight": "25.2px",
+          "backgrounds": [
+            "#ffffff",
+            "#dff8ff",
+            "#fafafa",
+            "#f2f2f2"
+          ],
+          "accents": [
+            "#00c3ff",
+            "#033337"
+          ],
+          "textColor": "#171717",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 40,
+          "images": 118,
+          "videos": 14,
+          "svgs": 34,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 18738,
+          "domNodes": 1533,
+          "domContentLoadedMs": 324,
+          "loadMs": 1014
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 109
+        }
+      },
+      "mobileScreenshot": "shots/heygen/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing Plans for Creators and Marketers | HeyGen",
+      "url": "https://www.heygen.com/pricing",
+      "screenshot": "shots/heygen/step-2.webp",
+      "textFile": "data/captures/heygen/page-2.txt",
+      "elapsedMs": 17515,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Flexible pricing plans for every creator and team",
+        "h3: Creator",
+        "h2: Compare pricing plans and features",
+        "h2: Pricing FAQs",
+        "h3: How can I test HeyGen?",
+        "h3: How much does HeyGen cost?",
+        "h3: What are credits?",
+        "h3: Do credits roll over?",
+        "h3: How can I get more credits?",
+        "h3: What's the difference between Pro plan tiers?",
+        "h3: What is the difference between a monthly & yearly subscription?",
+        "h3: Can I switch or cancel my plan at any time?",
+        "h3: What happens when I cancel my subscription?",
+        "h2: What customers are saying about us",
+        "h3: “Great support and quality”",
+        "h3: “Revolutionary technology”",
+        "h3: “Lifelike avatars, simple UI”",
+        "h3: “Versatile and intuitive”",
+        "h3: “No camera needed!”",
+        "h3: “Perfect for global audience”",
+        "h3: “Remarkable video creations”",
+        "h3: “Great for entrepreneurs”",
+        "h2: Start creating videos with AI",
+        "h3: PRICING",
+        "h3: PRODUCTS",
+        "h3: MODELS",
+        "h3: INDUSTRY",
+        "h3: RESOURCES",
+        "h3: ENTERPRISE",
+        "h3: COMPANY"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Get started , Free",
+        "Yearly2 months free",
+        "Get started , Creator",
+        "Get started , Pro",
+        "Explore API pricing →",
+        "Get started , Free, comparison table",
+        "Get started , Creator, comparison table",
+        "Get started , Pro, comparison table",
+        "Book a meeting",
+        "Contact Sales"
+      ],
+      "prices": [
+        "than ever. For Individuals For Businesses Free $0/mo For trying it out Get started , Free Explore AI",
+        "0+ languages Monthly Yearly2 months free Creator $29 / mo For publishing video Get started , Creator Acce",
+        "nth Monthly Yearly2 months free Pro Most Popular $49 / mo For high volume, best quality creations Get sta",
+        "e Clone Highest-fidelity clone of your own voice, $29/mo Free Access to Seedance 2.5 The leading video mod",
+        "atures. For solo creators, the Creator plan costs $29/month (or $24/month if you pay annually). For advanced",
+        "lo creators, the Creator plan costs $29/month (or $24/month if you pay annually). For advanced individuals, P",
+        "nnually). For advanced individuals, Pro starts at $49/month and scales up to tiers with more credits per mont",
+        "o create and collaborate, the Business plan costs $149/month plus $20/seat/month. What are credits? Credits",
+        "laborate, the Business plan costs $149/month plus $20/seat/month. What are credits? Credits are HeyGen's s",
+        "ion changes. Tiers range from 1,000 credits/mo at $49 to 100,000 credits/mo at $4,300. You can switch t",
+        "1,000 credits/mo at $49 to 100,000 credits/mo at $4,300. You can switch tiers anytime. What is the diffe"
+      ],
+      "description": "Discover flexible pricing plans for creators and marketers using HeyGen's AI video generator, AI video maker, and more. Start for free at $0/mo with unlimited capabilities. Join over 100,000 businesses today!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "ABC Solar Display",
+            "body": "TT Norms Pro",
+            "distinct": [
+              "TT Norms Pro",
+              "ABC Solar Display"
+            ]
+          },
+          "h1Px": 80,
+          "bodyPx": 16,
+          "bodyLineHeight": "25.2px",
+          "backgrounds": [
+            "#ffffff",
+            "#f8f8f8",
+            "#d9d9d9",
+            "#00c3ff"
+          ],
+          "accents": [
+            "#00c3ff",
+            "#033337"
+          ],
+          "textColor": "#171717",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 40,
+          "images": 55,
+          "videos": 0,
+          "svgs": 531,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11130,
+          "domNodes": 4700,
+          "domContentLoadedMs": 214,
+          "loadMs": 338
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 4,
+          "badges": [
+            "Most Popular",
+            "Free",
+            "Add-on"
+          ],
+          "billingToggles": [
+            "Monthly",
+            "Yearly2 months free",
+            "Monthly",
+            "Yearly2 months free"
+          ],
+          "tables": 2,
+          "promos": [],
+          "links": 77
+        }
+      },
+      "mobileScreenshot": "shots/heygen/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "AI Video Solutions for Marketing | HeyGen",
+      "url": "https://www.heygen.com/marketing",
+      "screenshot": "shots/heygen/step-3.webp",
+      "textFile": "data/captures/heygen/page-3.txt",
+      "elapsedMs": 25629,
+      "clicks": 0,
+      "via": "nav: Marketing",
+      "headings": [
+        "h1: Market in your voice without filming every video.",
+        "h2: What are you marketing this week?",
+        "h3: A short, hook-driven ad for the feeds your customers scroll",
+        "h2: What an expert explainer looks like",
+        "h3: One tip your customers can use today",
+        "h2: Results from people doing their own marketing",
+        "h3: Tomorrow.io",
+        "h3: trivago",
+        "h2: From brief to video, without a production cycle",
+        "h3: Brief the job",
+        "h3: Shape it to your brand",
+        "h3: Publish everywhere",
+        "h2: Before you brief your first video",
+        "h3: Will the videos actually look on brand?",
+        "h3: Can we localize campaigns without reshoots?",
+        "h3: Do we need studio time or on-camera talent?",
+        "h3: What happens when I click Create?",
+        "h3: How do marketing teams work together in HeyGen?",
+        "h2: Start with an idea. Finish with a video in your voice.",
+        "h3: PRICING",
+        "h3: PRODUCTS",
+        "h3: MODELS",
+        "h3: INDUSTRY",
+        "h3: RESOURCES",
+        "h3: ENTERPRISE",
+        "h3: COMPANY"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Start with this one",
+        "Start with this one : Expert explainer",
+        "Start a marketing video",
+        "Contact Sales"
+      ],
+      "prices": [
+        "or event Testimonial Explainer About Spring sale: 20% off everything through Sunday Unbox the new arriv"
+      ],
+      "description": "Discover HeyGen's AI video solutions for marketers. Create engaging, personalized, and scalable videos that elevate your campaigns.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "ABC Solar Display",
+            "body": "TT Norms Pro",
+            "distinct": [
+              "TT Norms Pro",
+              "ABC Solar Display"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#fbfaf9",
+            "#000000",
+            "#f2f2f2"
+          ],
+          "accents": [
+            "#00c3ff",
+            "#033337"
+          ],
+          "textColor": "#1a1a1a",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 40,
+          "images": 19,
+          "videos": 0,
+          "svgs": 19,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8058,
+          "domNodes": 832,
+          "domContentLoadedMs": 353,
+          "loadMs": 404
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Spring sale: 20% off everything through Sunday"
+          ],
+          "links": 79
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Quick Start - HeyGen Documentation",
+      "url": "https://developers.heygen.com/docs/quick-start",
+      "screenshot": "shots/heygen/step-4.webp",
+      "textFile": "data/captures/heygen/page-4.txt",
+      "elapsedMs": 31914,
+      "clicks": 0,
+      "via": "nav: API",
+      "headings": [
+        "h2: Documentation Index",
+        "h3: Get started",
+        "h3: Video",
+        "h3: Avatar",
+        "h3: Voice",
+        "h3: Audio",
+        "h3: Image",
+        "h3: Decision",
+        "h3: Video editing",
+        "h3: Brand",
+        "h3: Platform",
+        "h1: Quick Start",
+        "h2: What you can build",
+        "h3: Start from your own media",
+        "h2: Video",
+        "h2: Avatar",
+        "h2: Voice",
+        "h2: Image",
+        "h3: Build on what you set up in HeyGen",
+        "h2: Video",
+        "h2: Avatar and Voice",
+        "h2: Brand",
+        "h2: Realtime Video",
+        "h2: Video Translation",
+        "h2: Lipsync",
+        "h2: Tools",
+        "h2: Batches",
+        "h2: Start with your agent",
+        "h2: Your first video",
+        "h2: Get your API key",
+        "h2: Try it in the Playground",
+        "h2: Working from an agent or terminal?",
+        "h2: MCP Server",
+        "h2: Build with your stack",
+        "h2: Webhooks",
+        "h2: Authentication",
+        "h2: Usage Limits",
+        "h2: Troubleshooting",
+        "h2: On this page"
+      ],
+      "ctas": [
+        "Quick start",
+        "Get Started",
+        "Try playground",
+        "Start from your own media",
+        "Start with your agent"
+      ],
+      "prices": [],
+      "description": "Generate your first AI video with the HeyGen API in minutes: authenticate, send one request, and get back an MP4.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "ABC Solar Display",
+            "body": "TT Norms Pro",
+            "distinct": [
+              "ABC Solar Display",
+              "TT Norms Pro"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f2f8fa",
+            "#eff6ff",
+            "#fafafa"
+          ],
+          "accents": [
+            "#030712"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 19,
+          "videos": 1,
+          "svgs": 132,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7294,
+          "domNodes": 1591,
+          "domContentLoadedMs": 985,
+          "loadMs": 2664
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 62
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "signup",
+      "title": "HeyGen - Login",
+      "url": "https://auth.heygen.com/",
+      "screenshot": "shots/heygen/step-5.webp",
+      "textFile": "data/captures/heygen/page-5.txt",
+      "elapsedMs": 10349,
+      "clicks": 1,
+      "via": "click: \"Get started for free\"",
+      "headings": [],
+      "ctas": [],
+      "prices": [],
+      "description": "Sign in to HeyGen",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "TT Norms Pro",
+            "distinct": [
+              "TT Norms Pro"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#f7f8fa",
+            "#ffffff",
+            "#232833"
+          ],
+          "accents": [],
+          "textColor": "#4e5666",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 4,
+          "videos": 0,
+          "svgs": 10,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 181,
+          "domContentLoadedMs": 596,
+          "loadMs": 937
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 3
+        }
+      },
+      "form": {
+        "fields": [],
+        "alternatives": [
+          "Sign in with Apple"
+        ],
+        "submit": [],
+        "consent": [
+          "Skip to main content English Sign in with Google Sign in with Apple Use email · Use SSO Terms of Service· Privacy Policy· Your Privacy Choices",
+          "Sign in with Google Sign in with Apple Use email · Use SSO Terms of Service· Privacy Policy· Your Privacy Choices",
+          "Sign in with Google Sign in with Apple Use email · Use SSO Terms of Service· Privacy Policy· Your Privacy Choices"
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Enterprise",
+      "href": "https://www.heygen.com/enterprise",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "MCP",
+      "href": "https://www.heygen.com/model-context-protocol",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Research",
+      "href": "https://www.heygen.com/research",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.heygen.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Book a demo",
+      "href": "https://www.heygen.com/contact-us/sales",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "API Pricing",
+      "href": "https://app.heygen.com/developers/api?modal=pricing",
+      "area": "footer",
+      "kind": "pricing"
+    },
+    {
+      "label": "Video Avatar",
+      "href": "https://www.heygen.com/avatars/ai-video-avatar",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Talking Photo AI",
+      "href": "https://www.heygen.com/avatars/ai-photo-avatar",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "API",
+      "href": "https://developers.heygen.com/docs/quick-start",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Video Translator",
+      "href": "https://www.heygen.com/translate",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Localization",
+      "href": "https://www.heygen.com/localization",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Video Generator",
+      "href": "https://www.heygen.com/tool/ai-video-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Avatar Generator",
+      "href": "https://www.heygen.com/avatars",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Voice Cloning",
+      "href": "https://www.heygen.com/tool/ai-voice-cloning",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Podcast Generator",
+      "href": "https://www.heygen.com/tool/ai-podcast-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Text to Video",
+      "href": "https://www.heygen.com/tool/text-to-video",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Image to Video",
+      "href": "https://www.heygen.com/tool/image-to-video",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Audio to Video",
+      "href": "https://www.heygen.com/tool/audio-to-video-converter",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Lip Sync AI",
+      "href": "https://www.heygen.com/tool/create-ai-lip-sync-videos",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Tools",
+      "href": "https://www.heygen.com/tool",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Dubbing",
+      "href": "https://www.heygen.com/translate/ai-dubbing",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "HeyGen Avatar 6",
+      "href": "https://www.heygen.com/models/heygen-avatar-6",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "HeyGen Video 1",
+      "href": "https://www.heygen.com/models/heygen-video-1",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "HeyGen Voice 1",
+      "href": "https://www.heygen.com/models/heygen-voice-1",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://www.heygen.com/agencies",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "E-Learning",
+      "href": "https://www.heygen.com/use-cases/learning-courses",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketing",
+      "href": "https://www.heygen.com/marketing",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Learning & Development",
+      "href": "https://www.heygen.com/learning-and-development",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Sales Outreach",
+      "href": "https://www.heygen.com/use-cases/sales-outreach",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.heygen.com/blog",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Customers Stories",
+      "href": "https://www.heygen.com/customer-stories",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "Affiliate Program",
+      "href": "https://www.heygen.com/geniverse/affiliate-program",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://www.heygen.com/events",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://help.heygen.com/en/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Community",
+      "href": "https://community.heygen.com/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "How To Guides",
+      "href": "https://community.heygen.com/public/content",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "FAQ",
+      "href": "https://www.heygen.com/faq",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Glossary",
+      "href": "https://www.heygen.com/ai-glossary",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "About Us",
+      "href": "https://www.heygen.com/about",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.heygen.com/careers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Alternatives",
+      "href": "https://www.heygen.com/alternatives",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Security Portal",
+      "href": "https://www.heygen.com/security",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Trust & Safety",
+      "href": "https://www.heygen.com/trust-and-safety",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Moderation Policy",
+      "href": "https://www.heygen.com/moderation-policy",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "GDPR Compliance",
+      "href": "https://www.heygen.com/enterprise/compliance",
+      "area": "footer",
+      "kind": "solutions"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "analytics.tiktok.com",
+      "websdk.appsflyersdk.com",
+      "connect.facebook.net",
+      "static.ads-twitter.com",
+      "bzrcdn.openai.com",
+      "d34r8q7sht0t9k.cloudfront.net",
+      "snap.licdn.com",
+      "www.heygen.com",
+      "www.googletagmanager.com",
+      "www.redditstatic.com",
+      "assets.apollo.io",
+      "analytics.ahrefs.com",
+      "tracking-api.g2.com",
+      "d-code.liadm.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.heygen.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "HeyGen sells AI avatar video to individuals and businesses, with a personal-avatar angle ('starring you') and a marketing page aimed at small teams.",
+        "keyPoints": [
+          "Homepage headline: 'AI videos starring you, made in minutes'.",
+          "Social proof: G2 rating of 4.8 / 5 from 1,000+ reviews and 'Forbes AI 50 Company'.",
+          "The marketing page asks 'What are you marketing this week?' and offers jobs such as ads, launches, offers and testimonials."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Individual plans from free to $49 a month with a yearly toggle, an add-on for voice cloning, and a separate lane for businesses and the API.",
+        "keyPoints": [
+          "Free: 3 videos a month, watermarked, up to 1 minute each.",
+          "Creator is $29 a month, or $24 a month paid annually; Pro starts at $49 a month and is badged 'Most Popular'.",
+          "The yearly toggle is labelled '2 months free'.",
+          "A Voice Clone add-on is $29 a month."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Free",
+              "$0 per month"
+            ],
+            [
+              "Creator",
+              "$29 per month"
+            ],
+            [
+              "Pro",
+              "from $49 per month"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "signupPath": "'Get started for free' opens auth.heygen.com, a sign-in page with Google, Apple, email and SSO options and links to terms and privacy. There is no password form or plan choice on that page. Nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Marketing page lists post targets (TikTok & Reels, LinkedIn, YouTube) and video jobs (ads, launch, offer, testimonial).",
+      "step": 3
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Interactive card on the marketing page drafts an ad around an offer; it asks to sign up before rendering.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Plan prices, monthly and yearly toggle, add-on price and FAQ on credits and rollover.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Nav has about fifteen product pages for the same avatar engine.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 5,
+      "evidence": "Developer docs with API reference, MCP, skills, CLI and changelog, plus a documentation index in llms.txt.",
+      "step": 4
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click from home to Google, Apple, email or SSO sign-in; no card on the page.",
+      "step": 5
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "G2 and Forbes badges and an ARR news item; claims are unsourced on the page.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Watermarked free tier, $29 Creator, $49 Pro with higher tiers, yearly discount and a paid add-on.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A mature avatar-video product with a clear free-to-paid ladder and an unusually complete developer surface. The marketing page is the part to copy for small sellers.",
+    "pros": [
+      "Free plan limits are stated plainly: 3 videos, watermarked, 1 minute each.",
+      "Developer docs publish a documentation index for agents.",
+      "Marketing page starts from the seller's job, not the technology."
+    ],
+    "cons": [
+      "The home page leads with the avatar model, not the seller's goal.",
+      "Pricing has several overlapping lanes (individual, business, API)."
+    ],
+    "howItSells": "Sells identity ('starring you') and proof, then converts through a free watermarked plan and a most-popular middle tier.",
+    "copy": [
+      "A first-screen question that names the seller's job.",
+      "A free plan whose limits are stated in plain numbers."
+    ],
+    "avoid": [
+      "Several price lanes for one engine, without a single page that shows them side by side."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What a credit buys in finished video.",
+      "Business plan prices."
+    ],
+    "hypothesis": {
+      "statement": "Opening the marketing page's ad draft card to guests before sign-in will raise signup rate from small sellers.",
+      "metric": "Marketing page visit to account-created rate",
+      "guardrail": "Spam and abuse reports",
+      "decisionRule": "Ship if the metric rises by the agreed margin over four weeks while the guardrail holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "AI videos starring you, made in minutes",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Market in your voice without filming every video.",
+      "verdict": "plausible",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

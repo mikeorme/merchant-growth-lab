@@ -1,0 +1,1282 @@
+{
+  "id": "claid-ai",
+  "name": "Claid.ai",
+  "category": "ai-marketing",
+  "url": "https://claid.ai",
+  "flow": "site survey",
+  "capturedAt": "2026-12-12",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://claid.ai/signup",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "Email"
+      },
+      {
+        "type": "password",
+        "label": "Password"
+      }
+    ],
+    "alternatives": [
+      "Continue with Google"
+    ],
+    "submit": [
+      "Continue with Google",
+      "Create account"
+    ],
+    "consent": [
+      "Signing up for a Claid.ai account means you agree to the Privacy Policy and Terms and Conditions."
+    ],
+    "pageHeightPx": 1920,
+    "passwordAsked": true
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Page 1",
+      "url": "https://claid.ai/",
+      "screenshot": "shots/claid-ai/step-1.webp",
+      "textFile": "data/captures/claid-ai/page-1.txt",
+      "elapsedMs": 7239,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h2: AI product and fashion photos that actually look real",
+        "h2: Your all-in-one AI photo studio",
+        "h3: AI Photoshoot",
+        "h3: AI Fashion Models",
+        "h3: AI videos",
+        "h3: Remove background",
+        "h3: Upscale",
+        "h3: Fix light & colors",
+        "h2: Photography suite specifically trained to elevate your products",
+        "h2: 10k+ customers 200M+ images edited 8+ years building AI",
+        "h2: Companies love Claid API",
+        "h3: “We saved 42% of time on editing and 28% on managing sellers 🤩 ”",
+        "h3: Improve conversions with polished product shots",
+        "h3: Onboard sellers faster with 80% reduction in editing costs",
+        "h3: Instantly edit thousands of images in brand style",
+        "h3: Turn plain product photos into beautiful visual assets with AI",
+        "h2: Still not sure? Just try it already. It’s free",
+        "h3: Company",
+        "h3: Industries",
+        "h3: Product",
+        "h3: Tools and services",
+        "h3: Community",
+        "h3: Legal"
+      ],
+      "ctas": [
+        "Get started for free",
+        "Start creating free",
+        "Test for free",
+        "Try Claid AI",
+        "Product demo",
+        "Virtual try-on for your clothes",
+        "AI lookbook production"
+      ],
+      "prices": [
+        "rs building AI Companies love Claid API “We saved 42% of time on editing and 28% on managing sellers 🤩",
+        "ve Claid API “We saved 42% of time on editing and 28% on managing sellers 🤩 ” Read more Claid has be",
+        "ease the number of restaurants on our platform by 33% Alain Abud Ops Manager at Rappi Using Claid AP",
+        "ers. Check our APIs Onboard sellers faster with 80% reduction in editing costs Our AI automatically"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Arial"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#14161b",
+            "#fafbfc",
+            "#222f31"
+          ],
+          "accents": [
+            "#14161b",
+            "#5b58fb"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 40,
+          "images": 96,
+          "videos": 6,
+          "svgs": 61,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11173,
+          "domNodes": 1155,
+          "domContentLoadedMs": 2018,
+          "loadMs": 5306
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 110
+        }
+      },
+      "mobileScreenshot": "shots/claid-ai/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Page 2",
+      "url": "https://claid.ai/pricing",
+      "screenshot": "shots/claid-ai/step-2.webp",
+      "textFile": "data/captures/claid-ai/page-2.txt",
+      "elapsedMs": 13218,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: AI product photography suite you will love",
+        "h2: Try before you buy",
+        "h3: Unlock Maximum Value",
+        "h2: Automate your image workflows with Claid API",
+        "h3: Company",
+        "h3: Industries",
+        "h3: Product",
+        "h3: Tools and services",
+        "h3: Community",
+        "h3: Legal"
+      ],
+      "ctas": [
+        "Get started for free",
+        "Sign up for free",
+        "Contact us",
+        "Start a free trial",
+        "Explore plans",
+        "Product demo",
+        "Virtual try-on for your clothes",
+        "AI lookbook production"
+      ],
+      "prices": [
+        "ans API pricing Billed monthly Billed yearly Save $120 Free trial Explore the product’s capabilities Fre",
+        "ntials Perfect for simple editing and generations $9 / month 500 credits to use on any operation A powerful to",
+        "Pro Ideal for advanced editing and customizations $35 / month 2,000 credits to use on any operation Full access"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Arial"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#fafbfc",
+            "#f3f4f7",
+            "#c5c6ff"
+          ],
+          "accents": [
+            "#14161b"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 40,
+          "images": 5,
+          "videos": 0,
+          "svgs": 71,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5461,
+          "domNodes": 1155,
+          "domContentLoadedMs": 598,
+          "loadMs": 980
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 2,
+          "badges": [
+            "Free",
+            "Most Popular"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Generate, enhance, and edit product images with ease. Explore key features with a Free trial!",
+            "Start a free trial",
+            "Volume discounts"
+          ],
+          "links": 99
+        }
+      },
+      "mobileScreenshot": "shots/claid-ai/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Page 3",
+      "url": "https://claid.ai/photo-editor",
+      "screenshot": "shots/claid-ai/step-3.webp",
+      "textFile": "data/captures/claid-ai/page-3.txt",
+      "elapsedMs": 20847,
+      "clicks": 0,
+      "via": "nav: Your AI Toolkit for Amazing PhotosSee All Features",
+      "headings": [
+        "h2: The all-in-one AI editor for product and fashion photos",
+        "h3: AI photoshoot",
+        "h3: AI fashion models",
+        "h3: AI videos",
+        "h3: Background remover",
+        "h3: Image upscaler",
+        "h3: AI expander",
+        "h3: Image cleanup",
+        "h3: AI skin fixer",
+        "h3: Prompt-based photo editing",
+        "h2: Edit photos easily with AI",
+        "h2: Need AI image processing at scale?",
+        "h3: Company",
+        "h3: Industries",
+        "h3: Product",
+        "h3: Tools and services",
+        "h3: Community",
+        "h3: Legal"
+      ],
+      "ctas": [
+        "Get started for free",
+        "Try free",
+        "Book a demo",
+        "Explore",
+        "Explore Claid APIs",
+        "Talk to our team",
+        "Product demo",
+        "Virtual try-on for your clothes",
+        "AI lookbook production"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Arial"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#fafbfc",
+            "#0b1121",
+            "#14161b"
+          ],
+          "accents": [
+            "#14161b",
+            "#7168fa"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 40,
+          "images": 29,
+          "videos": 1,
+          "svgs": 35,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5424,
+          "domNodes": 698,
+          "domContentLoadedMs": 804,
+          "loadMs": 1234
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 131
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Page 4",
+      "url": "https://claid.ai/apis",
+      "screenshot": "shots/claid-ai/step-4.webp",
+      "textFile": "data/captures/claid-ai/page-4.txt",
+      "elapsedMs": 26543,
+      "clicks": 0,
+      "via": "nav: Explore all APIs",
+      "headings": [
+        "h2: State-of-art image editing APIs",
+        "h3: Product scenes API",
+        "h3: AI fashion API",
+        "h3: Image-to-video API",
+        "h3: AI upscaling API",
+        "h3: Background removal API",
+        "h3: AI outpainting API",
+        "h3: Shadow generator API",
+        "h3: AI image zoom-out API",
+        "h3: Light correction API",
+        "h3: Smart frame",
+        "h3: License plate blur",
+        "h3: Text-to-image",
+        "h2: Tune images at scale",
+        "h3: Company",
+        "h3: Industries",
+        "h3: Product",
+        "h3: Tools and services",
+        "h3: Community",
+        "h3: Legal"
+      ],
+      "ctas": [
+        "Get started for free",
+        "Book a demo",
+        "Explore",
+        "Quick Start Guide",
+        "Product demo",
+        "Virtual try-on for your clothes",
+        "AI lookbook production"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Arial"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#fafbfc",
+            "#14161b",
+            "#7168fa"
+          ],
+          "accents": [
+            "#14161b",
+            "#7168fa"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 40,
+          "images": 38,
+          "videos": 1,
+          "svgs": 38,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5359,
+          "domNodes": 757,
+          "domContentLoadedMs": 835,
+          "loadMs": 1559
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 138
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Page 5",
+      "url": "https://claid.ai/api-workflows",
+      "screenshot": "shots/claid-ai/step-5.webp",
+      "textFile": "data/captures/claid-ai/page-5.txt",
+      "elapsedMs": 32732,
+      "clicks": 0,
+      "via": "nav: API workflows",
+      "headings": [
+        "h1: Build automated image workflows with Claid API",
+        "h2: Trusted by marketplaces and brands processing millions of product images",
+        "h2: Image processing features you can call",
+        "h3: Background removal",
+        "h3: Image upscaling",
+        "h3: Resize and crop",
+        "h3: Product scene generation",
+        "h3: Fashion photo generation",
+        "h3: Image-to-video",
+        "h2: Chain, batch, and run image jobs asynchronously",
+        "h3: Chain operations",
+        "h3: Batch image jobs",
+        "h3: Async processing",
+        "h2: Need a workflow beyond standard features?",
+        "h2: How Mixam reduced quality complaints by 78%",
+        "h2: Image pipelines you can build",
+        "h3: Marketplace listing workflow",
+        "h3: Catalog refresh workflow",
+        "h3: High-volume onboarding workflow",
+        "h2: Built for production image workloads",
+        "h2: Start building automated image workflows",
+        "h3: Company",
+        "h3: Industries",
+        "h3: Product",
+        "h3: Tools and services",
+        "h3: Community",
+        "h3: Legal"
+      ],
+      "ctas": [
+        "Get started for free",
+        "Talk to us",
+        "Explore custom solutions",
+        "talk to us",
+        "Product demo",
+        "Virtual try-on for your clothes",
+        "AI lookbook production"
+      ],
+      "prices": [
+        "and brands processing millions of product images 78% fewer quality-related complaints Mixam, global",
+        "s, global print and fulfilment See case study → 25% improvement in productivity Rappi, 35M+ users,",
+        "solutions How Mixam reduced quality complaints by 78% Mixam, a global online printing platform, integr",
+        "ly fix low-resolution artwork and missing bleed. 78% fewer quality-related complaints 50K+ images proc",
+        "ions into its pipeline and raised productivity by 25%; Mixam, a global online printing platform, cut qu",
+        "nting platform, cut quality-related complaints by 78%; and Mixtiles reached 5x higher output resolution"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Arial"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3f4f6",
+            "#fafbfc",
+            "#0b0c0e"
+          ],
+          "accents": [
+            "#7168fa",
+            "#14161b"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 40,
+          "images": 31,
+          "videos": 0,
+          "svgs": 42,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9212,
+          "domNodes": 825,
+          "domContentLoadedMs": 833,
+          "loadMs": 3632
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 125
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Page 6",
+      "url": "https://claid.ai/signup",
+      "screenshot": "shots/claid-ai/step-6.webp",
+      "textFile": "data/captures/claid-ai/page-6.txt",
+      "elapsedMs": 3068,
+      "clicks": 1,
+      "via": "click: \"Get started for free\"",
+      "headings": [
+        "h1: Welcome! Create your account",
+        "h3: Company",
+        "h3: Industries",
+        "h3: Product",
+        "h3: Tools and services",
+        "h3: Community",
+        "h3: Legal"
+      ],
+      "ctas": [
+        "Contact support",
+        "Product demo",
+        "Virtual try-on for your clothes",
+        "AI lookbook production"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 24,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#fafbfc",
+            "#ffffff",
+            "#2b2c39"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 8,
+          "videos": 0,
+          "svgs": 21,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1920,
+          "domNodes": 528,
+          "domContentLoadedMs": 64,
+          "loadMs": 450
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Get the fresh news, discounts and updates"
+          ],
+          "links": 93
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "Email"
+          },
+          {
+            "type": "password",
+            "label": "Password"
+          }
+        ],
+        "alternatives": [
+          "Continue with Google"
+        ],
+        "submit": [
+          "Continue with Google",
+          "Create account"
+        ],
+        "consent": [
+          "Signing up for a Claid.ai account means you agree to the Privacy Policy and Terms and Conditions."
+        ],
+        "pageHeightPx": 1920,
+        "passwordAsked": true
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "AI PhotoshootTop seller",
+      "href": "https://claid.ai/product/ai-photoshoot",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI Backgrounds with Templates",
+      "href": "https://claid.ai/background-changer",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI FashionPopular",
+      "href": "https://claid.ai/fashion",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Image to Video",
+      "href": "https://claid.ai/image-to-video",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Background Remover",
+      "href": "https://claid.ai/background-remover",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Enhancer & Upscaler",
+      "href": "https://claid.ai/enhancer",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Object Eraser",
+      "href": "https://claid.ai/object-remover",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Remove People",
+      "href": "https://claid.ai/erase-person",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Image Expander",
+      "href": "https://claid.ai/expander",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Your AI Toolkit for Amazing PhotosSee All Features",
+      "href": "https://claid.ai/photo-editor",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI Fashion Models API",
+      "href": "https://claid.ai/api-products/ai-fashion-models",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Generate Background API",
+      "href": "https://claid.ai/api-products/generate-background",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Background Removal API",
+      "href": "https://claid.ai/api-products/background-removal",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Upscale Image API",
+      "href": "https://claid.ai/api-products/upscale-image",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Image-to-Video API",
+      "href": "https://claid.ai/api-products/image-to-video",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Shadow Generator API",
+      "href": "https://claid.ai/api-products/shadow-generator",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Correct Light API",
+      "href": "https://claid.ai/api-products/correct-light",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Generative Resize API",
+      "href": "https://claid.ai/api-products/generative-resize",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Smart Frame API",
+      "href": "https://claid.ai/api-products/smart-frame",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Text-to-Image API",
+      "href": "https://claid.ai/api-products/text-to-image",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "API Pricing",
+      "href": "https://claid.ai/api-pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Documentation",
+      "href": "https://docs.claid.ai/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Explore all APIs",
+      "href": "https://claid.ai/apis",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Claid for Business",
+      "href": "https://claid.ai/business",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Enterprise API",
+      "href": "https://claid.ai/enterprise-api",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "API workflows",
+      "href": "https://claid.ai/api-workflows",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI native agency",
+      "href": "https://claid.ai/ai-native-agency",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Custom workflows",
+      "href": "https://claid.ai/custom-workflows",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Customers",
+      "href": "https://claid.ai/customers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Marketplaces",
+      "href": "https://claid.ai/marketplace",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Ecommerce",
+      "href": "https://claid.ai/ecommerce",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Fashion",
+      "href": "https://claid.ai/fashion-automation",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Automotive",
+      "href": "https://claid.ai/automotive",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Food",
+      "href": "https://claid.ai/food",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Real estate",
+      "href": "https://claid.ai/real-estate",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Print-on-demand",
+      "href": "https://claid.ai/print-on-demand",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Talk to sales",
+      "href": "https://claid.ai/contact-sales",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://claid.ai/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Prompt Gallery",
+      "href": "https://claid.ai/resources/prompt-gallery",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://help.claid.ai/en/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://claid.ai/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Get started for free",
+      "href": "https://claid.ai/signup",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Claid vs Photoroom",
+      "href": "https://claid.ai/compare/claid-vs-photoroom",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "About us",
+      "href": "https://claid.ai/about-us",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "AI image generation",
+      "href": "https://claid.ai/product/ai-generation",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Generative resize",
+      "href": "https://claid.ai/generative-resize",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Enhancement",
+      "href": "https://claid.ai/product/enhancement",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Product demo",
+      "href": "https://claid.ai/product/demo",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Claid.ai x Zapier",
+      "href": "https://claid.ai/zapier",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "AI Backgrounds",
+      "href": "https://claid.ai/background-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI video generator",
+      "href": "https://claid.ai/ai-video-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI photo animator",
+      "href": "https://claid.ai/ai-photo-animator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI UGC video generator",
+      "href": "https://claid.ai/ai-ugc-video-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Grok Imagine video",
+      "href": "https://claid.ai/grok-imagine",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI fashion models",
+      "href": "https://claid.ai/clothing-on-models",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI fashion video",
+      "href": "https://claid.ai/fashion/ai-video",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Face swap",
+      "href": "https://claid.ai/fashion/face-swap",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Flatlay to model",
+      "href": "https://claid.ai/fashion/flatlay-to-model",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Model backgrounds",
+      "href": "https://claid.ai/fashion/model-backgrounds",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Image color changer",
+      "href": "https://claid.ai/ai-color-changer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Apparel recolor",
+      "href": "https://claid.ai/ai-clothes-color-changer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Background color changer",
+      "href": "https://claid.ai/background-color-changer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Generative fill",
+      "href": "https://claid.ai/ai-generative-fill",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI inpainting",
+      "href": "https://claid.ai/ai-inpainting",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI style transfer",
+      "href": "https://claid.ai/ai-style-transfer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Product swap",
+      "href": "https://claid.ai/product-swap-ai",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Models library",
+      "href": "https://claid.ai/fashion/models-library",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI fashion model generator",
+      "href": "https://claid.ai/fashion/ai-model-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Virtual try-on for your clothes",
+      "href": "https://claid.ai/fashion/virtual-try-on",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Transparent background maker",
+      "href": "https://claid.ai/transparent-bg-maker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI models for clothing brands",
+      "href": "https://claid.ai/fashion/ai-models-for-clothing-brands",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "AI fashion photoshoot",
+      "href": "https://claid.ai/fashion/ai-fashion-photoshoot",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "On-model AI",
+      "href": "https://claid.ai/fashion/on-model-ai",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI lifestyle photo generator",
+      "href": "https://claid.ai/fashion/ai-lifestyle-photo-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI image variations",
+      "href": "https://claid.ai/ai-image-variations",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Remove glare from photos",
+      "href": "https://claid.ai/remove-glare",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Relight images",
+      "href": "https://claid.ai/image-relight",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Photo cleanup",
+      "href": "https://claid.ai/ai-photo-cleanup",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Fix AI skin",
+      "href": "https://claid.ai/ai-skin-texture",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI fashion production",
+      "href": "https://claid.ai/ai-fashion-production",
+      "area": "footer",
+      "kind": "product"
+    }
+  ],
+  "stack": {
+    "generator": "Gatsby 5.16.0",
+    "scriptHosts": [
+      "j.6sc.co",
+      "static.ads-twitter.com",
+      "www.redditstatic.com",
+      "connect.facebook.net",
+      "static.hotjar.com",
+      "www.googletagmanager.com",
+      "www.gstatic.com",
+      "cdn.amplitude.com",
+      "assets.customer.io",
+      "challenges.cloudflare.com",
+      "assets.apollo.io",
+      "www.usetiful.com",
+      "claid.ai",
+      "googleads.g.doubleclick.net"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer",
+      "Segment analytics"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://claid.ai"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Claid sells AI product and fashion photography as a web studio for small sellers and as an API for marketplaces, with one toolset behind both.",
+        "keyPoints": [
+          "Homepage promise: 'AI product and fashion photos that actually look real'.",
+          "The same tools appear as a web editor and as APIs, and the product page says 'Need to run this at scale? The same tools are available as an API'.",
+          "Scale claims on the home page: 10k+ customers, 200M+ images edited, 8+ years building AI."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Credit-based web plans from free to $35 a month, with a separate API price page and a monthly or yearly toggle.",
+        "keyPoints": [
+          "Free: 50 credits and 50 API credits to explore the API.",
+          "Essentials is $9 a month for 500 credits; Pro is $35 a month for 2,000 credits and is badged 'Most Popular'.",
+          "A yearly toggle shows 'Save $120'; volume discounts are mentioned for larger users."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Credits"
+          ],
+          "rows": [
+            [
+              "Free",
+              "Free trial",
+              "50 credits"
+            ],
+            [
+              "Essentials",
+              "$9 / month",
+              "500 credits"
+            ],
+            [
+              "Pro",
+              "$35 / month",
+              "2,000 credits"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "signupPath": "'Get started for free' opens claid.ai/signup, a real account form headed 'Create your account': Google sign-in, email and a password with three stated rules, a 'Create account' button, and a line agreeing to the Privacy Policy and Terms. There is also an opt-in line for news and discounts. Nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Photoshoot, fashion model, background and upscale tools each name a seller job.",
+      "step": 3
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product page explains each tool; real output was not tested logged out.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three web plans with prices and credit counts, plus a separate API price page.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Nine tools listed on the product page, each with a short job statement.",
+      "step": 3
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Eleven named APIs, API workflows with chaining and batch jobs, a Zapier integration in the nav and documentation link.",
+      "step": 5
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Capture ends at the account form.",
+      "step": null
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "One click to a form that asks for email and a password that meets three rules; Google is the shortcut.",
+      "step": 6
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Named case studies with specific figures: Mixam 78% fewer quality-related complaints, Kasta 3x faster processing.",
+      "step": 5
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Headline names the output (photos that look real) and lists the tools in one line.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Case study figures are named and specific; the home page testimonial says 'saved 42% of time on editing' with no method.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Credits work on any operation, which keeps three plans simple across many tools.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free trial credits, a $9 entry plan, a popular Pro plan, volume discounts and an API lane.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Image tools for listings and catalogues, consistent fashion models across a catalogue; no storefront tools.",
+      "step": 3
+    }
+  },
+  "read": {
+    "summary": "One credit currency across a wide set of image tools, sold to small sellers on the web and to marketplaces through an API. The proof is strongest on the API side.",
+    "pros": [
+      "Credits work on any operation, so plan choice does not depend on which tool you use.",
+      "The API page leads with named customer outcomes rather than adjectives.",
+      "A free tier with API credits lets a developer test without talking to anyone."
+    ],
+    "cons": [
+      "The home page testimonials use round figures with no method behind them.",
+      "Credit cost per operation is not on the price page text, so the real allowance is hard to compute."
+    ],
+    "howItSells": "Sells a studio replacement for a small seller and a workflow engine for a marketplace, from one set of tools. The ladder runs from free credits to $9 to $35 to volume pricing.",
+    "copy": [
+      "One credit currency that works on every tool.",
+      "Case study figures with the customer's size next to them."
+    ],
+    "avoid": [
+      "Testimonial percentages with no baseline."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "How many credits each operation costs.",
+      "Quality of output compared with Photoroom, which the signup footer names."
+    ],
+    "hypothesis": {
+      "statement": "Showing credits used per operation beside each plan will raise Essentials-to-Pro upgrades.",
+      "metric": "Essentials-to-Pro upgrade rate within 30 days",
+      "guardrail": "Support tickets about credit use",
+      "decisionRule": "Ship if the metric rises by the agreed margin over four weeks while the guardrail holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "AI product and fashion photos that actually look real",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Need to run this at scale? The same tools are available as an API, with custom workflows for teams that need more.",
+      "verdict": "proven",
+      "step": 3,
+      "evidenceStep": 4
+    }
+  ],
+  "focus": "whole-site survey"
+}
