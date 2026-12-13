@@ -1,0 +1,369 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Kittl sells AI-assisted design to people who sell products: print-on-demand sellers, small businesses and agencies. It is a design tool pitched at the seller's workflow (design, mockup, listing), not a store builder.",
+        "keyPoints": [
+          "Home headline: 'AI-Powered Design for Ambitious Brands', followed by 'Made for people with products to sell.'",
+          "Three audiences get a card on the home page: POD Sellers, Small Businesses and Agencies.",
+          "The small-business page claims generic design tools make graphics while Kittl is built for product designs, mockups, listing images and promo assets.",
+          "Only the small-business solutions page was in the navigation; the other audiences have no page of their own in the survey."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One browser editor with AI generation, vector and mockup tools around it. Navigation lists tools by output (labels, packaging, menus, banners, listings) as much as by feature.",
+        "keyPoints": [
+          "The AI page lists models grouped by strength, for example Ideogram 3 Quality for typography and layout.",
+          "Outputs listed in navigation include Product Labels, Product Mockups, T-shirts, Shopify Banners, Etsy Banners and Etsy Listings.",
+          "An MCP page lets users run Kittl from inside an AI agent."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "AI Creative Suite",
+              "Image and video generation across third-party models, plus style sets"
+            ],
+            [
+              "Editor",
+              "Browser design editor with type, vector and image tools; no download"
+            ],
+            [
+              "Infinite Canvas",
+              "Many artboards in one file for print, social and mockups"
+            ],
+            [
+              "Mockups",
+              "Puts a design on a jar, bottle, bag or garment for listings"
+            ],
+            [
+              "Brand Kit",
+              "Fonts, colours and logo saved once and applied to designs"
+            ]
+          ]
+        },
+        "gaps": [
+          "Logo Maker, Vectorizer and the sellers pages were in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Four published plans (Free, Pro, Expert, Max) priced per editor with an annual discount, and usage is metered in AI tokens. Pricing is easy to find, but the figures disagree between the page metadata and the plan cards.",
+        "keyPoints": [
+          "Free is $0 with 100 one-time AI tokens, 5 saved projects and 500 MB storage.",
+          "Annual billing is shown against monthly with a 'Save $60' style label on each paid plan.",
+          "The pricing page metadata says Pro is $12.00, Expert $26.00 and Max $48.00 per editor billed annually, while the cards show $14, $39 and $65.",
+          "A Black Friday FAQ (50% off the first billing period) is still on the pricing page."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Monthly",
+            "Annual (per month)",
+            "AI tokens"
+          ],
+          "rows": [
+            [
+              "Free",
+              "$0",
+              "$0",
+              "100 one-time"
+            ],
+            [
+              "Pro",
+              "$19",
+              "$14",
+              "2,000 per month"
+            ],
+            [
+              "Expert",
+              "$49",
+              "$39",
+              "6,000 per month"
+            ],
+            [
+              "Max",
+              "$85",
+              "$65",
+              "12,000 per month"
+            ]
+          ]
+        },
+        "gaps": [
+          "Agency or team pricing beyond 'per editor' was not found."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Kittl packages its offer as a four-step ladder with a free entry, a labelled 'Best for images' middle plan and a top plan that adds daily token bonuses. For merchants it supplies listing-ready assets rather than catalogue tools.",
+        "keyPoints": [
+          "Expert carries a 'Best for images' tag and sits between Pro and Max, so it works as the target plan.",
+          "Each paid plan adds bonus daily tokens: 200 on Expert and 600 on Max, with 0 on Pro.",
+          "A promotional note says daily credits are promotional and subject to change.",
+          "The pricing page says Kittl saves a 3 person team up to $4,185/year, an anchor against separate tools.",
+          "Merchant-facing tools are about assets (mockups, labels, banners, listing images); no catalogue, collections, search or promotions tooling is shown."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A browser app behind Cloudflare, with analytics and ad tags and a Canny feedback board. No public developer docs were found; the one developer-facing item is an MCP integration.",
+        "keyPoints": [
+          "Server is Cloudflare; Google Tag Manager is present.",
+          "Script hosts include PostHog, Cookiebot, Facebook, TikTok and Bing tracking.",
+          "Feature requests live on a Canny board that requires a Kittl login.",
+          "The AI page names many third-party models, so generation depends on outside providers."
+        ],
+        "gaps": [
+          "No API reference, changelog or SDKs were found in the navigation."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A restrained, near-black and white site on one typeface, with large 52px headlines. Merchants get design control through brand kits, custom fonts and custom artboard sizes. Statements here come from measured signals; no screenshots were viewed.",
+        "keyPoints": [
+          "Measured font is Inter for headings and body, with a 14px body size.",
+          "Home page accent is #080b11; the pricing page adds a blue, #0087e6, and a grey, #f0f2f5.",
+          "Buttons are 8px radius and 40px tall on both pages.",
+          "Pricing page is 11,199px tall and uses 235 SVG elements.",
+          "Merchant control: brand kit applied automatically, custom font upload, custom artboard sizes, bleeds and guides."
+        ],
+        "gaps": [
+          "Mobile layout, motion and dark mode were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "A founder story rooted in typography, backed by scale claims. Headline numbers are asserted rather than sourced, and the sellers count is worded in three ways.",
+        "keyPoints": [
+          "About page: over 120 employees and over $45 million in funding.",
+          "Founders came from a vintage font marketplace, Heritage Type Co.",
+          "Home and pricing say '10M+' while the small-business page says '+10M sellers and businesses'.",
+          "Proof leans on percentages: 295% more campaign assets per week and Brand Kit users creating 7.6x more designs."
+        ],
+        "gaps": [
+          "No named customer case studies were in the surveyed pages."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Sign Up' in the header was clicked on the home page. The click stayed on kittl.com and loaded the home page again with a #signup anchor; no account form, email box or Google option was reached. 'Start Creating For Free' and 'Get Started' appear on the page, but no form was seen. Nothing was entered and no account was created.",
+  "signupEnd": "'Sign Up' in the header was clicked on the home page. The click stayed on kittl.com and loaded the home page again with a #signup anchor; no account form, email box or Google option was reached. 'Start Creating For Free' and 'Get Started' appear on the page, but no form was seen. Nothing was entered and no account was created.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names three audiences and the small-business page lists the jobs: labels, packaging, mockups and listing images.",
+      "step": 4
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Feature pages are public, but there is no public demo or docs; the editor itself sits behind signup.",
+      "step": 9
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Four plans with monthly and annual prices, token quotas and a per-model table are published. Metadata prices differ from the cards.",
+      "step": 11
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Editor, AI, canvas and mockups are clear; breadth is design-only.",
+      "step": 7
+    },
+    "platform_depth": {
+      "score": 2,
+      "evidence": "No API docs or SDKs found; only an MCP mention and a gated feedback board.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "The editor was not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": 2,
+      "evidence": "The Sign Up click stayed on the home page; no form was reached in the capture.",
+      "step": 12
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "'10M+' and percentage gains are stated without sources; one testimonial per page.",
+      "step": 4
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not tested.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Made for people with products to sell' and the design-to-sale framing are clear.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "295% and 7.6x are unsourced; the sellers count is worded three ways.",
+      "step": 4
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Annual savings are labelled, but daily credits are 'promotional and subject to change' and a Black Friday offer remains on the page.",
+      "step": 11
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "'Start Creating For Free' and 'Get Started' repeat with a free plan behind them.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 4,
+      "evidence": "A typography-first founder story with funding and headcount stated.",
+      "step": 5
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Four tiers, annual toggle, a 'Best for images' tag and bonus daily tokens.",
+      "step": 11
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free, then token quotas that scale with each tier and top-ups available anytime.",
+      "step": 11
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Asset tools (mockups, labels, banners) but no catalogue, collections or search.",
+      "step": 4
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshot viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": 3,
+      "evidence": "Inter, 8px buttons and 40px height are consistent across home and pricing; pricing adds extra colours.",
+      "step": 11
+    },
+    "merchant_design_control": {
+      "score": 4,
+      "evidence": "Brand kit, custom fonts, custom artboard sizes and bleeds are listed.",
+      "step": 4
+    }
+  },
+  "read": {
+    "summary": "A design tool framed around the seller's job, with transparent tiered pricing and a clear ladder. Proof is thin and the price figures in page metadata conflict with the cards.",
+    "pros": [
+      "Pricing lists four plans, annual savings and per-model token quotas.",
+      "The audience is named: POD sellers, small businesses and agencies.",
+      "Brand Kit and custom artboard sizes give merchants real control."
+    ],
+    "cons": [
+      "Pricing metadata says $12.00, $26.00 and $48.00; the cards say $14, $39 and $65.",
+      "The Sign Up click did not reach a form.",
+      "Growth figures such as 295% are unsourced."
+    ],
+    "howItSells": "Sells speed to a listing: design, mockup and social content from one prompt, with a free plan and a 'Best for images' middle tier as the push to pay.",
+    "copy": [
+      "Label the plan you want most buyers to pick.",
+      "Tie each design tool to the output a seller needs (listing, label, banner)."
+    ],
+    "avoid": [
+      "Metadata prices that disagree with the visible cards.",
+      "Stat claims with no source."
+    ],
+    "tactics": [
+      "default_plan",
+      "anchoring",
+      "social_proof"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What the editor and first export feel like after signup.",
+      "Which price is current: metadata or cards.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Aligning the pricing metadata with the visible plan cards will raise click-through from search results to the pricing page for paid-intent visitors.",
+      "metric": "Search click-through rate to the pricing page",
+      "guardrail": "Free-plan signups and refund requests",
+      "decisionRule": "Keep if click-through rises over two weeks and refunds do not rise."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A clean four-step ladder with one tagged plan; merchant tools stop at asset creation.",
+        "pros": [
+          "Expert is tagged 'Best for images'.",
+          "Annual savings are shown per plan."
+        ],
+        "cons": [
+          "No catalogue or promotion tooling for merchants.",
+          "Daily credits are described as promotional."
+        ]
+      },
+      "design": {
+        "summary": "Restrained and consistent on measured type and buttons; visual quality was not viewed.",
+        "pros": [
+          "One typeface and one button style.",
+          "Brand Kit is applied across designs."
+        ],
+        "cons": [
+          "Pricing page adds colours the home page lacks."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Trusted by +10M sellers and businesses",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    },
+    {
+      "text": "Over 12 weeks, teams using Kittl produced 295% more campaign assets per week.",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    },
+    {
+      "text": "First prompt to finished design averages 11 minutes.",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    },
+    {
+      "text": "Brand Kit users create 7.6x more designs and export 13.7x more assets.",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    },
+    {
+      "text": "Up to 50% commission on every subscription you refer",
+      "verdict": "plausible",
+      "step": 8,
+      "evidenceStep": 8
+    }
+  ]
+}

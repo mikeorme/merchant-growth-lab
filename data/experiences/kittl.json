@@ -1,0 +1,1883 @@
+{
+  "id": "kittl",
+  "name": "Kittl",
+  "category": "ai-marketing",
+  "url": "https://www.kittl.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-13",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://www.kittl.com/#signup",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "Name"
+      },
+      {
+        "type": "email",
+        "label": "E-Mail"
+      },
+      {
+        "type": "password",
+        "label": "Password"
+      }
+    ],
+    "alternatives": [
+      "Continue with Google"
+    ],
+    "submit": [
+      "Sign Up",
+      "Start Creating For Free",
+      "Get Started",
+      "Start Creating for Free"
+    ],
+    "consent": [
+      "Company About Careers News Contact Licensing Legal Details Terms of Use Privacy Policy Cookie Policy"
+    ],
+    "pageHeightPx": 8745,
+    "passwordAsked": true
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Kittl | The AI-First Design Platform for Creators",
+      "url": "https://www.kittl.com/",
+      "screenshot": "shots/kittl/step-1.webp",
+      "textFile": "data/captures/kittl/page-1.txt",
+      "elapsedMs": 8286,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: AI-Powered Design for Ambitious Brands",
+        "h2: Made for people with products to sell.",
+        "h3: POD Sellers",
+        "h3: Small Businesses",
+        "h3: Agencies",
+        "h2: Everything you need to go from design to sale.",
+        "h3: AI video generation",
+        "h3: Customisable templates",
+        "h3: Text effects",
+        "h3: Mockups",
+        "h3: AI Image generation",
+        "h3: Background remover",
+        "h2: All the latest AI models in one powerful canvas.",
+        "h2: Your next launch starts at $0.",
+        "h3: Expert",
+        "h2: Thousands of templates and assets. Every niche covered.",
+        "h2: Turn your ideas into income"
+      ],
+      "ctas": [
+        "Sign Up",
+        "Start Creating For Free",
+        "Get Started",
+        "Start Creating for Free",
+        "Contact"
+      ],
+      "prices": [
+        "Rodriguez Etsy Seller Your next launch starts at $0. Monthly Annual Save Up To $240 Free For trying",
+        "xt launch starts at $0. Monthly Annual Save Up To $240 Free For trying AI-powered design 100 AI tokens",
+        "tokens / one time Up to 20 images or 1 videos $0 /mo, free forever Get Started Standard templat",
+        "00 AI tokens /mo Up to 400 images or 20 videos $19 /mo Get Started Bonus daily tokens Top-up AI",
+        "AI tokens /mo Up to 1,200 images or 50 videos $49 /mo Get Started 200 bonus daily tokens Top-up",
+        "AI tokens /mo Up to 2,400 images or 100 videos $85 /mo Get Started 600 bonus daily tokens Top-up"
+      ],
+      "description": "Kittl is the AI design platform built for creativity. Create with top image gen models, pro editing tools, mockups, and curated assets — free to start.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#080b11"
+          ],
+          "accents": [
+            "#080b11"
+          ],
+          "textColor": "#080b11",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 88,
+          "videos": 8,
+          "svgs": 80,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8745,
+          "domNodes": 2773,
+          "domContentLoadedMs": 1212,
+          "loadMs": 5676
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 4,
+          "badges": [],
+          "billingToggles": [
+            "Monthly",
+            "Annual Save Up To $240"
+          ],
+          "tables": 0,
+          "promos": [
+            "Save Up To $240"
+          ],
+          "links": 50
+        }
+      },
+      "mobileScreenshot": "shots/kittl/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "Canny",
+      "url": "https://feedback.kittl.com/feature-requests",
+      "screenshot": "shots/kittl/step-2.webp",
+      "textFile": "data/captures/kittl/page-2.txt",
+      "elapsedMs": 15778,
+      "clicks": 0,
+      "via": "nav: Feature Request",
+      "headings": [],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#080b10"
+          ],
+          "accents": [
+            "#080b10"
+          ],
+          "textColor": "#202020",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 1,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 57,
+          "domContentLoadedMs": 1315,
+          "loadMs": 1317
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 4
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Kittl | The AI-First Design Platform for Creators",
+      "url": "https://www.kittl.com/partners",
+      "screenshot": "shots/kittl/step-3.webp",
+      "textFile": "data/captures/kittl/page-3.txt",
+      "elapsedMs": 21102,
+      "clicks": 0,
+      "via": "nav: Partnerships",
+      "headings": [
+        "h1: BECOME A KITTL PARTNER",
+        "h2: Who can partner with Kittl?",
+        "h2: Influencers",
+        "h2: Students",
+        "h2: Designers",
+        "h2: Anyone else!",
+        "h3: “I just keep saying it's dope. You can create complex designs very easily.”",
+        "h3: “I’ve really enjoyed creating some stunning designs!”",
+        "h3: “Kittl makes creating new designs super easy.”",
+        "h2: Frequently Asked Questions",
+        "h3: What are the requirements to become part of the Kittl partnerships?",
+        "h3: What are the benefits of joining a program?",
+        "h3: How long do I have to wait to get an answer to my application?",
+        "h3: Can I participate in more than one program?",
+        "h2: Become a Kittl Partner"
+      ],
+      "ctas": [
+        "Sign Up",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Kittl is the AI design platform built for creativity. Create with top image gen models, pro editing tools, mockups, and curated assets — free to start.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Druk",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Druk"
+            ]
+          },
+          "h1Px": 100,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#f0f2f5",
+            "#080b11"
+          ],
+          "accents": [
+            "#080b11"
+          ],
+          "textColor": "#080b11",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 63,
+          "videos": 0,
+          "svgs": 39,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5926,
+          "domNodes": 1747,
+          "domContentLoadedMs": 381,
+          "loadMs": 1870
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 45
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "solutions",
+      "title": "Small Business Branding & Marketing Tools | Kittl",
+      "url": "https://www.kittl.com/for/small-business",
+      "screenshot": "shots/kittl/step-4.webp",
+      "textFile": "data/captures/kittl/page-4.txt",
+      "elapsedMs": 27110,
+      "clicks": 0,
+      "via": "nav: For Small Businesses",
+      "headings": [
+        "h1: BRANDING AND MARKETING TOOLS FOR SMALL BUSINESSES",
+        "h2: What sellers get with Kittl that generic tools miss",
+        "h3: Generic design tools can help you make graphics. Kittl is built for sellers who need product designs, mockups, listing images, and promo assets that move from idea to shop faster.",
+        "h3: Set your brand once",
+        "h3: Start from real specs",
+        "h3: Mockups without the photoshoot",
+        "h3: Print-ready on the first send",
+        "h2: Everything you need to design, in one place",
+        "h3: Product labels",
+        "h3: Packaging",
+        "h3: Logos and brand visuals",
+        "h3: Product mockups",
+        "h3: Ads & Social content",
+        "h3: Wholesale assets",
+        "h2: Built for the rules your category actually follows",
+        "h3: Print-on-demand & Etsy sellers",
+        "h3: Candle business",
+        "h3: Reed diffusers",
+        "h3: Skincare, soap and bath brands",
+        "h3: Apparel and streetwear brands",
+        "h3: Pet brands",
+        "h3: Coffee, food, and drink brands",
+        "h3: DTC brands on Shopify",
+        "h2: From brief to branded asset, without rebuilding the look every time",
+        "h3: One strong starting point becomes every asset you need. Over 12 weeks, teams using Kittl produced 295% more campaign assets per week.",
+        "h2: Design for Shopify, Etsy, and every channel you sell on",
+        "h2: Pricing for small businesses",
+        "h3: Expert",
+        "h2: Explore Similar Topics",
+        "h2: Frequently Asked Questions",
+        "h3: What design software do small businesses use to make their own labels and packaging?",
+        "h3: Can I design my own product labels without a designer?",
+        "h3: How much does it cost to brand a small product business?",
+        "h3: What information is legally required on a product label?",
+        "h3: How do small businesses make product photos without a photographer?",
+        "h3: How do I keep my branding consistent across all my products?",
+        "h3: Do I need different design tools for Etsy, Shopify, and wholesale?",
+        "h3: Can AI design my logo and labels for my small business?",
+        "h3: How long does it take to design branding for a new product?",
+        "h2: Create your next business asset today"
+      ],
+      "ctas": [
+        "Sign Up",
+        "Free to start, no credit card required",
+        "Start designing",
+        "Get Started",
+        "Try Kittl",
+        "Contact"
+      ],
+      "prices": [
+        "u need. Over 12 weeks, teams using Kittl produced 295% more campaign assets per week. Start from your ca",
+        "t you bring to market. Monthly Annual Save Up To $240 Free For trying AI-powered design 100 AI tokens",
+        "tokens / one time Up to 20 images or 1 videos $0 /mo, free forever Get Started Standard templat",
+        "00 AI tokens /mo Up to 400 images or 20 videos $19 $14 /mo, billed annually Get Started Save $60",
+        "I tokens /mo Up to 400 images or 20 videos $19 $14 /mo, billed annually Get Started Save $60 com",
+        "$19 $14 /mo, billed annually Get Started Save $60 compared to monthly Bonus daily tokens Top-up",
+        "AI tokens /mo Up to 1,200 images or 50 videos $49 $39 /mo, billed annually Get Started Save $120",
+        "tokens /mo Up to 1,200 images or 50 videos $49 $39 /mo, billed annually Get Started Save $120 co",
+        "$49 $39 /mo, billed annually Get Started Save $120 compared to monthly 200 bonus daily tokens Top",
+        "AI tokens /mo Up to 2,400 images or 100 videos $85 $65 /mo, billed annually Get Started Save $240",
+        "okens /mo Up to 2,400 images or 100 videos $85 $65 /mo, billed annually Get Started Save $240 co",
+        "$85 $65 /mo, billed annually Get Started Save $240 compared to monthly 600 bonus daily tokens Top",
+        "p the process, but you stay in control. In Kittl, 76% of AI-generated visuals are edited before export"
+      ],
+      "description": "Discover free small business design tools for owners. Small and medium businesses can create labels, packaging, and mockups in minutes on Kittl!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Druk",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Druk"
+            ]
+          },
+          "h1Px": 100,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#080b11"
+          ],
+          "accents": [
+            "#080b11"
+          ],
+          "textColor": "#080b11",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 56,
+          "videos": 0,
+          "svgs": 90,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10455,
+          "domNodes": 2480,
+          "domContentLoadedMs": 731,
+          "loadMs": 2090
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 7,
+          "badges": [],
+          "billingToggles": [
+            "Monthly",
+            "Annual Save Up To $240"
+          ],
+          "tables": 0,
+          "promos": [
+            "Free to start, no credit card required",
+            "Save Up To $240"
+          ],
+          "links": 57
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "company",
+      "title": "About Kittl | Enabling visionary design through seamless tools",
+      "url": "https://www.kittl.com/about",
+      "screenshot": "shots/kittl/step-5.webp",
+      "textFile": "data/captures/kittl/page-5.txt",
+      "elapsedMs": 34454,
+      "clicks": 0,
+      "via": "nav: About Us",
+      "headings": [
+        "h1: EMPOWERING CREATIVITY WITH AN INTUITIVE DESIGN PLATFORM",
+        "h2: Our story",
+        "h2: Our company",
+        "h3: “I just keep saying it's dope. You can create complex designs very easily.”",
+        "h3: “I’ve really enjoyed creating some stunning designs!”",
+        "h3: “Kittl makes creating new designs super easy.”"
+      ],
+      "ctas": [
+        "Sign Up",
+        "Start designing now",
+        "Contact"
+      ],
+      "prices": [
+        "s grown rapidly, with over 120 employees and over $45 million in funding. Kittl is on a mission to beco"
+      ],
+      "description": "Learn more about Kittl’s origin story and our mission to create functionally efficient design tools that enable visionary design everywhere.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Druk",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Druk"
+            ]
+          },
+          "h1Px": 100,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#080b11",
+            "#f0f2f5"
+          ],
+          "accents": [
+            "#080b11"
+          ],
+          "textColor": "#080b11",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 42,
+          "videos": 0,
+          "svgs": 36,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4491,
+          "domNodes": 1598,
+          "domContentLoadedMs": 2786,
+          "loadMs": 3019
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 46
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "resources",
+      "title": "Marketing and branding ideas for small business - Kittl Blog",
+      "url": "https://www.kittl.com/blogs",
+      "screenshot": "shots/kittl/step-6.webp",
+      "textFile": "data/captures/kittl/page-6.txt",
+      "elapsedMs": 40547,
+      "clicks": 0,
+      "via": "nav: Blog",
+      "headings": [
+        "h2: Kittl Blog",
+        "h2: Black Friday 2026: Our Biggest Deal Yet.",
+        "h2: Popular",
+        "h2: Brand guidelines for small business: Do you really need them?",
+        "h2: Graphic design trends 2027: perfect is out, personality is in",
+        "h2: 7 Innovative ways on how to maintain brand consistency in design and production",
+        "h2: Browse all",
+        "h2: Black Friday 2026: our biggest deal yet.",
+        "h2: Graphic design trends 2027: perfect is out, personality is in",
+        "h2: Your bestselling designs, now ready for social media",
+        "h2: From Visual Identity to Customer Trust: A Branding Checklist for Early-Stage Startups",
+        "h2: A week of ads, social posts, and videos, from one photo of your product",
+        "h2: Kittl Review : Kling 4.0",
+        "h2: Never run out of ideas for ads and posts again with Marketing Studio",
+        "h2: How to launch a new product from one chat with Kittl MCP",
+        "h2: Turn your best seller into 10 new listings. In one chat.",
+        "h2: Kittl now works inside ChatGPT and Claude",
+        "h2: What’s new: Video editing, bulk actions, multi-output, and custom fonts",
+        "h2: What will you make today? 4 ways to use Creative Agent",
+        "h2: Posts navigation",
+        "h2: Features",
+        "h2: Community",
+        "h2: Resources",
+        "h2: Company"
+      ],
+      "ctas": [
+        "Facebook",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Discover graphic design trends, AI-powered workflows, branding strategies, and creative tutorials on the Kittl Blog. Learn, experiment, and design smarter.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 11,
+          "bodyLineHeight": "22.4px",
+          "backgrounds": [
+            "#ffffff",
+            "#080b11",
+            "#e0f2ff",
+            "#f0f2f5"
+          ],
+          "accents": [
+            "#080b11"
+          ],
+          "textColor": "#080b11",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 25,
+          "videos": 0,
+          "svgs": 10,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3805,
+          "domNodes": 1012,
+          "domContentLoadedMs": 1708,
+          "loadMs": 2050
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 98
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "product",
+      "title": "Kittl AI Best Graphic Design Tools",
+      "url": "https://www.kittl.com/features/ai",
+      "screenshot": "shots/kittl/step-7.webp",
+      "textFile": "data/captures/kittl/page-7.txt",
+      "elapsedMs": 46710,
+      "clicks": 0,
+      "via": "nav: AI Creative Suite",
+      "headings": [
+        "h1: YOUR CREATIVITY, SUPERCHARGED BY KITTL AI",
+        "h2: Create with the best AI models",
+        "h2: From idea to export, all in one",
+        "h2: Keep it clean",
+        "h2: Built for visual thinkers",
+        "h2: Keep it on brand, without the manual work",
+        "h3: Create consistent icon sets",
+        "h3: Lock in your look with Image Restyle",
+        "h3: Create once. Reuse it everywhere",
+        "h2: Stunning templates created with Kittl AI",
+        "h2: Frequently Asked Questions",
+        "h3: What is Kittl AI?",
+        "h3: How do I generate an AI image in Kittl?",
+        "h3: How long does AI image generation take in Kittl?",
+        "h3: Does Kittl AI work on mobile devices?",
+        "h3: Is there a limit to how many AI images I can generate?",
+        "h3: Are Kittl AI-generated images copyright-free?",
+        "h3: What are Kittl AI tokens?",
+        "h3: How can I use AI for design in Kittl?",
+        "h3: Which app has the best generative AI for media design?",
+        "h3: How do I use AI to design seamless patterns in Kittl?",
+        "h2: Explore more design tools",
+        "h2: Start free. Design smarter."
+      ],
+      "ctas": [
+        "Sign Up",
+        "Get Started →",
+        "Start for free",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Instantly generate graphics, layouts, and illustrations with Kittl AI. Turn ideas into professional designs, fast. No creative limits here.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Druk",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Druk"
+            ]
+          },
+          "h1Px": 100,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#080b11",
+            "#2d354f",
+            "#f0f2f5"
+          ],
+          "accents": [
+            "#080b11"
+          ],
+          "textColor": "#080b11",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 78,
+          "videos": 0,
+          "svgs": 94,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9163,
+          "domNodes": 2654,
+          "domContentLoadedMs": 554,
+          "loadMs": 1966
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "Best for photorealism",
+            "Best for typography and layout",
+            "Best for fast concepting"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 93
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "platform",
+      "title": "Kittl | The AI-First Design Platform for Creators",
+      "url": "https://www.kittl.com/partners/affiliates",
+      "screenshot": "shots/kittl/step-8.webp",
+      "textFile": "data/captures/kittl/page-8.txt",
+      "elapsedMs": 51818,
+      "clicks": 0,
+      "via": "nav: Affiliates",
+      "headings": [
+        "h1: EARN MONEY WITH KITTL AFFILIATES",
+        "h2: What’s in it for you?",
+        "h2: How to get started?",
+        "h3: 1. Join the program",
+        "h3: 2. Share your link",
+        "h3: 3. Get paid monthly",
+        "h2: You're already creating. Now make it earn.",
+        "h3: Social Media Creators",
+        "h3: Bloggers & newsletter writers",
+        "h3: Sellers, brands & agencies",
+        "h2: Become a Kittl Affiliate Partner"
+      ],
+      "ctas": [
+        "Sign Up",
+        "Contact"
+      ],
+      "prices": [
+        "n Sign Up EARN MONEY WITH KITTL AFFILIATES Up to 50% commission on every subscription you refer, for t",
+        ". Find your winners, repeat them, and earn more. 25% off for your audience Your own promo code gives",
+        "udience Your own promo code gives your community 25% off their first month or year - the nudge that tu",
+        "The more you convert, the more you keep. Start at 30% and grow to 50% as your referrals stack up. Every",
+        "vert, the more you keep. Start at 30% and grow to 50% as your referrals stack up. Every step means more"
+      ],
+      "description": "Kittl is the AI design platform built for creativity. Create with top image gen models, pro editing tools, mockups, and curated assets — free to start.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Druk",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Druk"
+            ]
+          },
+          "h1Px": 100,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#16181d",
+            "#f0f2f5",
+            "#080b11"
+          ],
+          "accents": [
+            "#080b11"
+          ],
+          "textColor": "#080b11",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 46,
+          "videos": 0,
+          "svgs": 35,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3767,
+          "domNodes": 1635,
+          "domContentLoadedMs": 495,
+          "loadMs": 2002
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "25% off for your audience",
+            "Your own promo code gives your community 25% off their first month or year - the nudge that turns followers into paying subscribers."
+          ],
+          "links": 45
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "product",
+      "title": "Edit Anything, Anywhere with Kittl Editor",
+      "url": "https://www.kittl.com/features/editor",
+      "screenshot": "shots/kittl/step-9.webp",
+      "textFile": "data/captures/kittl/page-9.txt",
+      "elapsedMs": 58131,
+      "clicks": 0,
+      "via": "nav: Editor",
+      "headings": [
+        "h1: MEET THE KITTL EDITOR",
+        "h2: Made by designers, for designers",
+        "h2: The graphic design editor that does it all, online.",
+        "h2: Transform and style your type without compromise.",
+        "h2: Edit vectors without Illustrator.",
+        "h2: Make it. Mock it. Share it.",
+        "h2: AI that speeds you up, not taking over.",
+        "h3: Background Remover",
+        "h3: Vectorizer",
+        "h3: Image Remix",
+        "h3: Create Icon Sets",
+        "h2: Stay on-brand, every time.",
+        "h3: Reusable settings and styles",
+        "h3: Photo filters and layout presets",
+        "h3: Made for agencies and client work",
+        "h3: Asset saving and 1-click updates",
+        "h2: Explore more design tools",
+        "h2: Frequently Asked Questions",
+        "h3: Which is the best software for designing?",
+        "h3: Can I use Kittl to design?",
+        "h3: Which design software is best for beginners?",
+        "h3: Is Kittl design free?",
+        "h3: Is Kittl like AutoCAD?",
+        "h3: Is Kittl easier than InDesign?",
+        "h3: Can I use Kittl instead of Figma?",
+        "h3: Can I learn design on my own?",
+        "h3: What software do professional designers use?",
+        "h3: What is the best design system to use?",
+        "h3: Which designing software is best for the future?",
+        "h2: For designers who skip workarounds."
+      ],
+      "ctas": [
+        "Sign Up",
+        "Start for free →",
+        "Is Kittl design free?",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Easily edit graphics, text, and layouts in Kittl’s browser editor. Drag, drop, tweak, and export designs. All the tools you need, anywhere.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Druk",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Druk"
+            ]
+          },
+          "h1Px": 100,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#f0f2f5",
+            "#080b11"
+          ],
+          "accents": [
+            "#080b11"
+          ],
+          "textColor": "#080b11",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 54,
+          "videos": 0,
+          "svgs": 57,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10246,
+          "domNodes": 1997,
+          "domContentLoadedMs": 1139,
+          "loadMs": 1712
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start your first project in minutes. Explore AI tools, Kittl fonts, templates, & exports, all in one editor. No credit card required."
+          ],
+          "links": 62
+        }
+      }
+    },
+    {
+      "n": 10,
+      "kind": "product",
+      "title": "Expand Your Ideas with Kittl’s Infinite Canvas",
+      "url": "https://www.kittl.com/features/infinite-canvas",
+      "screenshot": "shots/kittl/step-10.webp",
+      "textFile": "data/captures/kittl/page-10.txt",
+      "elapsedMs": 63748,
+      "clicks": 0,
+      "via": "nav: Infinite CanvasEndless space to create",
+      "headings": [
+        "h1: INFINITE CANVAS, INFINITE CONTROL",
+        "h2: Built to handle every big idea",
+        "h3: Use in every part of your creative flow",
+        "h3: Move, duplicate, and rearrange artboards freely",
+        "h3: Set custom dimensions for every project and platform",
+        "h3: Use guides, rulers, margins, and bleeds with complete control",
+        "h3: Lock content to artboards for clean exports",
+        "h3: Export everything you need in just one click",
+        "h2: See our infinite canvas in action",
+        "h3: Built for every kind of creator",
+        "h3: Product sellers",
+        "h3: Brand designers",
+        "h3: Content creators",
+        "h3: Small business owners",
+        "h3: Educators & course creators",
+        "h3: Zine and multi-page creators",
+        "h3: Agencies & teams working together",
+        "h3: Any self-taught creatives",
+        "h2: Explore More Design Tools",
+        "h2: Frequently Asked Questions",
+        "h3: What is an artboard in design?",
+        "h3: Can I really design with unlimited artboards?",
+        "h3: Is the infinite canvas a good brainstorming tool for creatives?",
+        "h3: How do you change artboard size in Kittl?",
+        "h3: If you resize an existing artboard, what happens to the art on the artboard?",
+        "h3: Can I export multiple artboards at once?",
+        "h2: Stop designing in fragments. Start working in full view."
+      ],
+      "ctas": [
+        "Sign Up",
+        "Start with Kittl free →",
+        "Start for free",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Organize, zoom, and arrange large projects with endless space. Brainstorm, map, and visualize every idea in one flowing, flexible workspace.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Druk",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Druk"
+            ]
+          },
+          "h1Px": 100,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#202020",
+            "#000000",
+            "#ffebdd"
+          ],
+          "accents": [
+            "#080b11"
+          ],
+          "textColor": "#080b11",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 77,
+          "videos": 0,
+          "svgs": 101,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7243,
+          "domNodes": 2720,
+          "domContentLoadedMs": 579,
+          "loadMs": 1909
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 92
+        }
+      }
+    },
+    {
+      "n": 11,
+      "kind": "pricing",
+      "title": "Kittl pricing: compare Free, Pro, Expert, and Max plans",
+      "url": "https://www.kittl.com/pricing",
+      "screenshot": "shots/kittl/step-11.webp",
+      "textFile": "data/captures/kittl/page-11.txt",
+      "elapsedMs": 70741,
+      "clicks": 0,
+      "via": "nav: probe /pricing",
+      "headings": [
+        "h1: Design anything with the right plan",
+        "h3: Expert",
+        "h2: Monthly AI Generations",
+        "h2: Compare plans",
+        "h3: Expert",
+        "h2: Save up to $4,185/year",
+        "h2: The World's Top Media Brands Trust Kittl",
+        "h2: Easy and secure payment",
+        "h2: Frequently asked questions",
+        "h3: How does the Black Friday offer work?",
+        "h3: Can I use Kittl for free?",
+        "h3: Why are some templates only available on paid plans?",
+        "h3: What’s included in paid plans?",
+        "h3: Will my subscription renew automatically?",
+        "h3: Can I cancel anytime?",
+        "h3: Can I invite teammates to my Kittl workspace?",
+        "h3: Can I use Kittl designs commercially?",
+        "h3: What are tokens and how do they work?",
+        "h3: Do unused tokens roll over?",
+        "h3: How do daily tokens work?",
+        "h3: Can I try premium features before upgrading?",
+        "h3: What happens to my designs if I cancel?",
+        "h3: I’m a solo creator — is it worth upgrading?",
+        "h2: Questions?"
+      ],
+      "ctas": [
+        "Sign Up",
+        "Get Started",
+        "Get Free",
+        "Contact Sales",
+        "Can I use Kittl for free?",
+        "Contact us",
+        "Contact"
+      ],
+      "prices": [
+        "ing with the right plan Monthly Annual Save Up To $240 Free For trying AI-powered design 100 AI tokens",
+        "tokens / one time Up to 20 images or 1 videos $0 /mo, free forever Get Started Standard templat",
+        "00 AI tokens /mo Up to 400 images or 20 videos $19 $14 /mo, billed annually Get Started Save $60",
+        "I tokens /mo Up to 400 images or 20 videos $19 $14 /mo, billed annually Get Started Save $60 com",
+        "$19 $14 /mo, billed annually Get Started Save $60 compared to monthly Bonus daily tokens Top-up",
+        "AI tokens /mo Up to 1,200 images or 50 videos $49 $39 /mo, billed annually Get Started Save $120",
+        "tokens /mo Up to 1,200 images or 50 videos $49 $39 /mo, billed annually Get Started Save $120 co",
+        "$49 $39 /mo, billed annually Get Started Save $120 compared to monthly 200 bonus daily tokens Top",
+        "AI tokens /mo Up to 2,400 images or 100 videos $85 $65 /mo, billed annually Get Started Save $240",
+        "okens /mo Up to 2,400 images or 100 videos $85 $65 /mo, billed annually Get Started Save $240 co",
+        "$85 $65 /mo, billed annually Get Started Save $240 compared to monthly 600 bonus daily tokens Top",
+        "or a limited time, subject to change. Save up to $4,185/year As all-in-one, Kittl saves a 3 person team over",
+        "As all-in-one, Kittl saves a 3 person team over $4,185 per year compared to the price of comparable asset sources",
+        "ns How does the Black Friday offer work? You get 50% off your first billing period. On a monthly plan,"
+      ],
+      "description": "Start free, then pick the plan that fits. Pro is $12.00 a month, Expert $26.00, and Max $48.00, per editor billed annually. Every paid plan includes a commercial license.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#f0f2f5",
+            "#080b11",
+            "#0087e6"
+          ],
+          "accents": [
+            "#080b11"
+          ],
+          "textColor": "#080b11",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 26,
+          "videos": 0,
+          "svgs": 235,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11199,
+          "domNodes": 3773,
+          "domContentLoadedMs": 942,
+          "loadMs": 2183
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 7,
+          "badges": [],
+          "billingToggles": [
+            "Monthly",
+            "Annual Save Up To $240"
+          ],
+          "tables": 1,
+          "promos": [
+            "Save Up To $240",
+            "Daily credits are promotional and available for a limited time, subject to change.",
+            "Save up to $4,185/year",
+            "You get 50% off your first billing period. On a monthly plan, that's your first month. On an annual plan, it's your first year."
+          ],
+          "links": 49
+        }
+      },
+      "mobileScreenshot": "shots/kittl/step-11-mobile.webp"
+    },
+    {
+      "n": 12,
+      "kind": "signup",
+      "title": "Kittl | The AI-First Design Platform for Creators",
+      "url": "https://www.kittl.com/#signup",
+      "screenshot": "shots/kittl/step-12.webp",
+      "textFile": "data/captures/kittl/page-12.txt",
+      "elapsedMs": 10468,
+      "clicks": 1,
+      "via": "click: \"Sign Up\"",
+      "headings": [
+        "h1: AI-Powered Design for Ambitious Brands",
+        "h2: Made for people with products to sell.",
+        "h3: POD Sellers",
+        "h3: Small Businesses",
+        "h3: Agencies",
+        "h2: Everything you need to go from design to sale.",
+        "h3: AI video generation",
+        "h3: Customisable templates",
+        "h3: Text effects",
+        "h3: Mockups",
+        "h3: AI Image generation",
+        "h3: Background remover",
+        "h2: All the latest AI models in one powerful canvas.",
+        "h2: Your next launch starts at $0.",
+        "h3: Expert",
+        "h2: Thousands of templates and assets. Every niche covered.",
+        "h2: Turn your ideas into income",
+        "h2: Create Free Account"
+      ],
+      "ctas": [
+        "Sign Up",
+        "Start Creating For Free",
+        "Get Started",
+        "Start Creating for Free",
+        "Contact",
+        "Create Free Account"
+      ],
+      "prices": [
+        "Rodriguez Etsy Seller Your next launch starts at $0. Monthly Annual Save Up To $240 Free For trying",
+        "xt launch starts at $0. Monthly Annual Save Up To $240 Free For trying AI-powered design 100 AI tokens",
+        "tokens / one time Up to 20 images or 1 videos $0 /mo, free forever Get Started Standard templat",
+        "00 AI tokens /mo Up to 400 images or 20 videos $19 /mo Get Started Bonus daily tokens Top-up AI",
+        "AI tokens /mo Up to 1,200 images or 50 videos $49 /mo Get Started 200 bonus daily tokens Top-up",
+        "AI tokens /mo Up to 2,400 images or 100 videos $85 /mo Get Started 600 bonus daily tokens Top-up"
+      ],
+      "description": "Kittl is the AI design platform built for creativity. Create with top image gen models, pro editing tools, mockups, and curated assets — free to start.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#080b11"
+          ],
+          "accents": [
+            "#080b11"
+          ],
+          "textColor": "#080b11",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 40,
+          "images": 93,
+          "videos": 8,
+          "svgs": 83,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8745,
+          "domNodes": 2855,
+          "domContentLoadedMs": 1666,
+          "loadMs": 2496
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 4,
+          "badges": [],
+          "billingToggles": [
+            "Monthly",
+            "Annual Save Up To $240"
+          ],
+          "tables": 0,
+          "promos": [
+            "Save Up To $240"
+          ],
+          "links": 53
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "Name"
+          },
+          {
+            "type": "email",
+            "label": "E-Mail"
+          },
+          {
+            "type": "password",
+            "label": "Password"
+          }
+        ],
+        "alternatives": [
+          "Continue with Google"
+        ],
+        "submit": [
+          "Sign Up",
+          "Start Creating For Free",
+          "Get Started",
+          "Start Creating for Free"
+        ],
+        "consent": [
+          "Company About Careers News Contact Licensing Legal Details Terms of Use Privacy Policy Cookie Policy"
+        ],
+        "pageHeightPx": 8745,
+        "passwordAsked": true
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "AI Creative Suite",
+      "href": "https://www.kittl.com/features/ai",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI Image GeneratorTurn ideas into polished images",
+      "href": "https://www.kittl.com/tools/image-generator",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "MCPUse Kittl inside your AI agent",
+      "href": "https://www.kittl.com/mcp",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "VectorizerTransform any image into scalable paths",
+      "href": "https://www.kittl.com/tools/vectorizer",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Editor",
+      "href": "https://www.kittl.com/features/editor",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Infinite CanvasEndless space to create",
+      "href": "https://www.kittl.com/features/infinite-canvas",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "CollaborationCreate together, in real time",
+      "href": "https://www.kittl.com/features/teams",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Text EffectsApply instant styles to text",
+      "href": "https://www.kittl.com/features/text-effects",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "For Small Businesses",
+      "href": "https://www.kittl.com/for/small-business",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Logo Maker",
+      "href": "https://www.kittl.com/create/logos",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Business Cards",
+      "href": "https://www.kittl.com/create/business-cards",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Menus",
+      "href": "https://www.kittl.com/create/menus",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Packaging",
+      "href": "https://www.kittl.com/templates/packaging-box",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Product Labels",
+      "href": "https://www.kittl.com/create/labels",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product Tags",
+      "href": "https://www.kittl.com/templates/tags",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product Visuals",
+      "href": "https://www.kittl.com/templates/product-visuals",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "For Sellers",
+      "href": "https://www.kittl.com/for/sellers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "T-shirts",
+      "href": "https://www.kittl.com/create/t-shirts",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Hoodies",
+      "href": "https://www.kittl.com/create/hoodies-and-sweatshirts",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Posters",
+      "href": "https://www.kittl.com/create/posters",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Product Mockups",
+      "href": "https://www.kittl.com/tools/mockups",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Shopify Banners",
+      "href": "https://www.kittl.com/templates/shopify-banners",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Etsy Banners",
+      "href": "https://www.kittl.com/create/etsy-banners",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Etsy Listings",
+      "href": "https://www.kittl.com/templates/etsy-listing",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "For Agencies",
+      "href": "https://www.kittl.com/for/agencies",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Ads",
+      "href": "https://www.kittl.com/create/ads",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Brochures",
+      "href": "https://www.kittl.com/create/brochures",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Media Kits",
+      "href": "https://www.kittl.com/create/media-kits",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Brand Kits",
+      "href": "https://www.kittl.com/templates/brand-kits",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "For Designers",
+      "href": "https://www.kittl.com/for/designers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Templates",
+      "href": "https://www.kittl.com/templates",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Vector Tools",
+      "href": "https://www.kittl.com/features/vector-suite",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Typography",
+      "href": "https://www.kittl.com/features/fonts",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "About Us",
+      "href": "https://www.kittl.com/about",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Contact",
+      "href": "https://www.kittl.com/contact",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.kittl.com/careers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "News & Media",
+      "href": "https://www.kittl.com/blogs/product-updates/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Feature Request",
+      "href": "https://feedback.kittl.com/feature-requests",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.kittl.com/blogs",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://help.kittl.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Partnerships",
+      "href": "https://www.kittl.com/partners",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Affiliates",
+      "href": "https://www.kittl.com/partners/affiliates",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Creators",
+      "href": "https://www.kittl.com/partners/creators",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Flows",
+      "href": "https://www.kittl.com/features/ai/flows",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Vector Generation",
+      "href": "https://www.kittl.com/tools/vector-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Background Remover",
+      "href": "https://www.kittl.com/tools/ai-background-remover",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Upscaling",
+      "href": "https://www.kittl.com/features/ai-image-upscaler",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "For",
+      "href": "https://www.kittl.com/for",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "News",
+      "href": "https://www.kittl.com/blogs/product-updates",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Licensing",
+      "href": "https://www.kittl.com/licensing",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Tools",
+      "href": "https://www.kittl.com/tools",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Create Designs",
+      "href": "https://www.kittl.com/create",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Compare",
+      "href": "https://www.kittl.com/compare",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "capi-automation.s3.us-east-2.amazonaws.com",
+      "bat.bing.com",
+      "analytics.tiktok.com",
+      "connect.facebook.net",
+      "bzrcdn.openai.com",
+      "consent.cookiebot.com",
+      "www.googletagmanager.com",
+      "gtm.kittl.com",
+      "www.kittl.com",
+      "eu-assets.i.posthog.com",
+      "static.cloudflareinsights.com",
+      "accounts.google.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.kittl.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Kittl sells AI-assisted design to people who sell products: print-on-demand sellers, small businesses and agencies. It is a design tool pitched at the seller's workflow (design, mockup, listing), not a store builder.",
+        "keyPoints": [
+          "Home headline: 'AI-Powered Design for Ambitious Brands', followed by 'Made for people with products to sell.'",
+          "Three audiences get a card on the home page: POD Sellers, Small Businesses and Agencies.",
+          "The small-business page claims generic design tools make graphics while Kittl is built for product designs, mockups, listing images and promo assets.",
+          "Only the small-business solutions page was in the navigation; the other audiences have no page of their own in the survey."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One browser editor with AI generation, vector and mockup tools around it. Navigation lists tools by output (labels, packaging, menus, banners, listings) as much as by feature.",
+        "keyPoints": [
+          "The AI page lists models grouped by strength, for example Ideogram 3 Quality for typography and layout.",
+          "Outputs listed in navigation include Product Labels, Product Mockups, T-shirts, Shopify Banners, Etsy Banners and Etsy Listings.",
+          "An MCP page lets users run Kittl from inside an AI agent."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "AI Creative Suite",
+              "Image and video generation across third-party models, plus style sets"
+            ],
+            [
+              "Editor",
+              "Browser design editor with type, vector and image tools; no download"
+            ],
+            [
+              "Infinite Canvas",
+              "Many artboards in one file for print, social and mockups"
+            ],
+            [
+              "Mockups",
+              "Puts a design on a jar, bottle, bag or garment for listings"
+            ],
+            [
+              "Brand Kit",
+              "Fonts, colours and logo saved once and applied to designs"
+            ]
+          ]
+        },
+        "gaps": [
+          "Logo Maker, Vectorizer and the sellers pages were in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Four published plans (Free, Pro, Expert, Max) priced per editor with an annual discount, and usage is metered in AI tokens. Pricing is easy to find, but the figures disagree between the page metadata and the plan cards.",
+        "keyPoints": [
+          "Free is $0 with 100 one-time AI tokens, 5 saved projects and 500 MB storage.",
+          "Annual billing is shown against monthly with a 'Save $60' style label on each paid plan.",
+          "The pricing page metadata says Pro is $12.00, Expert $26.00 and Max $48.00 per editor billed annually, while the cards show $14, $39 and $65.",
+          "A Black Friday FAQ (50% off the first billing period) is still on the pricing page."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Monthly",
+            "Annual (per month)",
+            "AI tokens"
+          ],
+          "rows": [
+            [
+              "Free",
+              "$0",
+              "$0",
+              "100 one-time"
+            ],
+            [
+              "Pro",
+              "$19",
+              "$14",
+              "2,000 per month"
+            ],
+            [
+              "Expert",
+              "$49",
+              "$39",
+              "6,000 per month"
+            ],
+            [
+              "Max",
+              "$85",
+              "$65",
+              "12,000 per month"
+            ]
+          ]
+        },
+        "gaps": [
+          "Agency or team pricing beyond 'per editor' was not found."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Kittl packages its offer as a four-step ladder with a free entry, a labelled 'Best for images' middle plan and a top plan that adds daily token bonuses. For merchants it supplies listing-ready assets rather than catalogue tools.",
+        "keyPoints": [
+          "Expert carries a 'Best for images' tag and sits between Pro and Max, so it works as the target plan.",
+          "Each paid plan adds bonus daily tokens: 200 on Expert and 600 on Max, with 0 on Pro.",
+          "A promotional note says daily credits are promotional and subject to change.",
+          "The pricing page says Kittl saves a 3 person team up to $4,185/year, an anchor against separate tools.",
+          "Merchant-facing tools are about assets (mockups, labels, banners, listing images); no catalogue, collections, search or promotions tooling is shown."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A browser app behind Cloudflare, with analytics and ad tags and a Canny feedback board. No public developer docs were found; the one developer-facing item is an MCP integration.",
+        "keyPoints": [
+          "Server is Cloudflare; Google Tag Manager is present.",
+          "Script hosts include PostHog, Cookiebot, Facebook, TikTok and Bing tracking.",
+          "Feature requests live on a Canny board that requires a Kittl login.",
+          "The AI page names many third-party models, so generation depends on outside providers."
+        ],
+        "gaps": [
+          "No API reference, changelog or SDKs were found in the navigation."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A restrained, near-black and white site on one typeface, with large 52px headlines. Merchants get design control through brand kits, custom fonts and custom artboard sizes. Statements here come from measured signals; no screenshots were viewed.",
+        "keyPoints": [
+          "Measured font is Inter for headings and body, with a 14px body size.",
+          "Home page accent is #080b11; the pricing page adds a blue, #0087e6, and a grey, #f0f2f5.",
+          "Buttons are 8px radius and 40px tall on both pages.",
+          "Pricing page is 11,199px tall and uses 235 SVG elements.",
+          "Merchant control: brand kit applied automatically, custom font upload, custom artboard sizes, bleeds and guides."
+        ],
+        "gaps": [
+          "Mobile layout, motion and dark mode were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "A founder story rooted in typography, backed by scale claims. Headline numbers are asserted rather than sourced, and the sellers count is worded in three ways.",
+        "keyPoints": [
+          "About page: over 120 employees and over $45 million in funding.",
+          "Founders came from a vintage font marketplace, Heritage Type Co.",
+          "Home and pricing say '10M+' while the small-business page says '+10M sellers and businesses'.",
+          "Proof leans on percentages: 295% more campaign assets per week and Brand Kit users creating 7.6x more designs."
+        ],
+        "gaps": [
+          "No named customer case studies were in the surveyed pages."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Sign Up' in the header was clicked on the home page. The click stayed on kittl.com and loaded the home page again with a #signup anchor; no account form, email box or Google option was reached. 'Start Creating For Free' and 'Get Started' appear on the page, but no form was seen. Nothing was entered and no account was created.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names three audiences and the small-business page lists the jobs: labels, packaging, mockups and listing images.",
+      "step": 4
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Feature pages are public, but there is no public demo or docs; the editor itself sits behind signup.",
+      "step": 9
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Four plans with monthly and annual prices, token quotas and a per-model table are published. Metadata prices differ from the cards.",
+      "step": 11
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Editor, AI, canvas and mockups are clear; breadth is design-only.",
+      "step": 7
+    },
+    "platform_depth": {
+      "score": 2,
+      "evidence": "No API docs or SDKs found; only an MCP mention and a gated feedback board.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "The editor was not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": 2,
+      "evidence": "The Sign Up click stayed on the home page; no form was reached in the capture.",
+      "step": 12
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "'10M+' and percentage gains are stated without sources; one testimonial per page.",
+      "step": 4
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not tested.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Made for people with products to sell' and the design-to-sale framing are clear.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "295% and 7.6x are unsourced; the sellers count is worded three ways.",
+      "step": 4
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Annual savings are labelled, but daily credits are 'promotional and subject to change' and a Black Friday offer remains on the page.",
+      "step": 11
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "'Start Creating For Free' and 'Get Started' repeat with a free plan behind them.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 4,
+      "evidence": "A typography-first founder story with funding and headcount stated.",
+      "step": 5
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Four tiers, annual toggle, a 'Best for images' tag and bonus daily tokens.",
+      "step": 11
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free, then token quotas that scale with each tier and top-ups available anytime.",
+      "step": 11
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Asset tools (mockups, labels, banners) but no catalogue, collections or search.",
+      "step": 4
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshot viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": 3,
+      "evidence": "Inter, 8px buttons and 40px height are consistent across home and pricing; pricing adds extra colours.",
+      "step": 11
+    },
+    "merchant_design_control": {
+      "score": 4,
+      "evidence": "Brand kit, custom fonts, custom artboard sizes and bleeds are listed.",
+      "step": 4
+    }
+  },
+  "read": {
+    "summary": "A design tool framed around the seller's job, with transparent tiered pricing and a clear ladder. Proof is thin and the price figures in page metadata conflict with the cards.",
+    "pros": [
+      "Pricing lists four plans, annual savings and per-model token quotas.",
+      "The audience is named: POD sellers, small businesses and agencies.",
+      "Brand Kit and custom artboard sizes give merchants real control."
+    ],
+    "cons": [
+      "Pricing metadata says $12.00, $26.00 and $48.00; the cards say $14, $39 and $65.",
+      "The Sign Up click did not reach a form.",
+      "Growth figures such as 295% are unsourced."
+    ],
+    "howItSells": "Sells speed to a listing: design, mockup and social content from one prompt, with a free plan and a 'Best for images' middle tier as the push to pay.",
+    "copy": [
+      "Label the plan you want most buyers to pick.",
+      "Tie each design tool to the output a seller needs (listing, label, banner)."
+    ],
+    "avoid": [
+      "Metadata prices that disagree with the visible cards.",
+      "Stat claims with no source."
+    ],
+    "tactics": [
+      "default_plan",
+      "anchoring",
+      "social_proof"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What the editor and first export feel like after signup.",
+      "Which price is current: metadata or cards.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Aligning the pricing metadata with the visible plan cards will raise click-through from search results to the pricing page for paid-intent visitors.",
+      "metric": "Search click-through rate to the pricing page",
+      "guardrail": "Free-plan signups and refund requests",
+      "decisionRule": "Keep if click-through rises over two weeks and refunds do not rise."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A clean four-step ladder with one tagged plan; merchant tools stop at asset creation.",
+        "pros": [
+          "Expert is tagged 'Best for images'.",
+          "Annual savings are shown per plan."
+        ],
+        "cons": [
+          "No catalogue or promotion tooling for merchants.",
+          "Daily credits are described as promotional."
+        ]
+      },
+      "design": {
+        "summary": "Restrained and consistent on measured type and buttons; visual quality was not viewed.",
+        "pros": [
+          "One typeface and one button style.",
+          "Brand Kit is applied across designs."
+        ],
+        "cons": [
+          "Pricing page adds colours the home page lacks."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Trusted by +10M sellers and businesses",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    },
+    {
+      "text": "Over 12 weeks, teams using Kittl produced 295% more campaign assets per week.",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    },
+    {
+      "text": "First prompt to finished design averages 11 minutes.",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    },
+    {
+      "text": "Brand Kit users create 7.6x more designs and export 13.7x more assets.",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    },
+    {
+      "text": "Up to 50% commission on every subscription you refer",
+      "verdict": "plausible",
+      "step": 8,
+      "evidenceStep": 8
+    }
+  ],
+  "focus": "whole-site survey"
+}
