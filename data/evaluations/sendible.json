@@ -1,0 +1,220 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Sendible sells unlimited users at flat prices to agencies and multi-location brands, and compares itself directly with bigger tools.",
+    "keyPoints": [
+     "Home h1: 'No nonsense social media management with unlimited users.'",
+     "Positions against Hootsuite, Sprout and Agorapulse on seat cost."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Five plans from $35 a month with unlimited users on all of them; a 14-day trial with no card.",
+    "keyPoints": [
+     "Yearly billing saves 15%.",
+     "Plans scale by workspaces and social profiles, not by seats."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Workspaces and profiles",
+      "Monthly price"
+     ],
+     "rows": [
+      [
+       "Core",
+       "1 workspace, 6 social profiles",
+       "$35"
+      ],
+      [
+       "Plus",
+       "3 workspaces, 18 social profiles",
+       "$99"
+      ],
+      [
+       "Premium",
+       "7 workspaces, 42 social profiles",
+       "$199"
+      ],
+      [
+       "Elite",
+       "15 workspaces, 90 social profiles",
+       "$299"
+      ],
+      [
+       "Enterprise",
+       "50 workspaces, 300 social profiles",
+       "$750"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "A cost-comparison table on the home page frames seat-based competitors as expensive.",
+    "keyPoints": [
+     "Most popular badge on Premium.",
+     "Enterprise and Elite use a demo route instead of a trial button."
+    ]
+   }
+  ]
+ },
+ "signupPath": "No signup page was captured. 'Get started for free' and 'Sign up for a free trial' appear on every page, with 'No card required'. The buttons were not followed.",
+ "signupEnd": "Not reached.",
+ "scores": {
+  "jtbd_fit": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "capability_visible": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Five plans with workspace and profile limits and prices published.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "platform_depth": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "friction": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "trust": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 4,
+   "evidence": "Home h1 states the unlimited-users hook.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "persuasion_integrity": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "cta_logic": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "company_narrative": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Plans differ by workspaces and profiles; users are unlimited on all.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  }
+ },
+ "read": {
+  "summary": "Agency-oriented scheduler whose whole pitch is flat seat pricing. The comparison table does the selling.",
+  "pros": [
+   "Pricing published with five tiers.",
+   "One clear hook: unlimited users."
+  ],
+  "cons": [
+   "Competitor cost figures on the home page are not sourced."
+  ],
+  "howItSells": "Price comparison against named rivals.",
+  "copy": [
+   "Pick one pricing difference and show it in a table."
+  ],
+  "avoid": [
+   "Unsourced competitor figures."
+  ],
+  "tactics": [
+   "anchoring",
+   "contrast"
+  ],
+  "confidence": "low",
+  "unknowns": [
+   "Signup form content."
+  ],
+  "hypothesis": {
+   "statement": "Showing the per-seat cost comparison next to the plan table will lift trial starts from agencies.",
+   "metric": "Trial-start rate from pricing page visits",
+   "guardrail": "Paid conversion at trial end",
+   "decisionRule": "Ship if trial starts rise over two weeks and trial-to-paid holds."
+  }
+ },
+ "claims": [
+  {
+   "text": "Over 30,000+ agencies, marketers, and brand managers rely on Sendible to amplify their brand stories.",
+   "verdict": "unsupported",
+   "step": 5,
+   "evidenceStep": null
+  }
+ ]
+}

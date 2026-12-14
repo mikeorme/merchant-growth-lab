@@ -1,0 +1,220 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "SocialBee sells itself as an all-in-one social media tool with an AI assistant, 'Copilot', for solopreneurs, small teams and agencies.",
+    "keyPoints": [
+     "Home h1: 'Your all-in-one social media management tool'.",
+     "Promise: plan, create and schedule a month of posts in under an hour."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "One app with creation, scheduling, analytics and engagement, plus agency services and free tools in the nav.",
+    "keyPoints": [
+     "Canva, Unsplash and GIPHY connect for visuals.",
+     "Features include content categories, expiring content, workspaces and user roles."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Three plans by social profile count, a 14-day trial and a 30-day money-back guarantee.",
+    "keyPoints": [
+     "Yearly billing is 16% off.",
+     "Extra users cost $10 a month on monthly plans.",
+     "No contracts are involved."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Monthly",
+      "Yearly equivalent"
+     ],
+     "rows": [
+      [
+       "Bootstrap",
+       "$29",
+       "$24"
+      ],
+      [
+       "Accelerate",
+       "$49",
+       "$40.80"
+      ],
+      [
+       "Pro",
+       "$99",
+       "$82.50"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "Best-for labels on each plan and a Most popular badge on the middle plan.",
+    "keyPoints": [
+     "'Best for solopreneurs' tags the entry plan; Accelerate is 'Best for small teams/businesses'.",
+     "The pricing page offers full Pro access for the trial."
+    ]
+   }
+  ]
+ },
+ "signupPath": "'Sign up free' opens a registration page on a parent brand's login domain (WebPros). It asks first name, last name and password, with Google as an alternative, and a consent line for processing personal data and marketing offers. Nothing was entered.",
+ "signupEnd": "Real account form (names and password; email field label present), Google option, two consent lines. Not submitted.",
+ "scores": {
+  "jtbd_fit": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "capability_visible": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Three plans, extra user price and monthly and yearly figures are published.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "platform_depth": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "friction": {
+   "score": 3,
+   "evidence": "The signup form asks names and a password and carries two consent lines.",
+   "step": 6
+  },
+  "trust": {
+   "score": 3,
+   "evidence": "Named testimonials with outcome percentages that are not sourced.",
+   "step": 1
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "proof_quality": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "persuasion_integrity": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "cta_logic": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "company_narrative": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Plans are labelled by audience and list profile, user and workspace limits.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  }
+ },
+ "read": {
+  "summary": "A conventional scheduler priced in three tiers with audience labels. Signup hands off to a parent company's account domain.",
+  "pros": [
+   "Pricing is public with a guarantee and trial terms.",
+   "Plan labels say who each plan is for."
+  ],
+  "cons": [
+   "Signup lands on a different brand's domain with consent lines for marketing."
+  ],
+  "howItSells": "Plan labels by audience, a trial and a guarantee.",
+  "copy": [
+   "Label plans by who they are for."
+  ],
+  "avoid": [
+   "Sending signups to a parent brand's domain without saying so."
+  ],
+  "tactics": [
+   "commitment_ladder",
+   "risk_reversal"
+  ],
+  "confidence": "low",
+  "unknowns": [
+   "What happens after account creation."
+  ],
+  "hypothesis": {
+   "statement": "Naming the parent brand on the signup page will reduce abandonment at the form.",
+   "metric": "Signup-start to account-created rate",
+   "guardrail": "Trial activation",
+   "decisionRule": "Ship if completion rises over two weeks."
+  }
+ },
+ "claims": [
+  {
+   "text": "Plan, create, and schedule a month of social media posts in under an hour.",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  }
+ ]
+}

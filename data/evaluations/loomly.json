@@ -1,0 +1,347 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Loomly now leads with AI: 'Stress-free social media management' powered by one AI system, where the older pages describe a calendar and approval tool. The audience is brands, businesses and agencies of all sizes.",
+    "keyPoints": [
+     "Home promise: '10x your followers', with AI that plans, writes, schedules and answers comments and DMs.",
+     "Older feature pages still describe an all-in-one publishing process from inspiration to evaluation.",
+     "The about page says the product is for brands, businesses and agencies, from solo owners to the largest teams."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "One social media management app with five feature areas in the navigation, plus an AI assistant layered on top.",
+    "keyPoints": [
+     "Ten-plus channels are covered from one calendar, including Facebook, Instagram, LinkedIn, TikTok, YouTube, Pinterest, Google Business Profile and Threads.",
+     "Content library pulls in Canva, Unsplash, GIPHY and Google Drive, with a built-in image and video editor.",
+     "Approval workflows and per-brand calendars are the agency hook."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Post planning and scheduling",
+       "Visual calendar, auto-publishing, per-network previews"
+      ],
+      [
+       "Content calendar and library",
+       "Post ideas, asset library, templates, Loomly Studio editor"
+      ],
+      [
+       "Collaboration and approvals",
+       "Roles, custom approval workflows, private comments, branded client dashboard"
+      ],
+      [
+       "Campaign management",
+       "Campaign tracking (named in nav, not opened)"
+      ],
+      [
+       "Analytics and reports",
+       "Post analytics; advanced analytics on both plans listed"
+      ]
+     ]
+    },
+    "gaps": [
+     "Campaign Management and Analytics pages were in the navigation but not opened."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Two self-serve plans priced by social accounts, plus a custom Enterprise tier. Yearly billing saves 25% and users are unlimited from the second plan up.",
+    "keyPoints": [
+     "Yearly is charged upfront with no early termination; monthly can be stopped any time.",
+     "Upgrades are pro-rated; downgrades take effect at the end of the billing cycle.",
+     "Non-profits get a 50% lifetime discount on presentation of a determination letter.",
+     "Tax may apply depending on billing address."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Accounts and users",
+      "Price"
+     ],
+     "rows": [
+      [
+       "Starter",
+       "12 social accounts, 3 users",
+       "$49 per month, billed yearly ($588 per year)"
+      ],
+      [
+       "Beyond",
+       "60 social accounts, unlimited users",
+       "$249 per month, billed yearly ($2,988 per year)"
+      ],
+      [
+       "Enterprise",
+       "61+ social accounts, unlimited users",
+       "Custom"
+      ]
+     ]
+    },
+    "gaps": [
+     "The monthly price for each plan was not read from the page text; the toggle was not clicked.",
+     "Trial length appears on the home page (7 days) but not on the pricing page."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "A three-step ladder: free trial, a Most popular tag on the $249 plan, and a Save 25% yearly toggle. The comparison table is long and feature-by-feature, and the home page and pricing page both say 'start for free'.",
+    "keyPoints": [
+     "The 'Most popular' badge sits on Beyond, the higher of the two priced plans.",
+     "Yearly toggle with a 'Save 25%' badge sets annual as the default frame.",
+     "The entry plan caps AI use ('Limited monthly usage') while Beyond gets 'Extended monthly usage'; that is the AI upsell lever.",
+     "Custom branding, a branded subdomain, favicon and logo are gated to the higher plan.",
+     "For merchants the product is a content calendar, post templates and a hashtag manager; nothing about product catalogues or storefronts."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "A SaaS app with a published integrations page and workflow connectors, but no public API or developer docs in the surveyed navigation.",
+    "keyPoints": [
+     "Integrations are grouped as social channels, workflow integrations and content creation.",
+     "Slack, Microsoft Teams and Zapier are listed in the plan comparison; iOS and Android apps are listed too.",
+     "Site runs behind nginx with Google Tag Manager, Microsoft Clarity and an Osano consent banner.",
+     "Two-factor authentication is a feature; Beyond adds calendar 2FA enforcement."
+    ],
+    "gaps": [
+     "No API reference, SDKs or developer pages were found in the navigation."
+    ]
+   },
+   {
+    "id": "design",
+    "title": "Design",
+    "summary": "A soft lavender palette with a very large 90px headline, pill buttons and a sticky header. Measured values are consistent between home and pricing.",
+    "keyPoints": [
+     "Font is Rethink Sans on both pages; body text is 16px and buttons are fully rounded (999px radius).",
+     "Page backgrounds are #f8f6fe, #000000, #ecfad4 and #e9e8ff on home; the pricing page keeps #f8f6fe and adds #d9d1f9.",
+     "Merchants get design control through custom branding, a branded subdomain and a branded client dashboard on the higher plan."
+    ],
+    "gaps": [
+     "No screenshot was viewed, so layout and imagery are not described."
+    ]
+   },
+   {
+    "id": "company",
+    "title": "Company",
+    "summary": "Founded in 2015 with a tiny team and a large customer claim: the about page says 50k+ customers and 15+ employees.",
+    "keyPoints": [
+     "Mission: simplify how individuals, teams and agencies manage their online presence.",
+     "The about page promises 'real results on social media in half the time'.",
+     "The webinars page's latest entry is a Q4 2024 roundup, which reads stale next to an AI-first home page."
+    ]
+   }
+  ]
+ },
+ "signupPath": "No signup page was captured; the site survey stopped at ten pages. 'Start free trial' and 'Start for free' appear on every page, and the home page says no credit card is needed and the trial lasts 7 days. The buttons were not clicked, so what the signup form asks for was not seen.",
+ "signupEnd": "Not reached: the button 'Start free trial' was not followed; no form seen.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home names the job: plan, create, schedule and engage across channels from one system.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Feature pages describe workflows in text; no live tool or product demo was reachable logged out.",
+   "step": 3
+  },
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Two plans priced with yearly totals, a comparison table and commitment terms. Enterprise is custom and monthly prices were not read.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 4,
+   "evidence": "Five feature areas in the nav, each with its own page and a clear job.",
+   "step": 3
+  },
+  "platform_depth": {
+   "score": 2,
+   "evidence": "Integrations and Zapier are listed, but no API reference or developer docs were found.",
+   "step": 4
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "friction": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "trust": {
+   "score": 3,
+   "evidence": "Testimonials with named people and a '50k+' customer claim; the claim is not sourced.",
+   "step": 5
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 4,
+   "evidence": "Home h1 and subhead say what it does in one line: social media management with AI.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": 2,
+   "evidence": "'10x your followers' and '24/7 AI-powered engagement' have no supporting evidence on the home page.",
+   "step": 1
+  },
+  "persuasion_integrity": {
+   "score": 4,
+   "evidence": "Pricing states commitment terms, tax and upgrade rules plainly.",
+   "step": 2
+  },
+  "cta_logic": {
+   "score": 4,
+   "evidence": "One repeated action, 'Start free trial', plus 'Contact us' on Enterprise.",
+   "step": 2
+  },
+  "company_narrative": {
+   "score": 3,
+   "evidence": "Home pitches AI; the webinars page and feature pages still pitch a calendar tool, with a 2024 latest webinar.",
+   "step": 6
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Plans list accounts, users and calendars, then a feature table keyed by plan.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 4,
+   "evidence": "Yearly default with a 25% badge, a Most popular tag on the higher plan, and an AI usage cap on the entry plan.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": 2,
+   "evidence": "Post templates, hashtag manager and labels exist for content, but no catalogue, collections or product tools are shown.",
+   "step": 9
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": 4,
+   "evidence": "Same font, button radius and background family measured on home and pricing.",
+   "step": 2
+  },
+  "merchant_design_control": {
+   "score": 3,
+   "evidence": "Custom branding, subdomain, favicon and logo are listed for the higher plan; theme control over posts or pages is not shown.",
+   "step": 2
+  }
+ },
+ "read": {
+  "summary": "A well-organised social scheduler that has been re-pitched around AI without all the proof to match. Pricing is clear and carries a useful discount frame; the home claims are the weakest part.",
+  "pros": [
+   "Pricing is public with yearly totals, commitment terms and a non-profit discount.",
+   "Per-brand calendars and approval workflows give agencies a concrete reason to pick the higher plan.",
+   "The plan table gates AI usage and branding, which is a visible upsell path."
+  ],
+  "cons": [
+   "'10x your followers' has nothing behind it on the page.",
+   "The webinar library stops at a Q4 2024 roundup, while the home page is AI-first.",
+   "The about page says 50k+ customers and 15+ employees without further explanation.",
+   "Trial length (7 days) appears on the home page but not on the pricing page."
+  ],
+  "howItSells": "Leads with outcome and AI, then moves to workflow features and a two-step plan ladder. Urgency is low; the CTA is the same everywhere.",
+  "copy": [
+   "State yearly totals next to the monthly equivalent.",
+   "Put commitment terms for yearly billing on the pricing page itself."
+  ],
+  "avoid": [
+   "An outcome headline ('10x your followers') with no source.",
+   "Letting the webinar library go stale while the home page changes."
+  ],
+  "tactics": [
+   "anchoring",
+   "social_proof",
+   "commitment_ladder"
+  ],
+  "confidence": "medium",
+  "unknowns": [
+   "What the signup form asks for.",
+   "Monthly prices and the trial terms on the pricing page.",
+   "Mobile experience and how the app itself looks."
+  ],
+  "hypothesis": {
+   "statement": "Adding the 7-day trial length and no-card line to the pricing page will raise trial starts from that page.",
+   "metric": "Trial-start rate from pricing page visits",
+   "guardrail": "Paid conversion at the end of the trial",
+   "decisionRule": "Ship if trial starts rise over two weeks and trial-to-paid does not drop."
+  },
+  "subjects": {
+   "merchandising": {
+    "summary": "A yearly-first toggle with a Save 25% badge and a Most popular tag on the higher plan. AI usage caps drive the upgrade.",
+    "pros": [
+     "Yearly saving is visible before the price.",
+     "Higher plan unlocks custom branding and roles."
+    ],
+    "cons": [
+     "The tag points at the $249 plan while the entry plan is $49, a big jump."
+    ]
+   },
+   "design": {
+    "summary": "Consistent measured styling across pages: one typeface, pill buttons, a lavender background family.",
+    "pros": [
+     "Rethink Sans on both measured pages.",
+     "Rounded buttons are consistent."
+    ],
+    "cons": [
+     "No screenshots were viewed, so visual quality is not judged."
+    ]
+   }
+  }
+ },
+ "claims": [
+  {
+   "text": "10x your followers",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "No credit card needed. You'll have 7 days to explore everything Loomly can do, at no cost.",
+   "verdict": "plausible",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "Loomly is an all-in-one social media app for managing your entire publishing process",
+   "verdict": "plausible",
+   "step": 3,
+   "evidenceStep": 3
+  },
+  {
+   "text": "Get started for free. Upgrade as you grow",
+   "verdict": "plausible",
+   "step": 2,
+   "evidenceStep": 2
+  }
+ ]
+}

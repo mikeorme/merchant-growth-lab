@@ -1,0 +1,1020 @@
+{
+  "id": "socialbee",
+  "name": "SocialBee",
+  "category": "social-media-management",
+  "url": "https://socialbee.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-14",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://login.webpros.com/auth/registration?flow=f4738d5a-02d8-4375-8482-02cc20f4baff",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "Email"
+      },
+      {
+        "type": "text",
+        "label": "First name"
+      },
+      {
+        "type": "text",
+        "label": "Last name"
+      },
+      {
+        "type": "password",
+        "label": "Password"
+      }
+    ],
+    "alternatives": [
+      "Continue with Google"
+    ],
+    "submit": [
+      "Continue with Google",
+      "Create account"
+    ],
+    "consent": [
+      "I agree with the Terms of Use and that WebPros will process my provided personal data in its internal systems according to the WebPros Privacy Policy.",
+      "I agree with the Terms of Use and that WebPros will process my provided personal data in its internal systems according to the WebPros Privacy Policy.",
+      "WebPros may provide me with newsletters and individual offers in accordance to the WebPros Privacy Policy."
+    ],
+    "pageHeightPx": 960,
+    "passwordAsked": true
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "SocialBee | AI-Powered Social Media Management Tool",
+      "url": "https://socialbee.com/",
+      "screenshot": "shots/socialbee/step-1.webp",
+      "textFile": "data/captures/socialbee/page-1.txt",
+      "elapsedMs": 8734,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Your all-in-one social media management tool",
+        "h2: Stop juggling social media in multiple tabs",
+        "h3: Create",
+        "h3: Schedule",
+        "h3: Analyze",
+        "h3: Engage",
+        "h2: Meet your AI social media assistant, Copilot",
+        "h3: A top-rated social media tool on G2!",
+        "h2: Flexible plans for teams of all sizes",
+        "h2: Find the right SocialBee plan for you",
+        "h2: Get started with confidence",
+        "h2: Built for every team, big or small",
+        "h2: Grow your brand with social media management built for solopreneurs",
+        "h2: The proof is in our customers' results",
+        "h2: 13.10%",
+        "h2: 146.57%",
+        "h2: 12,858 impressions",
+        "h2: Social media features you’ll wonder how you lived without",
+        "h2: 4x faster than posting manually on socials",
+        "h2: You've got questions, we've got answers!",
+        "h2: Level up your social media efforts with exclusive resources delivered straight to your inbox"
+      ],
+      "ctas": [
+        "Demo",
+        "Sign up free",
+        "Get started for free",
+        "Try free for 14 days",
+        "Get a personalized demo",
+        "Contact us",
+        "Contact",
+        "Book a call",
+        "AI Facebook post generator"
+      ],
+      "prices": [
+        "r 14 days, no credit card required. Annual (SAVE 16%) Monthly Bootstrap Best for solopreneurs $29.00",
+        "SAVE 16%) Monthly Bootstrap Best for solopreneurs $29.00 $24.20 per month, billed annually Connect 5 soc",
+        ") Monthly Bootstrap Best for solopreneurs $29.00 $24.20 per month, billed annually Connect 5 social medi",
+        "OPULAR Accelerate Best for small teams/businesses $49.00 $40.80 per month, billed annually Connect 10 so",
+        "ccelerate Best for small teams/businesses $49.00 $40.80 per month, billed annually Connect 10 social med",
+        "red Pro Best for social media managers & agencies $99.00 $82.50 per month, billed annually Connect 25 so",
+        "Best for social media managers & agencies $99.00 $82.50 per month, billed annually Connect 25 social med",
+        "ese Pratt Managing Director at The Buddy Effect 13.10% more content shared across several social profile",
+        "media apps. Urvi Bhandari Founder of Peppercorn 146.57% new social media followers gained in the last 3 m"
+      ],
+      "description": "Manage, schedule, and grow your social media with SocialBee. All-in-one social media management software with AI tools, analytics, and a 14-day free trial.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Open Sans",
+            "body": "Roboto",
+            "distinct": [
+              "Open Sans",
+              "-apple-system"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "22px",
+          "backgrounds": [
+            "#ffffff",
+            "#fbfaf6",
+            "#212533",
+            "#fbf4d8"
+          ],
+          "accents": [
+            "#f3c500",
+            "#212533"
+          ],
+          "textColor": "#43495c",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 40,
+          "images": 140,
+          "videos": 0,
+          "svgs": 104,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11653,
+          "domNodes": 2742,
+          "domContentLoadedMs": 2672,
+          "loadMs": 3077
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 6,
+          "badges": [
+            "Best for solopreneurs",
+            "MOST POPULAR"
+          ],
+          "billingToggles": [
+            "Annual (SAVE 16%)",
+            "Monthly"
+          ],
+          "tables": 0,
+          "promos": [
+            "Try SocialBee free for 14 days, no credit card required.",
+            "No credit card required",
+            "No credit card required",
+            "No credit card required",
+            "Does SocialBee offer annual plans? Do they come with a discount?",
+            "Is there a free trial or demo available?"
+          ],
+          "links": 80
+        }
+      },
+      "mobileScreenshot": "shots/socialbee/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "SocialBee Pricing & Plans | Social Media Management Package",
+      "url": "https://socialbee.com/pricing/",
+      "screenshot": "shots/socialbee/step-2.webp",
+      "textFile": "data/captures/socialbee/page-2.txt",
+      "elapsedMs": 18243,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h2: SocialBee Pricing: Flexible Social Media Management Plans for Every Team",
+        "h1: Choose the Right Social Media Management Package for Your Business",
+        "h2: Try It Risk-Free: Full Pro Access for 14 Days",
+        "h1: Compare SocialBee Plans Side-by-Side",
+        "h3: Canva integration",
+        "h3: Unsplash integration",
+        "h3: GIPHY integration",
+        "h2: Customer Testimonials",
+        "h2: Why SocialBee Delivers More Value for Your Investment",
+        "h2: Do You Want to Chat Before Picking a Plan?",
+        "h2: Frequently Asked Questions",
+        "h2: Improve your content strategy and reduce social media management costs",
+        "h2: Level up your social media marketing with exclusive resources delivered straight to your inbox"
+      ],
+      "ctas": [
+        "Demo",
+        "Sign up free",
+        "Try free for 14 days",
+        "Get started for free",
+        "Start your 14-day trial",
+        "Contact us",
+        "Get started",
+        "Book a demo",
+        "Contact",
+        "Book a call",
+        "AI Facebook post generator"
+      ],
+      "prices": [
+        "in a small team, or running an agency. Yearly (16% off) Monthly Bootstrap Try free for 14 days $ 24",
+        "(16% off) Monthly Bootstrap Try free for 14 days $ 24 2 per month, billed annually Connect up to 5 soci",
+        "The most popular Accelerate Try free for 14 days $ 40 8 per month, billed annually Connect up to 10 soc",
+        "ads Post approval system Pro Try free for 14 days $ 82 5 per month, billed annually Connect up to 25 soc",
+        "Pro Start your 14-day trial Basics Monthly price $29/ month, billed monthly $49/ month, billed monthly $99/ m",
+        "l Basics Monthly price $29/ month, billed monthly $49/ month, billed monthly $99/ month, billed monthly Yearly",
+        "month, billed monthly $49/ month, billed monthly $99/ month, billed monthly Yearly price $290/ year, billed a",
+        "d monthly $99/ month, billed monthly Yearly price $290/ year, billed annually $490/ year, billed annually $990",
+        "monthly Yearly price $290/ year, billed annually $490/ year, billed annually $990/ year, billed annually Soci",
+        "year, billed annually $490/ year, billed annually $990/ year, billed annually Social media accounts 5 10 25",
+        "lan add-ons User Include a new team member for: $10 / mo for monthly plans $100 / yr for yearly plans Work",
+        "new team member for: $10 / mo for monthly plans $100 / yr for yearly plans Workspace Profiles (set of 5) Cu"
+      ],
+      "description": "Explore SocialBee pricing and plans. Compare monthly social media management costs, review the features included, and choose the right plan for your business.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Open Sans",
+            "body": "Roboto",
+            "distinct": [
+              "Open Sans",
+              "-apple-system"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 16,
+          "bodyLineHeight": "22px",
+          "backgrounds": [
+            "#ffffff",
+            "#f5f5f5",
+            "#212533",
+            "#f9fafa"
+          ],
+          "accents": [
+            "#f3c500",
+            "#212533"
+          ],
+          "textColor": "#43495c",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 40,
+          "images": 221,
+          "videos": 0,
+          "svgs": 221,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 14008,
+          "domNodes": 4823,
+          "domContentLoadedMs": 1137,
+          "loadMs": 1847
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 2,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [
+            "Free 14-day trial | No contracts involved | 30-day money-back guarantee",
+            "Yearly (16% off)",
+            "What happens after my 14-day free trial ends?",
+            "14-day free trial, no credit card required"
+          ],
+          "links": 72
+        }
+      },
+      "mobileScreenshot": "shots/socialbee/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Content Creation, Scheduling, Analytics, and Engage | SocialBee Features",
+      "url": "https://socialbee.com/features/",
+      "screenshot": "shots/socialbee/step-3.webp",
+      "textFile": "data/captures/socialbee/page-3.txt",
+      "elapsedMs": 27361,
+      "clicks": 0,
+      "via": "nav: Product",
+      "headings": [
+        "h1: Social media features you'll love",
+        "h2: Content creation",
+        "h2: Scheduling and publishing",
+        "h2: Social media platforms with direct publishing",
+        "h2: Customized posting schedule",
+        "h2: Content calendar overview",
+        "h2: Expire content",
+        "h2: Team collaboration",
+        "h2: Workspaces",
+        "h2: Users and roles",
+        "h2: Content approval",
+        "h2: Content notes for feedback",
+        "h2: Social media analytics",
+        "h2: Audience growth",
+        "h2: Engagement rate",
+        "h2: Top-performing posts",
+        "h2: UTM parameters for links",
+        "h2: Post performance",
+        "h2: Profile analytics",
+        "h2: Metrics for content types",
+        "h2: PDF report export",
+        "h2: Social media engagement",
+        "h2: Organized streams of interactions",
+        "h2: Social inbox",
+        "h2: Add notes for your team",
+        "h2: Boards for each business",
+        "h2: Replies, mentions, and DMs",
+        "h2: Network integrations",
+        "h2: Powerful integrations",
+        "h2: GIFs and stock photography",
+        "h2: Content curation",
+        "h2: Canva",
+        "h2: Zapier",
+        "h2: URL shorteners",
+        "h2: Discover the best SocialBee features to master the social world",
+        "h2: We help thousands of professionals succeed on social media",
+        "h2: Social media knowledge",
+        "h2: Learn how to use SocialBee",
+        "h2: Improve your social media content strategy",
+        "h2: Level up your social media marketing with exclusive resources delivered straight to your inbox"
+      ],
+      "ctas": [
+        "Demo",
+        "Sign up free",
+        "Get started for free",
+        "Book a demo",
+        "Learn more",
+        "Get started",
+        "Register for free",
+        "Contact",
+        "Book a call",
+        "AI Facebook post generator"
+      ],
+      "prices": [],
+      "description": "SocialBee features: all-in-one social media management platform | 14-day free trial, no credit card required.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Open Sans",
+            "body": "Roboto",
+            "distinct": [
+              "Open Sans",
+              "-apple-system"
+            ]
+          },
+          "h1Px": 45,
+          "bodyPx": 14,
+          "bodyLineHeight": "22px",
+          "backgrounds": [
+            "#ffffff",
+            "#fafafa",
+            "#f3c500",
+            "#212533"
+          ],
+          "accents": [
+            "#f3c500",
+            "#212533"
+          ],
+          "textColor": "#43495c",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 40,
+          "images": 117,
+          "videos": 0,
+          "svgs": 20,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 14208,
+          "domNodes": 1787,
+          "domContentLoadedMs": 758,
+          "loadMs": 2054
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "14-day free trial, no credit card required"
+          ],
+          "links": 83
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "SocialBee Integrations | Content Creation, URL Shorteners and More",
+      "url": "https://socialbee.com/integrations/",
+      "screenshot": "shots/socialbee/step-4.webp",
+      "textFile": "data/captures/socialbee/page-4.txt",
+      "elapsedMs": 33182,
+      "clicks": 0,
+      "via": "nav: See integration platforms →",
+      "headings": [
+        "h1: SocialBee's integrations with platforms you love",
+        "h2: We help thousands of professionals succeed on social media",
+        "h2: Discover the best SocialBee features to master the social world",
+        "h2: Improve your social media content strategy",
+        "h2: Level up your social media marketing with exclusive resources delivered straight to your inbox"
+      ],
+      "ctas": [
+        "Demo",
+        "Sign up free",
+        "Get started for free",
+        "Book a demo",
+        "Learn more",
+        "Get started",
+        "Contact",
+        "Book a call",
+        "AI Facebook post generator"
+      ],
+      "prices": [],
+      "description": "SocialBee Integrations: Canva, Unsplash, GIPHY, Rebrandly, Bitly, PixelMe, Replug, JotUrl, RocketLink, Switchy, Zapier, Pocket, Quuu.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Open Sans",
+            "body": "Roboto",
+            "distinct": [
+              "Open Sans",
+              "-apple-system"
+            ]
+          },
+          "h1Px": 45,
+          "bodyPx": 16,
+          "bodyLineHeight": "22px",
+          "backgrounds": [
+            "#ffffff",
+            "#f5f5f5",
+            "#212533",
+            "#000000"
+          ],
+          "accents": [
+            "#212533",
+            "#f3c500"
+          ],
+          "textColor": "#43495c",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 40,
+          "images": 100,
+          "videos": 0,
+          "svgs": 18,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6192,
+          "domNodes": 1526,
+          "domContentLoadedMs": 840,
+          "loadMs": 1850
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "14-day free trial, no credit card required"
+          ],
+          "links": 77
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Social Media Analytics Tools & Reporting Software | SocialBee",
+      "url": "https://socialbee.com/social-media-analytics-tool/",
+      "screenshot": "shots/socialbee/step-5.webp",
+      "textFile": "data/captures/socialbee/page-5.txt",
+      "elapsedMs": 39184,
+      "clicks": 0,
+      "via": "nav: Analytics",
+      "headings": [
+        "h1: The only social media analytics tool you need to improve your strategy",
+        "h2: Simplify your social media reporting",
+        "h2: Remove the guesswork—turn social media metrics into actionable insights",
+        "h2: Leverage social media tracking to adjust your strategy and reach your goals",
+        "h2: Profile analytics",
+        "h2: Top-performing posts",
+        "h2: Content category key metrics",
+        "h2: UTM parameters",
+        "h2: PDF social media analytics report",
+        "h2: Social media tracking for each platform",
+        "h2: Here's what our customers have to say about us",
+        "h2: Discover the best SocialBee features to master your social media strategy",
+        "h2: Frequently asked questions",
+        "h2: Improve your social media reporting strategy",
+        "h2: Level up your social media marketing with exclusive resources delivered straight to your inbox"
+      ],
+      "ctas": [
+        "Demo",
+        "Sign up free",
+        "Get started for free",
+        "Get started",
+        "Contact us",
+        "Book a demo",
+        "Contact",
+        "Book a call",
+        "AI Facebook post generator"
+      ],
+      "prices": [],
+      "description": "Track, measure, and optimize performance with SocialBee’s social media analytics tools. Monitor metrics, generate reports, and improve strategy.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Open Sans",
+            "body": "Roboto",
+            "distinct": [
+              "Open Sans",
+              "-apple-system"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 16,
+          "bodyLineHeight": "22px",
+          "backgrounds": [
+            "#f5f5f5",
+            "#ffffff",
+            "#f3c500",
+            "#212533"
+          ],
+          "accents": [
+            "#212533",
+            "#f3c500"
+          ],
+          "textColor": "#43495c",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 40,
+          "images": 85,
+          "videos": 0,
+          "svgs": 22,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12072,
+          "domNodes": 1500,
+          "domContentLoadedMs": 530,
+          "loadMs": 1382
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card required",
+            "14-day free trial, no credit card required"
+          ],
+          "links": 78
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "WebPros Account Login Page",
+      "url": "https://login.webpros.com/auth/registration?flow=f4738d5a-02d8-4375-8482-02cc20f4baff",
+      "screenshot": "shots/socialbee/step-6.webp",
+      "textFile": "data/captures/socialbee/page-6.txt",
+      "elapsedMs": 6883,
+      "clicks": 1,
+      "via": "click: \"Sign up free\"",
+      "headings": [
+        "h1: Sign up"
+      ],
+      "ctas": [],
+      "prices": [],
+      "description": "WebPros Account Login Page",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Open Sans Variable",
+            "body": "Open Sans Variable",
+            "distinct": [
+              "Open Sans Variable"
+            ]
+          },
+          "h1Px": 18,
+          "bodyPx": 13,
+          "bodyLineHeight": "18.5714px",
+          "backgrounds": [],
+          "accents": [],
+          "textColor": null,
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 0,
+          "videos": 0,
+          "svgs": 4,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 960,
+          "domNodes": 266,
+          "domContentLoadedMs": 2918,
+          "loadMs": 3595
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 7
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "Email"
+          },
+          {
+            "type": "text",
+            "label": "First name"
+          },
+          {
+            "type": "text",
+            "label": "Last name"
+          },
+          {
+            "type": "password",
+            "label": "Password"
+          }
+        ],
+        "alternatives": [
+          "Continue with Google"
+        ],
+        "submit": [
+          "Continue with Google",
+          "Create account"
+        ],
+        "consent": [
+          "I agree with the Terms of Use and that WebPros will process my provided personal data in its internal systems according to the WebPros Privacy Policy.",
+          "I agree with the Terms of Use and that WebPros will process my provided personal data in its internal systems according to the WebPros Privacy Policy.",
+          "WebPros may provide me with newsletters and individual offers in accordance to the WebPros Privacy Policy."
+        ],
+        "pageHeightPx": 960,
+        "passwordAsked": true
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Sign up free",
+      "href": "https://app.socialbee.com/signup/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Product",
+      "href": "https://socialbee.com/features/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "See integration platforms →",
+      "href": "https://socialbee.com/integrations/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Content Creation",
+      "href": "https://socialbee.com/social-media-content-creation-tool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Assistant",
+      "href": "https://socialbee.com/ai-social-media-manager/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Engagement",
+      "href": "https://socialbee.com/social-media-engagement-tool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Analytics",
+      "href": "https://socialbee.com/social-media-analytics-tool/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Scheduling & publishing",
+      "href": "https://socialbee.com/social-media-posting-tool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Collaboration",
+      "href": "https://socialbee.com/social-media-collaboration-tool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://socialbee.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Demo",
+      "href": "https://socialbee.com/resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "See Demo Now",
+      "href": "https://socialbee.com/overview/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Book a Call",
+      "href": "https://socialbee.com/calendar/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Services",
+      "href": "https://socialbee.com/services/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Testimonials Discover why our customers love us",
+      "href": "https://socialbee.com/love/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Try it for free →",
+      "href": "https://socialbee.com/ai-post-generator/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://socialbee.com/webinars/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "https://socialbee.com/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Free Tools",
+      "href": "https://socialbee.com/free-tools/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Help",
+      "href": "https://help.socialbee.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Migrate",
+      "href": "https://socialbee.com/migrate/",
+      "area": "header",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": "WPML ver:5.4.2 stt:1,4,2;",
+    "scriptHosts": [
+      "www.gstatic.com",
+      "tag.getdrip.com",
+      "snippet.growsumo.com",
+      "bam.nr-data.net",
+      "js.hs-banner.com",
+      "js.hubspot.com",
+      "js.hs-analytics.net",
+      "bzrcdn.openai.com",
+      "www.redditstatic.com",
+      "scripts.clarity.ms",
+      "www.clarity.ms",
+      "www.googletagmanager.com",
+      "web.cmp.usercentrics.eu",
+      "socialbee.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": "WP Engine"
+  },
+  "sources": [
+    "https://socialbee.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "SocialBee sells itself as an all-in-one social media tool with an AI assistant, 'Copilot', for solopreneurs, small teams and agencies.",
+        "keyPoints": [
+          "Home h1: 'Your all-in-one social media management tool'.",
+          "Promise: plan, create and schedule a month of posts in under an hour."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One app with creation, scheduling, analytics and engagement, plus agency services and free tools in the nav.",
+        "keyPoints": [
+          "Canva, Unsplash and GIPHY connect for visuals.",
+          "Features include content categories, expiring content, workspaces and user roles."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three plans by social profile count, a 14-day trial and a 30-day money-back guarantee.",
+        "keyPoints": [
+          "Yearly billing is 16% off.",
+          "Extra users cost $10 a month on monthly plans.",
+          "No contracts are involved."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Monthly",
+            "Yearly equivalent"
+          ],
+          "rows": [
+            [
+              "Bootstrap",
+              "$29",
+              "$24"
+            ],
+            [
+              "Accelerate",
+              "$49",
+              "$40.80"
+            ],
+            [
+              "Pro",
+              "$99",
+              "$82.50"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Best-for labels on each plan and a Most popular badge on the middle plan.",
+        "keyPoints": [
+          "'Best for solopreneurs' tags the entry plan; Accelerate is 'Best for small teams/businesses'.",
+          "The pricing page offers full Pro access for the trial."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Sign up free' opens a registration page on a parent brand's login domain (WebPros). It asks first name, last name and password, with Google as an alternative, and a consent line for processing personal data and marketing offers. Nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "capability_visible": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three plans, extra user price and monthly and yearly figures are published.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "The signup form asks names and a password and carries two consent lines.",
+      "step": 6
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named testimonials with outcome percentages that are not sourced.",
+      "step": 1
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Plans are labelled by audience and list profile, user and workspace limits.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A conventional scheduler priced in three tiers with audience labels. Signup hands off to a parent company's account domain.",
+    "pros": [
+      "Pricing is public with a guarantee and trial terms.",
+      "Plan labels say who each plan is for."
+    ],
+    "cons": [
+      "Signup lands on a different brand's domain with consent lines for marketing."
+    ],
+    "howItSells": "Plan labels by audience, a trial and a guarantee.",
+    "copy": [
+      "Label plans by who they are for."
+    ],
+    "avoid": [
+      "Sending signups to a parent brand's domain without saying so."
+    ],
+    "tactics": [
+      "commitment_ladder",
+      "risk_reversal"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What happens after account creation."
+    ],
+    "hypothesis": {
+      "statement": "Naming the parent brand on the signup page will reduce abandonment at the form.",
+      "metric": "Signup-start to account-created rate",
+      "guardrail": "Trial activation",
+      "decisionRule": "Ship if completion rises over two weeks."
+    }
+  },
+  "claims": [
+    {
+      "text": "Plan, create, and schedule a month of social media posts in under an hour.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

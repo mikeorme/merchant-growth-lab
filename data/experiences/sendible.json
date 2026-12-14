@@ -1,0 +1,994 @@
+{
+  "id": "sendible",
+  "name": "Sendible",
+  "category": "social-media-management",
+  "url": "https://www.sendible.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-14",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Start your free trial"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Sendible: Social Media Management Tool with Unlimited Users",
+      "url": "https://www.sendible.com/",
+      "screenshot": "shots/sendible/step-1.webp",
+      "textFile": "data/captures/sendible/page-1.txt",
+      "elapsedMs": 10407,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: No nonsense social media management with unlimited users.",
+        "h2: How Sendible saves you thousands every year.",
+        "h3: Louis Bettio",
+        "h3: Rachel Axten",
+        "h3: Anna Rump",
+        "h2: What can Sendible do for you?",
+        "h2: Direct scheduling",
+        "h2: The must-have tool for brands and agencies",
+        "h2: Social networks we have fully integrated.",
+        "h2: Build a memorable brand on Instagram.",
+        "h2: Sendible was made for your business.",
+        "h2: How we grew organic views by +118% YoY on Threads.",
+        "h2: What 12 million posts revealed about social trends in 2026.",
+        "h2: Join 20k+ marketers reading chronically online.",
+        "h2: Frequently asked questions.",
+        "h2: Unlimited users. Zero per-seat fees.",
+        "h3: FEATURES",
+        "h3: BY TEAM",
+        "h3: BY INDUSTRY",
+        "h3: COMPARE",
+        "h3: RESOURCES",
+        "h3: COMPANY",
+        "h3: SUPPORT"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Start your free trial",
+        "Get started for free",
+        "Schedule a demo",
+        "Start your 14-day free trial",
+        "Try free for 14 days",
+        "Learn more",
+        "Explore resources",
+        "Contact us",
+        "Free tools"
+      ],
+      "prices": [
+        "ure Cost for +5 team members on most popular plan $1,495+/mo, annual billing $995+/mo, annual billing $745",
+        "s on most popular plan $1,495+/mo, annual billing $995+/mo, annual billing $745+/mo, annual billing $169",
+        ",495+/mo, annual billing $995+/mo, annual billing $745+/mo, annual billing $169/mo, annual billing flat",
+        "$995+/mo, annual billing $745+/mo, annual billing $169/mo, annual billing flat rate Plan choice and flexibi",
+        "ink. It took me 35 minutes. It was a miracle.\" 20% Engagement increase 500+ Monthly social posts £50",
+        "20% Engagement increase 500+ Monthly social posts £50k Achieved in client sales Read the story Try free",
+        "plates Case studies How we grew organic views by +118% YoY on Threads. Copy our exact strategy, content",
+        "s 5 flexible pricing plans billed monthly (with a 15% discount available on annual billing). Unlimited",
+        "Unlimited users are included on all plans: Core: $35/mo (1 workspace, 6 social profiles) – Ideal for 1 or",
+        "es) – Ideal for 1 or 2 brands or locations. Plus: $99/mo (3 workspaces, 18 social profiles) – Built for gr",
+        "owing brands needing team collaboration. Premium: $199/mo (7 workspaces, 42 social profiles) – Our most pop",
+        "om branded reports and approval workflows. Elite: $299/mo (15 workspaces, 90 social profiles) – Advanced pr",
+        "lds, and permissions for large teams. Enterprise: $750/mo (50 workspaces, 300 social profiles) – Dedicated",
+        "lans are billed month-to-month (or annually for a 15% discount), and you can upgrade, downgrade, or can"
+      ],
+      "description": "We don't punish you for growing your team. Scale multi-location brands and agencies with unlimited users on all plans, white labelling and dedicated workspaces.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "IBM Plex Sans",
+            "body": "IBM Plex Sans",
+            "distinct": [
+              "IBM Plex Sans"
+            ]
+          },
+          "h1Px": 54,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#fafafa",
+            "#f2ebff",
+            "#625afa"
+          ],
+          "accents": [
+            "#625afa"
+          ],
+          "textColor": "#71717f",
+          "buttonRadius": "28px",
+          "buttonHeightPx": 30,
+          "images": 93,
+          "videos": 0,
+          "svgs": 155,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6738,
+          "domNodes": 3421,
+          "domContentLoadedMs": 2226,
+          "loadMs": 4459
+        },
+        "merch": {
+          "planCards": 5,
+          "priceElements": 5,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start your free trial",
+            "Sendible offers 5 flexible pricing plans billed monthly (with a 15% discount available on annual billing).",
+            "14-day free trial",
+            "with no credit card required."
+          ],
+          "links": 78
+        }
+      },
+      "mobileScreenshot": "shots/sendible/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Sendible pricing: unlimited users, zero per-seat fees",
+      "url": "https://www.sendible.com/pricing",
+      "screenshot": "shots/sendible/step-2.webp",
+      "textFile": "data/captures/sendible/page-2.txt",
+      "elapsedMs": 19321,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Unlimited users on all plans.",
+        "h2: Premium",
+        "h2: Elite",
+        "h2: Enterprise",
+        "h3: Need a plan tailored to your needs?",
+        "h2: Supported Social Networks",
+        "h2: Features breakdown.",
+        "h2: PREMIUM",
+        "h2: ELITE",
+        "h2: ENTERPRISE",
+        "h3: Workspaces",
+        "h3: Profiles",
+        "h3: Users",
+        "h3: Direct posting to social networks",
+        "h3: Engage & reply to comments",
+        "h3: Standard reports",
+        "h3: Cloud integrations",
+        "h3: Zapier integration",
+        "h3: Instagram",
+        "h3: Facebook",
+        "h3: TikTok",
+        "h3: X (Twitter)",
+        "h3: LinkedIn",
+        "h3: Google My Business",
+        "h3: YouTube",
+        "h3: WordPress",
+        "h3: Threads",
+        "h3: Bluesky",
+        "h3: Directly post images and videos",
+        "h3: Tailor posts for each platform",
+        "h3: Post previews",
+        "h3: Calendar view",
+        "h3: Standard reports",
+        "h3: Tagging profiles in posts",
+        "h3: Facebook Stories",
+        "h3: Instagram Stories",
+        "h3: Instagram Reels & carousel posts",
+        "h3: Instagram geotags",
+        "h3: Image & video editor",
+        "h3: Canva integration"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Start your free trial",
+        "Start a free trial",
+        "Book your demo",
+        "Get started for free",
+        "Schedule a demo",
+        "Contact us",
+        "Free tools"
+      ],
+      "prices": [
+        "Unlimited users on all plans. Monthly Yearly Save 15% 14-day free trial No card required Cancel anytime",
+        "ential management for 1 or 2 brands or locations $35 /mo 1 workspace 6 social profiles Start a free trial",
+        "lus Team collaboration tools for growing brands $99 /mo 3 workspaces 18 social profiles Start a free tri",
+        "ity tools to empower scaling agencies and brands $199 /mo 7 workspaces 42 social profiles Start a free tri",
+        "issions for growing agencies and multi-locations $299 /mo 15 workspaces 90 social profiles Book a demo Star",
+        "on and dedicated account manager for large needs $750 /mo 50 workspaces 300 social profiles Book a demo St",
+        "Networks Features breakdown. Monthly Yearly Save 15% $USD £GBP €EUR CORE $ 35 /mo billed monthly Star",
+        "down. Monthly Yearly Save 15% $USD £GBP €EUR CORE $ 35 /mo billed monthly Start a free trial PLUS $ 99",
+        "$ 35 /mo billed monthly Start a free trial PLUS $ 99 /mo billed monthly Start a free trial Most popul",
+        "d monthly Start a free trial Most popular PREMIUM $ 199 /mo billed monthly Start a free trial ELITE $ 29",
+        "199 /mo billed monthly Start a free trial ELITE $ 299 /mo billed monthly Book a demo ENTERPRISE $ 750",
+        "$ 299 /mo billed monthly Book a demo ENTERPRISE $ 750 /mo billed monthly Book a demo Key features Work"
+      ],
+      "description": "Plans from $35/mo billed monthly or $30/mo billed annually (USD), with unlimited users and no per-seat fees. Add Workspaces as you grow. Free 14-day trial.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "IBM Plex Sans",
+            "body": "IBM Plex Sans",
+            "distinct": [
+              "IBM Plex Sans"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#fafafa",
+            "#f2ebff",
+            "#625afa"
+          ],
+          "accents": [
+            "#513dd9",
+            "#625afa"
+          ],
+          "textColor": "#71717f",
+          "buttonRadius": "28px",
+          "buttonHeightPx": 30,
+          "images": 82,
+          "videos": 0,
+          "svgs": 797,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8183,
+          "domNodes": 9048,
+          "domContentLoadedMs": 1193,
+          "loadMs": 2386
+        },
+        "merch": {
+          "planCards": 5,
+          "priceElements": 5,
+          "badges": [
+            "Save 15%",
+            "Most popular"
+          ],
+          "billingToggles": [
+            "Monthly",
+            "Yearly Save 15%"
+          ],
+          "tables": 0,
+          "promos": [
+            "Start your free trial",
+            "Start a free trial",
+            "Start a free trial",
+            "Start a free trial",
+            "Start a free trial",
+            "Start a free trial"
+          ],
+          "links": 91
+        }
+      },
+      "mobileScreenshot": "shots/sendible/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Sendible's Top Features | Smarter Social Media Management",
+      "url": "https://www.sendible.com/features",
+      "screenshot": "shots/sendible/step-3.webp",
+      "textFile": "data/captures/sendible/page-3.txt",
+      "elapsedMs": 28365,
+      "clicks": 0,
+      "via": "nav: Features",
+      "headings": [
+        "h1: Simplify how you manage social media.",
+        "h3: CATEGORIES",
+        "h2: Unlimited users. Zero per-seat fees.",
+        "h3: FEATURES",
+        "h3: BY TEAM",
+        "h3: BY INDUSTRY",
+        "h3: COMPARE",
+        "h3: RESOURCES",
+        "h3: COMPANY",
+        "h3: SUPPORT"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Start your free trial",
+        "Sign up for a free trial",
+        "Get started for free",
+        "Schedule a demo",
+        "Contact us",
+        "Free tools"
+      ],
+      "prices": [],
+      "description": "Discover Sendible’s most-loved features—smart scheduling, visual calendars, analytics, and collaboration tools designed to simplify social media success.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "IBM Plex Sans",
+            "body": "IBM Plex Sans",
+            "distinct": [
+              "IBM Plex Sans"
+            ]
+          },
+          "h1Px": 42,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#fafafa",
+            "#f2ebff",
+            "#625afa"
+          ],
+          "accents": [
+            "#625afa",
+            "#4d36ff"
+          ],
+          "textColor": "#71717f",
+          "buttonRadius": "28px",
+          "buttonHeightPx": 30,
+          "images": 9,
+          "videos": 0,
+          "svgs": 118,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3702,
+          "domNodes": 2318,
+          "domContentLoadedMs": 849,
+          "loadMs": 1734
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start your free trial"
+          ],
+          "links": 111
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Supported Social Media Integrations for Sendible",
+      "url": "https://www.sendible.com/integrations",
+      "screenshot": "shots/sendible/step-4.webp",
+      "textFile": "data/captures/sendible/page-4.txt",
+      "elapsedMs": 33848,
+      "clicks": 0,
+      "via": "nav: Integrations",
+      "headings": [
+        "h1: Seamlessly connect with social media networks & integrations",
+        "h3: CATEGORIES",
+        "h2: Unlimited users. Zero per-seat fees.",
+        "h3: FEATURES",
+        "h3: BY TEAM",
+        "h3: BY INDUSTRY",
+        "h3: COMPARE",
+        "h3: RESOURCES",
+        "h3: COMPANY",
+        "h3: SUPPORT"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Start your free trial",
+        "Sign up for a free trial",
+        "Get started for free",
+        "Schedule a demo",
+        "Contact us",
+        "Free tools"
+      ],
+      "prices": [],
+      "description": "Our app supports most social media networks, allowing you to manage your accounts in one space. Other useful integrations include Canva & Google Analytics.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "IBM Plex Sans",
+            "body": "IBM Plex Sans",
+            "distinct": [
+              "IBM Plex Sans"
+            ]
+          },
+          "h1Px": 42,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#fafafa",
+            "#f2ebff",
+            "#625afa"
+          ],
+          "accents": [
+            "#625afa",
+            "#4d36ff"
+          ],
+          "textColor": "#71717f",
+          "buttonRadius": "28px",
+          "buttonHeightPx": 30,
+          "images": 23,
+          "videos": 0,
+          "svgs": 101,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3922,
+          "domNodes": 2281,
+          "domContentLoadedMs": 874,
+          "loadMs": 1805
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start your free trial"
+          ],
+          "links": 109
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Dynamic fields for social media posts | Sendible",
+      "url": "https://www.sendible.com/features/custom-content-tags",
+      "screenshot": "shots/sendible/step-5.webp",
+      "textFile": "data/captures/sendible/page-5.txt",
+      "elapsedMs": 40296,
+      "clicks": 0,
+      "via": "nav: Dynamic fields",
+      "headings": [
+        "h1: Personalise hundreds of posts at once with dynamic fields.",
+        "h2: Over 30,000+ agencies, marketers, and brand managers rely on Sendible to amplify their brand stories.",
+        "h2: Tailor posts to each community while sharing relevant information.",
+        "h2: Save time with an all-in-one social media tool.",
+        "h2: Prove ROI with meaningful analytics.",
+        "h2: Our supported social media networks & integrations",
+        "h2: Optimise your posts even more.",
+        "h2: More features you'll love.",
+        "h2: Unlimited users. Zero per-seat fees.",
+        "h3: FEATURES",
+        "h3: BY TEAM",
+        "h3: BY INDUSTRY",
+        "h3: COMPARE",
+        "h3: RESOURCES",
+        "h3: COMPANY",
+        "h3: SUPPORT"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Start your free trial",
+        "Get started for free",
+        "Schedule a demo",
+        "Start a free trial",
+        "Explore all integrations",
+        "Start saving hashtags",
+        "Contact us",
+        "Free tools"
+      ],
+      "prices": [
+        "rely on Sendible to amplify their brand stories. 50% time saved, now spending 10 hours on each client",
+        "time saved, now spending 10 hours on each client 12% boost in organic engagement and an 8% increase i",
+        "h client 12% boost in organic engagement and an 8% increase in followers 100+ monthly social posts",
+        "ncrease in followers 100+ monthly social posts, $200 saved monthly 300% growth increase and 30% reve",
+        "100+ monthly social posts, $200 saved monthly 300% growth increase and 30% revenue generated from s",
+        "ts, $200 saved monthly 300% growth increase and 30% revenue generated from social See our impact Tai"
+      ],
+      "description": "Personalise posts at scale with dynamic fields. Automatically swap in names, cities or services across multi-location campaigns.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "IBM Plex Sans",
+            "body": "IBM Plex Sans",
+            "distinct": [
+              "IBM Plex Sans"
+            ]
+          },
+          "h1Px": 54,
+          "bodyPx": 18,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#fafafa",
+            "#f2ebff",
+            "#625afa"
+          ],
+          "accents": [
+            "#625afa",
+            "#4d36ff"
+          ],
+          "textColor": "#71717f",
+          "buttonRadius": "28px",
+          "buttonHeightPx": 30,
+          "images": 69,
+          "videos": 0,
+          "svgs": 92,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7060,
+          "domNodes": 2475,
+          "domContentLoadedMs": 1179,
+          "loadMs": 2057
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start your free trial"
+          ],
+          "links": 77
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Features",
+      "href": "https://www.sendible.com/features",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://www.sendible.com/integrations",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Made for",
+      "href": "https://www.sendible.com/solutions",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.sendible.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://www.sendible.com/contact-us",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Workspaces",
+      "href": "https://www.sendible.com/workspaces",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Dynamic fields",
+      "href": "https://www.sendible.com/features/custom-content-tags",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Branded reports",
+      "href": "https://www.sendible.com/features/automated-reports",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Client connect",
+      "href": "https://www.sendible.com/features/client-connect",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Content queues",
+      "href": "https://www.sendible.com/features/smart-queues",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Permissions and collaboration",
+      "href": "https://www.sendible.com/social-media-team-collaboration-tool",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "White label",
+      "href": "https://www.sendible.com/white-label-social-media-management-software",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://www.sendible.com/solutions/social-media-management-for-agencies",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Franchises",
+      "href": "https://www.sendible.com/solutions/franchise-social-media-management",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Small business",
+      "href": "https://www.sendible.com/solutions/social-media-management-for-small-business",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Real estate",
+      "href": "https://www.sendible.com/solutions/real-estate-social-media-management",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Hotels",
+      "href": "https://www.sendible.com/solutions/hotel-social-media-management",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Property management",
+      "href": "https://www.sendible.com/solutions/property-management-social-media-management",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Sendible vs. Hootsuite",
+      "href": "https://www.sendible.com/hootsuite-alternative",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sendible vs. Sprout",
+      "href": "https://www.sendible.com/sprout-social-alternative",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sendible vs. Agorapulse",
+      "href": "https://www.sendible.com/agorapulse-alternative",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sendible vs. Buffer",
+      "href": "https://www.sendible.com/buffer-alternative",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sendible vs. SocialPilot",
+      "href": "https://www.sendible.com/socialpilot-alternative",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Insights blog",
+      "href": "https://www.sendible.com/insights",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Social media glossary",
+      "href": "https://www.sendible.com/social-media-glossary",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Free tools",
+      "href": "https://www.sendible.com/resources",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "2026 Trend report",
+      "href": "https://www.sendible.com/social-media-management-trend-report",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Threads report",
+      "href": "https://www.sendible.com/threads-report",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Case studies",
+      "href": "https://www.sendible.com/case-studies",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "Events and webinars",
+      "href": "https://www.sendible.com/events",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Holiday calendar",
+      "href": "https://www.sendible.com/social-media-holiday-calendar",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Why Sendible",
+      "href": "https://www.sendible.com/why",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "About us",
+      "href": "https://www.sendible.com/about",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Affiliates",
+      "href": "https://www.sendible.com/affiliates",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Help centre",
+      "href": "https://support.sendible.com/hc/en-us",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Video tutorials",
+      "href": "https://www.sendible.com/video-tutorials",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "What's new",
+      "href": "https://www.sendible.com/changelog",
+      "area": "footer",
+      "kind": "resources"
+    }
+  ],
+  "stack": {
+    "generator": "HubSpot",
+    "scriptHosts": [
+      "www.clarity.ms",
+      "scripts.clarity.ms",
+      "www.googletagmanager.com",
+      "bat.bing.com",
+      "snap.licdn.com",
+      "bzrcdn.openai.com",
+      "script.crazyegg.com",
+      "connect.facebook.net",
+      "www.google-analytics.com",
+      "js.usemessages.com",
+      "js.hscollectedforms.net",
+      "js.hs-analytics.net",
+      "js.hs-banner.com",
+      "js.hsadspixel.net"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.sendible.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Sendible sells unlimited users at flat prices to agencies and multi-location brands, and compares itself directly with bigger tools.",
+        "keyPoints": [
+          "Home h1: 'No nonsense social media management with unlimited users.'",
+          "Positions against Hootsuite, Sprout and Agorapulse on seat cost."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Five plans from $35 a month with unlimited users on all of them; a 14-day trial with no card.",
+        "keyPoints": [
+          "Yearly billing saves 15%.",
+          "Plans scale by workspaces and social profiles, not by seats."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Workspaces and profiles",
+            "Monthly price"
+          ],
+          "rows": [
+            [
+              "Core",
+              "1 workspace, 6 social profiles",
+              "$35"
+            ],
+            [
+              "Plus",
+              "3 workspaces, 18 social profiles",
+              "$99"
+            ],
+            [
+              "Premium",
+              "7 workspaces, 42 social profiles",
+              "$199"
+            ],
+            [
+              "Elite",
+              "15 workspaces, 90 social profiles",
+              "$299"
+            ],
+            [
+              "Enterprise",
+              "50 workspaces, 300 social profiles",
+              "$750"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A cost-comparison table on the home page frames seat-based competitors as expensive.",
+        "keyPoints": [
+          "Most popular badge on Premium.",
+          "Enterprise and Elite use a demo route instead of a trial button."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup page was captured. 'Get started for free' and 'Sign up for a free trial' appear on every page, with 'No card required'. The buttons were not followed.",
+  "scores": {
+    "jtbd_fit": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "capability_visible": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Five plans with workspace and profile limits and prices published.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Home h1 states the unlimited-users hook.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Plans differ by workspaces and profiles; users are unlimited on all.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "Agency-oriented scheduler whose whole pitch is flat seat pricing. The comparison table does the selling.",
+    "pros": [
+      "Pricing published with five tiers.",
+      "One clear hook: unlimited users."
+    ],
+    "cons": [
+      "Competitor cost figures on the home page are not sourced."
+    ],
+    "howItSells": "Price comparison against named rivals.",
+    "copy": [
+      "Pick one pricing difference and show it in a table."
+    ],
+    "avoid": [
+      "Unsourced competitor figures."
+    ],
+    "tactics": [
+      "anchoring",
+      "contrast"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Signup form content."
+    ],
+    "hypothesis": {
+      "statement": "Showing the per-seat cost comparison next to the plan table will lift trial starts from agencies.",
+      "metric": "Trial-start rate from pricing page visits",
+      "guardrail": "Paid conversion at trial end",
+      "decisionRule": "Ship if trial starts rise over two weeks and trial-to-paid holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Over 30,000+ agencies, marketers, and brand managers rely on Sendible to amplify their brand stories.",
+      "verdict": "unsupported",
+      "step": 5,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

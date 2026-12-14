@@ -1,0 +1,1458 @@
+{
+  "id": "loomly",
+  "name": "Loomly",
+  "category": "social-media-management",
+  "url": "https://www.loomly.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-14",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Try for free"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Social Media Management Platform | Loomly",
+      "url": "https://www.loomly.com/",
+      "screenshot": "shots/loomly/step-1.webp",
+      "textFile": "data/captures/loomly/page-1.txt",
+      "elapsedMs": 5982,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Stress-free social media management",
+        "h2: 10x your followers",
+        "h2: Plan weeks, or months of content in minutes",
+        "h2: Generate scroll-stopping posts, images & captions",
+        "h2: Streamline collaboration & expedite approvals",
+        "h2: Let AI safely handle comments & DMs",
+        "h2: Stay on top of mentions, trends & competitors",
+        "h2: Sharpen your social strategy with every post",
+        "h2: Unlock AI brand intelligence",
+        "h3: Past performance",
+        "h3: Brand knowledge",
+        "h2: 3 simple steps to stress-free social media",
+        "h2: Interested? Start your free trial today"
+      ],
+      "ctas": [
+        "Try for free",
+        "Start free trial",
+        "Start for free",
+        "Contact us",
+        "Facebook",
+        "Free guides and templates"
+      ],
+      "prices": [],
+      "description": "Loomly is a social media management platform that empowers marketing teams to grow successful brands online through collaboration, publishing, & analytics.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Rethink Sans",
+            "body": "Helvetica",
+            "distinct": [
+              "Rethink Sans"
+            ]
+          },
+          "h1Px": 90,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#f8f6fe",
+            "#000000",
+            "#ecfad4",
+            "#e9e8ff"
+          ],
+          "accents": [],
+          "textColor": "#212121",
+          "buttonRadius": "999px",
+          "buttonHeightPx": 35,
+          "images": 11,
+          "videos": 0,
+          "svgs": 16,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7275,
+          "domNodes": 428,
+          "domContentLoadedMs": 1328,
+          "loadMs": 1746
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial",
+            "Start your free trial",
+            "No credit card needed. You'll have 7 days to explore everything Loomly can do, at no cost.",
+            "No credit card required",
+            "Start free trial"
+          ],
+          "links": 62
+        }
+      },
+      "mobileScreenshot": "shots/loomly/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Loomly Pricing & Plans for Social Media Management",
+      "url": "https://www.loomly.com/pricing",
+      "screenshot": "shots/loomly/step-2.webp",
+      "textFile": "data/captures/loomly/page-2.txt",
+      "elapsedMs": 12618,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Choose your perfect plan",
+        "h2: Starter",
+        "h2: Beyond",
+        "h2: Enterprise",
+        "h2: Compare our plans",
+        "h2: Most common questions",
+        "h3: How does pricing work?",
+        "h3: Is tax included in the pricing?",
+        "h3: What is the commitment?",
+        "h3: Can I upgrade or downgrade my subscription?",
+        "h3: Do you offer non-profit discounts?",
+        "h2: Interested? Start your free trial today"
+      ],
+      "ctas": [
+        "Try for free",
+        "Start for free",
+        "Contact us",
+        "Learn more",
+        "Start free trial",
+        "Facebook",
+        "Free guides and templates"
+      ],
+      "prices": [
+        "or free. Upgrade as you grow Monthly Yearly Save 25% Starter 12 social accounts 3 users Unlimited cal",
+        "12 social accounts 3 users Unlimited calendars $49 Per month, billed yearly ($588 per year) Start for free Key",
+        "nlimited calendars $49 Per month, billed yearly ($588 per year) Start for free Key features: AI Assistant chat S",
+        "ial accounts Unlimited users Unlimited calendars $249 Per month, billed yearly ($2,988 per year) Start for free A",
+        "limited calendars $249 Per month, billed yearly ($2,988 per year) Start for free All starter features plus: Custom",
+        "be engaged for 12 months, but will benefit from a 25% discount. Is tax included in the pricing? Sales",
+        "be engaged for 12 months, but will benefit from a 25% discount. Please note that you will not be able t",
+        "py to support nonprofit organizations and offer a 50% lifetime discount upon presentation of a copy of"
+      ],
+      "description": "Loomly is the social media management platform that empowers marketing teams to grow successful brands online, with comprehensive features & fair pricing.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Rethink Sans",
+            "body": "Helvetica",
+            "distinct": [
+              "Rethink Sans"
+            ]
+          },
+          "h1Px": 90,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#f8f6fe",
+            "#d9d1f9",
+            "#000000",
+            "#8b79e0"
+          ],
+          "accents": [],
+          "textColor": "#212121",
+          "buttonRadius": "999px",
+          "buttonHeightPx": 35,
+          "images": 2,
+          "videos": 0,
+          "svgs": 215,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8243,
+          "domNodes": 1905,
+          "domContentLoadedMs": 411,
+          "loadMs": 611
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 2,
+          "badges": [
+            "Save 25%",
+            "Most popular"
+          ],
+          "billingToggles": [
+            "Monthly",
+            "Yearly"
+          ],
+          "tables": 0,
+          "promos": [
+            "Do you offer non-profit discounts?",
+            "50% lifetime discount",
+            "No credit card required",
+            "Start free trial"
+          ],
+          "links": 60
+        }
+      },
+      "mobileScreenshot": "shots/loomly/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Social Media Management Tool | Loomly",
+      "url": "https://www.loomly.com/features",
+      "screenshot": "shots/loomly/step-3.webp",
+      "textFile": "data/captures/loomly/page-3.txt",
+      "elapsedMs": 21317,
+      "clicks": 0,
+      "via": "nav: See all features",
+      "headings": [
+        "h1: Social Media Management Tools Made Easy",
+        "h3: Your time matters, don’t waste it",
+        "h3: Quality content takes a village",
+        "h3: Visually manage all of your social media campaigns",
+        "h3: Don’t play guessing games",
+        "h3: Stay connected with your audience",
+        "h3: Create high-quality content",
+        "h2: See how Loomly can help your team",
+        "h2: Get the most out of Loomly",
+        "h3: Getting Started with Loomly"
+      ],
+      "ctas": [
+        "Agencies & Freelancers",
+        "Learn more",
+        "Facebook",
+        "Tutorials Get started with Loomly",
+        "Try for Free",
+        "Start a Free Trial",
+        "Learn More",
+        "Explore all Use Cases",
+        "Try Loomly for Free",
+        "Free guides and templates",
+        "Contact Us",
+        "Start free trial"
+      ],
+      "prices": [],
+      "description": "From content creation to publishing and analytics, create better content quicker. All the social media scheduler features you'll need. Try Loomly for free!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Hind",
+            "distinct": [
+              "Hind",
+              "Montserrat"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#f9fcf9",
+            "#ffffff",
+            "#525252",
+            "#287379"
+          ],
+          "accents": [
+            "#287379",
+            "#9a98e1"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 61,
+          "images": 41,
+          "videos": 0,
+          "svgs": 27,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7740,
+          "domNodes": 1081,
+          "domContentLoadedMs": 1350,
+          "loadMs": 1350
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial"
+          ],
+          "links": 116
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Integrations | Loomly",
+      "url": "https://www.loomly.com/integrations",
+      "screenshot": "shots/loomly/step-4.webp",
+      "textFile": "data/captures/loomly/page-4.txt",
+      "elapsedMs": 26479,
+      "clicks": 0,
+      "via": "nav: See all integrations",
+      "headings": [
+        "h1: Never miss a beat on your most important platforms",
+        "h2: Social Media Integration Channels",
+        "h2: Workflow Integrations",
+        "h2: Content Creation"
+      ],
+      "ctas": [
+        "Agencies & Freelancers",
+        "Learn more",
+        "Facebook",
+        "Tutorials Get started with Loomly",
+        "Try for Free",
+        "Start for Free",
+        "Try Loomly for Free",
+        "Free guides and templates",
+        "Contact Us",
+        "Start free trial"
+      ],
+      "prices": [],
+      "description": "Make Loomly even more powerful with integrations such as Canva, Zapier, Slack, and more. See how much easier social media management can be with Loomly.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Hind",
+            "distinct": [
+              "Hind",
+              "Montserrat"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#f9fcf9",
+            "#ffffff",
+            "#525252",
+            "#f6f9f5"
+          ],
+          "accents": [
+            "#287379",
+            "#67be78"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 61,
+          "images": 52,
+          "videos": 0,
+          "svgs": 26,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5960,
+          "domNodes": 992,
+          "domContentLoadedMs": 405,
+          "loadMs": 1019
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial"
+          ],
+          "links": 110
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "company",
+      "title": "About Loomly",
+      "url": "https://www.loomly.com/about",
+      "screenshot": "shots/loomly/step-5.webp",
+      "textFile": "data/captures/loomly/page-5.txt",
+      "elapsedMs": 31935,
+      "clicks": 0,
+      "via": "nav: About",
+      "headings": [
+        "h1: Helping you deliver real results on social media in half the time",
+        "h2: Social media management minus the headache",
+        "h2: Geared towards brands, businesses, and agencies of all sizes",
+        "h2: Making a difference at Loomly",
+        "h2: Media Assets",
+        "h3: 20 Best Marketing Podcasts of 2025",
+        "h3: Your Community Management Playbook for 2025",
+        "h3: 10 of the Best Social Media Marketing Books to Read in 2025"
+      ],
+      "ctas": [
+        "Agencies & Freelancers",
+        "Learn more",
+        "Facebook",
+        "Tutorials Get started with Loomly",
+        "Try for Free",
+        "Franchises Learn more",
+        "Agencies & Freelancers Learn more",
+        "Small & Medium Businesses Learn more",
+        "Marketing Teams Learn more",
+        "Creators Learn more",
+        "Explore Customers",
+        "Free Resources",
+        "Try Loomly for Free",
+        "Free guides and templates"
+      ],
+      "prices": [],
+      "description": "Loomly is a social media management platform that empowers marketing teams to grow successful brands through powerful brand & content management features.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Hind",
+            "distinct": [
+              "Hind",
+              "Montserrat"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#f9fcf9",
+            "#ffffff",
+            "#525252",
+            "#67be78"
+          ],
+          "accents": [
+            "#287379",
+            "#67be78"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 61,
+          "images": 45,
+          "videos": 0,
+          "svgs": 44,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7372,
+          "domNodes": 1244,
+          "domContentLoadedMs": 468,
+          "loadMs": 1613
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial"
+          ],
+          "links": 130
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "resources",
+      "title": "Webinars | Loomly",
+      "url": "https://www.loomly.com/webinars",
+      "screenshot": "shots/loomly/step-6.webp",
+      "textFile": "data/captures/loomly/page-6.txt",
+      "elapsedMs": 37054,
+      "clicks": 0,
+      "via": "nav: Webinars",
+      "headings": [
+        "h2: Loomly Webinars",
+        "h3: Loomly Yearly & Q4 2024 Product Roundup",
+        "h2: Want to get more out of Loomly?",
+        "h2: Want to learn more? Get advice and answers"
+      ],
+      "ctas": [
+        "Agencies & Freelancers",
+        "Learn more",
+        "Facebook",
+        "Tutorials Get started with Loomly",
+        "Try for Free",
+        "Facebook Publishing 05 Jun 2024",
+        "Explore Our Help Center",
+        "Try Loomly for Free",
+        "Free guides and templates",
+        "Contact Us",
+        "Start free trial"
+      ],
+      "prices": [],
+      "description": "Enhance your social media strategy, stay up-to-date with the latest trends, and learn how to plan content, schedule posts, and more with Loomly's webinars.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Hind",
+            "distinct": [
+              "Hind",
+              "Montserrat"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#f9fcf9",
+            "#525252",
+            "#ffffff",
+            "#287379"
+          ],
+          "accents": [
+            "#287379",
+            "#67be78"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 61,
+          "images": 29,
+          "videos": 0,
+          "svgs": 31,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3813,
+          "domNodes": 1487,
+          "domContentLoadedMs": 599,
+          "loadMs": 2126
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial"
+          ],
+          "links": 111
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "product",
+      "title": "Social Media Calendar | Loomly",
+      "url": "https://www.loomly.com/features/post-planning-scheduling",
+      "screenshot": "shots/loomly/step-7.webp",
+      "textFile": "data/captures/loomly/page-7.txt",
+      "elapsedMs": 42846,
+      "clicks": 0,
+      "via": "nav: Post Planning and Scheduling",
+      "headings": [
+        "h1: Best-in-class social media calendar",
+        "h2: Easy-peasy-Loomly-squeezy",
+        "h1: Connect your favorite social channels",
+        "h1: Less time spent, more control",
+        "h3: Every day is post day with our social media calendar",
+        "h3: Never run out of inspiration",
+        "h3: Craft posts like experts",
+        "h3: Manage all your assets in one place",
+        "h3: Make sure everyone on your team is onboard",
+        "h3: Your easy-to-use social media management platform"
+      ],
+      "ctas": [
+        "Agencies & Freelancers",
+        "Learn more",
+        "Facebook",
+        "Tutorials Get started with Loomly",
+        "Try for Free",
+        "Start a Free Trial",
+        "Try Loomly for Free",
+        "Explore Integrations",
+        "Explore Customer Stories",
+        "Free guides and templates",
+        "Contact Us",
+        "Start free trial"
+      ],
+      "prices": [],
+      "description": "Discover the best-in-class social media scheduler that allows you to collaborate, plan, and schedule your content effortlessly. Start your free trial of Loomly.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Hind",
+            "distinct": [
+              "Hind",
+              "Montserrat"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#f9fcf9",
+            "#ffffff",
+            "#f4f3ff",
+            "#525252"
+          ],
+          "accents": [
+            "#287379",
+            "#9a98e1"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 61,
+          "images": 55,
+          "videos": 0,
+          "svgs": 26,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8877,
+          "domNodes": 1215,
+          "domContentLoadedMs": 585,
+          "loadMs": 1362
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial"
+          ],
+          "links": 116
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "platform",
+      "title": "Facebook Scheduler | Loomly",
+      "url": "https://www.loomly.com/integrations/facebook",
+      "screenshot": "shots/loomly/step-8.webp",
+      "textFile": "data/captures/loomly/page-8.txt",
+      "elapsedMs": 48187,
+      "clicks": 0,
+      "via": "nav: Facebook",
+      "headings": [
+        "h1: Build an effective Facebook strategy",
+        "h2: Facebook scheduling made easy",
+        "h1: Visually manage all your content",
+        "h3: Schedule Facebook posts weeks in advance",
+        "h3: Measure your performance with Facebook analytics",
+        "h3: Centralize your community management",
+        "h3: Speed up the review process",
+        "h3: Save your downloads folder",
+        "h1: Connect your favorite social channels"
+      ],
+      "ctas": [
+        "Agencies & Freelancers",
+        "Learn more",
+        "Facebook",
+        "Tutorials Get started with Loomly",
+        "Try for Free",
+        "Try Loomly for Free",
+        "Learn More",
+        "Start a Free Trial",
+        "Explore Customer Stories",
+        "Try Loomly's Facebook Post Scheduler",
+        "Free guides and templates",
+        "Contact Us",
+        "Start free trial"
+      ],
+      "prices": [],
+      "description": "Loomly is the social media management platform that empowers marketing teams to grow successful brands online, with comprehensive features & fair pricing.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Hind",
+            "distinct": [
+              "Hind",
+              "Montserrat"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#f9fcf9",
+            "#f4f3ff",
+            "#ffffff",
+            "#525252"
+          ],
+          "accents": [
+            "#287379",
+            "#9a98e1"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 61,
+          "images": 54,
+          "videos": 0,
+          "svgs": 26,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7446,
+          "domNodes": 1191,
+          "domContentLoadedMs": 368,
+          "loadMs": 884
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start free trial"
+          ],
+          "links": 115
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "product",
+      "title": "Content Calender & Library | Loomly",
+      "url": "https://www.loomly.com/features/content-calendar-library",
+      "screenshot": "shots/loomly/step-9.webp",
+      "textFile": "data/captures/loomly/page-9.txt",
+      "elapsedMs": 53545,
+      "clicks": 0,
+      "via": "nav: Content Calendar and Library",
+      "headings": [
+        "h1: Your one stop social media content shop",
+        "h2: Crafting unique content made easy",
+        "h1: Connect your favorite social channels",
+        "h1: Unlock your creativity",
+        "h3: Fill your content calendar with fresh post ideas",
+        "h3: Create pixel-perfect visuals",
+        "h3: Organize social media campaigns",
+        "h3: Visually plan out your calendar",
+        "h3: Know exactly what’s being published",
+        "h3: Your easy-to-use social media management platform"
+      ],
+      "ctas": [
+        "Agencies & Freelancers",
+        "Learn more",
+        "Facebook",
+        "Tutorials Get started with Loomly",
+        "Try for Free",
+        "Start a Free Trial",
+        "Try Loomly for Free",
+        "Explore Integrations",
+        "Start Your Free Trial",
+        "Explore Customer Stories",
+        "Free guides and templates",
+        "Contact Us",
+        "Start free trial"
+      ],
+      "prices": [],
+      "description": "Get inspiration, organize visuals, edit images and videos, and create post templates with Loomly's Content Library. Start your free trial now!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Hind",
+            "distinct": [
+              "Hind",
+              "Montserrat"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#f9fcf9",
+            "#ffffff",
+            "#f4f3ff",
+            "#525252"
+          ],
+          "accents": [
+            "#287379",
+            "#9a98e1"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 61,
+          "images": 55,
+          "videos": 0,
+          "svgs": 26,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7980,
+          "domNodes": 1197,
+          "domContentLoadedMs": 299,
+          "loadMs": 687
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial"
+          ],
+          "links": 116
+        }
+      }
+    },
+    {
+      "n": 10,
+      "kind": "product",
+      "title": "Collaboration & Approvals | Loomly",
+      "url": "https://www.loomly.com/features/collaboration-approvals",
+      "screenshot": "shots/loomly/step-10.webp",
+      "textFile": "data/captures/loomly/page-10.txt",
+      "elapsedMs": 58930,
+      "clicks": 0,
+      "via": "nav: Collaboration and Approvals",
+      "headings": [
+        "h1: Faster approvals, seamless collaboration",
+        "h2: Stress-free approval workflows",
+        "h1: Connect your favorite social channels",
+        "h1: Asynchronous collaboration made easy",
+        "h3: Manage multiple brands",
+        "h3: Content Security",
+        "h3: Offline Collaboration",
+        "h3: Approve a month’s worth of content in minutes",
+        "h3: Win trust with clients using a custom branded dashboard",
+        "h3: Your easy-to-use social media management platform"
+      ],
+      "ctas": [
+        "Agencies & Freelancers",
+        "Learn more",
+        "Facebook",
+        "Tutorials Get started with Loomly",
+        "Try for Free",
+        "Start a Free Trial",
+        "Try Loomly for Free",
+        "Explore Integrations",
+        "Start Your Free Trial",
+        "Explore Customer Stories",
+        "Free guides and templates",
+        "Contact Us",
+        "Start free trial"
+      ],
+      "prices": [],
+      "description": "Streamline collaboration and approvals with Loomly. It's the easiest way for brands or agencies to collaborate on social media posts. Start a free trial!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Hind",
+            "distinct": [
+              "Hind",
+              "Montserrat"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#f9fcf9",
+            "#ffffff",
+            "#f4f3ff",
+            "#525252"
+          ],
+          "accents": [
+            "#287379",
+            "#9a98e1"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 61,
+          "images": 55,
+          "videos": 0,
+          "svgs": 26,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8007,
+          "domNodes": 1193,
+          "domContentLoadedMs": 311,
+          "loadMs": 784
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial",
+            "Start a Free Trial"
+          ],
+          "links": 116
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Pricing",
+      "href": "https://www.loomly.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Try for free",
+      "href": "https://app.loomly.com/signup?version=2.1",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "About",
+      "href": "https://www.loomly.com/about",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.loomly.com/careers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://www.loomly.com/contact",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://loomly.zendesk.com/hc/en-us",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Who Uses Loomly",
+      "href": "https://www.loomly.com/who-uses-loomly",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Why Loomly",
+      "href": "https://www.loomly.com/why-loomly",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Post Planning and Scheduling",
+      "href": "https://www.loomly.com/features/post-planning-scheduling",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Content Calendar and Library",
+      "href": "https://www.loomly.com/features/content-calendar-library",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Collaboration and Approvals",
+      "href": "https://www.loomly.com/features/collaboration-approvals",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Campaign Management",
+      "href": "https://www.loomly.com/features/campaign-management",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Analytics and Reports",
+      "href": "https://www.loomly.com/features/analytics-reports",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "See all features",
+      "href": "https://www.loomly.com/features",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://www.loomly.com/integrations/facebook",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.loomly.com/integrations/instagram",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.loomly.com/integrations/linkedin",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "TikTok",
+      "href": "https://www.loomly.com/integrations/tiktok",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://www.loomly.com/integrations/youtube",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Pinterest",
+      "href": "https://www.loomly.com/integrations/pinterest",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Google Business Profile",
+      "href": "https://www.loomly.com/integrations/google-business-profile",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Threads",
+      "href": "https://www.loomly.com/integrations/threads",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "See all integrations",
+      "href": "https://www.loomly.com/integrations",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Courses",
+      "href": "https://www.loomly.com/courses",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Tutorials",
+      "href": "https://www.loomly.com/tutorials",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://www.loomly.com/webinars",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Free guides and templates",
+      "href": "https://www.loomly.com/templates",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Data Processing Agreement",
+      "href": "https://www.loomly.com/dpa",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Security",
+      "href": "https://www.loomly.com/security",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Vulnerability Reporting Policy",
+      "href": "https://www.loomly.com/vulnerability_reporting_policy",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "scripts.clarity.ms",
+      "www.clarity.ms",
+      "www.googletagmanager.com",
+      "cmp.osano.com",
+      "cdn.loomly.com",
+      "code.jquery.com",
+      "cdn-web.loomly.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "nginx",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.loomly.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Loomly now leads with AI: 'Stress-free social media management' powered by one AI system, where the older pages describe a calendar and approval tool. The audience is brands, businesses and agencies of all sizes.",
+        "keyPoints": [
+          "Home promise: '10x your followers', with AI that plans, writes, schedules and answers comments and DMs.",
+          "Older feature pages still describe an all-in-one publishing process from inspiration to evaluation.",
+          "The about page says the product is for brands, businesses and agencies, from solo owners to the largest teams."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One social media management app with five feature areas in the navigation, plus an AI assistant layered on top.",
+        "keyPoints": [
+          "Ten-plus channels are covered from one calendar, including Facebook, Instagram, LinkedIn, TikTok, YouTube, Pinterest, Google Business Profile and Threads.",
+          "Content library pulls in Canva, Unsplash, GIPHY and Google Drive, with a built-in image and video editor.",
+          "Approval workflows and per-brand calendars are the agency hook."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Post planning and scheduling",
+              "Visual calendar, auto-publishing, per-network previews"
+            ],
+            [
+              "Content calendar and library",
+              "Post ideas, asset library, templates, Loomly Studio editor"
+            ],
+            [
+              "Collaboration and approvals",
+              "Roles, custom approval workflows, private comments, branded client dashboard"
+            ],
+            [
+              "Campaign management",
+              "Campaign tracking (named in nav, not opened)"
+            ],
+            [
+              "Analytics and reports",
+              "Post analytics; advanced analytics on both plans listed"
+            ]
+          ]
+        },
+        "gaps": [
+          "Campaign Management and Analytics pages were in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Two self-serve plans priced by social accounts, plus a custom Enterprise tier. Yearly billing saves 25% and users are unlimited from the second plan up.",
+        "keyPoints": [
+          "Yearly is charged upfront with no early termination; monthly can be stopped any time.",
+          "Upgrades are pro-rated; downgrades take effect at the end of the billing cycle.",
+          "Non-profits get a 50% lifetime discount on presentation of a determination letter.",
+          "Tax may apply depending on billing address."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Accounts and users",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Starter",
+              "12 social accounts, 3 users",
+              "$49 per month, billed yearly ($588 per year)"
+            ],
+            [
+              "Beyond",
+              "60 social accounts, unlimited users",
+              "$249 per month, billed yearly ($2,988 per year)"
+            ],
+            [
+              "Enterprise",
+              "61+ social accounts, unlimited users",
+              "Custom"
+            ]
+          ]
+        },
+        "gaps": [
+          "The monthly price for each plan was not read from the page text; the toggle was not clicked.",
+          "Trial length appears on the home page (7 days) but not on the pricing page."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A three-step ladder: free trial, a Most popular tag on the $249 plan, and a Save 25% yearly toggle. The comparison table is long and feature-by-feature, and the home page and pricing page both say 'start for free'.",
+        "keyPoints": [
+          "The 'Most popular' badge sits on Beyond, the higher of the two priced plans.",
+          "Yearly toggle with a 'Save 25%' badge sets annual as the default frame.",
+          "The entry plan caps AI use ('Limited monthly usage') while Beyond gets 'Extended monthly usage'; that is the AI upsell lever.",
+          "Custom branding, a branded subdomain, favicon and logo are gated to the higher plan.",
+          "For merchants the product is a content calendar, post templates and a hashtag manager; nothing about product catalogues or storefronts."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A SaaS app with a published integrations page and workflow connectors, but no public API or developer docs in the surveyed navigation.",
+        "keyPoints": [
+          "Integrations are grouped as social channels, workflow integrations and content creation.",
+          "Slack, Microsoft Teams and Zapier are listed in the plan comparison; iOS and Android apps are listed too.",
+          "Site runs behind nginx with Google Tag Manager, Microsoft Clarity and an Osano consent banner.",
+          "Two-factor authentication is a feature; Beyond adds calendar 2FA enforcement."
+        ],
+        "gaps": [
+          "No API reference, SDKs or developer pages were found in the navigation."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A soft lavender palette with a very large 90px headline, pill buttons and a sticky header. Measured values are consistent between home and pricing.",
+        "keyPoints": [
+          "Font is Rethink Sans on both pages; body text is 16px and buttons are fully rounded (999px radius).",
+          "Page backgrounds are #f8f6fe, #000000, #ecfad4 and #e9e8ff on home; the pricing page keeps #f8f6fe and adds #d9d1f9.",
+          "Merchants get design control through custom branding, a branded subdomain and a branded client dashboard on the higher plan."
+        ],
+        "gaps": [
+          "No screenshot was viewed, so layout and imagery are not described."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Founded in 2015 with a tiny team and a large customer claim: the about page says 50k+ customers and 15+ employees.",
+        "keyPoints": [
+          "Mission: simplify how individuals, teams and agencies manage their online presence.",
+          "The about page promises 'real results on social media in half the time'.",
+          "The webinars page's latest entry is a Q4 2024 roundup, which reads stale next to an AI-first home page."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup page was captured; the site survey stopped at ten pages. 'Start free trial' and 'Start for free' appear on every page, and the home page says no credit card is needed and the trial lasts 7 days. The buttons were not clicked, so what the signup form asks for was not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job: plan, create, schedule and engage across channels from one system.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Feature pages describe workflows in text; no live tool or product demo was reachable logged out.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Two plans priced with yearly totals, a comparison table and commitment terms. Enterprise is custom and monthly prices were not read.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Five feature areas in the nav, each with its own page and a clear job.",
+      "step": 3
+    },
+    "platform_depth": {
+      "score": 2,
+      "evidence": "Integrations and Zapier are listed, but no API reference or developer docs were found.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Testimonials with named people and a '50k+' customer claim; the claim is not sourced.",
+      "step": 5
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Home h1 and subhead say what it does in one line: social media management with AI.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "'10x your followers' and '24/7 AI-powered engagement' have no supporting evidence on the home page.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Pricing states commitment terms, tax and upgrade rules plainly.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "One repeated action, 'Start free trial', plus 'Contact us' on Enterprise.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Home pitches AI; the webinars page and feature pages still pitch a calendar tool, with a 2024 latest webinar.",
+      "step": 6
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Plans list accounts, users and calendars, then a feature table keyed by plan.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Yearly default with a 25% badge, a Most popular tag on the higher plan, and an AI usage cap on the entry plan.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Post templates, hashtag manager and labels exist for content, but no catalogue, collections or product tools are shown.",
+      "step": 9
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": 4,
+      "evidence": "Same font, button radius and background family measured on home and pricing.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": 3,
+      "evidence": "Custom branding, subdomain, favicon and logo are listed for the higher plan; theme control over posts or pages is not shown.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A well-organised social scheduler that has been re-pitched around AI without all the proof to match. Pricing is clear and carries a useful discount frame; the home claims are the weakest part.",
+    "pros": [
+      "Pricing is public with yearly totals, commitment terms and a non-profit discount.",
+      "Per-brand calendars and approval workflows give agencies a concrete reason to pick the higher plan.",
+      "The plan table gates AI usage and branding, which is a visible upsell path."
+    ],
+    "cons": [
+      "'10x your followers' has nothing behind it on the page.",
+      "The webinar library stops at a Q4 2024 roundup, while the home page is AI-first.",
+      "The about page says 50k+ customers and 15+ employees without further explanation.",
+      "Trial length (7 days) appears on the home page but not on the pricing page."
+    ],
+    "howItSells": "Leads with outcome and AI, then moves to workflow features and a two-step plan ladder. Urgency is low; the CTA is the same everywhere.",
+    "copy": [
+      "State yearly totals next to the monthly equivalent.",
+      "Put commitment terms for yearly billing on the pricing page itself."
+    ],
+    "avoid": [
+      "An outcome headline ('10x your followers') with no source.",
+      "Letting the webinar library go stale while the home page changes."
+    ],
+    "tactics": [
+      "anchoring",
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What the signup form asks for.",
+      "Monthly prices and the trial terms on the pricing page.",
+      "Mobile experience and how the app itself looks."
+    ],
+    "hypothesis": {
+      "statement": "Adding the 7-day trial length and no-card line to the pricing page will raise trial starts from that page.",
+      "metric": "Trial-start rate from pricing page visits",
+      "guardrail": "Paid conversion at the end of the trial",
+      "decisionRule": "Ship if trial starts rise over two weeks and trial-to-paid does not drop."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A yearly-first toggle with a Save 25% badge and a Most popular tag on the higher plan. AI usage caps drive the upgrade.",
+        "pros": [
+          "Yearly saving is visible before the price.",
+          "Higher plan unlocks custom branding and roles."
+        ],
+        "cons": [
+          "The tag points at the $249 plan while the entry plan is $49, a big jump."
+        ]
+      },
+      "design": {
+        "summary": "Consistent measured styling across pages: one typeface, pill buttons, a lavender background family.",
+        "pros": [
+          "Rethink Sans on both measured pages.",
+          "Rounded buttons are consistent."
+        ],
+        "cons": [
+          "No screenshots were viewed, so visual quality is not judged."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "10x your followers",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "No credit card needed. You'll have 7 days to explore everything Loomly can do, at no cost.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Loomly is an all-in-one social media app for managing your entire publishing process",
+      "verdict": "plausible",
+      "step": 3,
+      "evidenceStep": 3
+    },
+    {
+      "text": "Get started for free. Upgrade as you grow",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}
