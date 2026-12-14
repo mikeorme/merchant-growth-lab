@@ -1,0 +1,1496 @@
+{
+  "id": "hootsuite",
+  "name": "Hootsuite",
+  "category": "social-media-management",
+  "url": "https://www.hootsuite.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-14",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://www.hootsuite.com/plans",
+    "clicks": 2,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "Language selector"
+      }
+    ],
+    "alternatives": [],
+    "submit": [],
+    "consent": [
+      "Language selector English © 2026 Hootsuite Inc. All Rights Reserved. Legal CenterTrust CenterPrivacyCookie preferencesAccessibility",
+      "Language selector English © 2026 Hootsuite Inc. All Rights Reserved. Legal CenterTrust CenterPrivacyCookie preferencesAccessibility"
+    ],
+    "pageHeightPx": 4910,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Social Media Marketing and Management Tool | Hootsuite",
+      "url": "https://www.hootsuite.com/",
+      "screenshot": "shots/hootsuite/step-1.webp",
+      "textFile": "data/captures/hootsuite/page-1.txt",
+      "elapsedMs": 9716,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: RATED #1 IN SOCIAL MEDIA MANAGEMENT Social can be chaotic. complicated. risky. sloppy. noisy. Hootsuite keeps you calm. confident. compliant. human. focused.",
+        "h2: Create, approve, schedule, and measure every post in one place.",
+        "h2: Make better decisions, faster",
+        "h2: One suite. Every social workflow.",
+        "h2: Plan, schedule, and publish — all in one place",
+        "h2: Boost engagement, reach, and follower count with less effort",
+        "h2: Respond to social media messages and comments from one inbox",
+        "h2: Stay ahead of the latest trends and boost your chances of going viral",
+        "h2: Beat your competitors to the next big thing",
+        "h2: Automate the busywork and focus on what matters",
+        "h2: Hootsuite is G2's #1 best software product for 2026",
+        "h2: Why Hootsuite?",
+        "h3: 18 years and 25 million users",
+        "h3: The ultimate AI for social media",
+        "h3: The largest library of integrations",
+        "h2: Stay ahead of what’s next with Social OS",
+        "h3: About",
+        "h3: Plans",
+        "h3: Guides",
+        "h3: Free tools",
+        "h3: Resources",
+        "h3: Support"
+      ],
+      "ctas": [
+        "Start your free trial",
+        "Request a demo",
+        "Learn more",
+        "Explore integrations",
+        "Contact us"
+      ],
+      "prices": [
+        "spond faster, and stay ahead of the competition. 46% Barceló Hotel Group used Hootsuite to centralize",
+        "r better customer care, and grow new followers by 46%. $1.5m DaVita saved an equivalent of $1.5 million",
+        "ter customer care, and grow new followers by 46%. $1.5m DaVita saved an equivalent of $1.5 million in ad",
+        "owers by 46%. $1.5m DaVita saved an equivalent of $1.5 million in ad value with the help of Hootsuite Pa",
+        "arliament and their team of employee ambassadors. 31% Mapfre grew their online interactions by 31% usin",
+        "ors. 31% Mapfre grew their online interactions by 31% using Hootsuite Enterprise to consolidate their a"
+      ],
+      "description": "Hootsuite is a social media management tool that brings scheduling, content creation, analytics, and social listening to one place.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Montserrat",
+            "distinct": [
+              "Montserrat",
+              "Arial"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.4px",
+          "backgrounds": [
+            "#f2f4f5",
+            "#ffffff",
+            "#1f60c9"
+          ],
+          "accents": [
+            "#1f60c9"
+          ],
+          "textColor": "#e03035",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 42,
+          "images": 100,
+          "videos": 0,
+          "svgs": 67,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8193,
+          "domNodes": 1837,
+          "domContentLoadedMs": 577,
+          "loadMs": 1248
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start your free trial",
+            "Start your free trial",
+            "Get started in minutes with a risk-free trial or demo of Hootsuite. No commitment. Just smarter social media management and listening.",
+            "Start your free trial"
+          ],
+          "links": 81
+        }
+      },
+      "mobileScreenshot": "shots/hootsuite/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Hootsuite Plans, Prices, and Features",
+      "url": "https://www.hootsuite.com/plans",
+      "screenshot": "shots/hootsuite/step-2.webp",
+      "textFile": "data/captures/hootsuite/page-2.txt",
+      "elapsedMs": 15695,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Pick your plan and try it for free",
+        "h2: Essentials",
+        "h2: Standard",
+        "h2: Professional",
+        "h2: Advanced",
+        "h2: Enterprise",
+        "h2: Compare Hootsuite Social OS features side-by-side",
+        "h2: General",
+        "h2: Wisdom AI and MCPIn-app assistant and MCP connectors",
+        "h2: PerchContent planning and publishing",
+        "h2: NestMessaging and customer care",
+        "h2: LumenSocial listening and insights",
+        "h2: Analytics and reportingSocial media analytics tracking and reports",
+        "h2: AdvertisingSocial advertising management",
+        "h2: Add-ons",
+        "h2: Access and security",
+        "h2: Training and success",
+        "h2: Frequently asked questions",
+        "h3: About",
+        "h3: Plans",
+        "h3: Guides",
+        "h3: Free tools",
+        "h3: Resources",
+        "h3: Support"
+      ],
+      "ctas": [
+        "Free 14-day trial",
+        "Request a demo",
+        "Contact us"
+      ],
+      "prices": [
+        "up to 5 social media accounts from one calendar. $69 per month per month* Free 14-day trial Includes: Schedule",
+        "o 10 social media accounts and unify your inbox. $99 per month per user/month* Free 14-day trial Everything in",
+        "ial media accounts and automate repetitive work. $199 per month per user/month* Free 14-day trial Everything in",
+        "Streamline approvals and co-work across teams. $399 per month per user/month* Free 14-day trial Everything in",
+        "cluded with plan Not included in plan Essentials $69 per user/month, billed annually per user/mo*, billed annua",
+        "/mo*, billed annually Free 14-day trial Standard $99 per user/month, billed annually per user/mo*, billed annua",
+        ", billed annually Free 14-day trial Professional $199 per user/month, billed annually per user/mo*, billed annua",
+        "/mo*, billed annually Free 14-day trial Advanced $399 per user/month, billed annually per user/mo*, billed annua"
+      ],
+      "description": "Explore Hootsuite's social media management plans, starting at US$69/user/month. Try it for free for 14 days.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Montserrat",
+            "distinct": [
+              "Montserrat",
+              "Arial"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 14,
+          "bodyLineHeight": "17.4px",
+          "backgrounds": [
+            "#ffffff",
+            "#f7f9f9",
+            "#d1fae5",
+            "#1f60c9"
+          ],
+          "accents": [
+            "#1f60c9"
+          ],
+          "textColor": "#e03035",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 52,
+          "images": 72,
+          "videos": 0,
+          "svgs": 666,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4994,
+          "domNodes": 5638,
+          "domContentLoadedMs": 292,
+          "loadMs": 423
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [
+            "Will I be charged at the end of my free trial?",
+            "Does Hootsuite offer discounts for nonprofit organizations?"
+          ],
+          "links": 76
+        }
+      },
+      "mobileScreenshot": "shots/hootsuite/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "What's New? Hootsuite New Features and Fixes",
+      "url": "https://www.hootsuite.com/whats-new",
+      "screenshot": "shots/hootsuite/step-3.webp",
+      "textFile": "data/captures/hootsuite/page-3.txt",
+      "elapsedMs": 23311,
+      "clicks": 0,
+      "via": "nav: Product updates",
+      "headings": [
+        "h1: Reduce risk, prevent mistakes and protect your brand with Vigil",
+        "h2: Plan and Publish YouTube Posts from Hootsuite’s Perch",
+        "h2: What’s New in Q3: Your social operating system, now smarter than ever",
+        "h2: Browse all product updates",
+        "h3: HootBio now available in Global Org Settings, as part of Teams & Organization experience",
+        "h3: Plan and Publish YouTube Posts from Hootsuite’s Perch",
+        "h3: Reduce risk, prevent mistakes and protect your brand with Vigil",
+        "h3: TikTok Hashtag Monitoring: enhanced coverage",
+        "h3: Facebook First Comment in Perch’s Composer",
+        "h3: Custom Social Profile",
+        "h3: Wisdom: Saved Instructions and Chat Sharing",
+        "h3: Analytics Report Creation by Wisdom",
+        "h3: Wisdom Agents: Nest Agent and Upgraded Publishing Agent",
+        "h3: Reddit Public Comments in Nest",
+        "h3: Facebook Catalog Expansion",
+        "h3: Boolean And/Or Filtering in Analytics Reports and Post Performance",
+        "h3: What’s New in Q3: Your social operating system, now smarter than ever",
+        "h3: Zendesk authentication with OAuth 2.0",
+        "h3: Lumen Agent for Hootsuite",
+        "h2: Unlock insights tailored to your business",
+        "h3: About",
+        "h3: Plans",
+        "h3: Guides",
+        "h3: Free tools",
+        "h3: Resources",
+        "h3: Support"
+      ],
+      "ctas": [
+        "Start your free trial",
+        "Facebook Catalog Expansion",
+        "Request a demo",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "We're constantly adding new features to the Hootsuite dashboard to help you win on social media. Check out the latest Hootsuite features here!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Montserrat",
+            "distinct": [
+              "Montserrat"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.4px",
+          "backgrounds": [
+            "#ffffff",
+            "#f2f4f5",
+            "#1f60c9",
+            "#d9dfe1"
+          ],
+          "accents": [
+            "#1f60c9"
+          ],
+          "textColor": "#e03035",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 42,
+          "images": 76,
+          "videos": 0,
+          "svgs": 40,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6973,
+          "domNodes": 1467,
+          "domContentLoadedMs": 443,
+          "loadMs": 571
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start your free trial",
+            "Start your free trial"
+          ],
+          "links": 139
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Hootsuite Documentation, API & MCP Resources | Hootsuite",
+      "url": "https://www.hootsuite.com/docs",
+      "screenshot": "shots/hootsuite/step-4.webp",
+      "textFile": "data/captures/hootsuite/page-4.txt",
+      "elapsedMs": 27947,
+      "clicks": 0,
+      "via": "nav: Docs",
+      "headings": [
+        "h1: Hootsuite documentation",
+        "h2: Introduction",
+        "h3: Get started with Hootsuite",
+        "h3: Using Hootsuite with AI assistants",
+        "h2: Resources and documentation",
+        "h3: Hootsuite API documentation",
+        "h3: Hootsuite Help Center",
+        "h3: Hootsuite MCP documentation",
+        "h3: Hootsuite demos and tutorials",
+        "h3: Hootsuite MCP prompts",
+        "h3: Hootsuite apps and integrations",
+        "h3: Hootsuite developer portal",
+        "h3: Hootsuite security and compliance",
+        "h3: About",
+        "h3: Plans",
+        "h3: Guides",
+        "h3: Free tools",
+        "h3: Resources",
+        "h3: Support"
+      ],
+      "ctas": [
+        "Start your free trial",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Explore official Hootsuite documentation, API references, MCP resources, product guides, tutorials, integrations, and developer tools.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Montserrat",
+            "distinct": [
+              "Montserrat"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.4px",
+          "backgrounds": [
+            "#ffffff",
+            "#f2f4f5",
+            "#1f60c9"
+          ],
+          "accents": [
+            "#1f60c9"
+          ],
+          "textColor": "#e03035",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 42,
+          "images": 59,
+          "videos": 0,
+          "svgs": 37,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2746,
+          "domNodes": 1211,
+          "domContentLoadedMs": 223,
+          "loadMs": 317
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start your free trial"
+          ],
+          "links": 72
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Social Media Analytics Tools - Hootsuite Analytics",
+      "url": "https://www.hootsuite.com/platform/analytics",
+      "screenshot": "shots/hootsuite/step-5.webp",
+      "textFile": "data/captures/hootsuite/page-5.txt",
+      "elapsedMs": 33842,
+      "clicks": 0,
+      "via": "nav: Social media analytics",
+      "headings": [
+        "h1: Understand what's working on social with Hootsuite analytics",
+        "h2: Track all your networks in one place",
+        "h2: Sit back, relax, and watch your social media stats soar",
+        "h2: Say goodbye to the stress-inducing, time-consuming side of social media tracking",
+        "h2: Go deeper than native with hundreds of metrics",
+        "h2: Build reports fast with pre-defined templates",
+        "h2: Monitor organic, paid, and earned content side by side",
+        "h2: Keep your reputation in tip-top shape and stay on top of trends",
+        "h2: Easily share your wins with the rest of your team",
+        "h2: Go beyond detailed analytics reports",
+        "h3: Social performance",
+        "h3: score",
+        "h3: AI recommendations",
+        "h3: and highlights",
+        "h3: Competitive",
+        "h3: benchmarking",
+        "h3: Industry",
+        "h3: benchmarking",
+        "h3: Best time to post",
+        "h3: on social media",
+        "h3: Repurpose",
+        "h3: top-performing posts",
+        "h2: Unlock even deeper social media insights with Enterprise",
+        "h2: Kickstart your strategy with helpful resources",
+        "h3: The ultimate guide to social media analytics",
+        "h3: Social media competitor analysis: Template and guide",
+        "h3: The 21 essential social media metrics to track",
+        "h2: Frequently asked questions",
+        "h2: Start seeing results right now",
+        "h3: About",
+        "h3: Plans",
+        "h3: Guides",
+        "h3: Free tools",
+        "h3: Resources",
+        "h3: Support"
+      ],
+      "ctas": [
+        "Start your free trial",
+        "Request a demo",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Try the best social media analytics software and enhance your posts on social with Hootsuite. Sign up now to kickstart your growth.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Montserrat",
+            "distinct": [
+              "Montserrat"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.4px",
+          "backgrounds": [
+            "#ffffff",
+            "#f2f4f5",
+            "#1f60c9"
+          ],
+          "accents": [
+            "#1f60c9"
+          ],
+          "textColor": "#e03035",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 42,
+          "images": 82,
+          "videos": 0,
+          "svgs": 52,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8519,
+          "domNodes": 1659,
+          "domContentLoadedMs": 272,
+          "loadMs": 371
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start your free trial",
+            "Start your free trial",
+            "Start your free trial"
+          ],
+          "links": 72
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Hootsuite Plans, Prices, and Features",
+      "url": "https://www.hootsuite.com/plans",
+      "screenshot": "shots/hootsuite/step-6.webp",
+      "textFile": "data/captures/hootsuite/page-6.txt",
+      "elapsedMs": 9692,
+      "clicks": 1,
+      "via": "click: \"Start your free trial\"",
+      "headings": [
+        "h1: Pick your plan and try it for free",
+        "h2: Essentials",
+        "h2: Standard",
+        "h2: Professional",
+        "h2: Advanced",
+        "h2: Enterprise",
+        "h2: Compare Hootsuite Social OS features side-by-side",
+        "h2: General",
+        "h2: Wisdom AI and MCPIn-app assistant and MCP connectors",
+        "h2: PerchContent planning and publishing",
+        "h2: NestMessaging and customer care",
+        "h2: LumenSocial listening and insights",
+        "h2: Analytics and reportingSocial media analytics tracking and reports",
+        "h2: AdvertisingSocial advertising management",
+        "h2: Add-ons",
+        "h2: Access and security",
+        "h2: Training and success",
+        "h2: Frequently asked questions",
+        "h3: About",
+        "h3: Plans",
+        "h3: Guides",
+        "h3: Free tools",
+        "h3: Resources",
+        "h3: Support"
+      ],
+      "ctas": [
+        "Free 14-day trial",
+        "Request a demo",
+        "Contact us"
+      ],
+      "prices": [
+        "up to 5 social media accounts from one calendar. $69 per month per month* Free 14-day trial Includes: Schedule",
+        "o 10 social media accounts and unify your inbox. $99 per month per user/month* Free 14-day trial Everything in",
+        "ial media accounts and automate repetitive work. $199 per month per user/month* Free 14-day trial Everything in",
+        "Streamline approvals and co-work across teams. $399 per month per user/month* Free 14-day trial Everything in",
+        "cluded with plan Not included in plan Essentials $69 per user/month, billed annually per user/mo*, billed annua",
+        "/mo*, billed annually Free 14-day trial Standard $99 per user/month, billed annually per user/mo*, billed annua",
+        ", billed annually Free 14-day trial Professional $199 per user/month, billed annually per user/mo*, billed annua",
+        "/mo*, billed annually Free 14-day trial Advanced $399 per user/month, billed annually per user/mo*, billed annua"
+      ],
+      "description": "Explore Hootsuite's social media management plans, starting at US$69/user/month. Try it for free for 14 days.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Montserrat",
+            "distinct": [
+              "Montserrat",
+              "Arial"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 14,
+          "bodyLineHeight": "17.4px",
+          "backgrounds": [
+            "#ffffff",
+            "#f7f9f9",
+            "#d1fae5",
+            "#1f60c9"
+          ],
+          "accents": [
+            "#1f60c9"
+          ],
+          "textColor": "#e03035",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 52,
+          "images": 77,
+          "videos": 0,
+          "svgs": 666,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4994,
+          "domNodes": 5650,
+          "domContentLoadedMs": 179,
+          "loadMs": 358
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [
+            "Will I be charged at the end of my free trial?",
+            "Does Hootsuite offer discounts for nonprofit organizations?"
+          ],
+          "links": 76
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "Language selector"
+          }
+        ],
+        "alternatives": [],
+        "submit": [],
+        "consent": [
+          "Language selector English © 2026 Hootsuite Inc. All Rights Reserved. Legal CenterTrust CenterPrivacyCookie preferencesAccessibility",
+          "Language selector English © 2026 Hootsuite Inc. All Rights Reserved. Legal CenterTrust CenterPrivacyCookie preferencesAccessibility"
+        ],
+        "pageHeightPx": 4994,
+        "passwordAsked": false
+      }
+    },
+    {
+      "n": 7,
+      "kind": "signup",
+      "title": "Hootsuite Plans, Prices, and Features",
+      "url": "https://www.hootsuite.com/plans",
+      "screenshot": "shots/hootsuite/step-7.webp",
+      "textFile": "data/captures/hootsuite/page-7.txt",
+      "elapsedMs": 19413,
+      "clicks": 2,
+      "via": "click: \"Will I be charged at the end of my free trial?\"",
+      "headings": [
+        "h1: Pick your plan and try it for free",
+        "h2: Essentials",
+        "h2: Standard",
+        "h2: Professional",
+        "h2: Advanced",
+        "h2: Enterprise",
+        "h2: Compare Hootsuite Social OS features side-by-side",
+        "h2: General",
+        "h2: Wisdom AI and MCPIn-app assistant and MCP connectors",
+        "h2: PerchContent planning and publishing",
+        "h2: NestMessaging and customer care",
+        "h2: LumenSocial listening and insights",
+        "h2: Analytics and reportingSocial media analytics tracking and reports",
+        "h2: AdvertisingSocial advertising management",
+        "h2: Add-ons",
+        "h2: Access and security",
+        "h2: Training and success",
+        "h2: Frequently asked questions",
+        "h3: About",
+        "h3: Plans",
+        "h3: Guides",
+        "h3: Free tools",
+        "h3: Resources",
+        "h3: Support"
+      ],
+      "ctas": [
+        "Free 14-day trial",
+        "Request a demo",
+        "Contact us"
+      ],
+      "prices": [
+        "up to 5 social media accounts from one calendar. $69 per month per month* Free 14-day trial Includes: Schedule",
+        "o 10 social media accounts and unify your inbox. $99 per month per user/month* Free 14-day trial Everything in",
+        "ial media accounts and automate repetitive work. $199 per month per user/month* Free 14-day trial Everything in",
+        "Streamline approvals and co-work across teams. $399 per month per user/month* Free 14-day trial Everything in",
+        "cluded with plan Not included in plan Essentials $69 per user/month, billed annually per user/mo*, billed annua",
+        "/mo*, billed annually Free 14-day trial Standard $99 per user/month, billed annually per user/mo*, billed annua",
+        ", billed annually Free 14-day trial Professional $199 per user/month, billed annually per user/mo*, billed annua",
+        "/mo*, billed annually Free 14-day trial Advanced $399 per user/month, billed annually per user/mo*, billed annua"
+      ],
+      "description": "Explore Hootsuite's social media management plans, starting at US$69/user/month. Try it for free for 14 days.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Montserrat",
+            "body": "Montserrat",
+            "distinct": [
+              "Montserrat",
+              "Arial"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 14,
+          "bodyLineHeight": "17.4px",
+          "backgrounds": [
+            "#ffffff",
+            "#f7f9f9",
+            "#d1fae5",
+            "#1f60c9"
+          ],
+          "accents": [
+            "#1f60c9"
+          ],
+          "textColor": "#e03035",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 52,
+          "images": 79,
+          "videos": 0,
+          "svgs": 666,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4910,
+          "domNodes": 5652,
+          "domContentLoadedMs": 179,
+          "loadMs": 358
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [
+            "Will I be charged at the end of my free trial?",
+            "Does Hootsuite offer discounts for nonprofit organizations?"
+          ],
+          "links": 76
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "Language selector"
+          }
+        ],
+        "alternatives": [],
+        "submit": [],
+        "consent": [
+          "Language selector English © 2026 Hootsuite Inc. All Rights Reserved. Legal CenterTrust CenterPrivacyCookie preferencesAccessibility",
+          "Language selector English © 2026 Hootsuite Inc. All Rights Reserved. Legal CenterTrust CenterPrivacyCookie preferencesAccessibility"
+        ],
+        "pageHeightPx": 4910,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "PerchContent creation, planning and publishing",
+      "href": "https://www.hootsuite.com/perch",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "NestSocial inbox and customer care",
+      "href": "https://www.hootsuite.com/nest",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "LumenInsights and listening",
+      "href": "https://www.hootsuite.com/lumen",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "WisdomSocial-first AI",
+      "href": "https://www.hootsuite.com/wisdom-ai",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "ParliamentEmployee advocacy",
+      "href": "https://www.hootsuite.com/parliament",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "VigilCompliance and governance",
+      "href": "https://www.hootsuite.com/vigil",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Explore the whole suite",
+      "href": "https://www.hootsuite.com/suite",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Social Media Management",
+      "href": "https://www.hootsuite.com/platform",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Social media analytics",
+      "href": "https://www.hootsuite.com/platform/analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Social media scheduling",
+      "href": "https://www.hootsuite.com/platform/publishing",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Social media ROI tracking",
+      "href": "https://www.hootsuite.com/platform/social-media-roi",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Employee advocacy",
+      "href": "https://www.hootsuite.com/platform/employee-advocacy",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Engagement and inbox",
+      "href": "https://www.hootsuite.com/platform/social-media-inbox",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Reputation management",
+      "href": "https://www.hootsuite.com/platform/reputation-management",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Social listening",
+      "href": "https://www.hootsuite.com/platform/listening",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Brand monitoring",
+      "href": "https://www.hootsuite.com/platform/media-monitoring",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Crisis management",
+      "href": "https://www.hootsuite.com/platform/crisis-management",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Review management",
+      "href": "https://www.hootsuite.com/platform/review-management",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Market research",
+      "href": "https://www.hootsuite.com/platform/market-research",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Audience insights",
+      "href": "https://www.hootsuite.com/platform/audience-insights",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Product research",
+      "href": "https://www.hootsuite.com/platform/product-research",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Trend research",
+      "href": "https://www.hootsuite.com/platform/trend-research",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Competitive analysis",
+      "href": "https://www.hootsuite.com/platform/competitive-analysis",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://www.hootsuite.com/platform/integrations",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Industries",
+      "href": "https://www.hootsuite.com/industries",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Financial services",
+      "href": "https://www.hootsuite.com/industries/financial-services",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Government",
+      "href": "https://www.hootsuite.com/industries/government",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Healthcare",
+      "href": "https://www.hootsuite.com/industries/healthcare",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Technology",
+      "href": "https://www.hootsuite.com/industries/technology",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Consumer goods",
+      "href": "https://www.hootsuite.com/industries/cpg",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Small business",
+      "href": "https://www.hootsuite.com/industries/smb",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Hospitality",
+      "href": "https://www.hootsuite.com/industries/hospitality",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Education",
+      "href": "https://www.hootsuite.com/industries/higher-education",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://www.hootsuite.com/industries/agencies",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Nonprofit",
+      "href": "https://www.hootsuite.com/about/hootgiving",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Business Needs",
+      "href": "https://www.hootsuite.com/use-cases",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "PR and communications",
+      "href": "https://www.hootsuite.com/use-cases/pr-and-communications",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Customer experience",
+      "href": "https://www.hootsuite.com/use-cases/customer-experience",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Social marketing",
+      "href": "https://www.hootsuite.com/use-cases/social-marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Business intelligence",
+      "href": "https://www.hootsuite.com/use-cases/business-intelligence",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Product and innovation",
+      "href": "https://www.hootsuite.com/use-cases/product-and-innovation",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Case studies",
+      "href": "https://www.hootsuite.com/resources?category=Case+Studies",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Social trends reportnew",
+      "href": "https://www.hootsuite.com/research/social-trends",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://www.hootsuite.com/webinars",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "https://blog.hootsuite.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Free tools",
+      "href": "https://www.hootsuite.com/social-media-tools",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Templates",
+      "href": "https://www.hootsuite.com/resources/templates",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Docs",
+      "href": "https://www.hootsuite.com/docs",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Product updates",
+      "href": "https://hootsuite.com/whats-new",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Academynew",
+      "href": "https://www.hootsuite.com/academy",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.hootsuite.com/plans",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Enterprise",
+      "href": "https://www.hootsuite.com/plans/enterprise",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Why Hootsuite",
+      "href": "https://www.hootsuite.com/why-hootsuite",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "About us",
+      "href": "https://www.hootsuite.com/about",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Careers",
+      "href": "https://careers.hootsuite.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Leadership",
+      "href": "https://www.hootsuite.com/about/leadership",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Customers",
+      "href": "https://www.hootsuite.com/customers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Newsroom",
+      "href": "https://www.hootsuite.com/newsroom",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Social impact and DEI",
+      "href": "https://www.hootsuite.com/social-impact",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Essentials",
+      "href": "https://www.hootsuite.com/plans/essentials",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Standard",
+      "href": "https://www.hootsuite.com/plans/standard",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Professional",
+      "href": "https://www.hootsuite.com/plans/professional",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Advanced",
+      "href": "https://www.hootsuite.com/plans/advanced",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social media strategy",
+      "href": "https://blog.hootsuite.com/social-media-marketing-strategy/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Social media analytics",
+      "href": "https://blog.hootsuite.com/social-media-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Social listening",
+      "href": "https://blog.hootsuite.com/social-listening-business/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Best times to post",
+      "href": "https://blog.hootsuite.com/best-time-to-post-on-social-media/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social media calendar",
+      "href": "https://blog.hootsuite.com/social-media-calendar/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social media engagement",
+      "href": "https://blog.hootsuite.com/social-media-engagement/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Employee advocacy",
+      "href": "https://blog.hootsuite.com/employee-advocacy/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social media monitoring",
+      "href": "https://blog.hootsuite.com/social-media-monitoring/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social media advertising",
+      "href": "https://blog.hootsuite.com/social-media-advertising/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI caption generator",
+      "href": "https://www.hootsuite.com/social-media-tools/ai-caption-generator-social-media",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sentiment analysis tool",
+      "href": "https://www.hootsuite.com/social-media-tools/sentiment-analysis-tool",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Instagram hashtag generator",
+      "href": "https://www.hootsuite.com/social-media-tools/instagram-hashtag-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Instagram engagement rate calculator",
+      "href": "https://www.hootsuite.com/social-media-tools/instagram-engagement-rate-calculator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Instagram SEO tool",
+      "href": "https://www.hootsuite.com/social-media-tools/instagram-seo-tool",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "LinkedIn post generator",
+      "href": "https://www.hootsuite.com/social-media-tools/linkedin-post-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "YouTube name generator",
+      "href": "https://www.hootsuite.com/social-media-tools/youtube-name-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "YouTube channel description generator",
+      "href": "https://www.hootsuite.com/social-media-tools/youtube-channel-description-generator",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "j.6sc.co",
+      "ws-assets.zoominfo.com",
+      "bat.bing.com",
+      "cdn.mgln.ai",
+      "connect.facebook.net",
+      "bzrcdn.openai.com",
+      "static.ads-twitter.com",
+      "snap.licdn.com",
+      "www.redditstatic.com",
+      "www.gstatic.com",
+      "www.googletagmanager.com",
+      "cdn.eu.pendo.io",
+      "edge.fullstory.com",
+      "utt.impactcdn.com"
+    ],
+    "signals": [
+      "Next.js",
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "Vercel",
+    "poweredBy": "Next.js"
+  },
+  "sources": [
+    "https://www.hootsuite.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Hootsuite sells itself as the whole social operation for organisations, now branded a suite or 'Social OS', with a calm-versus-chaos headline and a #1 rating claim.",
+        "keyPoints": [
+          "Homepage opens with 'RATED #1 IN SOCIAL MEDIA MANAGEMENT' and a list of chaotic words replaced by calm ones.",
+          "Audience pages cover financial services, government, healthcare, technology, consumer goods, small business, hospitality, education and agencies.",
+          "Customer stats lead with brands: Barceló (46%), DaVita ($1.5m), Mapfre (31%)."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A suite of named products, each covering one job: publishing, inbox, insights, AI assistant, employee advocacy and compliance.",
+        "keyPoints": [
+          "Perch: content creation, planning and publishing. Nest: social inbox and customer care. Lumen: insights and listening.",
+          "Wisdom: social-first AI. Parliament: employee advocacy. Vigil: compliance and governance.",
+          "Docs include an API reference and MCP resources for AI assistants."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Perch",
+              "Content creation, planning and publishing"
+            ],
+            [
+              "Nest",
+              "Social inbox and customer care"
+            ],
+            [
+              "Lumen",
+              "Insights and listening"
+            ],
+            [
+              "Wisdom",
+              "Social-first AI and MCP connectors"
+            ],
+            [
+              "Parliament",
+              "Employee advocacy"
+            ],
+            [
+              "Vigil",
+              "Checks posts against brand and publishing policies before they go live"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Five plans from Essentials to Enterprise, priced per month with a 14-day trial; most are per user.",
+        "keyPoints": [
+          "Essentials $69 per month: up to 5 social media accounts, 1 user seat.",
+          "Standard $99 per user/month: up to 10 social media accounts and a unified inbox.",
+          "Professional $199 per user/month. Advanced $399 per user/month. Enterprise by sales.",
+          "Prices are marked with an asterisk and the plan table says billed annually."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Essentials",
+              "$69 per month",
+              "5 accounts, 1 seat"
+            ],
+            [
+              "Standard",
+              "$99 per user/month",
+              "10 accounts, inbox"
+            ],
+            [
+              "Professional",
+              "$199 per user/month",
+              "Automates repetitive work"
+            ],
+            [
+              "Advanced",
+              "$399 per user/month",
+              "Approvals and cross-team work"
+            ],
+            [
+              "Enterprise",
+              "Contact sales",
+              "Not priced"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A four-step price ladder with a trial on each rung, plus a demo path. A new low-price Essentials plan sits under the old entry point.",
+        "keyPoints": [
+          "Essentials is badged 'New' and carries the lowest price.",
+          "Every self-serve plan repeats 'Free 14-day trial'.",
+          "Clicking 'Start your free trial' on the home page lands on the plan chooser, not on an account form.",
+          "Merchant-facing content tools: Canva and Adobe Express creation, AI images and captions, a content library of approved templates."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A documentation hub covers API, help centre and MCP, and ties the suite to AI assistants.",
+        "keyPoints": [
+          "Docs page lists Hootsuite API documentation, MCP documentation and MCP prompts.",
+          "Product updates are dated and public, for example Vigil and YouTube posts in Perch.",
+          "Built on Next.js."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Enterprise credibility: large brand outcomes, leadership and newsroom pages, nonprofit pricing.",
+        "keyPoints": [
+          "Pricing FAQ mentions discounts for nonprofit organisations.",
+          "Nav includes Careers, Leadership, Newsroom and a social impact page."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Start your free trial' on the home page led to the pricing page ('Pick your plan and try it for free') rather than to an account form. A later click on the FAQ 'Will I be charged at the end of my free trial?' stayed on the same page. No account form was reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home states the job: create, approve, schedule and measure every post in one place.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product pages and updates describe features; no tool was shown running logged out.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Four plans published with prices, accounts, seats and trial length.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 5,
+      "evidence": "Six named products across publishing, inbox, insights, AI, advocacy and compliance.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Docs hub lists API and MCP documentation; not opened.",
+      "step": 4
+    },
+    "friction": {
+      "score": 2,
+      "evidence": "Trial button leads to a plan chooser first; account form not reached.",
+      "step": 6
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Named brand outcomes (46%, $1.5m, 31%) with the customer named.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "'Start your free trial' and 'Request a demo' sit side by side everywhere.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Four published rungs and an enterprise lane; new low entry plan below the old one.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A suite vendor with a published price ladder and a trial on every rung, selling calm and control to organisations while adding a cheaper entry plan for small teams.",
+    "pros": [
+      "Price ladder is public from $69 to $399 with accounts and seats stated.",
+      "Trial and demo buttons both appear on every page.",
+      "Named brand outcomes carry the proof."
+    ],
+    "cons": [
+      "Suite names (Perch, Nest, Lumen, Wisdom, Parliament, Vigil) make the nav hard to read for a newcomer.",
+      "Trial button lands on a plan chooser, adding a step before signup."
+    ],
+    "howItSells": "Sells risk reduction (compliance, approvals) to large teams and a low-price entry plan to small ones, with a trial on each.",
+    "copy": [
+      "Add a cheaper entry tier beneath the old one and badge it new.",
+      "Put a trial button and a demo button side by side."
+    ],
+    "avoid": [
+      "Product names that need a glossary."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority",
+      "risk_reversal"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Account form fields.",
+      "Whether a card is needed for the trial."
+    ],
+    "hypothesis": {
+      "statement": "Sending 'Start your free trial' straight to the account form for the cheapest plan will raise trial starts.",
+      "metric": "Trial-button click to account-created rate",
+      "guardrail": "Share of trials that choose Standard or above",
+      "decisionRule": "Ship if account creation rises by the agreed margin over four weeks and the mix holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "RATED #1 IN SOCIAL MEDIA MANAGEMENT",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Start your free trial",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}

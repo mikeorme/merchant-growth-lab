@@ -1,0 +1,1187 @@
+{
+  "id": "buffer",
+  "name": "Buffer",
+  "category": "social-media-management",
+  "url": "https://buffer.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-14",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Get started for free"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Buffer: Social media management for everyone",
+      "url": "https://buffer.com/",
+      "screenshot": "shots/buffer/step-1.webp",
+      "textFile": "data/captures/buffer/page-1.txt",
+      "elapsedMs": 7880,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Buffer",
+        "h2: Your social media workspace",
+        "h2: 420,305 creators, brands, and agencies using Buffer",
+        "h2: Core features",
+        "h3: PUBLISH",
+        "h3: CREATE",
+        "h3: COMMUNITY",
+        "h3: INSIGHTS",
+        "h2: …and so much more!",
+        "h3: Collaborate",
+        "h3: Mobile app",
+        "h3: AI assistant",
+        "h2: Connect your favorite accounts",
+        "h2: Plan and post from your AI assistant",
+        "h2: CUSTOMER SUPPORT",
+        "h2: RESOURCES",
+        "h3: Free Marketing Tools",
+        "h3: Social Media Glossary",
+        "h3: Social Media Marketing 101",
+        "h3: Best Time to Post",
+        "h3: Social Media Resources",
+        "h2: ABOUT US",
+        "h2: Grow your social presence with confidence",
+        "h2: Buffer",
+        "h3: Product",
+        "h3: Channels",
+        "h3: Apps & integrations",
+        "h3: Made for",
+        "h3: Resources & support",
+        "h3: Company",
+        "h3: Free tools and social media data",
+        "h3: Social media",
+        "h3: Policies"
+      ],
+      "ctas": [
+        "Get started for free",
+        "Buffer × Facebook Buffer × Facebook",
+        "Learn more",
+        "Learn more about our global team",
+        "Free Marketing Tools",
+        "Facebook",
+        "Startups"
+      ],
+      "prices": [
+        "ross 15 countries 80 ARR Annual recurring revenue $29.7M Grow your social presence with confidence Get st"
+      ],
+      "description": "Use Buffer to manage your social media so that you can create and share your content everywhere, consistently. Try our forever free plan or upgrade for more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Stolzl",
+            "body": "Figtree",
+            "distinct": [
+              "Figtree",
+              "Stolzl"
+            ]
+          },
+          "h1Px": 18,
+          "bodyPx": 18,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#fefdfb",
+            "#213130",
+            "#222929",
+            "#b0ec9c"
+          ],
+          "accents": [
+            "#b0ec9c"
+          ],
+          "textColor": "#565662",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 48,
+          "videos": 0,
+          "svgs": 78,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7888,
+          "domNodes": 1246,
+          "domContentLoadedMs": 747,
+          "loadMs": 941
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card needed. Free forever."
+          ],
+          "links": 153
+        }
+      },
+      "mobileScreenshot": "shots/buffer/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing | Buffer",
+      "url": "https://buffer.com/pricing?cta=bufferSite-globalNav-pricing-pricing-1",
+      "screenshot": "shots/buffer/step-2.webp",
+      "textFile": "data/captures/buffer/page-2.txt",
+      "elapsedMs": 14914,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Pricing",
+        "h2: Plans",
+        "h3: Essentials Recommended",
+        "h2: Connect your favorite accounts",
+        "h2: What people are saying",
+        "h2: Feature comparison",
+        "h3: Does Buffer work for agencies or businesses managing multiple brands?",
+        "h3: What counts as a channel?",
+        "h3: What features are supported for each specific channel?",
+        "h3: What are the billing options for Buffer's paid plans?",
+        "h3: What payment methods does Buffer accept?",
+        "h3: Does Buffer have a free trial?",
+        "h3: What happens at the end of the 14-day trial?",
+        "h3: Can I keep my three free channels if I upgrade from Buffer's Free plan to a paid plan?",
+        "h3: What is the scheduled post limit for each plan?",
+        "h3: Does Buffer offer a discount to nonprofit organizations and charities?",
+        "h3: Does Buffer charge Value-Added Tax (VAT) to customers?",
+        "h3: When were the prices of Buffer's plans last updated?",
+        "h3: How does Buffer's new pricing help me save as I grow?",
+        "h2: Buffer",
+        "h3: Product",
+        "h3: Channels",
+        "h3: Apps & integrations",
+        "h3: Made for",
+        "h3: Resources & support",
+        "h3: Company",
+        "h3: Free tools and social media data",
+        "h3: Social media",
+        "h3: Policies"
+      ],
+      "ctas": [
+        "Get started for free",
+        "Start 14-day free trial",
+        "Buffer × Facebook Buffer × Facebook",
+        "Learn more",
+        "Facebook",
+        "Startups"
+      ],
+      "prices": [
+        "tomer support description Essentials Recommended $5 /month 1 channel · $60 billed yearly (save 2 months) S",
+        "on Essentials Recommended $5 /month 1 channel · $60 billed yearly (save 2 months) Start 14-day free",
+        "t World-class customer support description Team $10 /month 1 channel · $120 billed yearly (save 2 months)",
+        "support description Team $10 /month 1 channel · $120 billed yearly (save 2 months) Start 14-day free"
+      ],
+      "description": "We've built simpler social media tools for busy people. Enjoy our free plan as you get started, or trial our full toolkit priced to make marketing your business on social affordable.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Stolzl",
+            "body": "Figtree",
+            "distinct": [
+              "Figtree",
+              "Stolzl"
+            ]
+          },
+          "h1Px": 18,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#fefdfb",
+            "#213130",
+            "#f1f1ea",
+            "#ffffff"
+          ],
+          "accents": [],
+          "textColor": "#565662",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 4,
+          "videos": 0,
+          "svgs": 415,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10228,
+          "domNodes": 3892,
+          "domContentLoadedMs": 210,
+          "loadMs": 237
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 2,
+          "badges": [
+            "Free",
+            "Recommended",
+            "INCLUDED",
+            "New"
+          ],
+          "billingToggles": [
+            "Monthly",
+            "Yearly"
+          ],
+          "tables": 2,
+          "promos": [
+            "Start 14-day free trial",
+            "Start 14-day free trial",
+            "Start 14-day free trial",
+            "Start 14-day free trial",
+            "Does Buffer have a free trial?",
+            "Does Buffer offer a discount to nonprofit organizations and charities?"
+          ],
+          "links": 148
+        }
+      },
+      "mobileScreenshot": "shots/buffer/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Buffer - Suggestions Board",
+      "url": "https://suggestions.buffer.com/",
+      "screenshot": "shots/buffer/step-3.webp",
+      "textFile": "data/captures/buffer/page-3.txt",
+      "elapsedMs": 22123,
+      "clicks": 0,
+      "via": "nav: Request a Feature",
+      "headings": [
+        "h1: All Posts",
+        "h3: reddit",
+        "h3: telegram",
+        "h3: Discord",
+        "h3: tumblr",
+        "h3: Snapchat",
+        "h3: WhatsApp Channels",
+        "h3: Customize thumbnails for video posts (including Reels)",
+        "h3: Patreon",
+        "h3: Publish to a Wordpress site or blog",
+        "h3: Substack Articles",
+        "h3: Publish to Medium",
+        "h3: Publish to a WhatsApp group",
+        "h3: Ko-fi",
+        "h3: Publish to Facebook personal profile",
+        "h3: Publish to Nextdoor",
+        "h3: Recurring Posts",
+        "h3: Publish to YouTube Community Tab",
+        "h3: Publish instagram Post with multiple videos",
+        "h3: Automatically resize and crop large images & videos per network",
+        "h3: Publish to Twitch",
+        "h3: Plan/Schedule Ideas on the Calendar",
+        "h3: WhatsApp Status",
+        "h3: Notes or blocks on the calendar",
+        "h3: Rumble",
+        "h3: Support for rich text in posts (bold, italic, etc.)",
+        "h3: Account-wide post text search",
+        "h3: Direct messages support",
+        "h3: Lemon8",
+        "h3: Distinct workspaces for clients and brands"
+      ],
+      "ctas": [
+        "Publish to Facebook personal profile",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Your system for consistent content creation. Grow your social presence with confidence. Share ideas, request features and vote on what Buffer builds next.…",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "InterVariable",
+            "body": "InterVariable",
+            "distinct": [
+              "InterVariable"
+            ]
+          },
+          "h1Px": 13,
+          "bodyPx": 13,
+          "bodyLineHeight": "18.5714px",
+          "backgrounds": [
+            "#a855f7"
+          ],
+          "accents": [],
+          "textColor": null,
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 129,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3764,
+          "domNodes": 1232,
+          "domContentLoadedMs": 1105,
+          "loadMs": 1275
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New",
+            "Beta"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 46
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Buffer API | Build with Buffer",
+      "url": "https://buffer.com/api",
+      "screenshot": "shots/buffer/step-4.webp",
+      "textFile": "data/captures/buffer/page-4.txt",
+      "elapsedMs": 27042,
+      "clicks": 0,
+      "via": "nav: Buffer API",
+      "headings": [
+        "h1: Build any automation for social Build any automation for social",
+        "h2: Automate the repetitive parts. Keep the creative ones.",
+        "h2: Use your AI assistant to schedule posts",
+        "h2: One API. 12 social platforms.",
+        "h2: How it works",
+        "h3: Get your API key",
+        "h3: Authenticate",
+        "h3: Send your first query",
+        "h3: Automate and scale",
+        "h2: Buffer 🤝 {your favorite tool}",
+        "h3: GraphQL API",
+        "h3: MCP server",
+        "h3: AI-powered developer support",
+        "h3: No-code automations",
+        "h3: API explorer",
+        "h2: See what people are building",
+        "h2: API metrics",
+        "h3: What is the Buffer API?",
+        "h3: What can I do with it?",
+        "h3: How do I get started?",
+        "h3: Is it available on my plan?",
+        "h3: How many API keys can I create?",
+        "h3: What are the rate limits?",
+        "h3: Can partners get higher limits?",
+        "h3: Is support available?",
+        "h3: What's coming next?",
+        "h3: Can I use Buffer with my team?",
+        "h2: Buffer",
+        "h3: Product",
+        "h3: Channels",
+        "h3: Apps & integrations",
+        "h3: Made for",
+        "h3: Resources & support",
+        "h3: Company",
+        "h3: Free tools and social media data",
+        "h3: Social media",
+        "h3: Policies"
+      ],
+      "ctas": [
+        "Get started for free",
+        "Get Started",
+        "Explore the API",
+        "Facebook",
+        "Startups"
+      ],
+      "prices": [],
+      "description": "Integrate Buffer's social media management into your own product with the Buffer API.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Stolzl",
+            "body": "Figtree",
+            "distinct": [
+              "Figtree",
+              "IBM Plex Mono",
+              "Stolzl"
+            ]
+          },
+          "h1Px": 76,
+          "bodyPx": 18,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#213130",
+            "#283f3e",
+            "#15201f",
+            "#141e1d"
+          ],
+          "accents": [
+            "#b0ec9c"
+          ],
+          "textColor": "#565662",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 11,
+          "videos": 0,
+          "svgs": 52,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6027,
+          "domNodes": 1004,
+          "domContentLoadedMs": 122,
+          "loadMs": 545
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 138
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Roadmap | Buffer",
+      "url": "https://suggestions.buffer.com/roadmap",
+      "screenshot": "shots/buffer/step-5.webp",
+      "textFile": "data/captures/buffer/page-5.txt",
+      "elapsedMs": 31500,
+      "clicks": 0,
+      "via": "nav: Product Roadmap",
+      "headings": [
+        "h3: Roadmaps"
+      ],
+      "ctas": [],
+      "prices": [],
+      "description": "Your system for consistent content creation. Grow your social presence with confidence. Share ideas, request features and vote on what Buffer builds next.…",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "InterVariable",
+            "distinct": [
+              "InterVariable"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 13,
+          "bodyLineHeight": "18.5714px",
+          "backgrounds": [],
+          "accents": [],
+          "textColor": null,
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 1,
+          "videos": 0,
+          "svgs": 288,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 4669,
+          "domContentLoadedMs": 413,
+          "loadMs": 442
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "Beta"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 276
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Pricing",
+      "href": "https://buffer.com/pricing?cta=bufferSite-globalNav-pricing-pricing-1",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Open Buffer",
+      "href": "https://publish.buffer.com/?cta=bufferSite-globalNav-openBuffer-1",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Create",
+      "href": "https://buffer.com/create",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Publish",
+      "href": "https://buffer.com/publish",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Insights",
+      "href": "https://buffer.com/insights",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Community",
+      "href": "https://buffer.com/community",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Collaborate",
+      "href": "https://buffer.com/collaborate",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Assistant",
+      "href": "https://buffer.com/ai-assistant",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Content Planner",
+      "href": "https://buffer.com/features/social-media-content-planner",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Social Media Calendar",
+      "href": "https://buffer.com/features/social-media-calendar",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Social Media MCP",
+      "href": "https://buffer.com/mcp",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://buffer.com/pricing",
+      "area": "footer",
+      "kind": "pricing"
+    },
+    {
+      "label": "Bluesky",
+      "href": "https://buffer.com/bluesky",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://buffer.com/facebook",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Google Business Profile",
+      "href": "https://buffer.com/google-business-profile",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://buffer.com/instagram",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://buffer.com/linkedin",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Mastodon",
+      "href": "https://buffer.com/mastodon",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Pinterest",
+      "href": "https://buffer.com/pinterest",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "SubstackNew",
+      "href": "https://buffer.com/substack",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Threads",
+      "href": "https://buffer.com/threads",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "TikTok",
+      "href": "https://buffer.com/tiktok",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "X",
+      "href": "https://buffer.com/x",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://buffer.com/youtube",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://buffer.com/integrations",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Browser Extension",
+      "href": "https://buffer.com/extensions",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Buffer API",
+      "href": "https://buffer.com/api",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Developer Docs",
+      "href": "https://developers.buffer.com/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://buffer.com/partners/agencies",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Creators",
+      "href": "https://buffer.com/made-for/creators",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Developers",
+      "href": "https://buffer.com/made-for/developers",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Higher Education",
+      "href": "https://buffer.com/made-for/higher-education",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Nonprofits",
+      "href": "https://buffer.com/nonprofits",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Publishers",
+      "href": "https://buffer.com/made-for/publishers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Small Business",
+      "href": "https://buffer.com/made-for/small-business",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Startups",
+      "href": "https://buffer.com/made-for/startups",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Blog",
+      "href": "https://buffer.com/resources/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://buffer.com/resources/case-studies/",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "Template Library",
+      "href": "https://buffer.com/templates",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Resource Library",
+      "href": "https://buffer.com/library",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Our Community",
+      "href": "https://buffer.com/our-community",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://support.buffer.com/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Changelog",
+      "href": "https://buffer.com/changelog",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Request a Feature",
+      "href": "https://suggestions.buffer.com/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "About",
+      "href": "https://buffer.com/about",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Careers",
+      "href": "https://buffer.com/journey",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Press",
+      "href": "https://buffer.com/press",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Partner Program",
+      "href": "https://buffer.com/partners",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Open Hub",
+      "href": "https://buffer.com/open",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Transparent Metrics",
+      "href": "https://buffer.com/metrics",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Transparent Pricing",
+      "href": "https://buffer.com/transparent-pricing",
+      "area": "footer",
+      "kind": "pricing"
+    },
+    {
+      "label": "Transparent Salaries",
+      "href": "https://buffer.com/salaries",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Product Roadmap",
+      "href": "https://suggestions.buffer.com/roadmap",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Hashtag Generator",
+      "href": "https://buffer.com/free-tools/ai-hashtag-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Social Media Post Generator",
+      "href": "https://buffer.com/ai-assistant/social-media-post-creator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Blog to Social Media Post Generator",
+      "href": "https://buffer.com/free-tools/blog-to-social-media-post-generator",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Facebook Image Resizer",
+      "href": "https://buffer.com/free-tools/image-resizer/facebook",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Hook Generator",
+      "href": "https://buffer.com/free-tools/hook-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Instagram Bio Generator",
+      "href": "https://buffer.com/free-tools/instagram-bio-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Instagram Hashtag Generator",
+      "href": "https://buffer.com/free-tools/instagram-hashtag-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Instagram Image Resizer",
+      "href": "https://buffer.com/free-tools/image-resizer/instagram",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Instagram Name Generator",
+      "href": "https://buffer.com/free-tools/instagram-name-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "LinkedIn Headline Generator",
+      "href": "https://buffer.com/free-tools/linkedin-headline-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "LinkedIn Image Resizer",
+      "href": "https://buffer.com/free-tools/image-resizer/linkedin",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social Media Image Resizer",
+      "href": "https://buffer.com/free-tools/image-resizer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "TikTok Hashtag Generator",
+      "href": "https://buffer.com/free-tools/tiktok-hashtag-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "TikTok Image Resizer",
+      "href": "https://buffer.com/free-tools/image-resizer/tiktok",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "TikTok Username Generator",
+      "href": "https://buffer.com/free-tools/tiktok-username-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Substack to Social Media Post Repurposer",
+      "href": "https://buffer.com/free-tools/substack-to-social-media",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Username Generator",
+      "href": "https://buffer.com/free-tools/username-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "UTM Generator",
+      "href": "https://buffer.com/free-tools/utm-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "YouTube Hashtag Generator",
+      "href": "https://buffer.com/free-tools/youtube-hashtag-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "YouTube Name Generator",
+      "href": "https://buffer.com/free-tools/youtube-name-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "YouTube Thumbnail Resizer",
+      "href": "https://buffer.com/free-tools/image-resizer/youtube",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "All Free Tools",
+      "href": "https://buffer.com/free-tools",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Facebook Benchmarks",
+      "href": "https://buffer.com/social-media-benchmarks/facebook",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Instagram Benchmarks",
+      "href": "https://buffer.com/social-media-benchmarks/instagram",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Best Time to Post on Instagram",
+      "href": "https://buffer.com/resources/when-is-the-best-time-to-post-on-instagram/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Best Time to Post on LinkedIn",
+      "href": "https://buffer.com/resources/best-time-to-post-on-linkedin/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Best Time to Post on TikTok",
+      "href": "https://buffer.com/resources/best-time-to-post-on-tiktok/",
+      "area": "footer",
+      "kind": "resources"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "www.datadoghq-browser-agent.com",
+      "scripts.clarity.ms",
+      "connect.facebook.net",
+      "www.clarity.ms",
+      "snap.licdn.com",
+      "www.googletagmanager.com",
+      "static.buffer.com",
+      "cdn-cookieyes.com",
+      "googleads.g.doubleclick.net",
+      "static.cloudflareinsights.com",
+      "www.dubcdn.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer",
+      "Segment analytics"
+    ],
+    "server": "cloudflare",
+    "poweredBy": "Next.js"
+  },
+  "sources": [
+    "https://buffer.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Buffer presents itself as a plain social media workspace for creators, small brands and agencies, with a public count of users and an open product process.",
+        "keyPoints": [
+          "Homepage headline: 'Your social media workspace', with '420,305 creators, brands, and agencies using Buffer'.",
+          "Four core areas: Publish, Create, Community and Insights, plus Collaborate.",
+          "Audience pages: small business, startups, agencies, developers."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One product with a few modules, sold per connected channel rather than by feature bundle.",
+        "keyPoints": [
+          "Publishing to a long list of networks including Facebook, Instagram, TikTok, LinkedIn, Threads, Bluesky, YouTube Shorts, Pinterest, Google Business, Mastodon, X and Substack.",
+          "An AI Assistant, an ideas store, a community inbox and analytics.",
+          "A public API and a social media MCP."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Pay per channel: a free tier, then plans that cost a flat amount for each connected channel.",
+        "keyPoints": [
+          "Free forever: connect up to 3 channels, 10 scheduled posts per channel, 100 ideas, 1 user account.",
+          "Essentials: $5 /month for 1 channel, $60 billed yearly (save 2 months); unlimited scheduled posts per channel, advanced analytics.",
+          "Team: $10 /month for 1 channel, $120 billed yearly; adds unlimited team members.",
+          "Page headline: 'Only pay for the channels you use'."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price per channel",
+            "Key limits"
+          ],
+          "rows": [
+            [
+              "Free",
+              "Free forever",
+              "Up to 3 channels, 10 scheduled posts per channel"
+            ],
+            [
+              "Essentials",
+              "$5 /month",
+              "Unlimited scheduled posts, 1 user"
+            ],
+            [
+              "Team",
+              "$10 /month",
+              "Unlimited team members"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A channel-count slider decides the bill, a 'Recommended' badge sits on Essentials and yearly billing is framed as two free months.",
+        "keyPoints": [
+          "'Add channels as you grow, remove them when you don't' makes cancelling part of the pitch.",
+          "The free plan is capped on scheduled posts per channel, which is where growth shows up first.",
+          "Home sign-up is an email box with 'Get started for free'."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Open to developers and open about what it has not built.",
+        "keyPoints": [
+          "API page: 'One API. 12 social platforms.' with Zapier, n8n, Make and IFTTT templates.",
+          "Plans carry API request limits per channel per month.",
+          "A public feature-request board and roadmap show vote counts such as 3.3K for reddit support."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Unusually transparent: a transparent pricing page, a public roadmap and published revenue.",
+        "keyPoints": [
+          "Home page shows 'ARR Annual recurring revenue $29.7M'.",
+          "Navigation includes a 'Transparent Pricing' link."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The home page shows an email box and 'Get started for free' with a consent line that entering an email agrees to receive emails from Buffer. The pricing page offers 'Start 14-day free trial' per paid plan. Nothing was entered, and the account form was not reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Four core areas map to publish, create, community and insights.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Feature areas listed with network names; product not shown running.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "Every plan, channel price, yearly price and limit is on one page.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Focused set of modules sold as one workspace.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "API landing page with request limits per plan; developer docs linked but not opened.",
+      "step": 4
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "Email box on the home page; nothing else asked before submission.",
+      "step": 1
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Publishes user count and ARR; public roadmap shows unmet requests.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 5,
+      "evidence": "Per-channel pricing is stated in the headline and calculated on the page.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A small, plain product with the clearest pricing model in the group: you pay for each channel you connect, and the site publishes its own numbers and its backlog.",
+    "pros": [
+      "Per-channel price is easy to explain and to predict.",
+      "Email-only start on the home page.",
+      "Public roadmap and revenue build trust."
+    ],
+    "cons": [
+      "Free plan caps scheduled posts per channel, which may surprise a new user.",
+      "Public request board lists missing networks next to the sales pages."
+    ],
+    "howItSells": "Free to try, cheap per channel, and open about the numbers and the roadmap.",
+    "copy": [
+      "Price by the unit the buyer already counts.",
+      "Publish your own numbers and your backlog."
+    ],
+    "avoid": [
+      "Per-channel billing can add up for agencies; the site answers the multi-brand question only in an FAQ."
+    ],
+    "tactics": [
+      "social_proof",
+      "risk_reversal",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Account form fields.",
+      "Whether a card is needed for the trial."
+    ],
+    "hypothesis": {
+      "statement": "Showing the monthly total beside the channel selector on the home page will raise free signups from small brands.",
+      "metric": "Home-page visit to signup rate",
+      "guardrail": "Free-to-paid conversion",
+      "decisionRule": "Ship if signups rise by the agreed margin over four weeks and conversion holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "420,305 creators, brands, and agencies using Buffer",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Only pay for the channels you use",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}

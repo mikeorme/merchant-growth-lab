@@ -1,0 +1,172 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Later's home page now sells influencer marketing, with full-service programs, software and a creator side. Its social scheduler, which many visitors know it for, is sold from the pricing and nav pages.",
+        "keyPoints": [
+          "Homepage headline: 'Unforgettable campaigns start with insight.'",
+          "Sub-line: 'Influencer marketing built for creators, trusted by brands, and designed for results.'",
+          "Nav splits by audience: enterprise brands, creators, social media managers."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Two businesses under one name: managed and software-led influencer programs, and a self-serve social media suite.",
+        "keyPoints": [
+          "Influencer: full-service programs ('We strategize, produce, and manage campaigns end to end'), creator matching, a creator network, affiliate linking.",
+          "Social: scheduler, analytics, social inbox, link in bio, competitive benchmarking, AI tools.",
+          "A partner program covers platforms, referral and reseller, technology integration and agency holding companies."
+        ],
+        "table": {
+          "columns": ["Product", "What it does"],
+          "rows": [
+            ["Influencer marketing services", "Strategy, creator selection, content and reporting handled by Later"],
+            ["Social scheduler", "Plans and publishes posts across profiles"],
+            ["Analytics", "Reach, engagement and follower growth; custom dashboards on Scale"],
+            ["Link in Bio", "Tracks link-in-bio transactions"]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three published social plans with an annual discount, a 14-day free trial and per-unit add-ons. Influencer services are priced through sales.",
+        "keyPoints": [
+          "Starter: $18.75 USD/month billed yearly. 1 social set (8 profiles total), 1 user, schedule up to 30 posts per profile.",
+          "Growth: $37.50 USD/month billed yearly, badged 'Most popular'.",
+          "Scale: $82.50 USD/month billed yearly, with custom analytics and up to 2 years of history.",
+          "Extra Social Sets ($11.25 USD/month each) and extra users ($3.75 USD/month each) on Growth and Scale."
+        ],
+        "table": {
+          "columns": ["Plan", "Price per month, billed yearly", "Note"],
+          "rows": [
+            ["Starter", "$18.75 USD", "For casual scheduling"],
+            ["Growth", "$37.50 USD", "Most popular"],
+            ["Scale", "$82.50 USD", "Custom analytics"]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Pricing leans on an annual-billing promotion and a 'Most popular' middle plan, with add-ons for extra sets and users.",
+        "keyPoints": [
+          "Banner: '3 months free | 25% off' on yearly billing.",
+          "Starter blocks extra Social Sets, users and AI credits, so growth forces an upgrade.",
+          "Merchant tools: Link in Bio with purchase tracking and affiliate linking."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A partner portal and integrations; no public API page was found in the surveyed nav.",
+        "keyPoints": [
+          "Technology partners named include Adobe, Bazaarvoice and Canva.",
+          "Built on Gatsby and Netlify."
+        ],
+        "gaps": ["No developer documentation found."]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Scale stats from link-in-bio and influencer campaigns carry the story.",
+        "keyPoints": [
+          "'1B+ Link in Bio transactions tracked' and '$2B+ in verified influencer-driven purchases'.",
+          "A Trust Center is linked."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The home page button 'Start your campaign' did not open a form: the captured page after the click is the home page again. The pricing page offers 'Start 14-day free trial' on each plan; it was not clicked. No account form was reached.",
+  "signupEnd": "Button 'Start your campaign' led back to the home page. Not reached: trial form, card requirement.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 3,
+      "evidence": "Home names campaigns and creators; the scheduling job sits elsewhere.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Analytics page and pricing table list features; no tool shown running.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three plans and add-on prices published; influencer services have no price.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Influencer services, scheduler, analytics, inbox, link in bio and benchmarking.",
+      "step": 1
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup was not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named case figures and platform partners, but the stats carry no sources.",
+      "step": 1
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "Home sells one thing to enterprise brands; a small business looking for a scheduler has to find the pricing page.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Three plans with per-unit add-ons and a free trial, beside a sales-led services lane.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A scheduling brand that has moved its front door to influencer marketing, while the self-serve scheduler keeps a clear three-plan price ladder underneath.",
+    "pros": [
+      "Plans, add-ons and annual discount are stated plainly.",
+      "Case figures name the customer and metric."
+    ],
+    "cons": [
+      "The home page speaks to enterprise brands; self-serve buyers have to look for pricing.",
+      "Main home button looped back to the home page in capture."
+    ],
+    "howItSells": "Leads with campaigns and creators for large brands, and keeps a self-serve trial for small teams in the nav and pricing page.",
+    "copy": [
+      "Keep a self-serve plan ladder visible while moving the headline upmarket.",
+      "Use add-on prices to make the next step up obvious."
+    ],
+    "avoid": [
+      "A single primary button that does not visibly lead anywhere."
+    ],
+    "tactics": ["social_proof", "anchoring"],
+    "confidence": "low",
+    "unknowns": [
+      "Where 'Start your campaign' leads.",
+      "Influencer service pricing."
+    ],
+    "hypothesis": {
+      "statement": "Adding a 'Social media scheduler' button to the home page hero will raise trial starts from small teams.",
+      "metric": "Home-page visit to trial-start rate",
+      "guardrail": "Influencer lead requests",
+      "decisionRule": "Ship if trial starts rise by the agreed margin over four weeks while lead requests hold."
+    }
+  },
+  "claims": [
+    {
+      "text": "Influencer marketing built for creators, trusted by brands, and designed for results.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "The only influencer marketing platform powered by real campaign creator social intelligence.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

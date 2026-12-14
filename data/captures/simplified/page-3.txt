@@ -1,0 +1,306 @@
+URL: https://simplified.com/mcp-server
+TITLE: MCP Server for Claude Code, Cursor, VS Code & More | Simplified
+DESCRIPTION: Connect Claude Code, Cursor, VS Code, Codex, and any MCP-compatible coding agent to Simplified. Generate images and video, manage brand kits and projects, then publish across 13 platforms, free and OAuth-secured to install.
+
+We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience and analyze website traffic. By clicking “Accept,” you agree to our website's cookie use as described in our Cookie Policy and Privacy Policy. You can change your cookie settings at any time by clicking “Preferences.”
+Preferences
+Decline
+Accept
+New
+MCP Server for Coding Agents
+Give your coding agent a marketing team. Not just a social scheduler.
+
+Add Simplified's hosted MCP connector to Claude Code, Cursor, VS Code, Codex, and any other MCP-compatible client. Generate images and video, manage brand kits and marketing projects, plan campaigns, and publish across 13 platforms, all without leaving your terminal.
+
+Get the Install Command
+Browse on GitHub
+BEYOND SCHEDULING
+Your agent doesn't just post. It makes the thing you're posting.
+
+Simplified's connector gives your coding agent a full creative foundation: generate the asset, ground it in your brand, then publish it. No separate design tool required.
+
+▋
+Minimalist product shot, soft light
+AI image generation
+
+Ask your agent for a product shot, a social graphic, or a thumbnail. Simplified generates it across Flux, Google Gemini/Imagen, OpenAI GPT Image, Ideogram, Recraft, Stable Diffusion, Qwen, and Seedream, and saves it as a reusable asset.
+
+Veo
+Sora
+Kling
+AI video generation
+
+Generate text- or reference-guided motion from a prompt, a blog post, or a script. Your agent discovers current model capabilities, submits the job, and polls for the finished render, no video editor required.
+
+Aa
+Inter · Display
+Brand kits and reusable context
+
+Structure your approved identity, voice, audiences, positioning, proof points, and content pillars once. Every asset and post your agent creates afterward pulls from that same brand context.
+
+HOW IT CONNECTS
+And once it's made, it goes out everywhere. To every major platform.
+
+One hosted, OAuth-secured connector. Whatever your agent creates, it reaches 13 social platforms from the same conversation.
+
+MCP-COMPATIBLE CODING AGENTS
+Claude Code
+Cursor
+VS Code
+Codex
+Amp
+Gemini CLI
+OpenCode
+Warp
+Windsurf
+Zed
+MCP SERVER
+13 SOCIAL PLATFORMS
+Facebook
+Instagram
+LinkedIn
+Google
+YouTube
+TikTok
+Pinterest
+Threads
+X / Twitter
+Bluesky
+Mastodon
+Reddit
+Telegram
+INSTALL
+Works with your coding agent, out of the box.
+
+Simplified's connector is hosted and OAuth-secured at apikit.simplified.com/mcp, no API token to generate or paste. Every MCP client points at it a little differently. Pick yours below, connect, and complete sign-in in your browser on first use.
+
+Claude Code
+Cursor
+VS Code
+Codex
+Amp
+Gemini CLI
+OpenCode
+Warp
+Windsurf
+Zed
+Claude Desktop
+1
+Install the plugin, which adds the connector plus 14 guided skills for social, brand, and campaign work:
+Terminal
+Copy
+/plugin marketplace add celeryhq/simplified-ai
+/plugin install simplified-ai@simplified-ai
+2
+Claude Code opens an OAuth sign-in for your Simplified workspace on first use. No API token to paste.
+
+OR, TO ADD JUST THE RAW CONNECTOR WITHOUT THE SKILLS
+
+1
+Run:
+Terminal
+Copy
+claude mcp add --transport http simplified https://apikit.simplified.com/mcp
+2
+Or edit .mcp.json at your project root directly:
+.mcp.json
+Copy
+{
+ "mcpServers": {
+ "simplified": {
+ "type": "http",
+ "url": "https://apikit.simplified.com/mcp"
+ }
+ }
+}
+3
+Restart Claude Code (or run /mcp) and complete the OAuth sign-in when prompted.
+
+For more details, see the Claude Code MCP documentation.
+
+SETUP GUIDES
+Want steps written for your tool? Pick it below.
+
+The connector is the same everywhere. Each guide shows the exact setup for that assistant, what to ask it, and what to check if it does not work.
+
+Claude
+Chat assistant
+→
+ChatGPT
+Chat assistant
+→
+Claude Code
+Terminal agent
+→
+Codex
+Coding agent
+→
+Cursor
+Code editor
+→
+Gemini CLI
+Terminal agent
+→
+OpenClaw
+Agent
+→
+Hermes Agent
+Agent
+→
+Muse
+Personal assistant
+→
+Grok Bot
+Agent
+→
+Grok Build
+Terminal agent
+→
+OPEN-SOURCE SKILL
+Teach your AI agent to create and post. One command.
+
+simplified-ai is an open-source plugin for Claude Code, Codex, and Cursor: 14 shared skills covering image and video generation, brand kits, marketing projects, and social, all running on Simplified's hosted MCP connector. No config file to edit.
+
+Terminal
+Copy
+npx skills add celeryhq/simplified-ai
+
+Works in any agent that reads skills.sh.
+
+simplified-social
+Draft, post, and measure
+
+Queue posts across all 13 platforms, then read the analytics back. Your agent always asks before it spends a credit or hits publish, so nothing goes out by surprise.
+
+generate-image / generate-video
+Make the asset, keep it reusable
+
+Text to image or video across Flux, Imagen, GPT Image, and more. Save a render as a permanent asset and your agent can drop it straight into a post.
+
+manage-brand
+Set the brand context once
+
+Structure your approved identity, voice, audiences, and positioning as reusable context. Every skill after this one reads from it before it creates anything.
+
+manage-projects
+Turn a plan into deliverables
+
+Approved plans become projects with items, assignments, comments, and exports, so your agent's output has a home beyond a single post.
+
+OPEN SOURCE
+View on GitHub
+Browse skills on skills.sh
+SEE IT IN ACTION
+One prompt. Scheduled and published.
+
+Watch Simplified's MCP server take a single instruction and turn it into scheduled posts across your social accounts: no dashboard, no copy-paste.
+
+simplified.com / mcp-server
+Play demo
+WHAT YOU CAN DO
+Most MCP servers give your agent a publish button. Simplified gives it your whole workspace.
+
+From generating the first draft of an asset to publishing it everywhere, your coding agent works with the same tools you do, not just a caption box.
+
+Brief
+→
+Simplified
+→
+Run marketing projects, not just posts
+
+Turn an approved brief into a project with deliverables, review gates, comments, and assignments, straight from your agent. It's project management for the content pipeline, not just a caption box.
+
+Tue 9 AM
+Thu 6 PM
+Fri 2 PM
+Schedule and post across 13 platforms
+
+Tell your agent to schedule your LinkedIn post for Tuesday at 9 AM and your Instagram Reel for Thursday at 6 PM. It handles timing, platform formatting, and publishing while you move on.
+
+LI
+IG
+TT
+Post with platform-specific customization
+
+Each platform has its own character limits, hashtag norms, and aspect ratios, and Simplified's connector understands this. It can also queue timed auto-comments, like a link in the first comment a set number of minutes after a post goes live.
+
+Retrieve your accounts and workspace context
+
+Ask your agent which accounts are connected, resolve the right client workspace, or pull account details before drafting platform-specific copy. Your AI has the full picture before it creates anything.
+
+APPROVE
+Route content through review before it publishes
+
+Every draft your agent creates stays a draft until you confirm. Bundle selected drafts into a shareable review link so a client or teammate can approve or edit before anything goes live. Agencies get one bundle per client per campaign, so drafts never cross workspace boundaries.
+
+Aa
+Inter · Display
+Brand-consistent by default
+
+Every asset and post your agent creates through Simplified's MCP draws on your Brand Kit: saved colors, voice, positioning, and approved examples. Unlike Zapier MCP, Simplified knows your brand before it writes a single word.
+
+BG Remove
+Upscale
+Gen Fill
+Restore
+Edit images and video after the fact
+
+Background removal, upscaling, outpainting, inpainting, restoration, and format conversion for images. Merge, trim, reverse, speed up, or add B-roll to video, plus transcription. Your agent can fix the asset, not just generate a new one.
+
+▲ Engagement
+week 4
+Turn results into the next move
+
+Pull time-series and per-post analytics, aggregated KPIs, and audience demographics, then let your agent turn that into three prioritized actions and a next experiment instead of a wall of numbers.
+
+Create and publish. One agent conversation. Free to start.
+
+· Open source · Live in under 3 minutes.
+
+Get the Install Command →
+Who is Simplified's MCP server for?
+
+Any team that uses AI to create and publish social content, from solo creators to agencies.
+
+Brief: launch promo
+→
+Riley runs it
+FREELANCE CREATOR
+Brief your agent once. Get the asset and the post.
+
+Give your agent the campaign idea. It generates the image or video, then handles captions, scheduling, and platform formatting across every connected account, while you move on.
+
+Get the install command
+→
+MARKETING AGENCY
+One Brand Kit per client. One approval flow.
+
+Each client gets their own workspace with brand kit, tone, and connected accounts. Your agent creates, the client approves, then it publishes. You stay in strategy.
+
+Start for free
+→
+in
+NL
+▶
+MULTI-CHANNEL TEAM
+One conversation. 13 platforms.
+
+LinkedIn, Instagram, YouTube, TikTok: your agent formats each post for its destination. Character limits, hashtag norms, and aspect ratios handled automatically.
+
+Install the MCP server
+→
+WHY SIMPLIFIED'S MCP SERVER IS DIFFERENT
+There are now half a dozen social media MCP servers. Simplified does more than post.
+Simplified vs. Zapier MCP
+
+Zapier MCP connects your AI to 9,000+ apps, including a handful of social tools. Buffer's Zapier MCP, for example, supports three actions: create an idea, pause a queue, add to a queue.
+
+Simplified's hosted connector spans 105 tools across social, AI image and video generation, brand kits, marketing project management, and analytics, with no Zapier service sitting in the middle and no API key to manage. No middleware. No extra monthly cost. No action limits.
+
+And Zapier's MCP doesn't know your brand. Simplified does. Every post your agent creates through Simplified's MCP can draw on your Brand Kit.
+
+Simplified vs. Vista Social and Outstand
+
+Vista Social and Outstand both offer solid social media MCP integrations, but both are scheduling-only tools. They can post what your AI writes. They can't help create it.
+
+Simplified

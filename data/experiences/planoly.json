@@ -1,0 +1,898 @@
+{
+  "id": "planoly",
+  "name": "Planoly",
+  "category": "social-media-management",
+  "url": "https://www.planoly.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-14",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "GET STARTED FREE"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Social Media Planner & Management Tool | Planoly",
+      "url": "https://www.planoly.com/",
+      "screenshot": "shots/planoly/step-1.webp",
+      "textFile": "data/captures/planoly/page-1.txt",
+      "elapsedMs": 8475,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Grow on social in an hour a week.",
+        "h2: Less time on social, more time for you.",
+        "h2: Plan, post, reply, and sell from one place.",
+        "h3: Drop in your media. AI plans the month.",
+        "h3: One post. Eight channels. Done.",
+        "h3: Every “link?” answered for you.",
+        "h3: See what’s working.",
+        "h3: Your link in bio, taking orders.",
+        "h2: Works with the apps you already use",
+        "h3: Your AI",
+        "h3: Your channels",
+        "h3: Your tools",
+        "h2: Every plan, free for 14 days.",
+        "h3: Starter",
+        "h3: Growth",
+        "h2: Get your hours back.",
+        "h2: Meet the people behind the posts.",
+        "h2: Products",
+        "h2: Resources",
+        "h2: Community",
+        "h2: Legal",
+        "h2: A weekly newsletter by Planoly"
+      ],
+      "ctas": [
+        "GET STARTED FREE",
+        "START FREE TRIAL START FREE TRIAL",
+        "TRY STARTER FREE TRY STARTER FREE",
+        "TRY GROWTH FREE TRY GROWTH FREE",
+        "TRY PRO FREE TRY PRO FREE",
+        "START A FREE TRIAL"
+      ],
+      "prices": [
+        "small teams. START FREE TRIAL START FREE TRIAL $0 today. Cancel any time in 14 days. Analytics Cal",
+        "Analytics Last 30 days Accounts Reached 24.1K +18% Content Views 61.3K +22% Total Interactions 3.2K",
+        "Accounts Reached 24.1K +18% Content Views 61.3K +22% Total Interactions 3.2K +9% New Followers 617 +12",
+        "Content Views 61.3K +22% Total Interactions 3.2K +9% New Followers 617 +12% Accounts Reached Top post",
+        "2% Total Interactions 3.2K +9% New Followers 617 +12% Accounts Reached Top posts 412 likes · 64 comme",
+        "Pinterest TikTok LinkedIn Accounts Reached 0.0K +18% Content Views 0.0K +22% Total Interactions 0.0K +",
+        "In Accounts Reached 0.0K +18% Content Views 0.0K +22% Total Interactions 0.0K +9% New Followers 0 +12%",
+        "Content Views 0.0K +22% Total Interactions 0.0K +9% New Followers 0 +12% Accounts Reached Posts in t",
+        "+22% Total Interactions 0.0K +9% New Followers 0 +12% Accounts Reached Posts in this period 13 posts",
+        "Your Brand Book a trip-planning call City guide $15 Buy 1:1 trip planning $100 Buy Packing list Free",
+        "anning call City guide $15 Buy 1:1 trip planning $100 Buy Packing list Free Buy Grid Reels Stories $ Ne",
+        "ing list Free Buy Grid Reels Stories $ New sale · $15.00 City guide PAUSE THE FILM Plan Post Reply Analyze",
+        "ger “Planoly helped me scale my business to over $10,000 in revenue per month. It's super customizable & t",
+        "Pinterest Last 30 days Accounts reached 24.1K +18% Content views 61.3K +22% TOP POSTS Tea service,",
+        "Accounts reached 24.1K +18% Content views 61.3K +22% TOP POSTS Tea service, day one. 412 Likes · 64 C",
+        "Free posting checklist Content calendar template $15 Buy ✓ Purchased 1:1 strategy session $100 Buy $",
+        "template $15 Buy ✓ Purchased 1:1 strategy session $100 Buy $ New sale · $15.00 Content calendar templat",
+        "hased 1:1 strategy session $100 Buy $ New sale · $15.00 Content calendar template · no transaction fee W",
+        "k-in-bio store. Starter Best for solo creators $24/mo $288 billed yearly or $29/mo month to month TRY",
+        "store. Starter Best for solo creators $24/mo $288 billed yearly or $29/mo month to month TRY START",
+        "for solo creators $24/mo $288 billed yearly or $29/mo month to month TRY STARTER FREE TRY STARTER FREE",
+        "ARTER FREE TRY STARTER FREE Growth Most popular $38/mo $456 billed yearly or $48/mo month to month TRY",
+        "EE TRY STARTER FREE Growth Most popular $38/mo $456 billed yearly or $48/mo month to month TRY GROWT",
+        "owth Most popular $38/mo $456 billed yearly or $48/mo month to month TRY GROWTH FREE TRY GROWTH FREE P",
+        "OWTH FREE TRY GROWTH FREE Pro Best for agencies $64/mo $768 billed yearly or $79/mo month to month TRY"
+      ],
+      "description": "AI-powered social media management, all in one app. Plan once and post everywhere, automate comments and DMs, and sell from your link-in-bio. Try it free for 14 days.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "adobe-caslon-pro",
+            "body": "aktiv-grotesk",
+            "distinct": [
+              "aktiv-grotesk",
+              "adobe-caslon-pro"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 17,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3efec",
+            "#e1d38a",
+            "#62759f"
+          ],
+          "accents": [
+            "#551a2c",
+            "#62759f"
+          ],
+          "textColor": "#3a3a3a",
+          "buttonRadius": "0px",
+          "buttonHeightPx": 56,
+          "images": 106,
+          "videos": 0,
+          "svgs": 63,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9203,
+          "domNodes": 1765,
+          "domContentLoadedMs": 655,
+          "loadMs": 1432
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 4,
+          "badges": [
+            "New",
+            "Free",
+            "Best for solo creators",
+            "Most popular",
+            "Best for agencies"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "START FREE TRIAL",
+            "START FREE TRIAL",
+            "Connect your channels, plan your first month, and let Planoly do the posting.",
+            "START FREE TRIAL",
+            "START FREE TRIAL",
+            "START A FREE TRIAL"
+          ],
+          "links": 47
+        }
+      },
+      "mobileScreenshot": "shots/planoly/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing & Plans | Planoly",
+      "url": "https://www.planoly.com/pricing",
+      "screenshot": "shots/planoly/step-2.webp",
+      "textFile": "data/captures/planoly/page-2.txt",
+      "elapsedMs": 14407,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: One plan, every channel",
+        "h2: Starter",
+        "h3: Add-Ons",
+        "h2: Growth",
+        "h3: Add-Ons",
+        "h3: Add-Ons",
+        "h2: Features included in every plan",
+        "h3: Features to help you Plan & Create",
+        "h3: Features to help you Publish & Organize",
+        "h3: Features to help you Grow & Convert",
+        "h2: Frequently Asked Questions",
+        "h2: What are you waiting for?",
+        "h2: Products",
+        "h2: Resources",
+        "h2: Community",
+        "h2: Legal",
+        "h2: A weekly newsletter by Planoly"
+      ],
+      "ctas": [
+        "GET STARTED FREE",
+        "TRY IT FREE",
+        "Learn more.",
+        "LEARN MORE ABOUT SOCIAL PLANNER",
+        "START FREE TRIAL",
+        "START A FREE TRIAL"
+      ],
+      "prices": [
+        "-bio store. Pay Monthly Pay Annually Save up to 20% with an annual plan TRY IT FREE AI social media",
+        "cated onboarding call with a real person Add-Ons $10/month per additional social set $5/month per additiona",
+        "son Add-Ons $10/month per additional social set $5/month per additional user TRY IT FREE AI social media",
+        "cated onboarding call with a real person Add-Ons $8/month per additional social set $3/month per additiona",
+        "rson Add-Ons $8/month per additional social set $3/month per additional user Features included in every p"
+      ],
+      "description": "Find information about our PLANOLY subscriptions. Learn more about the full range of features available to our paid account users!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "adobe-caslon-pro",
+            "body": "aktiv-grotesk",
+            "distinct": [
+              "aktiv-grotesk",
+              "adobe-caslon-pro"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#f3efec",
+            "#ffffff",
+            "#000000",
+            "#3a3a3a"
+          ],
+          "accents": [
+            "#7991c7",
+            "#62759f"
+          ],
+          "textColor": "#3a3a3a",
+          "buttonRadius": "0px",
+          "buttonHeightPx": 56,
+          "images": 63,
+          "videos": 0,
+          "svgs": 4,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4642,
+          "domNodes": 734,
+          "domContentLoadedMs": 110,
+          "loadMs": 178
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 3,
+          "badges": [
+            "Best for solo creators",
+            "MOST POPULAR",
+            "Best for small teams",
+            "Best for agencies"
+          ],
+          "billingToggles": [
+            "Pay annually"
+          ],
+          "tables": 0,
+          "promos": [
+            "Save up to 20% with an annual plan",
+            "Does Planoly offer a free trial?",
+            "START FREE TRIAL",
+            "START A FREE TRIAL"
+          ],
+          "links": 45
+        }
+      },
+      "mobileScreenshot": "shots/planoly/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Social Media Planner Features | Planoly",
+      "url": "https://www.planoly.com/product",
+      "screenshot": "shots/planoly/step-3.webp",
+      "textFile": "data/captures/planoly/page-3.txt",
+      "elapsedMs": 22163,
+      "clicks": 0,
+      "via": "nav: Product",
+      "headings": [
+        "h1: A social media planner that does so much more than scheduling",
+        "h2: Everything you need, all in one place.",
+        "h2: Plan once. Post everywhere.",
+        "h2: Visualize before you post",
+        "h2: Always on, even when you’re not",
+        "h2: We play well with others",
+        "h2: Build a custom link-in-bio page",
+        "h3: Links",
+        "h2: Don’t just take our word for it",
+        "h2: Ready to simplify your social media?",
+        "h2: Everything you need to succeed on social media.",
+        "h2: Never run of out inspiration",
+        "h2: What are you waiting for?",
+        "h2: Frequently Asked Questions",
+        "h2: Products",
+        "h2: Resources",
+        "h2: Community",
+        "h2: Legal",
+        "h2: A weekly newsletter by Planoly"
+      ],
+      "ctas": [
+        "GET STARTED FREE",
+        "START YOUR FREE 14-DAY TRIAL",
+        "TRY IT FREE",
+        "LEARN MORE",
+        "1:1 Bookings",
+        "START YOUR FREE TRIAL",
+        "START FREE TRIAL",
+        "START A FREE TRIAL"
+      ],
+      "prices": [],
+      "description": "Plan, automate, and manage your entire social media workflow in one place. From generating post ideas to planning your Instagram grid and building your link-in-bio, Planoly has you covered.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "adobe-caslon-pro",
+            "body": "aktiv-grotesk",
+            "distinct": [
+              "aktiv-grotesk",
+              "adobe-caslon-pro"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 18,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#f3efec",
+            "#6b2138",
+            "#000000",
+            "#3a3a3a"
+          ],
+          "accents": [
+            "#d1c360",
+            "#6b2138"
+          ],
+          "textColor": "#3a3a3a",
+          "buttonRadius": "0px",
+          "buttonHeightPx": 56,
+          "images": 59,
+          "videos": 2,
+          "svgs": 4,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10039,
+          "domNodes": 713,
+          "domContentLoadedMs": 127,
+          "loadMs": 469
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "START YOUR FREE TRIAL",
+            "START FREE TRIAL",
+            "START A FREE TRIAL"
+          ],
+          "links": 63
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Social media publishing for developers | Planoly",
+      "url": "https://www.planoly.com/made-for/developers",
+      "screenshot": "shots/planoly/step-4.webp",
+      "textFile": "data/captures/planoly/page-4.txt",
+      "elapsedMs": 27666,
+      "clicks": 0,
+      "via": "nav: Developers",
+      "headings": [
+        "h1: Give your agent a publishing layer",
+        "h2: One endpoint",
+        "h2: No app review",
+        "h2: OAuth, not passwords",
+        "h2: Write and read",
+        "h2: Connect from your terminal",
+        "h2: Skip the platform plumbing",
+        "h2: Tools for the whole workflow",
+        "h2: Send Creator Store events into your stack",
+        "h2: Read before you build",
+        "h3: How to Connect Planoly to Claude, ChatGPT, or Gemini: The Full Setup Guide",
+        "h3: Why \"Just Call the Instagram API\" Doesn't Work for AI Posting",
+        "h3: How to Check an MCP Connector Isn't Injecting Instructions Into Your Agent",
+        "h2: Frequently Asked Questions",
+        "h3: WHAT’S THE ENDPOINT? ↓",
+        "h3: DO I NEED MY OWN META APP REVIEW OR TOKEN REFRESH? ↓",
+        "h3: IS THERE A REST API OR SDK? ↓",
+        "h3: WHICH NETWORKS CAN IT PUBLISH TO? ↓",
+        "h3: WHAT CAN’T AN AGENT DO? ↓",
+        "h2: Build the agent. We’ll handle the posting.",
+        "h2: Products",
+        "h2: Resources",
+        "h2: Community",
+        "h2: Legal",
+        "h2: A weekly newsletter by Planoly"
+      ],
+      "ctas": [
+        "GET STARTED FREE",
+        "START 14-DAY FREE TRIAL",
+        "START A FREE TRIAL"
+      ],
+      "prices": [],
+      "description": "Add social publishing to your agent through the Planoly MCP: one endpoint, OAuth sign-in, and seven networks without a platform app review of your own.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "adobe-caslon-pro",
+            "body": "aktiv-grotesk",
+            "distinct": [
+              "aktiv-grotesk",
+              "adobe-caslon-pro"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 16,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#f3efec",
+            "#000000",
+            "#3a3a3a",
+            "#ffffff"
+          ],
+          "accents": [],
+          "textColor": "#3a3a3a",
+          "buttonRadius": "0px",
+          "buttonHeightPx": 56,
+          "images": 20,
+          "videos": 0,
+          "svgs": 4,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5192,
+          "domNodes": 594,
+          "domContentLoadedMs": 301,
+          "loadMs": 627
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "START 14-DAY FREE TRIAL",
+            "START 14-DAY FREE TRIAL",
+            "START A FREE TRIAL"
+          ],
+          "links": 41
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Creator Store",
+      "url": "https://www.planoly.com/creator-store",
+      "screenshot": "shots/planoly/step-5.webp",
+      "textFile": "data/captures/planoly/page-5.txt",
+      "elapsedMs": 33225,
+      "clicks": 0,
+      "via": "nav: Link in bio",
+      "headings": [
+        "h1: Put your link in bio to work.",
+        "h2: Turn your expertise into income",
+        "h2: Customize to fit your brand",
+        "h2: Create your own merch",
+        "h2: Keep your customers coming back",
+        "h2: Unlock your passive income potential",
+        "h3: EASY PAYMENT SET UP",
+        "h3: ZERO TRANSACTION FEES",
+        "h3: CUSTOMIZABLE TEMPLATES",
+        "h3: SELL VIRTUALLY ANYTHING",
+        "h3: EMAIL MARKETING",
+        "h3: AMBASSADOR PROGRAM",
+        "h3: EASY PAYMENT SET UP",
+        "h3: ZERO TRANSACTION FEES",
+        "h3: CUSTOMIZABLE TEMPLATES",
+        "h3: SELL VIRTUALLY ANYTHING",
+        "h3: EMAIL MARKETING",
+        "h3: AMBASSADOR PROGRAM",
+        "h2: Connects with the tools you already use.",
+        "h2: Real creators earning with Creator Store",
+        "h2: Products",
+        "h2: Resources",
+        "h2: Community",
+        "h2: Legal",
+        "h2: A weekly newsletter by Planoly"
+      ],
+      "ctas": [
+        "GET STARTED FREE",
+        "GET STARTED",
+        "LEARN MORE",
+        "START A FREE TRIAL"
+      ],
+      "prices": [
+        "lling your products. ZERO TRANSACTION FEES Keep 100% of the money you make. CUSTOMIZABLE TEMPLATES C",
+        "MBASSADOR PROGRAM Love Creator Store? Make up to $200 a year in passive income on every referral you br"
+      ],
+      "description": "Build your storefront in minutes. Access everything you need to monetize and grow your brand. Create and sell online courses, digital downloads and more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "adobe-caslon-pro",
+            "body": "aktiv-grotesk",
+            "distinct": [
+              "aktiv-grotesk",
+              "adobe-caslon-pro"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 14,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#f3efec",
+            "#ffffff",
+            "#62759f",
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#3a3a3a",
+          "buttonRadius": "0px",
+          "buttonHeightPx": 56,
+          "images": 78,
+          "videos": 2,
+          "svgs": 4,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7102,
+          "domNodes": 722,
+          "domContentLoadedMs": 109,
+          "loadMs": 438
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "START A FREE TRIAL"
+          ],
+          "links": 38
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Product",
+      "href": "https://www.planoly.com/product",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI assistant",
+      "href": "https://www.planoly.com/ai-assistant",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Visual planner",
+      "href": "https://www.planoly.com/solutions/visual-planner",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Content templates",
+      "href": "https://www.planoly.com/solutions/social-templates",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Auto-post",
+      "href": "https://www.planoly.com/solutions/auto-post",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Media library",
+      "href": "https://www.planoly.com/solutions/media-library",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Auto DMs",
+      "href": "https://www.planoly.com/solutions/auto-dms",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Link in bio",
+      "href": "https://www.planoly.com/creator-store",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Digital products",
+      "href": "https://www.planoly.com/solutions/digital-products",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "CRM",
+      "href": "https://www.planoly.com/solutions/crm",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.planoly.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.planoly.com/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Socials with AI guide",
+      "href": "https://www.planoly.com/social101",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Automations + Inbox guide",
+      "href": "https://www.planoly.com/automations101",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://www.planoly.com/help",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "What’s new",
+      "href": "https://www.planoly.com/whats-new",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Use Planoly with AI",
+      "href": "https://www.planoly.com/ai",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Get started free",
+      "href": "https://www.planoly.com/register?utm_source=planoly-com&utm_medium=site&utm_campaign=home",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Creators",
+      "href": "https://www.planoly.com/made-for/creators",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://www.planoly.com/made-for/agencies",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Social media managers",
+      "href": "https://www.planoly.com/made-for/social-media-managers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI-first marketers",
+      "href": "https://www.planoly.com/made-for/ai-first-marketers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Developers",
+      "href": "https://www.planoly.com/made-for/developers",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Small business",
+      "href": "https://www.planoly.com/made-for/small-business",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Glossary",
+      "href": "https://www.planoly.com/glossary",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Creator Stories",
+      "href": "https://www.planoly.com/creators",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "Events",
+      "href": "https://www.planoly.com/events",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Referral Program",
+      "href": "https://www.planoly.com/refer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "About",
+      "href": "https://www.planoly.com/about-us",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Acceptable Use Policy",
+      "href": "https://www.planoly.com/acceptable-use-policy",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "analytics.tiktok.com",
+      "js.hscollectedforms.net",
+      "js.hs-banner.com",
+      "js.hubspotfeedback.com",
+      "js.hs-analytics.net",
+      "js.usemessages.com",
+      "js.hubspot.com",
+      "js.hsadspixel.net",
+      "s.pinimg.com",
+      "public.profitwell.com",
+      "connect.facebook.net",
+      "snap.licdn.com",
+      "bat.bing.com"
+    ],
+    "signals": [
+      "Next.js",
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "Vercel",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.planoly.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Planoly sells time back to solo creators and small teams: an AI assistant that plans the month, posts, answers comments and DMs and runs a link-in-bio store.",
+        "keyPoints": [
+          "Homepage headline: 'Grow on social in an hour a week.'",
+          "Sub-line: 'AI-powered social media management for solopreneurs and small teams.'",
+          "Audience pages: creators, agencies, social media managers, AI-first marketers."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A planner and scheduler with an AI assistant, plus tools that turn followers into sales: automated DMs, a CRM and a link-in-bio store.",
+        "keyPoints": [
+          "Visual planner (the pricing page says 'Yes, we invented grid planning'), content templates, auto-post and a media library.",
+          "Auto DMs and a CRM for replies and comments.",
+          "Creator Store: sells digital products, print-on-demand merch and 1:1 consultations."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "One feature set on every plan, with plans sized by social sets and users. Add-on prices per extra set and user are stated.",
+        "keyPoints": [
+          "Page headline: 'One plan, every channel'. Every plan includes the AI assistant, auto-posting, Instagram DM automations and a link-in-bio store.",
+          "Starter: 1 Social Set, 1 User. Growth: 2 Social Sets, 2 Users, badged MOST POPULAR. A larger plan has 6 Social Sets and 6 Users.",
+          "Add-ons: $10/month per additional social set and $5/month per additional user on Growth; $8/month and $3/month on the six-set plan.",
+          "'Save up to 20% with an annual plan.'"
+        ],
+        "gaps": [
+          "Plan prices themselves did not appear in the captured text."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A no-feature-gating ladder, where the only things that grow are sets and users. For merchants, Creator Store is a small storefront with no transaction fee.",
+        "keyPoints": [
+          "'$0 today. Cancel any time in 14 days.' sits under the home call to action.",
+          "Plan badges: 'Best for solo creators', 'MOST POPULAR', 'Best for small teams', 'Best for agencies'.",
+          "Creator Store: 'ZERO TRANSACTION FEES' and 'Keep 100% of the money you make.'",
+          "Design control: drag-and-drop templates, solid colour, custom photo and gradient backgrounds, block styles."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "An MCP endpoint lets AI agents publish through Planoly.",
+        "keyPoints": [
+          "'Give your agent a publishing layer': one endpoint for Instagram, TikTok, Facebook, YouTube, Threads, Pinterest and LinkedIn.",
+          "Claims it skips Meta's app review, which 'can take two to four weeks'.",
+          "OAuth sign-in so the agent never sees a password."
+        ]
+      }
+    ]
+  },
+  "signupPath": "Home buttons read 'START FREE TRIAL' with '$0 today. Cancel any time in 14 days.' The pricing page uses 'TRY IT FREE'. None were clicked in this lite survey, so what they ask for was not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home lists plan, post, reply and sell as the jobs, with an hour a week as the promise.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Illustrated product screens (calendar, analytics, media library); no live use.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Plan limits and add-on prices are shown; plan prices were not in the captured text.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Planner, auto-post, DMs, CRM, link in bio, store.",
+      "step": 3
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "A developers page describes one MCP endpoint and setup commands.",
+      "step": 4
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Creator testimonial quotes revenue; no sources.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Every plan has every feature; only sets and users change.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": 3,
+      "evidence": "Creator Store shows template, background and block-style controls.",
+      "step": 5
+    }
+  },
+  "read": {
+    "summary": "A small-creator tool that avoids feature gating, so the plan choice is just how many accounts and people, and that adds a free storefront to turn posts into orders.",
+    "pros": [
+      "Plan choice is simple: sets and users only.",
+      "Creator Store has no transaction fee, which is a concrete reason to stay.",
+      "Time promise in the headline is specific."
+    ],
+    "cons": [
+      "Plan prices were not visible in the captured text.",
+      "Revenue claim in a testimonial has no source."
+    ],
+    "howItSells": "Promises an hour a week, offers a 14-day trial, and bundles selling tools into every plan.",
+    "copy": [
+      "Gate by the number of accounts, not by features.",
+      "Include a storefront with no transaction fee as a retention hook."
+    ],
+    "avoid": [
+      "Testimonials that quote revenue without context."
+    ],
+    "tactics": [
+      "risk_reversal",
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Plan prices.",
+      "Trial card requirement."
+    ],
+    "hypothesis": {
+      "statement": "Showing plan prices on the first pricing screen will raise trial starts among creators who now scroll for a price.",
+      "metric": "Pricing-page visit to trial-start rate",
+      "guardrail": "Trial-to-paid conversion",
+      "decisionRule": "Ship if trial starts rise by the agreed margin over four weeks while conversion holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Keep 100% of the money you make.",
+      "verdict": "plausible",
+      "step": 5,
+      "evidenceStep": null
+    },
+    {
+      "text": "$0 today. Cancel any time in 14 days.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

@@ -1,0 +1,169 @@
+URL: https://buffer.com/api
+TITLE: Buffer API | Build with Buffer
+DESCRIPTION: Integrate Buffer's social media management into your own product with the Buffer API.
+
+Privacy Notice
+
+We use cookies to enhance your experience and analyze our traffic. By continuing to use our site, you agree to our use of cookies.
+
+Do not sell my personal information
+
+</API>
+
+Build any automation for social
+Build any automation
+for social
+
+One API. Every major social platform. Connect Buffer to your agents,
+automation tools, or build something entirely new.
+
+Get Started
+Explore the API
+Automate the repetitive parts.
+Keep the creative ones.
+
+Connect Buffer to IFTTT, Zapier, n8n, Make, or write a script. Turn a weekly chore into a workflow that runs itself. Pre-built templates for Zapier and n8n.
+
+Not seeing what you're looking for? Build it yourself with Buffer's API.
+
+Browse integrations
+Use your AI assistant to schedule posts
+
+Ask AI to brainstorm and schedule content — Buffer handles the rest. Go from idea to published without leaving the conversation.
+
+Works with Claude, ChatGPT, Cursor, Raycast, and Perplexity today.
+
+Connect your agent
+One API. 12 social platforms.
+
+Official API partner with Meta, LinkedIn, X and more.
+
+Read the docs
+How it works
+1/
+Get your API key
+
+Generate one in your API settings. Included on every Buffer plan.
+
+2/
+Authenticate
+
+Send your key as a Bearer token in the Authorization header. Use Postman, curl, or any GraphQL client with https://api.buffer.com — no SDK required.
+
+3/
+Send your first query
+
+Fetch your organizations, channels, and posts with a single GraphQL request. Test it live in the interactive API Explorer before writing any code.
+
+4/
+Automate and scale
+
+Schedule content, capture ideas, and build full integrations.
+
+Create Idea
+Create Draft Post
+Create Image Post
+Create Text Post
+Create Video Post
+GraphQL
+cURL
+Node.js
+Python
+PHP
+Copy
+mutation CreateIdea {
+  createIdea(input: {
+    organizationId: "some_organization_id",
+    content: {
+      title: "New Idea from GraphQL API"
+      text: "This is the text of the new idea created via the GraphQL API."
+    }
+  }) {
+    ... on Idea {
+      id
+      content {
+        title
+        text
+      }
+    }
+  }
+}
+Buffer 🤝 {your favorite tool}
+GraphQL API
+
+Full access to posts, ideas, channels, and analytics.
+
+MCP server
+
+Native connections for Claude, Cursor, Raycast, ChatGPT, and Perplexity.
+
+AI-powered developer support
+
+Get help writing queries and debugging, right in the docs.
+
+No-code automations
+
+Pre-built templates to get started fast.
+
+API explorer
+
+Test queries and see results in real time.
+
+See what people are building
+
+From solo creators to app developers to marketing teams managing dozens of channels, here's how they're using Buffer's API.
+
+Read full case study
+
+I built a Friday morning Slack bot that tells me what I posted this week, what's scheduled, and what's missing, so I always have time to get ahead. Then I built a whole LinkedIn analytics app on Lovable. The API made both possible without writing code from scratch.
+
+Shivani Shah
+
+Content Creator
+
+Read full case study
+
+I wanted the power-user features Buffer hasn't built yet, thread splitting, a content calendar with planning notes, a snippet library. So I built PostIQ on top of the API. It's free, it connects in seconds, and it's everything I wished Buffer had out of the box.
+
+Ben Campbell
+
+Creator of PostIQ
+
+Read full case study
+
+A lot of my users were already posting through Buffer. When I started getting into it myself, I fell in love with the experience and the support, really, one of a kind. Now WriteStack users can send any Substack note to social using Buffer.
+
+Orel Zilberman
+
+Founder of WriteStack
+
+Read full case study
+
+I'm not a developer. But with Buffer's API and an automation tool, I built a reporting system that replaced hours of manual work across 77 channels in nine countries.
+
+Marin Nedelev
+
+Marketing Coordinator at Atena
+
+API metrics
+
+See how developers are building on the Buffer API and MCP server — explore live, transparent usage metrics.
+
+3.3h
+Time to first API call
+657.6K
+Ideas created
+40M
+Posts created
+View API metrics
+FAQs
+What is the Buffer API?
+What can I do with it?
+How do I get started?
+Is it available on my plan?
+How many API keys can I create?
+What are the rate limits?
+Can partners get higher limits?
+Is support available?
+What's coming next?
+Can I use Buffer with my team?

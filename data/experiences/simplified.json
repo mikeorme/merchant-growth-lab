@@ -1,0 +1,1266 @@
+{
+  "id": "simplified",
+  "name": "Simplified",
+  "category": "ai-marketing",
+  "url": "https://simplified.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-14",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Get Started"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Simplified | Agentic Marketing with Riley or the AI Agent You Use",
+      "url": "https://simplified.com/",
+      "screenshot": "shots/simplified/step-1.webp",
+      "textFile": "data/captures/simplified/page-1.txt",
+      "elapsedMs": 7123,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Run your marketing with Riley.",
+        "h2: Give Riley the brief. Get the campaign back.",
+        "h2: Already in Claude? You're one prompt away.",
+        "h2: Hand your agent the whole marketing stack.",
+        "h3: It starts from your brand, not a blank prompt.",
+        "h3: Image and video models, already wired in.",
+        "h3: One calendar for every channel.",
+        "h3: Every comment and DM in one inbox.",
+        "h3: Every channel's numbers in one report.",
+        "h3: See what your competitors post, and what works.",
+        "h3: Campaigns run as projects.",
+        "h3: You see it before it ships.",
+        "h2: Most marketing tools stop at a draft, a clip, or a scheduled post. Someone still has to turn those into a campaign that actually ships.",
+        "h2: Hand Riley the work you keep doing by hand.",
+        "h3: One brief becomes the whole launch.",
+        "h2: Built for your kind of business.",
+        "h2: The three things a marketing team worries about.",
+        "h3: It knows your brand.",
+        "h3: It works where you work.",
+        "h3: It runs without you.",
+        "h2: What 5,000+ verified reviews keep saying.",
+        "h2: One marketing team per client.",
+        "h2: What actually gets finished.",
+        "h2: The questions you'd ask before handing over your marketing.",
+        "h3: Will it post without my approval?",
+        "h3: Why not just use ChatGPT?",
+        "h3: Can I run it from Claude, Codex, or Cursor instead?",
+        "h3: How is this different from hiring a freelancer or an agency?",
+        "h3: Will it actually sound like my brand?",
+        "h3: Can my team and my clients review the work?",
+        "h3: Who owns what it makes?",
+        "h3: Do I need to know MCP, CLI, or APIs?",
+        "h3: What if it creates something embarrassing?",
+        "h2: Hand Riley one campaign.",
+        "h3: MORE PRODUCTS",
+        "h3: RESOURCES",
+        "h3: DEVELOPERS",
+        "h3: QUICK TOOLS",
+        "h3: SOLUTIONS"
+      ],
+      "ctas": [
+        "Get Started",
+        "Start with Riley",
+        "Playbooks launch 10:14 AM",
+        "Start with Riley →",
+        "Start a launch with Riley",
+        "Book a demo",
+        "Free AI Tools",
+        "Brandbook",
+        "AI Book Writer",
+        "Freelancers",
+        "Startups"
+      ],
+      "prices": [
+        "laybooks launch LinkedIn + email + X SIGNUPS 214 +61% CAROUSEL CLICKS 1,920 +44% EMAIL OPEN RATE 48% +9",
+        "email + X SIGNUPS 214 +61% CAROUSEL CLICKS 1,920 +44% EMAIL OPEN RATE 48% +9 POSTS 11 approved Trellis",
+        "4 +61% CAROUSEL CLICKS 1,920 +44% EMAIL OPEN RATE 48% +9 POSTS 11 approved Trellis + 13 more What actually"
+      ],
+      "description": "Brief Riley in Simplified, or run the same Brand Kits, creative tools, approvals, publishing, and reports from Claude, Codex, Cursor, or Muse. Built for marketing teams and agencies.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Bricolage Grotesque",
+            "body": "Bricolage Grotesque",
+            "distinct": [
+              "Roboto",
+              "Inter",
+              "Bricolage Grotesque",
+              "JetBrains Mono"
+            ]
+          },
+          "h1Px": 76,
+          "bodyPx": 15,
+          "bodyLineHeight": "19.5px",
+          "backgrounds": [
+            "#fbf9f4",
+            "#ffffff",
+            "#dfefde",
+            "#f5f1e8"
+          ],
+          "accents": [
+            "#ff5b47",
+            "#ffad00"
+          ],
+          "textColor": "#5e6066",
+          "buttonRadius": "10px",
+          "buttonHeightPx": 38,
+          "images": 36,
+          "videos": 0,
+          "svgs": 327,
+          "stickyHeader": false,
+          "colorSchemeMeta": "light",
+          "pageHeightPx": 14846,
+          "domNodes": 3707,
+          "domContentLoadedMs": 624,
+          "loadMs": 779
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [],
+          "links": 176
+        }
+      },
+      "mobileScreenshot": "shots/simplified/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Simplified Pricing: Plans for Your AI Agent Team | Simplified",
+      "url": "https://simplified.com/pricing",
+      "screenshot": "shots/simplified/step-2.webp",
+      "textFile": "data/captures/simplified/page-2.txt",
+      "elapsedMs": 14380,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Simple pricing for one app that replaces many.",
+        "h2: Do the math per campaign",
+        "h2: Already paying for something else?",
+        "h2: What 5,000+ reviews keep saying.",
+        "h2: Questions about Simplified pricing",
+        "h3: What does the trial include?",
+        "h3: How does Simplified's AI usage work?",
+        "h3: Do unused credits roll over?",
+        "h3: What happens if I run out of credits?",
+        "h3: Can I use Simplified without briefing an agent?",
+        "h3: How is this different from Jasper or ChatGPT?",
+        "h3: Can I change or cancel my plan?",
+        "h2: Pick how much work your agents own. Get started today.",
+        "h3: MORE PRODUCTS",
+        "h3: RESOURCES",
+        "h3: DEVELOPERS",
+        "h3: QUICK TOOLS",
+        "h3: SOLUTIONS"
+      ],
+      "ctas": [
+        "Get Started",
+        "Start free",
+        "Start 7-Day Trial",
+        "Book a demo",
+        "Free AI Tools",
+        "Brandbook",
+        "AI Book Writer",
+        "Freelancers",
+        "Startups"
+      ],
+      "prices": [
+        "I'm a Business I'm an Agency Monthly Yearly Upto 35% Off Simplified Pay As You Go Best for trying S",
+        "ILABLE ON EVERY PLAN Extra social media account ($5/month) • Bulk Post Scheduling ($19/month) • Extra A",
+        "edia account ($5/month) • Bulk Post Scheduling ($19/month) • Extra AI brandbook ($35/month each) • Extr",
+        "st Scheduling ($19/month) • Extra AI brandbook ($35/month each) • Extra users ($10/month) ONE SUBSCRIPTI",
+        "ra AI brandbook ($35/month each) • Extra users ($10/month) ONE SUBSCRIPTION REPLACES C Canva design G Cha",
+        "Freelance design and copy, one campaign (typical) $400 to $1,500 A fractional CMO retainer $3,000 to $8,",
+        "e design and copy, one campaign (typical) $400 to $1,500 A fractional CMO retainer $3,000 to $8,000 per mo",
+        "typical) $400 to $1,500 A fractional CMO retainer $3,000 to $8,000 per month Simplified Pro, billed annual",
+        "400 to $1,500 A fractional CMO retainer $3,000 to $8,000 per month Simplified Pro, billed annually $19 per month Pr",
+        "$8,000 per month Simplified Pro, billed annually $19 per month Pro covers copy, design, video, and scheduling i",
+        "ChatGPT Plus HubSpot Marketing Hub Starting price $19/mo $59/mo $20/mo $800/mo Runs a full campaign (copy",
+        "Plus HubSpot Marketing Hub Starting price $19/mo $59/mo $20/mo $800/mo Runs a full campaign (copy + desig",
+        "ubSpot Marketing Hub Starting price $19/mo $59/mo $20/mo $800/mo Runs a full campaign (copy + design + sch",
+        "Marketing Hub Starting price $19/mo $59/mo $20/mo $800/mo Runs a full campaign (copy + design + scheduling)"
+      ],
+      "description": "Simplified Pro from $19/mo billed annually. Brief your agents once, get finished campaigns back: social, email, and ads. Compare all plans.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Bricolage Grotesque",
+            "body": "Bricolage Grotesque",
+            "distinct": [
+              "Roboto",
+              "Inter",
+              "Bricolage Grotesque",
+              "JetBrains Mono"
+            ]
+          },
+          "h1Px": 80,
+          "bodyPx": 15,
+          "bodyLineHeight": "19.5px",
+          "backgrounds": [
+            "#fbf9f4",
+            "#ffffff",
+            "#f5f1e8",
+            "#1b1d22"
+          ],
+          "accents": [
+            "#ff5b47",
+            "#ffad00"
+          ],
+          "textColor": "#5e6066",
+          "buttonRadius": "10px",
+          "buttonHeightPx": 38,
+          "images": 8,
+          "videos": 0,
+          "svgs": 274,
+          "stickyHeader": false,
+          "colorSchemeMeta": "light",
+          "pageHeightPx": 7898,
+          "domNodes": 2192,
+          "domContentLoadedMs": 666,
+          "loadMs": 754
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 4,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [
+            "Monthly",
+            "Yearly"
+          ],
+          "tables": 1,
+          "promos": [],
+          "links": 153
+        }
+      },
+      "mobileScreenshot": "shots/simplified/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "MCP Server for Claude Code, Cursor, VS Code & More | Simplified",
+      "url": "https://simplified.com/mcp-server",
+      "screenshot": "shots/simplified/step-3.webp",
+      "textFile": "data/captures/simplified/page-3.txt",
+      "elapsedMs": 21999,
+      "clicks": 0,
+      "via": "nav: MCP Server Connect Claude and compatible agents",
+      "headings": [
+        "h1: Give your coding agent a marketing team. Not just a social scheduler.",
+        "h2: Your agent doesn't just post. It makes the thing you're posting.",
+        "h3: AI image generation",
+        "h3: AI video generation",
+        "h3: Brand kits and reusable context",
+        "h2: And once it's made, it goes out everywhere. To every major platform.",
+        "h2: Works with your coding agent, out of the box.",
+        "h2: Want steps written for your tool? Pick it below.",
+        "h2: Teach your AI agent to create and post. One command.",
+        "h3: Draft, post, and measure",
+        "h3: Make the asset, keep it reusable",
+        "h3: Set the brand context once",
+        "h3: Turn a plan into deliverables",
+        "h2: One prompt. Scheduled and published.",
+        "h2: Most MCP servers give your agent a publish button. Simplified gives it your whole workspace.",
+        "h3: Run marketing projects, not just posts",
+        "h3: Schedule and post across 13 platforms",
+        "h3: Post with platform-specific customization",
+        "h3: Retrieve your accounts and workspace context",
+        "h3: Route content through review before it publishes",
+        "h3: Brand-consistent by default",
+        "h3: Edit images and video after the fact",
+        "h3: Turn results into the next move",
+        "h3: Create and publish. One agent conversation. Free to start.",
+        "h2: Who is Simplified's MCP server for?",
+        "h3: Brief your agent once. Get the asset and the post.",
+        "h3: One Brand Kit per client. One approval flow.",
+        "h3: One conversation. 13 platforms.",
+        "h2: There are now half a dozen social media MCP servers. Simplified does more than post.",
+        "h3: Simplified vs. Zapier MCP",
+        "h3: Simplified vs. Vista Social and Outstand",
+        "h3: Simplified vs. Postiz",
+        "h2: Social Media MCP Servers: Feature Comparison",
+        "h2: Questions about the MCP Server",
+        "h3: What is MCP and how does it work with Simplified?",
+        "h3: Which AI tools and coding agents work with Simplified's MCP server?",
+        "h3: Which social media platforms does Simplified's MCP server support?",
+        "h3: Is Simplified's MCP server free?",
+        "h3: Do I need coding skills to install it?",
+        "h3: Can my AI agent create content through the MCP server, or only schedule it?"
+      ],
+      "ctas": [
+        "Get Started",
+        "Play demo",
+        "Free AI Tools",
+        "Brandbook",
+        "AI Book Writer",
+        "Freelancers",
+        "Startups"
+      ],
+      "prices": [
+        "13 3 (via Buffer) varies 30+ Starting price Free $0 + Zapier plan Free tier Free tier Questions about"
+      ],
+      "description": "Connect Claude Code, Cursor, VS Code, Codex, and any MCP-compatible coding agent to Simplified. Generate images and video, manage brand kits and projects, then publish across 13 platforms, free and OAuth-secured to install.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Bricolage Grotesque",
+            "body": "Bricolage Grotesque",
+            "distinct": [
+              "Roboto",
+              "Inter",
+              "Bricolage Grotesque",
+              "Arial",
+              "JetBrains Mono"
+            ]
+          },
+          "h1Px": 80,
+          "bodyPx": 14,
+          "bodyLineHeight": "19.5px",
+          "backgrounds": [
+            "#fbf9f4",
+            "#f5f1e8",
+            "#1b1d22",
+            "#ffffff"
+          ],
+          "accents": [
+            "#ffad00"
+          ],
+          "textColor": "#5e6066",
+          "buttonRadius": "10px",
+          "buttonHeightPx": 38,
+          "images": 35,
+          "videos": 1,
+          "svgs": 157,
+          "stickyHeader": false,
+          "colorSchemeMeta": "light",
+          "pageHeightPx": 14846,
+          "domNodes": 2320,
+          "domContentLoadedMs": 327,
+          "loadMs": 342
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [],
+          "links": 157
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "APIs for Everyone - Integrate AI into your workflow | Simplified",
+      "url": "https://simplified.com/api",
+      "screenshot": "shots/simplified/step-4.webp",
+      "textFile": "data/captures/simplified/page-4.txt",
+      "elapsedMs": 27600,
+      "clicks": 0,
+      "via": "nav: API",
+      "headings": [
+        "h1: The Power of One: Simplified's AI-Driven Content Ecosystem",
+        "h2: Unlock the Potential of AI-Powered Content Creation",
+        "h2: Effortless Content Creation, Fueled by AI",
+        "h2: Your Content, Your Way, with Simplified APIs",
+        "h2: Simplified is rated 4.9/5 stars in over 2 million+",
+        "h2: Join the AI Content Revolution with Simplified APIs",
+        "h3: MORE PRODUCTS",
+        "h3: RESOURCES",
+        "h3: DEVELOPERS",
+        "h3: QUICK TOOLS",
+        "h3: SOLUTIONS"
+      ],
+      "ctas": [
+        "Get Started",
+        "Explore the API docs",
+        "Try Now!",
+        "Free AI Tools",
+        "Brandbook",
+        "AI Book Writer",
+        "Freelancers",
+        "Startups"
+      ],
+      "prices": [],
+      "description": "Integrate AI writing, design, and video processing functions into your app, website, software, or company workflow through Simplified API.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Bricolage Grotesque",
+            "body": "Bricolage Grotesque",
+            "distinct": [
+              "Roboto",
+              "Inter",
+              "Bricolage Grotesque",
+              "JetBrains Mono"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 15,
+          "bodyLineHeight": "19.5px",
+          "backgrounds": [
+            "#fbf9f4",
+            "#f5f1e8",
+            "#ffffff",
+            "#1b1d22"
+          ],
+          "accents": [
+            "#ff5b47",
+            "#ffad00"
+          ],
+          "textColor": "#5e6066",
+          "buttonRadius": "10px",
+          "buttonHeightPx": 38,
+          "images": 58,
+          "videos": 0,
+          "svgs": 205,
+          "stickyHeader": false,
+          "colorSchemeMeta": "light",
+          "pageHeightPx": 5924,
+          "domNodes": 1566,
+          "domContentLoadedMs": 296,
+          "loadMs": 395
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 151
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Simplified CLI: Social Media CLI for AI Agents",
+      "url": "https://simplified.com/cli",
+      "screenshot": "shots/simplified/step-5.webp",
+      "textFile": "data/captures/simplified/page-5.txt",
+      "elapsedMs": 33321,
+      "clicks": 0,
+      "via": "nav: CLI Run Simplified from the terminal",
+      "headings": [
+        "h1: The social media CLI. Creates, posts and analyzes content.",
+        "h2: Your agent drafts the post. Then you do the clicking.",
+        "h2: 50+ commands. 12 command groups. The full content loop.",
+        "h3: Publish and schedule across 12+ platforms",
+        "h3: Generate images with 20+ AI models",
+        "h3: Edit images without leaving the terminal",
+        "h3: Generate video with the top AI models",
+        "h3: Read your analytics back",
+        "h3: Manage assets in any format",
+        "h3: Organize work in projects, brand kits, and teamspaces",
+        "h3: JSON-native, built for AI agents",
+        "h3: One CLI for the whole loop. Free to start.",
+        "h2: If your agent can run a shell command, it can run your social media.",
+        "h2: Install in seconds.",
+        "h3: Option 1: Install from npm",
+        "h3: Option 2: Install the Claude Code plugin",
+        "h2: 12+ platforms. Any shell-running agent.",
+        "h2: From one command to the whole campaign.",
+        "h3: Publish to every platform in one command",
+        "h3: Generate an image, then post it",
+        "h3: Spin up a video clip, then schedule it",
+        "h3: Pull a performance report on a schedule",
+        "h2: Social media CLIs, compared",
+        "h2: Questions about the Simplified CLI",
+        "h3: What is the Simplified CLI?",
+        "h3: How do I install it?",
+        "h3: How do I authenticate?",
+        "h3: Which social platforms does it support?",
+        "h3: Can an AI agent use it?",
+        "h3: How is the CLI different from the MCP server?",
+        "h3: Can it generate images, or only post them?",
+        "h3: Does it do video too?",
+        "h3: Is it free?",
+        "h3: Can I use it in a CI/CD pipeline?",
+        "h2: Put your social media on the command line. Free to start.",
+        "h3: MORE PRODUCTS",
+        "h3: RESOURCES",
+        "h3: DEVELOPERS",
+        "h3: QUICK TOOLS",
+        "h3: SOLUTIONS"
+      ],
+      "ctas": [
+        "Get Started",
+        "Get Started →",
+        "Free AI Tools",
+        "Brandbook",
+        "AI Book Writer",
+        "Freelancers",
+        "Startups"
+      ],
+      "prices": [],
+      "description": "Generate images and video, publish to 12+ platforms, and pull analytics from your terminal. Open-source CLI built for AI agents and automation. to install.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Bricolage Grotesque",
+            "body": "Bricolage Grotesque",
+            "distinct": [
+              "Roboto",
+              "Inter",
+              "Bricolage Grotesque",
+              "JetBrains Mono"
+            ]
+          },
+          "h1Px": 53,
+          "bodyPx": 14,
+          "bodyLineHeight": "19.5px",
+          "backgrounds": [
+            "#fbf9f4",
+            "#f5f1e8",
+            "#1b1d22",
+            "#ffffff"
+          ],
+          "accents": [
+            "#ffad00"
+          ],
+          "textColor": "#5e6066",
+          "buttonRadius": "10px",
+          "buttonHeightPx": 38,
+          "images": 19,
+          "videos": 0,
+          "svgs": 101,
+          "stickyHeader": false,
+          "colorSchemeMeta": "light",
+          "pageHeightPx": 11715,
+          "domNodes": 1655,
+          "domContentLoadedMs": 268,
+          "loadMs": 289
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "New",
+            "RECOMMENDED"
+          ],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [],
+          "links": 139
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Hire an agent Ready-made specialists, one job each",
+      "href": "https://simplified.com/agents/crew",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Agent Builder New Create agents for recurring work",
+      "href": "https://simplified.com/ai-agent-builder",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Chatbot Train an assistant on your business",
+      "href": "https://simplified.com/ai-chatbot",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "MCP Server Connect Claude and compatible agents",
+      "href": "https://simplified.com/mcp-server",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "CLI Run Simplified from the terminal",
+      "href": "https://simplified.com/cli",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "API Trigger workflows programmatically",
+      "href": "https://simplified.com/ai-content-api",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Claude Schedule and publish from Claude",
+      "href": "https://simplified.com/claude",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "ChatGPT Use Simplified inside ChatGPT",
+      "href": "https://simplified.com/chatgpt",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Claude Code Add the plugin to your terminal",
+      "href": "https://simplified.com/claude-code",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Cursor Connect from your editor",
+      "href": "https://simplified.com/cursor",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Codex CLI, app or IDE",
+      "href": "https://simplified.com/codex",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Muse Add Simplified to your assistant",
+      "href": "https://simplified.com/muse",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Writer First drafts in your voice",
+      "href": "https://simplified.com/ai-writer",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Image Generator Create images from a prompt",
+      "href": "https://simplified.com/ai-image-generator",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Photo Editor Edit and enhance photos with AI",
+      "href": "https://simplified.com/ai-photo-editor",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Image to Video Turn any image into motion",
+      "href": "https://simplified.com/ai-image-to-video",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Video Generator Generate video from text",
+      "href": "https://simplified.com/ai-video-generator",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Audio Enhancer Clean up and boost audio quality",
+      "href": "https://simplified.com/ai-audio-enhancer",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Video Editor Edit video right in your browser",
+      "href": "https://simplified.com/video-editor",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Subtitle Generator Auto-caption any video",
+      "href": "https://simplified.com/subtitle-generator",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Short Clips Turn long videos into short clips",
+      "href": "https://simplified.com/ai-clips",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Social Media Plan, schedule, and publish",
+      "href": "https://simplified.com/social-media",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Post Scheduler Queue posts across every channel",
+      "href": "https://simplified.com/social-media-scheduler",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Analytics Track reach and performance",
+      "href": "https://simplified.com/social-media-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Social Inbox Reply to every comment and DM",
+      "href": "https://simplified.com/social-inbox",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Link in Bio One link for your whole audience",
+      "href": "https://simplified.com/link-in-bio",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Project Management Run marketing work with AI",
+      "href": "https://simplified.com/ai-project-management",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "StudioNew",
+      "href": "https://simplified.com/ai-studio",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Clinics Dental, med spa and healthcare",
+      "href": "https://simplified.com/for-clinics",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "SaaS B2B founders and lean marketing teams",
+      "href": "https://simplified.com/for-saas",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Agencies One marketing team per client",
+      "href": "https://simplified.com/for-agencies",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Small Business Run more without more tools",
+      "href": "https://simplified.com/ai-for-small-business",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Startups Punch above your headcount",
+      "href": "https://simplified.com/ai-for-startups",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Agencies Manage brands and approvals",
+      "href": "https://simplified.com/ai-for-agencies",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Enterprises Scale with permissions and control",
+      "href": "https://simplified.com/ai-for-enterprises",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Free AI Tools Every Simplified tool in one place",
+      "href": "https://simplified.com/ai-tools",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Templates Ready-made designs and posts",
+      "href": "https://simplified.com/graphic-design/templates",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Blog Marketing, AI, and workflow guides",
+      "href": "https://simplified.com/blog",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product Updates See what the team has shipped",
+      "href": "https://simplified.com/blog/product-updates",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Help Center Setup and product guidance",
+      "href": "https://help.simplified.com/en",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Video Academy Learn Simplified step by step",
+      "href": "https://simplified.com/academy",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://simplified.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Get Started",
+      "href": "https://app.simplified.com/signup",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "See MCP + API",
+      "href": "https://simplified.com/ai-marketing-agent",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Workflows & Automations",
+      "href": "https://simplified.com/ai-workflows",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Brand Memory & Context",
+      "href": "https://simplified.com/brand-brain",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://simplified.com/integrations",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "API Documentation",
+      "href": "https://simplified.readme.io/reference/introduction",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Video Background Remover",
+      "href": "https://simplified.com/video-background-remover",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Video Translator",
+      "href": "https://simplified.com/ai-video-translator",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "All video tools",
+      "href": "https://simplified.com/ai-tools?category=Video",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Client Approvals",
+      "href": "https://simplified.com/social-media/external-approval-workflow",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Small business",
+      "href": "https://simplified.com/for-small-business",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Retail and ecommerce",
+      "href": "https://simplified.com/for-retail",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Graphic Design",
+      "href": "https://simplified.com/graphic-design",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Chatbot",
+      "href": "https://simplified.chat/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Client Portal",
+      "href": "https://simplified.com/client-portal",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Client Review",
+      "href": "https://simplified.com/client-review",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Shared Calendars",
+      "href": "https://simplified.com/shared-calendars",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Competitive Analytics",
+      "href": "https://simplified.com/competitive-analytics",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Templates",
+      "href": "https://simplified.com/templates",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Caption Ideas",
+      "href": "https://simplified.com/instagram-caption-ideas",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Events",
+      "href": "https://simplified.com/events",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Deals & Coupons",
+      "href": "https://simplified.com/g2-deals",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Write for us",
+      "href": "https://simplified.com/blog/marketing/write-for-us",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Non-Profit application",
+      "href": "https://simplified.com/non-profit",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Affiliate Program",
+      "href": "https://simplified.com/affiliate-program",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Creator Fund",
+      "href": "https://simplified.com/creator-fund",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Submit feedback",
+      "href": "https://simplified.feedbear.com/roadmap",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "API",
+      "href": "https://simplified.com/api",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "CLI docs",
+      "href": "https://simplified.readme.io/reference/simplified-cli",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Download the apps",
+      "href": "https://simplified.com/download",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "AI Design",
+      "href": "https://simplified.com/graphic-design-tool",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Presentation Maker",
+      "href": "https://simplified.com/ai-presentation-maker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Logo Maker",
+      "href": "https://simplified.com/ai-logo-maker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Image Resizer",
+      "href": "https://simplified.com/image-resizer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Photo Enhancer",
+      "href": "https://simplified.com/ai-photo-enhancer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Photo Restorer",
+      "href": "https://simplified.com/ai-photo-restorer",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Generative Fill",
+      "href": "https://simplified.com/ai-photo-editor/generative-fill",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Batch Photo Editor",
+      "href": "https://simplified.com/batch-photo-editor",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "app.termly.io",
+      "static.cloudflareinsights.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://simplified.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Simplified has moved from design-and-writing app to a marketing platform run by AI agents. The home page leads with a named agent, Riley, and with connectors for the coding and chat assistants a buyer may already use.",
+        "keyPoints": [
+          "Homepage headline: 'Run your marketing with Riley.' The sub-line promises that Riley plans the campaign, makes the posts, images and video on brand, and schedules them.",
+          "A second pitch is aimed at people already working in Claude or ChatGPT: install Simplified as an MCP server, a CLI or an API instead of opening the app.",
+          "Audience pages cover small business, startups, agencies, enterprises, clinics and retail."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One subscription bundles an AI content studio, a social scheduler, an inbox, analytics and agents. The nav also lists a dozen single-purpose AI tools (image, video, subtitles, audio) that act as entry points.",
+        "keyPoints": [
+          "Hire an agent: ready-made specialists with one job each; Agent Builder for recurring work.",
+          "Developer surface: hosted MCP connector, a CLI described as 'The social media CLI', and an API.",
+          "The CLI page lists '50+ commands. 12 command groups.' and publishing to 12+ platforms; the MCP page says 13 platforms."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "AI Content Studio",
+              "Generates words, designs, video and subtitles from credits"
+            ],
+            [
+              "Social planner and inbox",
+              "Schedules to every channel and gathers comments and DMs"
+            ],
+            [
+              "Agents",
+              "Plan and produce campaigns from a brief; nothing ships until approved"
+            ],
+            [
+              "MCP server, CLI, API",
+              "Lets coding and chat agents create and post from a terminal"
+            ]
+          ]
+        },
+        "gaps": [
+          "Agent output quality and the Riley workflow itself were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A free pay-as-you-go lane for AI use, then Pro and Business subscriptions sized by social accounts, seats and AI credits, with a Business/Agency switch and a yearly discount.",
+        "keyPoints": [
+          "Pay As You Go: free to start, all non-AI features free, no subscription, and AI features billed as used.",
+          "Pro: 7 Social Media Accounts, 1 User, 10K Generative AI credits, 1 AI Agent. Business: 15 Social Media Accounts, 3 Users, 30K Generative AI credits, 5 AI Agents.",
+          "Add-ons on every plan: extra social media account ($5/month), Bulk Post Scheduling ($19/month), extra AI brandbook ($35/month each).",
+          "The page compares itself with freelance design and copy ($400 to $1,500 for one campaign) and with ChatGPT Plus and HubSpot Marketing Hub."
+        ],
+        "gaps": [
+          "Monthly and yearly plan prices did not appear in the captured text."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A free lane that carries no subscription, two paid tiers that step up on seats and agents, and a pricing page that anchors against agency and freelancer costs.",
+        "keyPoints": [
+          "Entry offer is free with no card; the credit meter is what moves buyers to a plan.",
+          "The tier ladder adds agents (1 to 5) and API access at Business.",
+          "Anchoring: 'Do the math per campaign' sets the price beside freelance and retainer fees.",
+          "For merchants: Instagram Product Tagging is listed at Business; no catalogue or storefront tooling was surveyed."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Unusually open for a marketing tool: hosted MCP, a CLI with a GitHub link, and an API page with documentation.",
+        "keyPoints": [
+          "The CLI is described as 'Open source, JSON-native, built for AI agents.'",
+          "Setup pages exist for Claude Code, Cursor, VS Code and Codex.",
+          "The API landing page is older marketing copy ('The Power of One') that does not match the newer agent pitch."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A warm cream background with a coral accent and one rounded display face across home and pricing.",
+        "keyPoints": [
+          "Same font and button radius on home and pricing.",
+          "Not assessed from images."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Scale and review counts do most of the credibility work.",
+        "keyPoints": [
+          "'15 million+ users' with G2, Trustpilot and Capterra ratings listed.",
+          "Customer outcomes are shown as sample dashboard numbers rather than named case studies."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup step was captured. The home page offers 'Start with Riley' and 'Connect your agent'; the pricing page offers 'Start free' and 'Start 7-Day Trial'. Nothing was clicked, so what each asks for was not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home states the job: Riley plans the campaign, makes posts, images and video, and schedules them.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "CLI and MCP pages show commands and install steps; the agent product itself was not shown running.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Plan limits, credits and add-on prices are listed; plan prices were not in the captured text.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Agents, content studio, scheduler, inbox, analytics, MCP, CLI and API all listed in the nav.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Hosted MCP, an open-source CLI and API documentation links are public.",
+      "step": 5
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Large user count and three review-site ratings, but the API page says '4.9/5 stars in over 2 million+' while home says 4.6 on G2.",
+      "step": 1
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "Two pitches (a named agent, and a connector for your own agent) share the home page.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free pay-as-you-go, Pro, Business and add-ons form a clear ladder with an agency toggle.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "An established AI design tool repositioning as a marketing platform that other AI agents can drive, with a free credit-metered entry lane and a pricing page that argues against agency fees.",
+    "pros": [
+      "Free pay-as-you-go lane removes the subscription decision for first use.",
+      "Pricing page anchors against freelance and retainer costs.",
+      "Developer connectors put the product inside tools buyers already use."
+    ],
+    "cons": [
+      "Two pitches compete on the home page.",
+      "Older API page copy does not match the new positioning."
+    ],
+    "howItSells": "Leads with an outcome (a campaign back from a brief), offers a free metered start, and compares its price with the human alternatives.",
+    "copy": [
+      "Price against the freelancer or agency the buyer would otherwise hire.",
+      "Ship an agent connector so a buyer can try the product from inside the assistant they already use."
+    ],
+    "avoid": [
+      "Leaving old landing pages with a different rating and positioning live beside the new pitch."
+    ],
+    "tactics": [
+      "anchoring",
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Plan prices.",
+      "What the 7-day trial requires."
+    ],
+    "hypothesis": {
+      "statement": "Showing plan prices beside the credit allowances on the first pricing screen will raise paid starts among visitors who now begin on the free lane.",
+      "metric": "Pricing-page visit to paid-plan start rate",
+      "guardrail": "Free-lane signups",
+      "decisionRule": "Ship if paid starts rise by the agreed margin over four weeks while free signups hold."
+    }
+  },
+  "claims": [
+    {
+      "text": "Nothing goes live until you approve it.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "15 million+ users.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

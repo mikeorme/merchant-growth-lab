@@ -1,0 +1,1143 @@
+{
+  "id": "sprout-social",
+  "name": "Sprout Social",
+  "category": "social-media-management",
+  "url": "https://sproutsocial.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-14",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Try for free"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Sprout Social: Social Media Management Tool",
+      "url": "https://sproutsocial.com/",
+      "screenshot": "shots/sprout-social/step-1.webp",
+      "textFile": "data/captures/sprout-social/page-1.txt",
+      "elapsedMs": 7604,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Powerful tools for social media management",
+        "h2: Own every social media touchpoint",
+        "h2: Trusted partnerships and integrations across leading platforms",
+        "h2: Launch, run & scale creator campaigns",
+        "h3: See why best-in-class brands scale their social media with Sprout",
+        "h2: Drive more impact with your social media management tool, now."
+      ],
+      "ctas": [
+        "Schedule a demo",
+        "Try for free",
+        "Try free for 30 days",
+        "Get started",
+        "Book my demo",
+        "Contact us",
+        "Sprout Social's facebook",
+        "Facebook",
+        "Free social media tools"
+      ],
+      "prices": [
+        "w profiles across social networks Plan features $199 per seat/month Get started Professional Best for teams",
+        "of profiles with high engagement Plan features $299 per seat/month Get started Advanced Built for the chall",
+        "ss-functional teams and workflows Plan features $399 per seat/month Get started Need a custom plan for your e",
+        "lass brands scale their social media with Sprout 381% increase in action rate “When I started, agents"
+      ],
+      "description": "Maximize your social ROI with Sprout Social, trusted by 30k+ brands. Power everything from publishing and engagement to analytics and influencer marketing. Try 30 days free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Proxima Nova",
+            "body": "Proxima Nova",
+            "distinct": [
+              "Proxima Nova"
+            ]
+          },
+          "h1Px": 57,
+          "bodyPx": 18,
+          "bodyLineHeight": "26.6666px",
+          "backgrounds": [
+            "#040404",
+            "#ffffff",
+            "#98e58e"
+          ],
+          "accents": [
+            "#98e58e"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 44,
+          "images": 63,
+          "videos": 0,
+          "svgs": 36,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6857,
+          "domNodes": 1012,
+          "domContentLoadedMs": 616,
+          "loadMs": 2264
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Try free for 30 days - no credit card required"
+          ],
+          "links": 84
+        }
+      },
+      "mobileScreenshot": "shots/sprout-social/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Sprout Social Pricing - How Much Does Sprout Social Cost?",
+      "url": "https://sproutsocial.com/pricing/",
+      "screenshot": "shots/sprout-social/step-2.webp",
+      "textFile": "data/captures/sprout-social/page-2.txt",
+      "elapsedMs": 14350,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Try Sprout free for 30 days",
+        "h2: Plans",
+        "h3: Standard",
+        "h3: Professional",
+        "h3: Advanced",
+        "h3: Enterprise",
+        "h3: Created for social media professionals focused on simplifying publishing workflows",
+        "h3: Essentials",
+        "h2: Compare plans",
+        "h2: Every plan comes with Trellis. Plus gives it room to run",
+        "h2: Unlock more possibilities on social media",
+        "h3: Social Insights",
+        "h3: Employee Advocacy",
+        "h3: Professional Services",
+        "h2: Reach beyond traditional marketing",
+        "h3: Influencer Marketing",
+        "h3: NewsWhip",
+        "h2: Questions regarding any of our plans?",
+        "h3: What happens when my free trial ends?",
+        "h3: What is the difference between annual and monthly billing?",
+        "h3: How much does Trellis cost and how do credits work?",
+        "h3: Does Sprout Social offer special pricing for nonprofit organizations?",
+        "h3: Do I have to start a trial or is there another way for me to experience the platform?",
+        "h3: Can I change my plan?",
+        "h3: How do I know which plan is best for my business?",
+        "h3: What are my payment options?"
+      ],
+      "ctas": [
+        "Schedule a demo",
+        "Try for free",
+        "Start your free trial",
+        "Try now",
+        "Contact sales",
+        "What happens when my free trial ends?",
+        "Contact us",
+        "Sprout Social's facebook",
+        "Facebook",
+        "Free social media tools"
+      ],
+      "prices": [
+        "s managing a few profiles across social networks $199 per seat/month Start your free trial 5 social profiles Co",
+        "handling a lot of profiles with high engagement $299 per seat/month Start your free trial Everything in Stand",
+        "allenges of cross-functional teams and workflows $399 per seat/month Start your free trial Everything in Profe",
+        "clarity with Trellis, your AI teammate Essentials $49per seat/month $69 per seat/month billed monthly. Start yo",
+        "is, your AI teammate Essentials $49per seat/month $69 per seat/month billed monthly. Start your free trial Compa",
+        "yone One flat price per seat, no overage charges $28 per seat/month $35 per seat/month billed monthly Credits",
+        "per seat, no overage charges $28 per seat/month $35 per seat/month billed monthly Credits reset monthly on bi"
+      ],
+      "description": "Sprout Social provides the most robust and cohesive social media management tools, built to scale. Pricing starts at $79 per month. Try it free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Proxima Nova",
+            "body": "Proxima Nova",
+            "distinct": [
+              "Proxima Nova"
+            ]
+          },
+          "h1Px": 43,
+          "bodyPx": 18,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#040404",
+            "#ffffff",
+            "#083f3f",
+            "#08422f"
+          ],
+          "accents": [
+            "#08422f",
+            "#98e58e"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 44,
+          "images": 15,
+          "videos": 0,
+          "svgs": 125,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7928,
+          "domNodes": 1574,
+          "domContentLoadedMs": 220,
+          "loadMs": 640
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 0,
+          "badges": [
+            "Most popular",
+            "NEW",
+            "Included",
+            "Free",
+            "ADD-ON"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card required. Annual billing.",
+            "Start your free trial",
+            "Start your free trial",
+            "Start your free trial",
+            "Start your free trial",
+            "What happens when my free trial ends?"
+          ],
+          "links": 88
+        }
+      },
+      "mobileScreenshot": "shots/sprout-social/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Influencer Marketing | Sprout Social",
+      "url": "https://sproutsocial.com/influencer-marketing/",
+      "screenshot": "shots/sprout-social/step-3.webp",
+      "textFile": "data/captures/sprout-social/page-3.txt",
+      "elapsedMs": 22096,
+      "clicks": 0,
+      "via": "nav: Influencer marketing",
+      "headings": [
+        "h1: Turn creator partnerships into measurable business impact",
+        "h2: Reach the right audience & foster authentic customer connections",
+        "h2: Identify the right partners with ease",
+        "h2: Align with audience expectations from the start",
+        "h2: Qualify creators for brand safety",
+        "h2: Eliminate the manual grind",
+        "h2: Measure what matters, act on what works",
+        "h2: Organize by brand",
+        "h3: Eager to see exactly how you can drive more impact with Sprout?",
+        "h2: Manage influencer campaigns end to end with these features",
+        "h3: Drive your influencer strategy with Social Intelligence",
+        "h3: Find the right creators",
+        "h3: Activate influencer campaigns",
+        "h3: Measure your perform­ance",
+        "h3: Scale your influencer programs efficiently",
+        "h3: Want to accelerate your brand growth? Get 1:1 support from experts.",
+        "h3: The chosen platform for world-class brands & influencers",
+        "h2: Discover untapped markets with engaging influencer content",
+        "h3: Are you a creator? Partner with top brands for free in the Creator Hub.",
+        "h2: Learn more about influencer marketing"
+      ],
+      "ctas": [
+        "Schedule a demo",
+        "Explore professional services",
+        "Contact us",
+        "Sprout Social's facebook",
+        "Facebook",
+        "Free social media tools"
+      ],
+      "prices": [],
+      "description": "Need a complete solution to manage your influencer campaigns? Sprout Social Influencer Marketing offers one solution to discover influencers, build strategy and track performance so you can grow your brand easily.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Proxima Nova",
+            "body": "Proxima Nova",
+            "distinct": [
+              "Proxima Nova",
+              "Arial"
+            ]
+          },
+          "h1Px": 51,
+          "bodyPx": 21,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#fdefcd",
+            "#ffbc00",
+            "#040404"
+          ],
+          "accents": [
+            "#026661"
+          ],
+          "textColor": "#040404",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 52,
+          "images": 31,
+          "videos": 1,
+          "svgs": 48,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12563,
+          "domNodes": 25075,
+          "domContentLoadedMs": 207,
+          "loadMs": 824
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 95
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Social Media Integrations | Sprout Social",
+      "url": "https://sproutsocial.com/integrations/",
+      "screenshot": "shots/sprout-social/step-4.webp",
+      "textFile": "data/captures/sprout-social/page-4.txt",
+      "elapsedMs": 27580,
+      "clicks": 0,
+      "via": "nav: All integrations",
+      "headings": [
+        "h1: Your business strategy is only as good as your tech stack",
+        "h2: Networks",
+        "h3: Social Platforms",
+        "h3: Messaging",
+        "h3: Social Listening",
+        "h2: Integrations",
+        "h3: Business Intelligence (BI)",
+        "h3: Help Desk",
+        "h3: Lead Generation & CRM",
+        "h3: Reputation & Review Management",
+        "h3: Social Commerce",
+        "h3: Website & Link Tracking",
+        "h3: Workflow & DAM"
+      ],
+      "ctas": [
+        "Schedule a demo",
+        "Try for free",
+        "Learn more",
+        "Learn More",
+        "Start your free trial",
+        "Contact us",
+        "Sprout Social's facebook",
+        "Facebook",
+        "Free social media tools"
+      ],
+      "prices": [],
+      "description": "Sprout Social integrates with the social networks and customer management tools your company values most. Request a demo.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Proxima Nova",
+            "body": "Proxima Nova",
+            "distinct": [
+              "Proxima Nova"
+            ]
+          },
+          "h1Px": 43,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3f4f4",
+            "#083f3f",
+            "#040404"
+          ],
+          "accents": [
+            "#98e58e"
+          ],
+          "textColor": "#040404",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 44,
+          "images": 64,
+          "videos": 0,
+          "svgs": 32,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 16047,
+          "domNodes": 1655,
+          "domContentLoadedMs": 153,
+          "loadMs": 703
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start your free trial"
+          ],
+          "links": 114
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Sprout AI: The Social-Powered AI Engine for Modern Business | Sprout Social",
+      "url": "https://sproutsocial.com/ai/",
+      "screenshot": "shots/sprout-social/step-5.webp",
+      "textFile": "data/captures/sprout-social/page-5.txt",
+      "elapsedMs": 32963,
+      "clicks": 0,
+      "via": "nav: AI and automation",
+      "headings": [
+        "h1: Transform social data into an AI-powered growth engine",
+        "h2: From social media management to total business transformation",
+        "h3: Turn scattered data into decisive direction",
+        "h3: Fuel your team to perform at their peak",
+        "h3: Make your content scroll-stopping",
+        "h3: Harness the power of AI securely",
+        "h2: Accelerate your impact with Sprout AI",
+        "h3: Unmatched insights, powered by over a billion messages a day",
+        "h3: Sprout delivers a 233% return on investment",
+        "h2: Unleash the full power of Social Intelligence with AI that works across teams to turn insights into outcomes",
+        "h3: Create content that breaks through the noise",
+        "h2: Unlock faster growth across your org with Sprout AI",
+        "h2: Frequently asked questions"
+      ],
+      "ctas": [
+        "Schedule a demo",
+        "Try for free",
+        "Request a demo",
+        "Learn more about Trellis",
+        "Explore Publishing",
+        "Start your free trial",
+        "Contact us",
+        "Sprout Social's facebook",
+        "Facebook",
+        "Free social media tools"
+      ],
+      "prices": [
+        "licate. Source: Sprout Social Sprout delivers a 233% return on investment Achieve immediate, tangible"
+      ],
+      "description": "Transform social data into actionable intelligence with Sprout AI. Go from overwhelmed to unstoppable with a proactive AI collaborator that drives strategy, supercharges productivity and safeguards your brand.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Proxima Nova",
+            "body": "Proxima Nova",
+            "distinct": [
+              "Proxima Nova"
+            ]
+          },
+          "h1Px": 57,
+          "bodyPx": 18,
+          "bodyLineHeight": "26.6666px",
+          "backgrounds": [
+            "#040404",
+            "#ffffff",
+            "#d9d9d9",
+            "#162020"
+          ],
+          "accents": [
+            "#98e58e"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 44,
+          "images": 38,
+          "videos": 0,
+          "svgs": 49,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7523,
+          "domNodes": 1414,
+          "domContentLoadedMs": 176,
+          "loadMs": 572
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start your free trial"
+          ],
+          "links": 86
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Pricing",
+      "href": "https://sproutsocial.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Schedule a demo",
+      "href": "https://sproutsocial.com/demo/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Try for free",
+      "href": "https://sproutsocial.com/trial/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://sproutsocial.com/contact-us/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sprout Social's substack",
+      "href": "https://sproutsocial.substack.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Engagement",
+      "href": "https://sproutsocial.com/features/social-media-engagement/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Publishing",
+      "href": "https://sproutsocial.com/features/social-media-publishing/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Analytics",
+      "href": "https://sproutsocial.com/features/social-media-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Premium analytics",
+      "href": "https://sproutsocial.com/features/premium-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Listening",
+      "href": "https://sproutsocial.com/features/social-media-listening/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Influencer marketing",
+      "href": "https://sproutsocial.com/influencer-marketing/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Employee advocacy",
+      "href": "https://sproutsocial.com/features/employee-advocacy/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI and automation",
+      "href": "https://sproutsocial.com/ai/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "NewsWhip",
+      "href": "https://sproutsocial.com/newswhip/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Enterprise",
+      "href": "https://sproutsocial.com/enterprise/",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://sproutsocial.com/agencies/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Small and medium businesses",
+      "href": "https://sproutsocial.com/smb/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Professional services",
+      "href": "https://sproutsocial.com/premier-success/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social media management",
+      "href": "https://sproutsocial.com/social-media-management/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Customer care",
+      "href": "https://sproutsocial.com/social-customer-service/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social storefronts",
+      "href": "https://sproutsocial.com/social-commerce/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Social insights",
+      "href": "https://sproutsocial.com/social-media-insights/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Brand awareness",
+      "href": "https://sproutsocial.com/brand-awareness/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Team efficiency",
+      "href": "https://sproutsocial.com/team-efficiency/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Influencer strategy",
+      "href": "https://sproutsocial.com/influencer-marketing/features/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Trust and compliance",
+      "href": "https://sproutsocial.com/guardian/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Travel and Hospitality",
+      "href": "https://sproutsocial.com/travel-industry/",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Computer and Software",
+      "href": "https://sproutsocial.com/software-industry/",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Retail",
+      "href": "https://sproutsocial.com/retail-industry/",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Higher Education",
+      "href": "https://sproutsocial.com/higher-education-industry/",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Public Sector",
+      "href": "https://sproutsocial.com/government-industry/",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://sproutsocial.com/integrations/facebook/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "X",
+      "href": "https://sproutsocial.com/integrations/twitter/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://sproutsocial.com/integrations/instagram/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://sproutsocial.com/integrations/linkedin/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Threads",
+      "href": "https://sproutsocial.com/integrations/threads/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Pinterest",
+      "href": "https://sproutsocial.com/integrations/pinterest/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "TikTok",
+      "href": "https://sproutsocial.com/integrations/tiktok/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Salesforce",
+      "href": "https://sproutsocial.com/salesforce/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "All integrations",
+      "href": "https://sproutsocial.com/integrations/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Subscribe to our newsletter",
+      "href": "https://sproutsocial.com/newsletter/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "The Sprout Social Index™",
+      "href": "https://sproutsocial.com/insights/index/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social media ROI",
+      "href": "https://sproutsocial.com/roi/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sprout Blog",
+      "href": "https://sproutsocial.com/insights/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Community",
+      "href": "https://community.sproutsocial.com/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Resource center",
+      "href": "https://sproutsocial.com/insights/resources/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Sprout alternatives",
+      "href": "https://sproutsocial.com/insights/sprout-social-alternatives/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social media glossary",
+      "href": "https://sproutsocial.com/glossary/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Find Influencers",
+      "href": "https://sproutsocial.com/influencer-marketing/find-influencers/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Agency partner directory",
+      "href": "https://sproutsocial.com/partner-directory",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Partner Programs",
+      "href": "https://sproutsocial.com/partnership-program/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Brand assets",
+      "href": "https://seeds.sproutsocial.com/brand-assets/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Landscape Image Resizer",
+      "href": "https://sproutsocial.com/landscape/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Free Social Media Templates",
+      "href": "https://sproutsocial.com/templates/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "All Free Social Media Tools",
+      "href": "https://sproutsocial.com/free-tools/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social Media Scheduling",
+      "href": "https://sproutsocial.com/insights/social-media-scheduling-tools/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Crisis Communications",
+      "href": "https://sproutsocial.com/insights/crisis-communication/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Reputation Management",
+      "href": "https://sproutsocial.com/insights/reputation-management/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social Media Statistics",
+      "href": "https://sproutsocial.com/insights/social-media-statistics/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social Competitive Analysis",
+      "href": "https://sproutsocial.com/insights/competitive-analysis/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Employee Advocacy",
+      "href": "https://sproutsocial.com/insights/what-is-employee-advocacy/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social Media Reporting",
+      "href": "https://sproutsocial.com/insights/social-media-reporting/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social Media ROI",
+      "href": "https://sproutsocial.com/roi/social-media-roi/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social Media Management",
+      "href": "https://sproutsocial.com/insights/social-media-management/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social Media Marketing",
+      "href": "https://sproutsocial.com/insights/social-media-marketing-strategy/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Social Media Listening",
+      "href": "https://sproutsocial.com/insights/social-media-listening/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Business Intelligence",
+      "href": "https://sproutsocial.com/insights/business-intelligence/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social Media Analytics",
+      "href": "https://sproutsocial.com/insights/social-media-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "About Sprout",
+      "href": "https://sproutsocial.com/about/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Customers",
+      "href": "https://sproutsocial.com/customers/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sustainability",
+      "href": "https://sproutsocial.com/sustainability/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Security",
+      "href": "https://sproutsocial.com/security/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Trust Center",
+      "href": "https://sproutsocial.com/trust-center/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Help center",
+      "href": "https://support.sproutsocial.com/hc/en-us",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "FAQs",
+      "href": "https://sproutsocial.com/faq/",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "j.6sc.co",
+      "www.googletagmanager.com",
+      "cdn.bizible.com",
+      "munchkin.marketo.net",
+      "snap.licdn.com",
+      "connect.facebook.net",
+      "www.redditstatic.com",
+      "bat.bing.com",
+      "cdn.cookielaw.org",
+      "sproutsocial.com",
+      "assets.adobedtm.com",
+      "js.storylane.io",
+      "googleads.g.doubleclick.net",
+      "p.teads.tv"
+    ],
+    "signals": [
+      "Next.js",
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "AmazonS3",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://sproutsocial.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Sprout Social is the premium option: social management for professional teams, with AI and 'social intelligence' as the growth story.",
+        "keyPoints": [
+          "Homepage headline: 'Powerful tools for social media management', with 'Own every social media touchpoint'.",
+          "Audience pages: agencies, small and medium businesses, professional services, enterprise, travel and hospitality, retail, higher education, public sector.",
+          "AI teammate named Trellis is bundled into every plan."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A broad social suite: publishing, engagement, analytics, listening, influencer marketing, employee advocacy and social storefronts.",
+        "keyPoints": [
+          "Influencer page: AI-powered discovery, Brand Fit Scores, creator application pages.",
+          "AI page: 'Sprout delivers a 233% return on investment' and 'over a billion messages a day'.",
+          "Integrations include Bluesky, Facebook, Instagram, LinkedIn, TikTok and help desk, CRM and BI tools."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Per-seat plans starting at $199 per seat/month, with a 30-day trial, annual billing and no card, plus an Enterprise lane. Among the sites surveyed in this batch it is the highest entry price.",
+        "keyPoints": [
+          "Standard $199 per seat/month: 5 social profiles, consolidated inbox, keyword and location monitoring.",
+          "Professional $299 per seat/month: unlimited social profiles, message tagging. Advanced $399 per seat/month.",
+          "'Try Sprout free for 30 days'; 'No credit card required. Annual billing.'",
+          "Extra add-ons such as influencer marketing are priced separately."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Standard",
+              "$199 per seat/month",
+              "5 social profiles"
+            ],
+            [
+              "Professional",
+              "$299 per seat/month",
+              "Most popular; unlimited profiles"
+            ],
+            [
+              "Advanced",
+              "$399 per seat/month",
+              "Cross-functional teams"
+            ],
+            [
+              "Enterprise",
+              "Custom",
+              "Contact sales"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A three-rung ladder with 'Most popular' on the middle plan, a long free trial and add-ons in the same cards.",
+        "keyPoints": [
+          "The 30-day trial with no card is the main entry offer.",
+          "Badges on the pricing page: Most popular, NEW, Included, Free, ADD-ON.",
+          "Merchant tools: social storefronts and Instagram boosting listed in the nav and integrations."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "An integrations catalogue groups networks, messaging, listening, BI, help desk, CRM and review tools.",
+        "keyPoints": [
+          "Agency partner directory and partner programs are linked.",
+          "Built on Next.js and served from AmazonS3."
+        ],
+        "gaps": [
+          "No public API documentation was found in the surveyed nav."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The home page has an email box with 'Try free for 30 days' and the pricing page has 'Start your free trial' on each plan. None were clicked in this lite survey, so what they ask for was not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home lists plan and schedule, engage, analyze and discover as four jobs.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product pages describe features; tour is behind a button.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three plans with per-seat prices; Enterprise unpriced.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 5,
+      "evidence": "Eight product areas in the nav, from publishing to storefronts.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 2,
+      "evidence": "Integrations catalogue only; no API documentation found.",
+      "step": 4
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Percentage claims on the home and AI pages carry a source note on one of them.",
+      "step": 5
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "'Try free for 30 days' and 'Schedule a demo' are paired across pages.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Per-seat ladder with add-ons and an enterprise lane.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A premium-priced suite that uses a long, card-free trial to make the $199 entry price approachable, and AI to justify moving up.",
+    "pros": [
+      "A 30-day trial without a card removes risk at a high price.",
+      "Plans state profile limits and seat pricing clearly.",
+      "Industry pages let each buyer find their own sector."
+    ],
+    "cons": [
+      "Entry price is high against several tools in the same batch.",
+      "AI and influencer sections lean on percentage claims."
+    ],
+    "howItSells": "Sells depth and risk reduction to professional teams, then lets them try it free for 30 days.",
+    "copy": [
+      "Pair a long trial with a high price so the buyer tests value before paying.",
+      "Bundle the AI assistant into every plan instead of selling it separately."
+    ],
+    "avoid": [
+      "Relying on return-on-investment percentages without showing the method."
+    ],
+    "tactics": [
+      "authority",
+      "risk_reversal",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Signup form fields.",
+      "What happens at the end of the 30-day trial."
+    ],
+    "hypothesis": {
+      "statement": "Showing one named customer result beside the $199 price on the home page will raise trial starts.",
+      "metric": "Home-page visit to trial-start rate",
+      "guardrail": "Trial-to-paid conversion",
+      "decisionRule": "Ship if trial starts rise by the agreed margin over four weeks and conversion holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Sprout delivers a 233% return on investment",
+      "verdict": "plausible",
+      "step": 5,
+      "evidenceStep": null
+    },
+    {
+      "text": "Try Sprout free for 30 days",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}

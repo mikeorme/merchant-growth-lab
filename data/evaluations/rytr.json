@@ -1,0 +1,151 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Rytr, once an AI writing tool, is now a relationship assistant that remembers clients and commitments across email, chat and calendar. It aims at founders, sales and operators, not content writers.",
+        "keyPoints": [
+          "Homepage: 'Meet Rytr', with a promise to remember every client, conversation and commitment across Gmail, Outlook, Slack, the calendar and meeting notes.",
+          "Solutions listed: Founders ('A chief of staff for work and life'), Sales, Operators.",
+          "Comparison pages: Rytr vs Town, ChatGPT, Claude, Caddy, Instinct and Wabi."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Two products: Engage, the relationship workspace, and a browser extension that brings it into Gmail, LinkedIn and Slack.",
+        "keyPoints": [
+          "Engage: daily briefing, meeting preparation, follow-ups and commitments, relationship memory.",
+          "Human review: every suggested message waits for approval.",
+          "Integrations: Gmail, Outlook, Slack, Google Calendar, Google Meet, Granola and text messaging; HubSpot is shown but disabled."
+        ],
+        "table": {
+          "columns": ["Product", "What it does"],
+          "rows": [
+            ["Engage", "Joins context across sources and surfaces who needs you and what you promised"],
+            ["Browser extension", "Shows context and drafts replies inside Gmail, LinkedIn and Slack"]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three published tiers sized by connected sources, active relationships and monthly actions, with a yearly toggle.",
+        "keyPoints": [
+          "Free: 1 connected source, 25 active relationships, 25 Engage actions per month, 3 person research runs.",
+          "Personal: $19 /mo, 2 connected sources, 250 active relationships, 250 Engage actions per month.",
+          "Pro: $49 /mo, all connected sources, 1,000 active relationships, 2,000 Engage actions per month.",
+          "Yearly billing shows 'Save 20%'."
+        ],
+        "table": {
+          "columns": ["Plan", "Price", "Relationships", "Actions per month"],
+          "rows": [
+            ["Free", "Free forever", "25", "25"],
+            ["Personal", "$19 /mo", "250", "250"],
+            ["Pro", "$49 /mo", "1,000", "2,000"]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A free-forever entry plan, a 'MOST POPULAR' badge on the middle tier, and limits that rise at each step.",
+        "keyPoints": [
+          "The meters (sources, relationships, actions) are the upgrade levers.",
+          "The middle tier carries the 'MOST POPULAR' badge.",
+          "Integrations page is candid: 'HubSpot stays visible but disabled until it is ready.'"
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "An integrations catalogue is public; no developer documentation was found.",
+        "keyPoints": [
+          "Seven live integrations and one disabled.",
+          "A 'Security and trust' page is linked in the nav."
+        ],
+        "gaps": ["No API or developer docs in the surveyed nav."]
+      }
+    ]
+  },
+  "signupPath": "No signup step was captured. 'Start free' on the home page and 'Get Free', 'Get Personal' and 'Get Pro' on the pricing page were not clicked, so what they ask for was not seen.",
+  "signupEnd": "Not reached: account form, connection permissions.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job: be prepared for meetings, follow up on time, never let a relationship go quiet.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Illustrated product screens show briefings and drafts; no live use.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three tiers with prices and limits on one page.",
+      "step": 2
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup was not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Security page and an approval-first promise, but no named customers or counts on the pages read.",
+      "step": 1
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "One sentence names the sources and the three jobs.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Limits on sources, relationships and actions make each tier easy to compare.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A narrow, clearly priced assistant that sells control: it reads your work, drafts for you, and sends nothing without approval.",
+    "pros": [
+      "Prices and limits are on one short page.",
+      "Approval-first promise answers the main objection to AI that writes as you.",
+      "Honest labelling of an unfinished integration."
+    ],
+    "cons": [
+      "No customer names or outcome figures on the pages read.",
+      "Name shares history with an unrelated AI writing tool; a buyer searching for it may land with the wrong expectation."
+    ],
+    "howItSells": "Describes a day with the product, then shows three plans with clear limits and a free tier.",
+    "copy": [
+      "Make the limit that grows with value the upgrade lever.",
+      "State what the product will not do without approval."
+    ],
+    "avoid": [
+      "Leaving a disabled integration visible without a date."
+    ],
+    "tactics": ["risk_reversal", "commitment_ladder"],
+    "confidence": "low",
+    "unknowns": [
+      "Signup steps.",
+      "Proof from named customers."
+    ],
+    "hypothesis": {
+      "statement": "Adding one named customer outcome beside the pricing tiers will raise Free-to-Personal upgrades.",
+      "metric": "Free-to-paid conversion within 30 days",
+      "guardrail": "Free signups",
+      "decisionRule": "Ship if upgrades rise by the agreed margin over four weeks while free signups hold."
+    }
+  },
+  "claims": [
+    {
+      "text": "nothing goes out without your approval",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

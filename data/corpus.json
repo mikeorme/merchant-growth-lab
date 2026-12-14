@@ -2237,10 +2237,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 172,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.mutinyhq.com/"
+      "finalUrl": "https://www.mutinyhq.com/",
+      "blockedReason": "lite capture reached only 2 pages (home, pricing) after one retry; nav is JS-only"
     },
     {
       "id": "simplified",
@@ -2250,7 +2251,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 173,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://simplified.com/"
@@ -2263,10 +2264,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 174,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://writesonic.com/"
+      "finalUrl": "https://writesonic.com/",
+      "blockedReason": "lite capture reached only 4 pages"
     },
     {
       "id": "rytr",
@@ -2276,7 +2278,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 175,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://rytr.me/"
@@ -2289,7 +2291,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 176,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.hootsuite.com/"
@@ -2302,7 +2304,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 177,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://buffer.com/"
@@ -2315,7 +2317,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 178,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://later.com/"
@@ -2328,7 +2330,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 179,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://sproutsocial.com/"
@@ -2341,7 +2343,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 180,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.planoly.com/"
@@ -2354,7 +2356,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 181,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://metricool.com/"

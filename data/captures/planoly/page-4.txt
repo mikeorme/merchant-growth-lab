@@ -1,0 +1,93 @@
+URL: https://www.planoly.com/made-for/developers
+TITLE: Social media publishing for developers | Planoly
+DESCRIPTION: Add social publishing to your agent through the Planoly MCP: one endpoint, OAuth sign-in, and seven networks without a platform app review of your own.
+
+SKIP TO CONTENT
+Give your agent a publishing layer
+
+The Planoly MCP is one endpoint for publishing to Instagram, TikTok, Facebook, YouTube, Threads, Pinterest, and LinkedIn. Platform approvals, token refresh, and media checks are already handled.
+
+START 14-DAY FREE TRIAL
+One endpoint
+
+Connect Claude Code, the Gemini CLI, or your own MCP setup to a single HTTP endpoint.
+
+No app review
+
+Skip Meta’s app review, which can take two to four weeks, and the token refresh after it.
+
+OAuth, not passwords
+
+People sign in with Planoly through OAuth. Your agent never sees their password.
+
+Write and read
+
+Schedule posts, manage media, work the inbox, and read analytics from one connection.
+
+Claude Code and the Gemini CLI
+# Claude Code
+claude mcp add --transport http planoly https://mcp.planoly.com/mcp
+
+# Gemini CLI
+gemini mcp add planoly https://mcp.planoly.com/mcp --transport http
+Connect from your terminal
+
+Add the endpoint, then sign in with a Planoly account in the browser. In Claude Code, run /mcp and choose Authenticate.
+
+READ THE SETUP GUIDE
+Skip the platform plumbing
+
+Posting to Instagram yourself means a Business account, a linked Page, approved permissions, an app review that can take two to four weeks, and tokens that expire every 60 days. Planoly has cleared all of it, and checks every post against each network’s rules before it goes out.
+
+WHY THE MCP EXISTS
+A few of the tools
+list_workspaces
+list_channels
+create_post
+set_post_group_schedule
+list_media_library
+list_post_performance
+get_instagram_analytics
+create_post_report_share_link
+Tools for the whole workflow
+
+Your agent can draft and schedule posts across channels, work with the media library, read and reply in the inbox, manage Instagram automations, and pull analytics.
+
+SEE EVERY TOOL
+Send Creator Store events into your stack
+
+Creator Store connects to Zapier with an API key, so sign-ups and purchases can flow into Mailchimp, Google Sheets, ConvertKit, or thousands of other apps.
+
+CONNECT ZAPIER
+Read before you build
+How to Connect Planoly to Claude, ChatGPT, or Gemini: The Full Setup Guide
+
+Step-by-step setup for connecting Planoly's MCP connector to Claude, ChatGPT, Claude Code, and Gemini CLI, plus fixes for the setup errors business owners hit most often.
+
+Read the article
+Why "Just Call the Instagram API" Doesn't Work for AI Posting
+
+Calling the Instagram Graph API directly looks simple until you hit token refresh, container publishing, and per-account rate limits. Here's what a connector handles instead.
+
+Read the article
+How to Check an MCP Connector Isn't Injecting Instructions Into Your Agent
+
+A practical, no-hype checklist for reading an MCP connector's tool descriptions, diffing tools/list between versions, and spotting prompt injection before you trust a connector.
+
+Read the article
+Frequently Asked Questions
+WHAT’S THE ENDPOINT?
+↓
+DO I NEED MY OWN META APP REVIEW OR TOKEN REFRESH?
+↓
+IS THERE A REST API OR SDK?
+↓
+WHICH NETWORKS CAN IT PUBLISH TO?
+↓
+WHAT CAN’T AN AGENT DO?
+↓
+Build the agent. We’ll handle the posting.
+
+14 DAYS FREE ON EVERY PLAN
+
+START 14-DAY FREE TRIAL

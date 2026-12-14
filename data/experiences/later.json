@@ -1,0 +1,1106 @@
+{
+  "id": "later",
+  "name": "Later",
+  "category": "social-media-management",
+  "url": "https://later.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-14",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://later.com/",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "email",
+        "label": "* Email Address"
+      },
+      {
+        "type": "text",
+        "label": "bot-field"
+      },
+      {
+        "type": "text",
+        "label": "* First Name:"
+      },
+      {
+        "type": "text",
+        "label": "* Last Name:"
+      },
+      {
+        "type": "tel",
+        "label": "* Phone Number"
+      },
+      {
+        "type": "text",
+        "label": "* Company Name:"
+      },
+      {
+        "type": "email",
+        "label": "* Email Address"
+      },
+      {
+        "type": "text",
+        "label": "bot-field"
+      }
+    ],
+    "alternatives": [],
+    "submit": [
+      "Start your campaign"
+    ],
+    "consent": [
+      "© 2026 Later.All rights reserved. Terms Privacy policy",
+      "© 2026 Later.All rights reserved. Terms Privacy policy",
+      "By entering your email, you're opting in to receive updates from Later. Our Terms of Service and Privacy Policy have all the details."
+    ],
+    "pageHeightPx": 13752,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Later: Influencer Marketing and Social Media Management",
+      "url": "https://later.com/",
+      "screenshot": "shots/later/step-1.webp",
+      "textFile": "data/captures/later/page-1.txt",
+      "elapsedMs": 9960,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Unforgettable campaigns start with insight.",
+        "h2: Trusted by industry leaders",
+        "h2: Go big. We've got you.",
+        "h2: Full-service programs",
+        "h2: Earn as a creator",
+        "h2: Influencer marketing software",
+        "h2: Social media management",
+        "h2: The only influencer marketing platform powered by real campaign creator social intelligence.",
+        "h2: The hype is real.",
+        "h2: Other brands are guessing. You don’t have to.",
+        "h2: You don’t need more creators. You need the right ones.",
+        "h2: The team behind your best campaigns.",
+        "h2: OUR WORK",
+        "h2: The latest from Later.",
+        "h3: Join our upcoming live expert session Made You Look episode 3: The Creator AEO Blueprint",
+        "h3: Twenty 2026 Creator Economy Predictions",
+        "h3: The Strategic Turning Point: 2025 State of Influencer Marketing",
+        "h2: When you get it right, it's impossible to ignore."
+      ],
+      "ctas": [
+        "Start your campaign",
+        "Learn more",
+        "Book a strategy call",
+        "Start free trial"
+      ],
+      "prices": [
+        "l posts. 1B+ Link in Bio transactions tracked. $2B+ in verified influencer- driven purchases. Oth",
+        "over 1 billion linkinbio transactions tracked and $2 billion in verified influencer-driven purchases.",
+        "nfluencer & PR 1.4M Total campaign impressions 7.5% Average engagement rate At El Pollo Loco, we as",
+        "& Experience 46.7M Total campaign impressions 2.2% Avg. Engagement rate The support from Later was",
+        "of Paid Media 39.7M Total campaign impressions $1.2 M In Earned Media Value For the first time ever",
+        "rketing Manager 1.2M Total organic impressions 19% Purchase rate We didn’t just want to show up—we"
+      ],
+      "description": "Influencer marketing built for creators and trusted by brands. Run campaigns, manage social media, and track performance with AI-powered insights.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Super X sans Display",
+            "body": "Inter Tight",
+            "distinct": [
+              "Inter Tight",
+              "Super X sans Display",
+              "Helvetica"
+            ]
+          },
+          "h1Px": 80,
+          "bodyPx": 15,
+          "bodyLineHeight": "17.5px",
+          "backgrounds": [
+            "#f8f2ea",
+            "#fefcfb",
+            "#000000",
+            "#fe3f00"
+          ],
+          "accents": [
+            "#fe3f00"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "0px",
+          "buttonHeightPx": 55,
+          "images": 79,
+          "videos": 15,
+          "svgs": 187,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 13752,
+          "domNodes": 2375,
+          "domContentLoadedMs": 388,
+          "loadMs": 2126
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial"
+          ],
+          "links": 59
+        }
+      },
+      "mobileScreenshot": "shots/later/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Later Pricing Plans for Brands, Agencies & Social Media Managers",
+      "url": "https://later.com/pricing/",
+      "screenshot": "shots/later/step-2.webp",
+      "textFile": "data/captures/later/page-2.txt",
+      "elapsedMs": 16167,
+      "clicks": 0,
+      "via": "nav: PricingCompare plans + features",
+      "headings": [
+        "h1: Manage your entire social media strategy. Free for 14 days.",
+        "h2: Starter",
+        "h2: Growth",
+        "h2: Scale",
+        "h2: Compare our plans and features",
+        "h2: Frequently Asked Questions",
+        "h3: What is a Social Set?",
+        "h3: What is an Access Group?",
+        "h3: Can I auto publish posts?",
+        "h3: How does post count work?",
+        "h3: What kind of analytics do I get with my plan?",
+        "h3: What is Later’s future insights feature?",
+        "h3: What is Later’s competitive benchmarking feature?",
+        "h3: What is Link in Bio by Later?",
+        "h3: How many users come with a plan, and what can I do with multiple users?",
+        "h3: How do the annual plans work?",
+        "h3: Do you have any non-profit pricing?",
+        "h2: Find your perfect Later plan today"
+      ],
+      "ctas": [
+        "Start 14-day free trial",
+        "Start free trial",
+        "Start 14-Day Free Trial",
+        "Book a strategy call"
+      ],
+      "prices": [
+        "days. Bill Monthly Bill Yearly 3 months free | 25% off Starter For casual scheduling $ 18.75 USD/",
+        "s free | 25% off Starter For casual scheduling $ 18.75 USD/month* Billed yearly 3 months free | 25% off",
+        "$ 18.75 USD/month* Billed yearly 3 months free | 25% off Start 14-day free trial 1 social set (8 prof",
+        "oration, and faster approvals that lift outcomes $ 37.50 USD/month* Billed yearly 3 months free | 25% off",
+        "$ 37.50 USD/month* Billed yearly 3 months free | 25% off Start 14-day free trial 2 social sets (16 pr",
+        "n Custom roles and permissions Extra Social Sets ($11.25 USD/month each) Extra users ($3.75 USD/month each",
+        "Social Sets ($11.25 USD/month each) Extra users ($3.75 USD/month each) Extra AI credits ($3.75 USD/month",
+        "ra users ($3.75 USD/month each) Extra AI credits ($3.75 USD/month for 100 credits/month) Scale For Enter",
+        "evel analytics — without the enterprise contract $ 82.50 USD/month* Billed yearly 3 months free | 25% off",
+        "$ 82.50 USD/month* Billed yearly 3 months free | 25% off Start 14-day free trial 6 social sets (48 pr",
+        "p to 2 years) Priority support Extra Social Sets ($11.25 USD/month each) Extra users ($3.75 USD/month each",
+        "ra users ($3.75 USD/month each) Extra AI credits ($3.75 USD/month for 100 credits/month) Hide all feature"
+      ],
+      "description": "Find a Later subscription that meets all your social media marketing needs, from personal posting to client management. Start your 14-day free trial!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Super X sans Display",
+            "body": "Inter Tight",
+            "distinct": [
+              "Inter Tight",
+              "Super X sans Display",
+              "Helvetica"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.5px",
+          "backgrounds": [
+            "#f8f2ea",
+            "#fefefd",
+            "#fefcfb",
+            "#5124c1"
+          ],
+          "accents": [
+            "#fe3f00"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "0px",
+          "buttonHeightPx": 51,
+          "images": 35,
+          "videos": 0,
+          "svgs": 443,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5571,
+          "domNodes": 4141,
+          "domContentLoadedMs": 260,
+          "loadMs": 600
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 0,
+          "badges": [
+            "New",
+            "Most popular"
+          ],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [
+            "3 months free | 25% off",
+            "3 months free | 25% off",
+            "Start 14-day free trial",
+            "3 months free | 25% off",
+            "Start 14-day free trial",
+            "3 months free | 25% off"
+          ],
+          "links": 49
+        }
+      },
+      "mobileScreenshot": "shots/later/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Full-Service Influencer Marketing Campaigns | Later",
+      "url": "https://later.com/influencer-marketing-services/",
+      "screenshot": "shots/later/step-3.webp",
+      "textFile": "data/captures/later/page-3.txt",
+      "elapsedMs": 25230,
+      "clicks": 0,
+      "via": "nav: For enterprise brands",
+      "headings": [
+        "h1: Influencer programs that do more than look good.",
+        "h2: The work hits different when it's done right.",
+        "h3: Work with creators who perform",
+        "h3: Clarity at every step",
+        "h3: Turn data into doing",
+        "h2: From idea to outcome.",
+        "h3: Campaign strategy",
+        "h3: Creator selection",
+        "h3: Content and scale",
+        "h3: Reporting and ROI",
+        "h2: The impact of having the right team.",
+        "h3: more content per campaign",
+        "h3: more creators per campaign",
+        "h3: lower spend per creator",
+        "h2: Straight from the feed.",
+        "h2: Resources for better campaigns.",
+        "h3: The Strategic Turning Point: 2025 State of Influencer Marketing",
+        "h2: Fearless creative. Smart execution."
+      ],
+      "ctas": [
+        "Book a strategy call",
+        "Start free trial"
+      ],
+      "prices": [
+        "h our experts, the results speak for themselves. 89% more content per campaign 70% more creators pe",
+        "for themselves. 89% more content per campaign 70% more creators per campaign 39% lower spend per",
+        "nt per campaign 70% more creators per campaign 39% lower spend per creator Source: Internal Later",
+        "& Experience 46.7M Total campaign impressions 2.2% Average engagement rate The Later team made sur"
+      ],
+      "description": "Full-service influencer marketing campaigns planned, produced, and managed by experts. Drive measurable results with less guesswork.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Super X sans Display",
+            "body": "Inter Tight",
+            "distinct": [
+              "Inter Tight",
+              "Super X sans Display",
+              "Helvetica"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 15,
+          "bodyLineHeight": "17.5px",
+          "backgrounds": [
+            "#000000",
+            "#f8f2ea",
+            "#fefcfb",
+            "#ffffff"
+          ],
+          "accents": [
+            "#fe3f00",
+            "#5124c1"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "0px",
+          "buttonHeightPx": 45,
+          "images": 75,
+          "videos": 11,
+          "svgs": 143,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8965,
+          "domNodes": 1914,
+          "domContentLoadedMs": 236,
+          "loadMs": 853
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial"
+          ],
+          "links": 50
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Later Partner Programs & Integrations | Partner With Us",
+      "url": "https://later.com/partners/",
+      "screenshot": "shots/later/step-4.webp",
+      "textFile": "data/captures/later/page-4.txt",
+      "elapsedMs": 30494,
+      "clicks": 0,
+      "via": "nav: Integrations",
+      "headings": [
+        "h2: LATER PARTNER PORTAL",
+        "h1: Join the Later partner program",
+        "h2: HOW IT WORKS",
+        "h2: BECOME A PARTNER",
+        "h3: Social Media Platforms",
+        "h3: Referral & Reseller",
+        "h3: Technology Integration Partners",
+        "h3: Agency Holding Companies",
+        "h3: Creators, Influencers, & Affiliates",
+        "h3: Non-Profit Program Application",
+        "h2: Integrations",
+        "h3: Social media platform partner integrations",
+        "h3: Product partner integrations",
+        "h2: PARTNERING WITH LATER",
+        "h3: Who is the ideal Later partner?",
+        "h3: What does being a Later partner entail?",
+        "h3: How much does it cost to become a Later partner?",
+        "h3: Do you have an affiliate program?",
+        "h2: Interested in becoming a Later partner?"
+      ],
+      "ctas": [
+        "Book a strategy call",
+        "Start free trial"
+      ],
+      "prices": [],
+      "description": "We’re building the future of social. Choose the partner program that works best for you and enjoy the benefits of working with Later.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Super X sans Display",
+            "body": "Inter Tight",
+            "distinct": [
+              "Inter Tight",
+              "Super X sans Display",
+              "Helvetica"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.5px",
+          "backgrounds": [
+            "#000000",
+            "#5124c1",
+            "#fefcfb",
+            "#ffffff"
+          ],
+          "accents": [
+            "#fe3f00",
+            "#5124c1"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "0px",
+          "buttonHeightPx": 45,
+          "images": 59,
+          "videos": 0,
+          "svgs": 131,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6104,
+          "domNodes": 2001,
+          "domContentLoadedMs": 125,
+          "loadMs": 617
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "We offer meaningful discounts on Later plans for qualifying non-profit organizations.",
+            "Start free trial"
+          ],
+          "links": 54
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Social Media Analytics & Reporting Tools | Later",
+      "url": "https://later.com/social-media-analytics/",
+      "screenshot": "shots/later/step-5.webp",
+      "textFile": "data/captures/later/page-5.txt",
+      "elapsedMs": 36048,
+      "clicks": 0,
+      "via": "nav: AnalyticsSee performance insights",
+      "headings": [
+        "h1: Social media analytics that show what's working.",
+        "h2: Get a clearer picture of your performance",
+        "h3: Start with the metrics that matter",
+        "h3: Build the dashboard you need",
+        "h3: Connect posts to campaigns",
+        "h2: Ready for clearer insights?",
+        "h2: Explore all of our social media tools",
+        "h3: AI capabilities",
+        "h3: Approvals",
+        "h3: Competitive benchmarking",
+        "h3: Social inbox",
+        "h3: Social Workflow",
+        "h3: Scheduling",
+        "h2: Frequently asked questions.",
+        "h3: What's the difference between Analytics and Custom Analytics?",
+        "h3: Do I need a certain number of followers to see Instagram analytics?",
+        "h3: What is campaign tagging?",
+        "h3: What is a social media analytics dashboard?",
+        "h3: Are Later's social media analytics tools free?"
+      ],
+      "ctas": [
+        "Explore all our tools:",
+        "Start free trial",
+        "Start tracking",
+        "Start tagging",
+        "Explore the workflow",
+        "Explore AI tools",
+        "Explore approval",
+        "Explore benchmarking",
+        "Explore Social Inbox",
+        "Explore social workflow",
+        "Explore scheduling",
+        "Book a strategy call"
+      ],
+      "prices": [],
+      "description": "Track reach, engagement, and growth across every platform. Build custom dashboards and prove what's working with Later's social media analytics.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Super X sans Display",
+            "body": "Inter Tight",
+            "distinct": [
+              "Inter Tight",
+              "Super X sans Display"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 18,
+          "bodyLineHeight": "17.5px",
+          "backgrounds": [
+            "#f8f2ea",
+            "#000000",
+            "#fefcfb",
+            "#ffffff"
+          ],
+          "accents": [
+            "#fe3f00",
+            "#5124c1"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "0px",
+          "buttonHeightPx": 55,
+          "images": 28,
+          "videos": 2,
+          "svgs": 158,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5942,
+          "domNodes": 1877,
+          "domContentLoadedMs": 344,
+          "loadMs": 1149
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial",
+            "Free 14-day free trial. No credit card required.",
+            "Start free trial",
+            "Start free trial"
+          ],
+          "links": 68
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Later: Influencer Marketing and Social Media Management",
+      "url": "https://later.com/",
+      "screenshot": "shots/later/step-6.webp",
+      "textFile": "data/captures/later/page-6.txt",
+      "elapsedMs": 11437,
+      "clicks": 1,
+      "via": "click: \"Start your campaign\"",
+      "headings": [
+        "h1: Unforgettable campaigns start with insight.",
+        "h2: Trusted by industry leaders",
+        "h2: Go big. We've got you.",
+        "h2: Full-service programs",
+        "h2: Earn as a creator",
+        "h2: Influencer marketing software",
+        "h2: Social media management",
+        "h2: The only influencer marketing platform powered by real campaign creator social intelligence.",
+        "h2: The hype is real.",
+        "h2: Other brands are guessing. You don’t have to.",
+        "h2: You don’t need more creators. You need the right ones.",
+        "h2: The team behind your best campaigns.",
+        "h2: OUR WORK",
+        "h2: The latest from Later.",
+        "h3: Join our upcoming live expert session Made You Look episode 3: The Creator AEO Blueprint",
+        "h3: Twenty 2026 Creator Economy Predictions",
+        "h3: The Strategic Turning Point: 2025 State of Influencer Marketing",
+        "h2: When you get it right, it's impossible to ignore.",
+        "h2: Build your next influencer campaign on real insight."
+      ],
+      "ctas": [
+        "Start your campaign",
+        "Learn more",
+        "Book a strategy call",
+        "Start free trial"
+      ],
+      "prices": [
+        "l posts. 1B+ Link in Bio transactions tracked. $2B+ in verified influencer- driven purchases. Oth",
+        "over 1 billion linkinbio transactions tracked and $2 billion in verified influencer-driven purchases.",
+        "nfluencer & PR 1.4M Total campaign impressions 7.5% Average engagement rate At El Pollo Loco, we as",
+        "& Experience 46.7M Total campaign impressions 2.2% Avg. Engagement rate The support from Later was",
+        "of Paid Media 39.7M Total campaign impressions $1.2 M In Earned Media Value For the first time ever",
+        "rketing Manager 1.2M Total organic impressions 19% Purchase rate We didn’t just want to show up—we"
+      ],
+      "description": "Influencer marketing built for creators and trusted by brands. Run campaigns, manage social media, and track performance with AI-powered insights.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Super X sans Display",
+            "body": "Inter Tight",
+            "distinct": [
+              "Inter Tight",
+              "Super X sans Display",
+              "Helvetica"
+            ]
+          },
+          "h1Px": 80,
+          "bodyPx": 15,
+          "bodyLineHeight": "17.5px",
+          "backgrounds": [
+            "#f8f2ea",
+            "#fefcfb",
+            "#000000",
+            "#fe3f00"
+          ],
+          "accents": [
+            "#fe3f00",
+            "#5124c1"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "0px",
+          "buttonHeightPx": 55,
+          "images": 83,
+          "videos": 15,
+          "svgs": 187,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 13752,
+          "domNodes": 2389,
+          "domContentLoadedMs": 118,
+          "loadMs": 1151
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial"
+          ],
+          "links": 61
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "email",
+            "label": "* Email Address"
+          },
+          {
+            "type": "text",
+            "label": "bot-field"
+          },
+          {
+            "type": "text",
+            "label": "* First Name:"
+          },
+          {
+            "type": "text",
+            "label": "* Last Name:"
+          },
+          {
+            "type": "tel",
+            "label": "* Phone Number"
+          },
+          {
+            "type": "text",
+            "label": "* Company Name:"
+          },
+          {
+            "type": "email",
+            "label": "* Email Address"
+          },
+          {
+            "type": "text",
+            "label": "bot-field"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "Start your campaign"
+        ],
+        "consent": [
+          "© 2026 Later.All rights reserved. Terms Privacy policy",
+          "© 2026 Later.All rights reserved. Terms Privacy policy",
+          "By entering your email, you're opting in to receive updates from Later. Our Terms of Service and Privacy Policy have all the details."
+        ],
+        "pageHeightPx": 13752,
+        "passwordAsked": false
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "For enterprise brands",
+      "href": "https://later.com/influencer-marketing-services/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Creator AEOGet cited in AI search",
+      "href": "https://later.com/creator-aeo/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Our workRead case studies",
+      "href": "https://later.com/case-studies/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "ReportState of Influencer Marketing 2027",
+      "href": "https://later.com/resources/report/state-of-influencer/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "For creators",
+      "href": "https://later.com/creator/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Affiliate linkingShare links + earn commissions",
+      "href": "https://later.com/creator-affiliate-platform/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Resource hubCreator Academy by Later",
+      "href": "https://later.com/creator-academy-by-later/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "For social media managers",
+      "href": "https://later.com/social-media-management-tools/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "PricingCompare plans + features",
+      "href": "https://later.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "AnalyticsSee performance insights",
+      "href": "https://later.com/social-media-analytics/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Social inboxManage comments + DMs together",
+      "href": "https://later.com/social-media-inbox/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Resources",
+      "href": "https://later.com/resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "EventsLet's meet up IRL",
+      "href": "https://later.com/events/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "BlogExpert tips and insights",
+      "href": "https://later.com/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Expert SessionsWatch live and on-demand",
+      "href": "https://later.com/resources/expert-sessions/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Help CenterFind answers fast",
+      "href": "https://help.later.com/hc/en-us/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Influencer marketing platform",
+      "href": "https://later.com/influencer-marketing-platform/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI creator matching",
+      "href": "https://later.com/ai-creator-matching/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Our creator network",
+      "href": "https://later.com/influencer-network/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social media scheduler",
+      "href": "https://later.com/social-media-scheduler/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI social media tools",
+      "href": "https://later.com/social-media-ai-tools/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Approvals and collaboration",
+      "href": "https://later.com/social-media-approval-workflow/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Competitive benchmarking",
+      "href": "https://later.com/social-media-competitor-analysis/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://later.com/partners/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Insights and Trends",
+      "href": "https://later.com/influencer-marketing-insights/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Guides + templates",
+      "href": "https://later.com/resources/guide/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://help.later.com/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "About Later",
+      "href": "https://later.com/about/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Press + media",
+      "href": "https://later.com/newsroom/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Trust Center",
+      "href": "https://trust.later.com/",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": "Gatsby 5.16.1",
+    "scriptHosts": [
+      "ws-assets.zoominfo.com",
+      "munchkin.marketo.net",
+      "snap.licdn.com",
+      "analytics.tiktok.com",
+      "js.hubspot.com",
+      "js.hs-analytics.net",
+      "js.hs-banner.com",
+      "js.hsadspixel.net",
+      "scripts.clarity.ms",
+      "cdn.segment.com",
+      "s.pinimg.com",
+      "www.googletagmanager.com",
+      "bzrcdn.openai.com",
+      "tags.srv.stackadapt.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer",
+      "Segment analytics"
+    ],
+    "server": "Netlify",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://later.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Later's home page now sells influencer marketing, with full-service programs, software and a creator side. Its social scheduler, which many visitors know it for, is sold from the pricing and nav pages.",
+        "keyPoints": [
+          "Homepage headline: 'Unforgettable campaigns start with insight.'",
+          "Sub-line: 'Influencer marketing built for creators, trusted by brands, and designed for results.'",
+          "Nav splits by audience: enterprise brands, creators, social media managers."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Two businesses under one name: managed and software-led influencer programs, and a self-serve social media suite.",
+        "keyPoints": [
+          "Influencer: full-service programs ('We strategize, produce, and manage campaigns end to end'), creator matching, a creator network, affiliate linking.",
+          "Social: scheduler, analytics, social inbox, link in bio, competitive benchmarking, AI tools.",
+          "A partner program covers platforms, referral and reseller, technology integration and agency holding companies."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Influencer marketing services",
+              "Strategy, creator selection, content and reporting handled by Later"
+            ],
+            [
+              "Social scheduler",
+              "Plans and publishes posts across profiles"
+            ],
+            [
+              "Analytics",
+              "Reach, engagement and follower growth; custom dashboards on Scale"
+            ],
+            [
+              "Link in Bio",
+              "Tracks link-in-bio transactions"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three published social plans with an annual discount, a 14-day free trial and per-unit add-ons. Influencer services are priced through sales.",
+        "keyPoints": [
+          "Starter: $18.75 USD/month billed yearly. 1 social set (8 profiles total), 1 user, schedule up to 30 posts per profile.",
+          "Growth: $37.50 USD/month billed yearly, badged 'Most popular'.",
+          "Scale: $82.50 USD/month billed yearly, with custom analytics and up to 2 years of history.",
+          "Extra Social Sets ($11.25 USD/month each) and extra users ($3.75 USD/month each) on Growth and Scale."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price per month, billed yearly",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Starter",
+              "$18.75 USD",
+              "For casual scheduling"
+            ],
+            [
+              "Growth",
+              "$37.50 USD",
+              "Most popular"
+            ],
+            [
+              "Scale",
+              "$82.50 USD",
+              "Custom analytics"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Pricing leans on an annual-billing promotion and a 'Most popular' middle plan, with add-ons for extra sets and users.",
+        "keyPoints": [
+          "Banner: '3 months free | 25% off' on yearly billing.",
+          "Starter blocks extra Social Sets, users and AI credits, so growth forces an upgrade.",
+          "Merchant tools: Link in Bio with purchase tracking and affiliate linking."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A partner portal and integrations; no public API page was found in the surveyed nav.",
+        "keyPoints": [
+          "Technology partners named include Adobe, Bazaarvoice and Canva.",
+          "Built on Gatsby and Netlify."
+        ],
+        "gaps": [
+          "No developer documentation found."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Scale stats from link-in-bio and influencer campaigns carry the story.",
+        "keyPoints": [
+          "'1B+ Link in Bio transactions tracked' and '$2B+ in verified influencer-driven purchases'.",
+          "A Trust Center is linked."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The home page button 'Start your campaign' did not open a form: the captured page after the click is the home page again. The pricing page offers 'Start 14-day free trial' on each plan; it was not clicked. No account form was reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 3,
+      "evidence": "Home names campaigns and creators; the scheduling job sits elsewhere.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Analytics page and pricing table list features; no tool shown running.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three plans and add-on prices published; influencer services have no price.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Influencer services, scheduler, analytics, inbox, link in bio and benchmarking.",
+      "step": 1
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup was not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named case figures and platform partners, but the stats carry no sources.",
+      "step": 1
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "Home sells one thing to enterprise brands; a small business looking for a scheduler has to find the pricing page.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Three plans with per-unit add-ons and a free trial, beside a sales-led services lane.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A scheduling brand that has moved its front door to influencer marketing, while the self-serve scheduler keeps a clear three-plan price ladder underneath.",
+    "pros": [
+      "Plans, add-ons and annual discount are stated plainly.",
+      "Case figures name the customer and metric."
+    ],
+    "cons": [
+      "The home page speaks to enterprise brands; self-serve buyers have to look for pricing.",
+      "Main home button looped back to the home page in capture."
+    ],
+    "howItSells": "Leads with campaigns and creators for large brands, and keeps a self-serve trial for small teams in the nav and pricing page.",
+    "copy": [
+      "Keep a self-serve plan ladder visible while moving the headline upmarket.",
+      "Use add-on prices to make the next step up obvious."
+    ],
+    "avoid": [
+      "A single primary button that does not visibly lead anywhere."
+    ],
+    "tactics": [
+      "social_proof",
+      "anchoring"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Where 'Start your campaign' leads.",
+      "Influencer service pricing."
+    ],
+    "hypothesis": {
+      "statement": "Adding a 'Social media scheduler' button to the home page hero will raise trial starts from small teams.",
+      "metric": "Home-page visit to trial-start rate",
+      "guardrail": "Influencer lead requests",
+      "decisionRule": "Ship if trial starts rise by the agreed margin over four weeks while lead requests hold."
+    }
+  },
+  "claims": [
+    {
+      "text": "Influencer marketing built for creators, trusted by brands, and designed for results.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "The only influencer marketing platform powered by real campaign creator social intelligence.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

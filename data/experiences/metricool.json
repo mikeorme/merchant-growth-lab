@@ -1,0 +1,1122 @@
+{
+  "id": "metricool",
+  "name": "Metricool",
+  "category": "social-media-management",
+  "url": "https://metricool.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-14",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Sign up here"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "METRICOOL ▷ Social Media Management Tool",
+      "url": "https://metricool.com/",
+      "screenshot": "shots/metricool/step-1.webp",
+      "textFile": "data/captures/metricool/page-1.txt",
+      "elapsedMs": 6358,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Plan, measure, and manage it all in one tool that saves time and gives you full control over your social media.",
+        "h2: Every week, thousands of Social Media Managers get 12 hours of their life back",
+        "h2: By trading the chaos of endless tabs and windows for a clean, organized workspace",
+        "h2: Plan smarter",
+        "h2: Automate the boring stuff",
+        "h2: Analyze with clear data",
+        "h2: “A social media manager’s best friend for 3 years already” (Linda. L.)",
+        "h2: Recognized on G2 by the social media professionals that use Metricool every day",
+        "h2: A management tool as human as you are",
+        "h3: Planner, assistant, and calendar",
+        "h3: Analytics (without the headache)",
+        "h3: Reporting (for when the data doesn’t speak for itself)",
+        "h3: Inbox (that lets you breathe)",
+        "h2: Flows turns interactions on your content into customers",
+        "h3: Smartlinks (to turn likes into customers)",
+        "h3: Unified Ads Campaigns",
+        "h2: Everything you need in one dashboard",
+        "h3: Less chaos, more control. Metricool brings together everything you need to manage your social media without wasting time.",
+        "h2: Your social media partner, always by your side"
+      ],
+      "ctas": [
+        "Sign up here",
+        "Create your free account",
+        "Explore the Planner",
+        "Explore Analytics",
+        "Explore Reporting",
+        "Explore the Inbox",
+        "Explore Flows",
+        "Explore Smartlinks",
+        "Explore Ads",
+        "Get started with your FREE account",
+        "Schedule Facebook posts",
+        "Free social media tools",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Save time scheduling, analyzing, and managing your social media and ad content. Create your FREE account and grow your business presence.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Plus Jakarta Sans",
+            "body": "Plus Jakarta Sans",
+            "distinct": [
+              "Plus Jakarta Sans"
+            ]
+          },
+          "h1Px": 24,
+          "bodyPx": 16,
+          "bodyLineHeight": "20.8px",
+          "backgrounds": [
+            "#2d1a29",
+            "#d5f0fe",
+            "#e5eded",
+            "#f87fdd"
+          ],
+          "accents": [
+            "#2d1a29",
+            "#e7ff56"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "16px",
+          "buttonHeightPx": 48,
+          "images": 161,
+          "videos": 0,
+          "svgs": 29,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10285,
+          "domNodes": 2713,
+          "domContentLoadedMs": 960,
+          "loadMs": 1640
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 87
+        }
+      },
+      "mobileScreenshot": "shots/metricool/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Metricool Pricing ▷ Find The Best Plan",
+      "url": "https://metricool.com/pricing/",
+      "screenshot": "shots/metricool/step-2.webp",
+      "textFile": "data/captures/metricool/page-2.txt",
+      "elapsedMs": 13060,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Plans designed to give you peace of mind",
+        "h2: Start for free, scale up as your networks grow, and never pay a penny more than you need to.",
+        "h2: Products",
+        "h3: Social Media",
+        "h3: Planner",
+        "h3: Analytics",
+        "h3: Reporting",
+        "h3: Flows",
+        "h3: Inbox",
+        "h3: Smartlinks",
+        "h3: Team and integrations",
+        "h3: Add-ons",
+        "h3: Hashtag Tracker"
+      ],
+      "ctas": [
+        "Sign up here",
+        "Start now",
+        "Sign up now",
+        "Contact us",
+        "Available from Starter plans",
+        "Start for free",
+        "Sign-up to Starter",
+        "Start-up here",
+        "Contact",
+        "Schedule Facebook posts",
+        "Free social media tools"
+      ],
+      "prices": [
+        "a penny more than you need to. Annual (save up to 24%) Monthly Add-ons USD Free $0/month Start now",
+        "nnual (save up to 24%) Monthly Add-ons USD Free $0/month Start now Manage 1 brand Manage all your brand",
+        "ial media assistant Metricool MCP Starter From $20/month Sign up now Includes everything in the FREE pla",
+        "Canva integration Tag system Up to 5 brands for $20/month Up to 10 brands for $36/month Advanced From $5",
+        "Up to 5 brands for $20/month Up to 10 brands for $36/month Advanced From $53/month Sign up now Includes",
+        "th Up to 10 brands for $36/month Advanced From $53/month Sign up now Includes everything in FREE and STA",
+        "Metricool API (Zapier, Make) Up to 15 brands for $53/month Up to 25 brands for $85/month Manage up to 50 b",
+        "p to 15 brands for $53/month Up to 25 brands for $85/month Manage up to 50 brands for $159/month Custom L",
+        "brands for $85/month Manage up to 50 brands for $159/month Custom Let’s talk! Contact us Includes everyt",
+        "manager Custom AI assistant credits USD Free $0/month Start now Manage 1 brand Manage all your brand",
+        "ial media assistant Metricool MCP Starter From $25/month Sign up now Includes everything in the FREE pla",
+        "Canva integration Tag system Up to 5 brands for $25/month Up to 10 brands for $45/month Advanced From $6",
+        "Up to 5 brands for $25/month Up to 10 brands for $45/month Advanced From $67/month Sign up now Includes",
+        "th Up to 10 brands for $45/month Advanced From $67/month Sign up now Includes everything in FREE and STA",
+        "Metricool API (Zapier, Make) Up to 15 brands for $67/month Up to 25 brands for $107/month Manage up to 50",
+        "p to 15 brands for $67/month Up to 25 brands for $107/month Manage up to 50 brands for $210/month Custom L",
+        "brands for $107/month Manage up to 50 brands for $210/month Custom Let’s talk! Contact us Includes everyt",
+        "ger Custom AI assistant credits USD Twitter/X $12/month per connected account Available from Starter pl",
+        "ns to a single account. Advanced Analytics From $12/month Available from Starter plans Access to Metricoo",
+        "tics with 30 days of historical data Flows From $12/month 2,500 executions Available from Starter plans",
+        "interaction to conversion Turn comments into DMs $12/€10 for 2,500 monthly executions* $12/€10 for 2,5",
+        "raction to conversion Turn comments into DMs $12/€10 for 2,500 monthly executions* $12/€10 for 2,500 m",
+        "ts into DMs $12/€10 for 2,500 monthly executions* $12/€10 for 2,500 monthly executions* $12/€10 for 2,5",
+        "nto DMs $12/€10 for 2,500 monthly executions* $12/€10 for 2,500 monthly executions* $12/€10 for 2,500 m",
+        "executions* $12/€10 for 2,500 monthly executions* $12/€10 for 2,500 monthly executions* Reply to DMs wi"
+      ],
+      "description": "Social media management for individuals, agencies, or organizations. Find the best price & plan and start using Metricool today.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Plus Jakarta Sans",
+            "body": "Plus Jakarta Sans",
+            "distinct": [
+              "Plus Jakarta Sans"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 14,
+          "bodyLineHeight": "20.8px",
+          "backgrounds": [
+            "#f5f5f5",
+            "#ffffff",
+            "#d5f0fe",
+            "#2d1a29"
+          ],
+          "accents": [
+            "#2d1a29"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "16px",
+          "buttonHeightPx": 48,
+          "images": 685,
+          "videos": 0,
+          "svgs": 22,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 20416,
+          "domNodes": 4840,
+          "domContentLoadedMs": 265,
+          "loadMs": 462
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 10,
+          "badges": [
+            "Free",
+            "Add-on"
+          ],
+          "billingToggles": [
+            "Annual (save up to 24%)",
+            "Monthly"
+          ],
+          "tables": 0,
+          "promos": [
+            "Annual (save up to 24%)"
+          ],
+          "links": 130
+        }
+      },
+      "mobileScreenshot": "shots/metricool/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Bring Social Media Data to Google Data Studio",
+      "url": "https://metricool.com/dsconnector/",
+      "screenshot": "shots/metricool/step-3.webp",
+      "textFile": "data/captures/metricool/page-3.txt",
+      "elapsedMs": 20445,
+      "clicks": 0,
+      "via": "nav: Data Studio",
+      "headings": [
+        "h1: Data Studio: your data, organized and headache-free",
+        "h2: We give you the Data Studio data, and you create the dashboards you need",
+        "h2: Unlimited reports for metrics lovers",
+        "h2: Measure, plan, and optimize your networks with data"
+      ],
+      "ctas": [
+        "Sign up here",
+        "Try the Data Studio connector",
+        "Schedule Facebook posts",
+        "Free social media tools",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Add data from Instagram, Google Business Profile, or Facebook Ads to Data Studio. More than 25 data sources with Metricool's connector.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Plus Jakarta Sans",
+            "body": "Plus Jakarta Sans",
+            "distinct": [
+              "Plus Jakarta Sans",
+              "-apple-system"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 24,
+          "bodyLineHeight": "20.8px",
+          "backgrounds": [
+            "#2d1a29",
+            "#ffffff",
+            "#ccdbdf",
+            "#e7ff56"
+          ],
+          "accents": [
+            "#2d1a29",
+            "#e7ff56"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "16px",
+          "buttonHeightPx": 48,
+          "images": 136,
+          "videos": 0,
+          "svgs": 6,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6049,
+          "domNodes": 1733,
+          "domContentLoadedMs": 442,
+          "loadMs": 639
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 66
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Metricool Integrations | Metricool",
+      "url": "https://metricool.com/integrations/",
+      "screenshot": "shots/metricool/step-4.webp",
+      "textFile": "data/captures/metricool/page-4.txt",
+      "elapsedMs": 25857,
+      "clicks": 0,
+      "via": "nav: Integrations",
+      "headings": [
+        "h1: Connect all your tools in the same place",
+        "h2: All your processes are integrated within Metricool’s scheduler",
+        "h2: Your Drive folders within the planner",
+        "h3: Access all your files without extra steps",
+        "h2: All your Canva designs at your fingertips",
+        "h3: Search, export, and schedule your designs without leaving the planner",
+        "h2: Design with Adobe Express",
+        "h3: Let your creativity flow while planning a new post",
+        "h2: Use our Chrome extension and program while browsing",
+        "h3: Share content on your networks instantly, without copy-paste",
+        "h2: Pssss, but wait! There is more",
+        "h3: Continue connecting Metricool with other essential work tools"
+      ],
+      "ctas": [
+        "Sign up here",
+        "Start using Metricool",
+        "Start creating and scheduling",
+        "Install the free extension",
+        "Schedule Facebook posts",
+        "Free social media tools",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Connect Google Drive, Canva, and Adobe Express to unify tools and manage all your social media platforms with Metricool.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Plus Jakarta Sans",
+            "body": "Plus Jakarta Sans",
+            "distinct": [
+              "Plus Jakarta Sans"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "20.8px",
+          "backgrounds": [
+            "#85b1bd",
+            "#2d1a29",
+            "#ffffff",
+            "#e7ff56"
+          ],
+          "accents": [
+            "#2d1a29",
+            "#e7ff56"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "16px",
+          "buttonHeightPx": 48,
+          "images": 161,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8080,
+          "domNodes": 1968,
+          "domContentLoadedMs": 276,
+          "loadMs": 490
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 78
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Metricool Flows: Turn Comments Into Customers with DM Automation",
+      "url": "https://metricool.com/flows/",
+      "screenshot": "shots/metricool/step-5.webp",
+      "textFile": "data/captures/metricool/page-5.txt",
+      "elapsedMs": 31153,
+      "clicks": 0,
+      "via": "nav: Flows",
+      "headings": [
+        "h1: Flows turns interactions on your content into customers",
+        "h2: “Comment LINK and I’ll send it.” Sound familiar?",
+        "h2: Every comment is a customer waiting to happen",
+        "h3: Reply when it counts.",
+        "h3: Sound like yourself.",
+        "h3: See what’s landing.",
+        "h3: Close the deal.",
+        "h2: Go with the Flow in three steps",
+        "h2: A few ways to put Flows to work"
+      ],
+      "ctas": [
+        "Sign up here",
+        "Get started",
+        "Start now",
+        "Schedule Facebook posts",
+        "Free social media tools",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "With Metricool Flows, every comment gets an instant reply that points people to your catalog, sign-up page, or DMs. No manual work needed.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Plus Jakarta Sans",
+            "body": "Plus Jakarta Sans",
+            "distinct": [
+              "Plus Jakarta Sans",
+              "-apple-system"
+            ]
+          },
+          "h1Px": 20,
+          "bodyPx": 16,
+          "bodyLineHeight": "20.8px",
+          "backgrounds": [
+            "#2d1a29",
+            "#d5f0fe",
+            "#e5eded",
+            "#ffffff"
+          ],
+          "accents": [
+            "#2d1a29",
+            "#e7ff56"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "16px",
+          "buttonHeightPx": 48,
+          "images": 96,
+          "videos": 0,
+          "svgs": 16,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6704,
+          "domNodes": 1847,
+          "domContentLoadedMs": 284,
+          "loadMs": 484
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Put your DM automation to work sending a link, a resource, or a discount, and watch those comments turn into sales."
+          ],
+          "links": 65
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Metricool Studio",
+      "href": "https://metricool.com/metricool-studio/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Campaign Dashboard",
+      "href": "https://metricool.com/campaign-dashboards/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Reports",
+      "href": "https://metricool.com/reports/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Data Studio",
+      "href": "https://metricool.com/dsconnector/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Hashtag Tracker",
+      "href": "https://metricool.com/hashtag-tracker/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Planner",
+      "href": "https://metricool.com/planner/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Approval System",
+      "href": "https://metricool.com/approval-system-social-media/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "SmartLinks",
+      "href": "https://metricool.com/socialmedia-smartlinks/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Artificial Intelligence Assistant",
+      "href": "https://metricool.com/ai-social-media-post-generator/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Inbox",
+      "href": "https://metricool.com/social-media-inbox/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Flows",
+      "href": "https://metricool.com/flows/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Analytics",
+      "href": "https://metricool.com/metricoolanalytics/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Competitors",
+      "href": "https://metricool.com/competitors/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Ads",
+      "href": "https://metricool.com/manage-online-campaigns-metricool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://metricool.com/integrations/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Product Updates",
+      "href": "https://metricool.com/whats-new/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Metricool x Claude",
+      "href": "https://metricool.com/metricool-mcp-claude/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Metricool x ChatGPT",
+      "href": "https://metricool.com/chatgpt-connector/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://metricool.com/instagram-with-metricool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "TikTok",
+      "href": "https://metricool.com/tiktok-with-metricool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://metricool.com/analyze-youtube-with-metricool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Threads",
+      "href": "https://metricool.com/threads-with-metricool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Twitter",
+      "href": "https://metricool.com/twitter-with-metricool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Twitch",
+      "href": "https://metricool.com/twitch-with-metricool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Google Business Profile",
+      "href": "https://metricool.com/google-my-business-with-metricool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Bluesky",
+      "href": "https://metricool.com/bluesky-with-metricool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://metricool.com/facebook-with-metricool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pinterest",
+      "href": "https://metricool.com/pinterest-with-metricool/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://metricool.com/linkedin/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://metricool.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://metricool.com/social-media-management-tool-for-agencies/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Metricool Expert Certification",
+      "href": "https://metricool.com/metricool-expert-certification/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Social Media School",
+      "href": "https://metricool.com/social-media-course/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "YouTube Ads Bootcamp",
+      "href": "https://metricool.com/youtube-ads-bootcamp/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "TikTokSchool",
+      "href": "https://metricool.com/tiktok-course-free/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Social Media Marketing Course",
+      "href": "https://metricool.com/ai-social-media-marketing-course/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Social Growth Week",
+      "href": "https://metricool.com/social-growth-course/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Tutorials",
+      "href": "https://metricool.com/metricool-tutorials/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Resources",
+      "href": "https://metricool.com/resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Studies",
+      "href": "https://metricool.com/studies/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Masterclass",
+      "href": "https://metricool.com/webinars/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "https://metricool.com/social-media-blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Newsletter",
+      "href": "https://metricool.com/metricools-newsletter/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Sign up here",
+      "href": "https://app.metricool.com/register",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Best time to post on social networks",
+      "href": "https://metricool.com/best-time-to-post-social-networks/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Schedule Instagram",
+      "href": "https://metricool.com/scheduling-instagram-posts/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Schedule X (Twitter) posts",
+      "href": "https://metricool.com/schedule-twitter/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Schedule TikTok videos",
+      "href": "https://metricool.com/schedule-tiktok-videos/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Schedule Facebook posts",
+      "href": "https://metricool.com/schedule-post-facebook/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Schedule YouTube Videos",
+      "href": "https://metricool.com/schedule-youtube-video/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://metricool.com/metricool-integrations/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Metricool: Mega tutorial",
+      "href": "https://metricool.com/metricool-mega-tutorial/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Free social media tools",
+      "href": "https://metricool.com/free-social-media-tools/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "2027 US Calendar for SMM",
+      "href": "https://metricool.com/social-media-holidays-calendar/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "2027 UK Calendar for SMM",
+      "href": "https://metricool.com/social-media-calendar-uk/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Newsroom",
+      "href": "https://metricool.com/newsroom/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Integrators",
+      "href": "https://metricool.com/integrate-metricool/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "White Label",
+      "href": "https://metricool.com/white-label-metricool/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Autolists",
+      "href": "https://metricool.com/autolists-social-media-management/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Comparison Metricool",
+      "href": "https://metricool.com/compare-metricool/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "2027 Social Media Study",
+      "href": "https://metricool.com/social-media-study/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "2026 Social Media & Ecommerce Report",
+      "href": "https://metricool.com/social-media-ecommerce-report/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "2026 Social Ads Study",
+      "href": "https://metricool.com/social-ads-study/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "2026 Short-Form Video Study",
+      "href": "https://metricool.com/short-video-report/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "2026 YouTube Study",
+      "href": "https://metricool.com/youtube-study/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "2026 Instagram Study",
+      "href": "https://metricool.com/instagram-research-study/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "2026 TikTok Study",
+      "href": "https://metricool.com/tiktok-study/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "2026 LinkedIn Study",
+      "href": "https://metricool.com/linkedin-trends-study/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "2026 Well-Being in Social Media",
+      "href": "https://metricool.com/social-media-well-being-report-2026/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "2026 Use of AI in Social Media",
+      "href": "https://metricool.com/social-media-ai-report/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Contact",
+      "href": "https://metricool.com/contact/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Affiliate Program",
+      "href": "https://metricool.com/affiliate-program/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Reviews",
+      "href": "https://metricool.com/reviews/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Careers",
+      "href": "https://careers.metricool.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "About us",
+      "href": "https://metricool.com/about-us/",
+      "area": "footer",
+      "kind": "company"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "analytics.tiktok.com",
+      "www.clarity.ms",
+      "s.pinimg.com",
+      "static.ads-twitter.com",
+      "pixel.byspotify.com",
+      "cdn.leadinfo.net",
+      "connect.facebook.net",
+      "snap.licdn.com",
+      "bat.bing.com",
+      "www.redditstatic.com",
+      "static.hotjar.com",
+      "cs.iubenda.com",
+      "cdn.iubenda.com",
+      "www.googletagmanager.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://metricool.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Metricool is a low-cost, analytics-first social tool for social media managers and agencies, priced by the number of brands managed.",
+        "keyPoints": [
+          "Homepage: plan, measure and manage social in one tool; 'Every week, thousands of Social Media Managers get 12 hours of their life back'.",
+          "Agencies get their own page.",
+          "AI assistants (Claude, ChatGPT) are listed as connection points in the nav."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Planner, analytics, reports, inbox, competitor tracking, ads, link in bio, plus an automation product called Flows.",
+        "keyPoints": [
+          "Flows: DM automation that answers 'Comment LINK and I'll send it' style comments and routes people to a catalog or sign-up page.",
+          "Data Studio connector: '14 social platforms, more than 250 data sources'.",
+          "Integrations: Google Drive, Canva, Adobe Express, Zapier, Make and a Chrome extension."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A free plan, then plans priced by how many brands you manage, with add-ons for some networks and an annual discount.",
+        "keyPoints": [
+          "Free $0/month: 1 brand, 20 posts per month, 5 competitor profiles, 30 days of analytics.",
+          "Starter from $20/month: up to 5 brands for $20/month or up to 10 brands for $36/month; unlimited publishing, LinkedIn connection, PDF and PPT reports.",
+          "Advanced from $53/month: 15 brands for $53/month, 25 for $85/month, 50 for $159/month; team and client management, post approval, Data Studio connector, API.",
+          "Annual billing: 'Annual (save up to 24%)'. Twitter/X add-on is $12/month per connected account."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price (annual)",
+            "Brands"
+          ],
+          "rows": [
+            [
+              "Free",
+              "$0/month",
+              "1"
+            ],
+            [
+              "Starter",
+              "from $20/month",
+              "Up to 5 or 10"
+            ],
+            [
+              "Advanced",
+              "from $53/month",
+              "Up to 15, 25 or 50"
+            ],
+            [
+              "Custom",
+              "Contact us",
+              "Custom number, white label"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The price scales with the number of brands, which is how an agency counts its customers. Features unlock at each tier.",
+        "keyPoints": [
+          "Every plan carries 'AI social media assistant' and 'Metricool MCP', even Free.",
+          "Add-ons are sold per network (Twitter/X).",
+          "Merchant tools: SmartLinks, multiple link-in-bio pages and Flows send people to a catalog."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A practical integration set with a Data Studio connector and API access on Advanced.",
+        "keyPoints": [
+          "Metricool API (Zapier, Make) arrives at Advanced.",
+          "MCP is included on the free plan."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The home page button is 'Create your free account' and the pricing page has 'Start now' on Free and 'Sign up now' on paid plans. None were clicked, so what they ask for was not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names plan, measure and manage as the jobs for social media managers.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product pages for Data Studio and Flows describe features; no live use.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "Every plan, brand count, price and annual discount is on one page.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Planner, analytics, reports, inbox, competitors, ads, Flows and link in bio.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Integrations page and API on Advanced; developer docs not opened.",
+      "step": 4
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup was not reached.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 5,
+      "evidence": "Brand count drives price, with clear tier features.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free, Starter, Advanced and custom lanes with step prices inside each.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A budget-friendly analytics-and-scheduling tool that prices by brand count, which suits agencies, and that includes AI and MCP access even on the free plan.",
+    "pros": [
+      "Price steps within each plan are shown (5 or 10 brands).",
+      "Free plan includes the AI assistant and MCP.",
+      "Flows turns comments into DMs and sales links."
+    ],
+    "cons": [
+      "The pricing page has two price tables in the text (annual and monthly), which is hard to scan.",
+      "The home headline is very long."
+    ],
+    "howItSells": "A free start, a price that grows with the number of brands, and a time-saving promise.",
+    "copy": [
+      "Price by the unit your target buyer counts, such as brands or clients.",
+      "Include the newest feature on the free plan to get it tried."
+    ],
+    "avoid": [
+      "A headline that runs longer than a sentence."
+    ],
+    "tactics": [
+      "commitment_ladder",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Account form fields.",
+      "Proof from named customers."
+    ],
+    "hypothesis": {
+      "statement": "Defaulting the pricing page to one price view will raise paid signups from visitors who now compare tables.",
+      "metric": "Pricing-page visit to paid-signup rate",
+      "guardrail": "Free signups",
+      "decisionRule": "Ship if paid signups rise by the agreed margin over four weeks while free signups hold."
+    }
+  },
+  "claims": [
+    {
+      "text": "Every week, thousands of Social Media Managers get 12 hours of their life back",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Start for free, scale up as your networks grow, and never pay a penny more than you need to.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}

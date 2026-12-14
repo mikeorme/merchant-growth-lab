@@ -1,0 +1,164 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Buffer presents itself as a plain social media workspace for creators, small brands and agencies, with a public count of users and an open product process.",
+        "keyPoints": [
+          "Homepage headline: 'Your social media workspace', with '420,305 creators, brands, and agencies using Buffer'.",
+          "Four core areas: Publish, Create, Community and Insights, plus Collaborate.",
+          "Audience pages: small business, startups, agencies, developers."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One product with a few modules, sold per connected channel rather than by feature bundle.",
+        "keyPoints": [
+          "Publishing to a long list of networks including Facebook, Instagram, TikTok, LinkedIn, Threads, Bluesky, YouTube Shorts, Pinterest, Google Business, Mastodon, X and Substack.",
+          "An AI Assistant, an ideas store, a community inbox and analytics.",
+          "A public API and a social media MCP."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Pay per channel: a free tier, then plans that cost a flat amount for each connected channel.",
+        "keyPoints": [
+          "Free forever: connect up to 3 channels, 10 scheduled posts per channel, 100 ideas, 1 user account.",
+          "Essentials: $5 /month for 1 channel, $60 billed yearly (save 2 months); unlimited scheduled posts per channel, advanced analytics.",
+          "Team: $10 /month for 1 channel, $120 billed yearly; adds unlimited team members.",
+          "Page headline: 'Only pay for the channels you use'."
+        ],
+        "table": {
+          "columns": ["Plan", "Price per channel", "Key limits"],
+          "rows": [
+            ["Free", "Free forever", "Up to 3 channels, 10 scheduled posts per channel"],
+            ["Essentials", "$5 /month", "Unlimited scheduled posts, 1 user"],
+            ["Team", "$10 /month", "Unlimited team members"]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A channel-count slider decides the bill, a 'Recommended' badge sits on Essentials and yearly billing is framed as two free months.",
+        "keyPoints": [
+          "'Add channels as you grow, remove them when you don't' makes cancelling part of the pitch.",
+          "The free plan is capped on scheduled posts per channel, which is where growth shows up first.",
+          "Home sign-up is an email box with 'Get started for free'."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Open to developers and open about what it has not built.",
+        "keyPoints": [
+          "API page: 'One API. 12 social platforms.' with Zapier, n8n, Make and IFTTT templates.",
+          "Plans carry API request limits per channel per month.",
+          "A public feature-request board and roadmap show vote counts such as 3.3K for reddit support."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Unusually transparent: a transparent pricing page, a public roadmap and published revenue.",
+        "keyPoints": [
+          "Home page shows 'ARR Annual recurring revenue $29.7M'.",
+          "Navigation includes a 'Transparent Pricing' link."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The home page shows an email box and 'Get started for free' with a consent line that entering an email agrees to receive emails from Buffer. The pricing page offers 'Start 14-day free trial' per paid plan. Nothing was entered, and the account form was not reached.",
+  "signupEnd": "Home email box labelled 'Enter your email' with 'Get started for free'. Not reached: password or Google options, trial card requirement.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Four core areas map to publish, create, community and insights.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Feature areas listed with network names; product not shown running.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "Every plan, channel price, yearly price and limit is on one page.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Focused set of modules sold as one workspace.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "API landing page with request limits per plan; developer docs linked but not opened.",
+      "step": 4
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "Email box on the home page; nothing else asked before submission.",
+      "step": 1
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Publishes user count and ARR; public roadmap shows unmet requests.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 5,
+      "evidence": "Per-channel pricing is stated in the headline and calculated on the page.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A small, plain product with the clearest pricing model in the group: you pay for each channel you connect, and the site publishes its own numbers and its backlog.",
+    "pros": [
+      "Per-channel price is easy to explain and to predict.",
+      "Email-only start on the home page.",
+      "Public roadmap and revenue build trust."
+    ],
+    "cons": [
+      "Free plan caps scheduled posts per channel, which may surprise a new user.",
+      "Public request board lists missing networks next to the sales pages."
+    ],
+    "howItSells": "Free to try, cheap per channel, and open about the numbers and the roadmap.",
+    "copy": [
+      "Price by the unit the buyer already counts.",
+      "Publish your own numbers and your backlog."
+    ],
+    "avoid": [
+      "Per-channel billing can add up for agencies; the site answers the multi-brand question only in an FAQ."
+    ],
+    "tactics": ["social_proof", "risk_reversal", "commitment_ladder"],
+    "confidence": "low",
+    "unknowns": [
+      "Account form fields.",
+      "Whether a card is needed for the trial."
+    ],
+    "hypothesis": {
+      "statement": "Showing the monthly total beside the channel selector on the home page will raise free signups from small brands.",
+      "metric": "Home-page visit to signup rate",
+      "guardrail": "Free-to-paid conversion",
+      "decisionRule": "Ship if signups rise by the agreed margin over four weeks and conversion holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "420,305 creators, brands, and agencies using Buffer",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Only pay for the channels you use",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ]
+}

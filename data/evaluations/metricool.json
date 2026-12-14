@@ -1,0 +1,155 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Metricool is a low-cost, analytics-first social tool for social media managers and agencies, priced by the number of brands managed.",
+        "keyPoints": [
+          "Homepage: plan, measure and manage social in one tool; 'Every week, thousands of Social Media Managers get 12 hours of their life back'.",
+          "Agencies get their own page.",
+          "AI assistants (Claude, ChatGPT) are listed as connection points in the nav."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Planner, analytics, reports, inbox, competitor tracking, ads, link in bio, plus an automation product called Flows.",
+        "keyPoints": [
+          "Flows: DM automation that answers 'Comment LINK and I'll send it' style comments and routes people to a catalog or sign-up page.",
+          "Data Studio connector: '14 social platforms, more than 250 data sources'.",
+          "Integrations: Google Drive, Canva, Adobe Express, Zapier, Make and a Chrome extension."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A free plan, then plans priced by how many brands you manage, with add-ons for some networks and an annual discount.",
+        "keyPoints": [
+          "Free $0/month: 1 brand, 20 posts per month, 5 competitor profiles, 30 days of analytics.",
+          "Starter from $20/month: up to 5 brands for $20/month or up to 10 brands for $36/month; unlimited publishing, LinkedIn connection, PDF and PPT reports.",
+          "Advanced from $53/month: 15 brands for $53/month, 25 for $85/month, 50 for $159/month; team and client management, post approval, Data Studio connector, API.",
+          "Annual billing: 'Annual (save up to 24%)'. Twitter/X add-on is $12/month per connected account."
+        ],
+        "table": {
+          "columns": ["Plan", "Price (annual)", "Brands"],
+          "rows": [
+            ["Free", "$0/month", "1"],
+            ["Starter", "from $20/month", "Up to 5 or 10"],
+            ["Advanced", "from $53/month", "Up to 15, 25 or 50"],
+            ["Custom", "Contact us", "Custom number, white label"]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The price scales with the number of brands, which is how an agency counts its customers. Features unlock at each tier.",
+        "keyPoints": [
+          "Every plan carries 'AI social media assistant' and 'Metricool MCP', even Free.",
+          "Add-ons are sold per network (Twitter/X).",
+          "Merchant tools: SmartLinks, multiple link-in-bio pages and Flows send people to a catalog."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A practical integration set with a Data Studio connector and API access on Advanced.",
+        "keyPoints": [
+          "Metricool API (Zapier, Make) arrives at Advanced.",
+          "MCP is included on the free plan."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The home page button is 'Create your free account' and the pricing page has 'Start now' on Free and 'Sign up now' on paid plans. None were clicked, so what they ask for was not seen.",
+  "signupEnd": "Not reached: account form, consent line.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names plan, measure and manage as the jobs for social media managers.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product pages for Data Studio and Flows describe features; no live use.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "Every plan, brand count, price and annual discount is on one page.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Planner, analytics, reports, inbox, competitors, ads, Flows and link in bio.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Integrations page and API on Advanced; developer docs not opened.",
+      "step": 4
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup was not reached.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 5,
+      "evidence": "Brand count drives price, with clear tier features.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free, Starter, Advanced and custom lanes with step prices inside each.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A budget-friendly analytics-and-scheduling tool that prices by brand count, which suits agencies, and that includes AI and MCP access even on the free plan.",
+    "pros": [
+      "Price steps within each plan are shown (5 or 10 brands).",
+      "Free plan includes the AI assistant and MCP.",
+      "Flows turns comments into DMs and sales links."
+    ],
+    "cons": [
+      "The pricing page has two price tables in the text (annual and monthly), which is hard to scan.",
+      "The home headline is very long."
+    ],
+    "howItSells": "A free start, a price that grows with the number of brands, and a time-saving promise.",
+    "copy": [
+      "Price by the unit your target buyer counts, such as brands or clients.",
+      "Include the newest feature on the free plan to get it tried."
+    ],
+    "avoid": [
+      "A headline that runs longer than a sentence."
+    ],
+    "tactics": ["commitment_ladder", "social_proof"],
+    "confidence": "low",
+    "unknowns": [
+      "Account form fields.",
+      "Proof from named customers."
+    ],
+    "hypothesis": {
+      "statement": "Defaulting the pricing page to one price view will raise paid signups from visitors who now compare tables.",
+      "metric": "Pricing-page visit to paid-signup rate",
+      "guardrail": "Free signups",
+      "decisionRule": "Ship if paid signups rise by the agreed margin over four weeks while free signups hold."
+    }
+  },
+  "claims": [
+    {
+      "text": "Every week, thousands of Social Media Managers get 12 hours of their life back",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Start for free, scale up as your networks grow, and never pay a penny more than you need to.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ]
+}

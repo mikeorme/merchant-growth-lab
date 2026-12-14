@@ -1,0 +1,154 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Writesonic now sells visibility inside AI answers (ChatGPT, Gemini, AI Overviews, Perplexity) rather than an AI writing tool. The nav still lists an AI Article Writer, but the home page leads with tracking and fixing how AI describes a brand.",
+        "keyPoints": [
+          "Homepage headline: 'See what AI says about you. Change what it says next.'",
+          "The pitch is a loop: Track, Prioritize, Act, Measure, Repeat.",
+          "Audience pages: agencies, growth teams, e-commerce, PR and brand teams, enterprise and startups."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A set of AI-search products around one dashboard: monitoring, an action center, agents, analytics for AI traffic and for AI shopping.",
+        "keyPoints": [
+          "AI Agent Analytics: server-side tracking of AI crawler visits and human clicks from AI citations, with 'No JavaScript'.",
+          "AI Shopping Analytics: tracks which products AI shopping answers recommend and which merchant gets the sale.",
+          "Free-standing tools in the nav: AI Search Volume, AI Brand Explorer, AI Ads Tracker, ChatGPT Ads Library."
+        ],
+        "table": {
+          "columns": ["Product", "What it does"],
+          "rows": [
+            ["AI Visibility Monitoring", "Tracks brand mentions, rank and sentiment across AI engines"],
+            ["Action Center", "Prioritized fixes and agent-led outreach"],
+            ["AI Agent Analytics", "Server-side view of AI crawlers and AI-driven visits"],
+            ["AI Shopping Analytics", "Shows when AI recommends your products and who wins the sale"]
+          ]
+        },
+        "gaps": ["Product tours behind the demo were not reached."]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No pricing page appears in the surveyed navigation. The only commercial terms on the captured pages are a 7-day free trial and a demo request.",
+        "keyPoints": [
+          "Two buttons repeat on every page: 'Book a demo' and 'Start 7-Day Free Trial'.",
+          "The page flags 'Discounted Rates' without saying what they are."
+        ],
+        "gaps": ["No plan names, prices or limits were found."]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A two-button offer (demo or trial) and a 'new' banner for AI Search Console. For merchants, the AI Shopping Analytics page is the merchandising angle: it measures how products show up in AI answers.",
+        "keyPoints": [
+          "Banner on every page promotes 'AI Search Console' to tie AI visibility to clicks and conversions.",
+          "Shopping analytics speaks to brands, retailers and marketplaces, and agencies.",
+          "No catalogue or storefront tooling; this is measurement, not selling."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A public API reference exists and an llms.txt index is offered for agents.",
+        "keyPoints": [
+          "Requests need an X-API-KEY header and a key from the app's API Dashboard.",
+          "Docs open with an index at /llms.txt.",
+          "The site runs on Next.js."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Scale and review claims carry the credibility.",
+        "keyPoints": [
+          "'Trusted by 10,000+ leading Marketing teams of all sizes.'",
+          "AI Agent Analytics page cites '2,100+ reviews'."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup step was captured. 'Start 7-Day Free Trial' and 'Book a demo' appear on every page; neither was clicked, so what they ask for was not seen.",
+  "signupEnd": "Not reached: trial form, card requirement, pricing.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job: find out what AI says about a brand, then fix it.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product mock-ups show visibility scores and citation share; no live tool was reachable.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "No pricing page in the surveyed navigation; only a trial and a demo button.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "API reference with an authentication guide is public; only one docs page was read.",
+      "step": 3
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Team count and review counts are stated; no named customer outcomes on these pages.",
+      "step": 2
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "One sentence says what the product shows and what it changes.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "A writing tool that changed category: it now sells measurement and fixes for AI search, including a shopping angle for retailers, and keeps price out of sight behind a trial and a demo.",
+    "pros": [
+      "The new category is stated in one line at the top of every page.",
+      "Shopping analytics speaks directly to retailers and marketplaces."
+    ],
+    "cons": [
+      "No price anywhere in the surveyed pages.",
+      "Old writing-tool names remain in the nav beside the new pitch."
+    ],
+    "howItSells": "Names a new problem (invisibility in AI answers), shows a dashboard, then offers a trial or a demo.",
+    "copy": [
+      "Name the new category in the headline and show the dashboard immediately.",
+      "Offer both a trial and a demo so self-serve and sales-led buyers each have a button."
+    ],
+    "avoid": [
+      "Hiding all price information when a trial button is the main call to action."
+    ],
+    "tactics": ["authority", "social_proof"],
+    "confidence": "low",
+    "unknowns": [
+      "Plan prices and limits.",
+      "Trial requirements."
+    ],
+    "hypothesis": {
+      "statement": "Adding a pricing page to the main navigation will raise trial starts from visitors who now leave without a price.",
+      "metric": "Home-page visit to trial-start rate",
+      "guardrail": "Demo requests and trial-to-paid conversion",
+      "decisionRule": "Ship if trial starts rise by the agreed margin over four weeks and the guardrails hold."
+    }
+  },
+  "claims": [
+    {
+      "text": "Trusted by 10,000+ leading Marketing teams of all sizes",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Writesonic runs the fix and proves the lift.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

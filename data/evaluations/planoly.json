@@ -1,0 +1,149 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Planoly sells time back to solo creators and small teams: an AI assistant that plans the month, posts, answers comments and DMs and runs a link-in-bio store.",
+        "keyPoints": [
+          "Homepage headline: 'Grow on social in an hour a week.'",
+          "Sub-line: 'AI-powered social media management for solopreneurs and small teams.'",
+          "Audience pages: creators, agencies, social media managers, AI-first marketers."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A planner and scheduler with an AI assistant, plus tools that turn followers into sales: automated DMs, a CRM and a link-in-bio store.",
+        "keyPoints": [
+          "Visual planner (the pricing page says 'Yes, we invented grid planning'), content templates, auto-post and a media library.",
+          "Auto DMs and a CRM for replies and comments.",
+          "Creator Store: sells digital products, print-on-demand merch and 1:1 consultations."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "One feature set on every plan, with plans sized by social sets and users. Add-on prices per extra set and user are stated.",
+        "keyPoints": [
+          "Page headline: 'One plan, every channel'. Every plan includes the AI assistant, auto-posting, Instagram DM automations and a link-in-bio store.",
+          "Starter: 1 Social Set, 1 User. Growth: 2 Social Sets, 2 Users, badged MOST POPULAR. A larger plan has 6 Social Sets and 6 Users.",
+          "Add-ons: $10/month per additional social set and $5/month per additional user on Growth; $8/month and $3/month on the six-set plan.",
+          "'Save up to 20% with an annual plan.'"
+        ],
+        "gaps": ["Plan prices themselves did not appear in the captured text."]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A no-feature-gating ladder, where the only things that grow are sets and users. For merchants, Creator Store is a small storefront with no transaction fee.",
+        "keyPoints": [
+          "'$0 today. Cancel any time in 14 days.' sits under the home call to action.",
+          "Plan badges: 'Best for solo creators', 'MOST POPULAR', 'Best for small teams', 'Best for agencies'.",
+          "Creator Store: 'ZERO TRANSACTION FEES' and 'Keep 100% of the money you make.'",
+          "Design control: drag-and-drop templates, solid colour, custom photo and gradient backgrounds, block styles."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "An MCP endpoint lets AI agents publish through Planoly.",
+        "keyPoints": [
+          "'Give your agent a publishing layer': one endpoint for Instagram, TikTok, Facebook, YouTube, Threads, Pinterest and LinkedIn.",
+          "Claims it skips Meta's app review, which 'can take two to four weeks'.",
+          "OAuth sign-in so the agent never sees a password."
+        ]
+      }
+    ]
+  },
+  "signupPath": "Home buttons read 'START FREE TRIAL' with '$0 today. Cancel any time in 14 days.' The pricing page uses 'TRY IT FREE'. None were clicked in this lite survey, so what they ask for was not seen.",
+  "signupEnd": "Not reached: account form, card requirement for the 14-day trial.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home lists plan, post, reply and sell as the jobs, with an hour a week as the promise.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Illustrated product screens (calendar, analytics, media library); no live use.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Plan limits and add-on prices are shown; plan prices were not in the captured text.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Planner, auto-post, DMs, CRM, link in bio, store.",
+      "step": 3
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "A developers page describes one MCP endpoint and setup commands.",
+      "step": 4
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Creator testimonial quotes revenue; no sources.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Every plan has every feature; only sets and users change.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": 3,
+      "evidence": "Creator Store shows template, background and block-style controls.",
+      "step": 5
+    }
+  },
+  "read": {
+    "summary": "A small-creator tool that avoids feature gating, so the plan choice is just how many accounts and people, and that adds a free storefront to turn posts into orders.",
+    "pros": [
+      "Plan choice is simple: sets and users only.",
+      "Creator Store has no transaction fee, which is a concrete reason to stay.",
+      "Time promise in the headline is specific."
+    ],
+    "cons": [
+      "Plan prices were not visible in the captured text.",
+      "Revenue claim in a testimonial has no source."
+    ],
+    "howItSells": "Promises an hour a week, offers a 14-day trial, and bundles selling tools into every plan.",
+    "copy": [
+      "Gate by the number of accounts, not by features.",
+      "Include a storefront with no transaction fee as a retention hook."
+    ],
+    "avoid": [
+      "Testimonials that quote revenue without context."
+    ],
+    "tactics": ["risk_reversal", "social_proof", "commitment_ladder"],
+    "confidence": "low",
+    "unknowns": [
+      "Plan prices.",
+      "Trial card requirement."
+    ],
+    "hypothesis": {
+      "statement": "Showing plan prices on the first pricing screen will raise trial starts among creators who now scroll for a price.",
+      "metric": "Pricing-page visit to trial-start rate",
+      "guardrail": "Trial-to-paid conversion",
+      "decisionRule": "Ship if trial starts rise by the agreed margin over four weeks while conversion holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Keep 100% of the money you make.",
+      "verdict": "plausible",
+      "step": 5,
+      "evidenceStep": null
+    },
+    {
+      "text": "$0 today. Cancel any time in 14 days.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Simplified has moved from design-and-writing app to a marketing platform run by AI agents. The home page leads with a named agent, Riley, and with connectors for the coding and chat assistants a buyer may already use.",
+        "keyPoints": [
+          "Homepage headline: 'Run your marketing with Riley.' The sub-line promises that Riley plans the campaign, makes the posts, images and video on brand, and schedules them.",
+          "A second pitch is aimed at people already working in Claude or ChatGPT: install Simplified as an MCP server, a CLI or an API instead of opening the app.",
+          "Audience pages cover small business, startups, agencies, enterprises, clinics and retail."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One subscription bundles an AI content studio, a social scheduler, an inbox, analytics and agents. The nav also lists a dozen single-purpose AI tools (image, video, subtitles, audio) that act as entry points.",
+        "keyPoints": [
+          "Hire an agent: ready-made specialists with one job each; Agent Builder for recurring work.",
+          "Developer surface: hosted MCP connector, a CLI described as 'The social media CLI', and an API.",
+          "The CLI page lists '50+ commands. 12 command groups.' and publishing to 12+ platforms; the MCP page says 13 platforms."
+        ],
+        "table": {
+          "columns": ["Product", "What it does"],
+          "rows": [
+            ["AI Content Studio", "Generates words, designs, video and subtitles from credits"],
+            ["Social planner and inbox", "Schedules to every channel and gathers comments and DMs"],
+            ["Agents", "Plan and produce campaigns from a brief; nothing ships until approved"],
+            ["MCP server, CLI, API", "Lets coding and chat agents create and post from a terminal"]
+          ]
+        },
+        "gaps": ["Agent output quality and the Riley workflow itself were not opened."]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A free pay-as-you-go lane for AI use, then Pro and Business subscriptions sized by social accounts, seats and AI credits, with a Business/Agency switch and a yearly discount.",
+        "keyPoints": [
+          "Pay As You Go: free to start, all non-AI features free, no subscription, and AI features billed as used.",
+          "Pro: 7 Social Media Accounts, 1 User, 10K Generative AI credits, 1 AI Agent. Business: 15 Social Media Accounts, 3 Users, 30K Generative AI credits, 5 AI Agents.",
+          "Add-ons on every plan: extra social media account ($5/month), Bulk Post Scheduling ($19/month), extra AI brandbook ($35/month each).",
+          "The page compares itself with freelance design and copy ($400 to $1,500 for one campaign) and with ChatGPT Plus and HubSpot Marketing Hub."
+        ],
+        "gaps": ["Monthly and yearly plan prices did not appear in the captured text."]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A free lane that carries no subscription, two paid tiers that step up on seats and agents, and a pricing page that anchors against agency and freelancer costs.",
+        "keyPoints": [
+          "Entry offer is free with no card; the credit meter is what moves buyers to a plan.",
+          "The tier ladder adds agents (1 to 5) and API access at Business.",
+          "Anchoring: 'Do the math per campaign' sets the price beside freelance and retainer fees.",
+          "For merchants: Instagram Product Tagging is listed at Business; no catalogue or storefront tooling was surveyed."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Unusually open for a marketing tool: hosted MCP, a CLI with a GitHub link, and an API page with documentation.",
+        "keyPoints": [
+          "The CLI is described as 'Open source, JSON-native, built for AI agents.'",
+          "Setup pages exist for Claude Code, Cursor, VS Code and Codex.",
+          "The API landing page is older marketing copy ('The Power of One') that does not match the newer agent pitch."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A warm cream background with a coral accent and one rounded display face across home and pricing.",
+        "keyPoints": [
+          "Same font and button radius on home and pricing.",
+          "Not assessed from images."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Scale and review counts do most of the credibility work.",
+        "keyPoints": [
+          "'15 million+ users' with G2, Trustpilot and Capterra ratings listed.",
+          "Customer outcomes are shown as sample dashboard numbers rather than named case studies."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup step was captured. The home page offers 'Start with Riley' and 'Connect your agent'; the pricing page offers 'Start free' and 'Start 7-Day Trial'. Nothing was clicked, so what each asks for was not seen.",
+  "signupEnd": "Not reached: any account form, trial terms or card requirement.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home states the job: Riley plans the campaign, makes posts, images and video, and schedules them.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "CLI and MCP pages show commands and install steps; the agent product itself was not shown running.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Plan limits, credits and add-on prices are listed; plan prices were not in the captured text.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Agents, content studio, scheduler, inbox, analytics, MCP, CLI and API all listed in the nav.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Hosted MCP, an open-source CLI and API documentation links are public.",
+      "step": 5
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Large user count and three review-site ratings, but the API page says '4.9/5 stars in over 2 million+' while home says 4.6 on G2.",
+      "step": 1
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "Two pitches (a named agent, and a connector for your own agent) share the home page.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free pay-as-you-go, Pro, Business and add-ons form a clear ladder with an agency toggle.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "An established AI design tool repositioning as a marketing platform that other AI agents can drive, with a free credit-metered entry lane and a pricing page that argues against agency fees.",
+    "pros": [
+      "Free pay-as-you-go lane removes the subscription decision for first use.",
+      "Pricing page anchors against freelance and retainer costs.",
+      "Developer connectors put the product inside tools buyers already use."
+    ],
+    "cons": [
+      "Two pitches compete on the home page.",
+      "Older API page copy does not match the new positioning."
+    ],
+    "howItSells": "Leads with an outcome (a campaign back from a brief), offers a free metered start, and compares its price with the human alternatives.",
+    "copy": [
+      "Price against the freelancer or agency the buyer would otherwise hire.",
+      "Ship an agent connector so a buyer can try the product from inside the assistant they already use."
+    ],
+    "avoid": [
+      "Leaving old landing pages with a different rating and positioning live beside the new pitch."
+    ],
+    "tactics": ["anchoring", "social_proof", "commitment_ladder"],
+    "confidence": "low",
+    "unknowns": [
+      "Plan prices.",
+      "What the 7-day trial requires."
+    ],
+    "hypothesis": {
+      "statement": "Showing plan prices beside the credit allowances on the first pricing screen will raise paid starts among visitors who now begin on the free lane.",
+      "metric": "Pricing-page visit to paid-plan start rate",
+      "guardrail": "Free-lane signups",
+      "decisionRule": "Ship if paid starts rise by the agreed margin over four weeks while free signups hold."
+    }
+  },
+  "claims": [
+    {
+      "text": "Nothing goes live until you approve it.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "15 million+ users.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

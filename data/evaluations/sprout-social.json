@@ -1,0 +1,156 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Sprout Social is the premium option: social management for professional teams, with AI and 'social intelligence' as the growth story.",
+        "keyPoints": [
+          "Homepage headline: 'Powerful tools for social media management', with 'Own every social media touchpoint'.",
+          "Audience pages: agencies, small and medium businesses, professional services, enterprise, travel and hospitality, retail, higher education, public sector.",
+          "AI teammate named Trellis is bundled into every plan."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A broad social suite: publishing, engagement, analytics, listening, influencer marketing, employee advocacy and social storefronts.",
+        "keyPoints": [
+          "Influencer page: AI-powered discovery, Brand Fit Scores, creator application pages.",
+          "AI page: 'Sprout delivers a 233% return on investment' and 'over a billion messages a day'.",
+          "Integrations include Bluesky, Facebook, Instagram, LinkedIn, TikTok and help desk, CRM and BI tools."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Per-seat plans starting at $199 per seat/month, with a 30-day trial, annual billing and no card, plus an Enterprise lane. Among the sites surveyed in this batch it is the highest entry price.",
+        "keyPoints": [
+          "Standard $199 per seat/month: 5 social profiles, consolidated inbox, keyword and location monitoring.",
+          "Professional $299 per seat/month: unlimited social profiles, message tagging. Advanced $399 per seat/month.",
+          "'Try Sprout free for 30 days'; 'No credit card required. Annual billing.'",
+          "Extra add-ons such as influencer marketing are priced separately."
+        ],
+        "table": {
+          "columns": ["Plan", "Price", "Note"],
+          "rows": [
+            ["Standard", "$199 per seat/month", "5 social profiles"],
+            ["Professional", "$299 per seat/month", "Most popular; unlimited profiles"],
+            ["Advanced", "$399 per seat/month", "Cross-functional teams"],
+            ["Enterprise", "Custom", "Contact sales"]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A three-rung ladder with 'Most popular' on the middle plan, a long free trial and add-ons in the same cards.",
+        "keyPoints": [
+          "The 30-day trial with no card is the main entry offer.",
+          "Badges on the pricing page: Most popular, NEW, Included, Free, ADD-ON.",
+          "Merchant tools: social storefronts and Instagram boosting listed in the nav and integrations."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "An integrations catalogue groups networks, messaging, listening, BI, help desk, CRM and review tools.",
+        "keyPoints": [
+          "Agency partner directory and partner programs are linked.",
+          "Built on Next.js and served from AmazonS3."
+        ],
+        "gaps": ["No public API documentation was found in the surveyed nav."]
+      }
+    ]
+  },
+  "signupPath": "The home page has an email box with 'Try free for 30 days' and the pricing page has 'Start your free trial' on each plan. None were clicked in this lite survey, so what they ask for was not seen.",
+  "signupEnd": "Not reached: account form, trial terms beyond 'No credit card required. Annual billing.'",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home lists plan and schedule, engage, analyze and discover as four jobs.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product pages describe features; tour is behind a button.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three plans with per-seat prices; Enterprise unpriced.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 5,
+      "evidence": "Eight product areas in the nav, from publishing to storefronts.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 2,
+      "evidence": "Integrations catalogue only; no API documentation found.",
+      "step": 4
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Percentage claims on the home and AI pages carry a source note on one of them.",
+      "step": 5
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "'Try free for 30 days' and 'Schedule a demo' are paired across pages.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Per-seat ladder with add-ons and an enterprise lane.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A premium-priced suite that uses a long, card-free trial to make the $199 entry price approachable, and AI to justify moving up.",
+    "pros": [
+      "A 30-day trial without a card removes risk at a high price.",
+      "Plans state profile limits and seat pricing clearly.",
+      "Industry pages let each buyer find their own sector."
+    ],
+    "cons": [
+      "Entry price is high against several tools in the same batch.",
+      "AI and influencer sections lean on percentage claims."
+    ],
+    "howItSells": "Sells depth and risk reduction to professional teams, then lets them try it free for 30 days.",
+    "copy": [
+      "Pair a long trial with a high price so the buyer tests value before paying.",
+      "Bundle the AI assistant into every plan instead of selling it separately."
+    ],
+    "avoid": [
+      "Relying on return-on-investment percentages without showing the method."
+    ],
+    "tactics": ["authority", "risk_reversal", "social_proof"],
+    "confidence": "low",
+    "unknowns": [
+      "Signup form fields.",
+      "What happens at the end of the 30-day trial."
+    ],
+    "hypothesis": {
+      "statement": "Showing one named customer result beside the $199 price on the home page will raise trial starts.",
+      "metric": "Home-page visit to trial-start rate",
+      "guardrail": "Trial-to-paid conversion",
+      "decisionRule": "Ship if trial starts rise by the agreed margin over four weeks and conversion holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Sprout delivers a 233% return on investment",
+      "verdict": "plausible",
+      "step": 5,
+      "evidenceStep": null
+    },
+    {
+      "text": "Try Sprout free for 30 days",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ]
+}

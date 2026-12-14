@@ -1,0 +1,283 @@
+URL: https://simplified.com/cli
+TITLE: Simplified CLI: Social Media CLI for AI Agents
+DESCRIPTION: Generate images and video, publish to 12+ platforms, and pull analytics from your terminal. Open-source CLI built for AI agents and automation. to install.
+
+We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience and analyze website traffic. By clicking “Accept,” you agree to our website's cookie use as described in our Cookie Policy and Privacy Policy. You can change your cookie settings at any time by clicking “Preferences.”
+Preferences
+Decline
+Accept
+New
+Simplified CLI
+The social media CLI.
+Creates, posts and
+analyzes content.
+
+Generate images and video, publish to 12+ platforms, and pull analytics back, all from your terminal. Open source, JSON-native, built for AI agents.
+
+Get Started
+View on GitHub
+simplified — zsh
+$ simplified accounts:list
+{
+ "accounts": [
+ { "id": 99721, "name": "Simplified", "type": "Facebook page" },
+ { "id": 138169, "name": "Paul Walczewski", "type": "LinkedIn Profile" }
+ ]
+}
+
+$ simplified posts▋
+TRUSTED BY 15 MILLION+ USERS WORLDWIDE
+G2
+4.6 / 5 stars
+5,008+ real reviews
+15M
+15 Million+
+Active Simplified users
+12+
+12+ platforms
+Native publishing integrations
+AI
+AI Copilot
+Creative AI in every workflow
+THE TERMINAL HAS BEEN THE MISSING SURFACE
+Your agent drafts the post. Then you do the clicking.
+
+You can script almost everything from a command line. Deploys, backups, database migrations, image builds. Social publishing has stayed stuck in a browser tab.
+
+So an AI agent writes the caption, then hands it back to you to copy, paste, upload an image, pick accounts, and click publish. The agent did the thinking. You did the chore.
+
+The few social CLIs that exist are posting-only. They take text and an image you already have and push it out. They cannot generate the visual, edit it, or tell you how the post performed. Half the job is still somewhere else.
+
+A real social media CLI covers the whole job: create the content, publish it, and measure it.
+
+BEFORE
+AI agent writes the caption
+Copy text from AI chat
+Open Instagram in browser
+Upload image manually
+Select accounts, set schedule
+Repeat for each platform
+~5 minutes of clicking · every single post
+AFTER
+Terminal
+$ simplified posts:create \
+ --content "New drop Friday." \
+ --media product.png \
+ --accounts IG,LI,BS \
+ --action schedule
+3 platforms scheduled · 8 seconds
+WHAT YOU CAN DO
+50+ commands. 12 command groups. The full content loop.
+
+Other social CLIs only post. Because Simplified is a full marketing platform, its CLI can create the content and read the results back, not just push text out.
+
+Tue 9 AM
+Thu 6 PM
+Fri 2 PM
+Publish and schedule across 12+ platforms
+
+Queue, schedule, or draft posts to Facebook, Instagram, LinkedIn, TikTok, YouTube, Pinterest, Threads, Mastodon, Reddit, Google Business, and Bluesky. One command can target every connected account at once.
+
+▋
+Minimalist product shot, soft light
+Generate images with 20+ AI models
+
+Call Flux, Google Imagen 4, OpenAI, Stability, Recraft, Ideogram, and more. Set the prompt, aspect ratio, and count, then publish the result in the same script. No separate image tool needed.
+
+BG Remove
+Upscale
+Gen Fill
+Restore
+Edit images without leaving the terminal
+
+Eleven image operations are a command away: remove background, upscale, generative fill, restore, outpaint, convert format, and more. Run one photo or a whole batch through a pipeline.
+
+Veo
+Sora
+Kling
+Generate video with the top AI models
+
+Call Veo, Sora, Kling, Seedance, Hailuo, and WAN from one command. Generate a clip, check its status, then schedule it to your accounts in the same script. No other social CLI touches video.
+
+▲ Engagement
+week 4
+Read your analytics back
+
+Most automation stops at "post sent." The CLI keeps going. Pull KPIs, time-series metrics, per-post performance, and audience demographics as JSON. Post on Monday, report on Friday, both on a schedule.
+
+PDF
+HTML
+PNG
+ZIP
+Manage assets in any format
+
+Upload local files or import from a URL, then reference them anywhere else in the CLI. Handles PNG, JPG, GIF, WebP, MP4, MOV, MP3, PDF, and more.
+
+Aa
+Inter · Display
+Organize work in projects, brand kits, and teamspaces
+
+Group content into projects, pull brand colors and fonts into prompts with brand kits, and switch between client teamspaces with one command. Save a named auth profile per account and move between them cleanly.
+
+Brief
+→
+Simplified
+→
+JSON-native, built for AI agents
+
+Every command prints structured JSON to stdout and returns a non-zero exit code on error. No SDK to learn. If your agent can run a shell command, it can run the Simplified CLI.
+
+One CLI for the whole loop. Free to start.
+
+· Open source · Install in seconds.
+
+Get Started →
+BUILT FOR AI AGENTS
+If your agent can run a shell command, it can run your social media.
+JSON-native output. Every command prints structured JSON to stdout. Errors go to stderr with a non-zero exit code, so an agent always knows what happened.
+A discovery pattern agents can follow. Run accounts:list to get account IDs, then pass them into other commands. No hard-coded values.
+Async handling that fits automation. Long operations return a task ID, or add --wait to block until the result is ready.
+A native Claude Code plugin. Install it inside Claude Code in two commands and your agent can research, generate an image, write a caption, and publish on its own.
+Model-agnostic. Works with Claude Code, OpenClaw, or any agent that can execute shell commands.
+Terminal
+$ simplified accounts:list --network instagram
+
+{
+ "accounts": [
+ {
+ "id": "ig_8842",
+ "network": "instagram",
+ "name": "@yourbrand"
+ }
+ ]
+}
+
+$ echo $?
+0
+SETUP
+Install in seconds.
+
+No OAuth flow. One environment variable, or a saved profile if you juggle several accounts. You need Node.js 22 or newer.
+
+RECOMMENDED
+Option 1: Install from npm
+
+Install the CLI globally:
+
+Terminal
+npm install -g simplified-cli
+
+Then add your API key:
+
+Terminal
+export SIMPLIFIED_API_KEY=your_api_key_here
+
+Grab the key from Settings, then API Keys, in your dashboard. Managing several accounts? Run simplified auth:login to save named profiles instead.
+
+FOR CLAUDE CODE
+Option 2: Install the Claude Code plugin
+
+Add the marketplace, then install the plugin:
+
+Claude Code
+/plugin marketplace add celeryhq/simplified-cli
+/plugin install simplified-cli
+
+Your agent can now drive the CLI directly. Run a quick check:
+
+Terminal
+simplified accounts:list
+
+Works with Claude Code, OpenClaw, or any agent that runs shell commands.
+
+12+ platforms. Any shell-running agent.
+
+Publish everywhere your audience is, driven by Claude Code, OpenClaw, a cron job, or your own scripts.
+
+Claude Code
+OpenClaw
+Facebook
+Instagram
+LinkedIn
+TikTok
+YouTube
+Pinterest
+Threads
+Mastodon
+Reddit
+Google Business
+Bluesky
+TikTok Business
+REAL WORKFLOWS
+From one command to the whole campaign.
+
+Each command outputs JSON, so you can pipe it, script it, or hand it to an agent.
+
+Publish to every platform in one command
+
+One line, three platforms, queued. Point it at every connected account at once.
+
+Terminal
+simplified posts:create -c "Launch day is here." \
+ -a "INSTAGRAM_ID,LINKEDIN_ID,BLUESKY_ID" \
+ --action add_to_queue
+Generate an image, then post it
+
+Your agent creates the visual and publishes it in the same script. No second tool, no manual handoff.
+
+Terminal
+simplified ai-image:generate \
+ --model flux.flux-realism \
+ --prompt "Minimalist product banner, soft light" \
+ --aspect-ratio 16:9 --wait
+Spin up a video clip, then schedule it
+
+Run ai-video:models to see what is available, generate a clip, and queue it to your accounts. The whole loop stays in one script.
+
+Terminal
+simplified ai-video:generate \
+ --model veo --prompt "Product reveal, slow dolly in" \
+ --wait
+Pull a performance report on a schedule
+
+Drop this into a cron job and have your agent summarize the numbers every Friday. Post-and-forget becomes post-and-learn.
+
+Terminal
+simplified analytics:aggregated -a ACCOUNT_ID \
+ --from 2026-05-01 --to 2026-05-18
+Social media CLIs, compared
+
+Most social CLIs only post. Simplified's also creates the content and reads the results back.
+
+	Simplified CLI	Postiz Agent	Outstand (MCP)	Other social CLIs
+Publish to social platforms	✓	✓	✓	✓
+Platforms supported	10	30+	10	~4
+AI image generation	✓	✕	✕	✕
+AI video generation	✓	✕	✕	✕
+Image editing built in	✓	✕	✕	✕
+Analytics from the tool	✓	Partial	✕	✕
+JSON output for AI agents	✓	✓	✓	Varies
+Native Claude Code plugin	✓	✓	✕	✕
+Runs in cron / CI	✓	✓	✕	Varies
+Backed by a 15M-user platform	✓	✕	✕	✕
+Open source	✓	✓	✕	Varies
+Questions about the Simplified CLI
+
+Everything you'd want to know before you install.
+
+What is the Simplified CLI?
+How do I install it?
+How do I authenticate?
+Which social platforms does it support?
+Can an AI agent use it?
+How is the CLI different from the MCP server?
+Can it generate images, or only post them?
+Does it do video too?
+Is it free?
+Can I use it in a CI/CD pipeline?
+Put your social media on the command line. Free to start.
+
+Generate the image, publish to 12+ platforms, read the results back. Or browse the source on GitHub before you install.
+
+Get Started
+View on GitHub

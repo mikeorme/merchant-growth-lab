@@ -1,0 +1,183 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Hootsuite sells itself as the whole social operation for organisations, now branded a suite or 'Social OS', with a calm-versus-chaos headline and a #1 rating claim.",
+        "keyPoints": [
+          "Homepage opens with 'RATED #1 IN SOCIAL MEDIA MANAGEMENT' and a list of chaotic words replaced by calm ones.",
+          "Audience pages cover financial services, government, healthcare, technology, consumer goods, small business, hospitality, education and agencies.",
+          "Customer stats lead with brands: Barceló (46%), DaVita ($1.5m), Mapfre (31%)."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A suite of named products, each covering one job: publishing, inbox, insights, AI assistant, employee advocacy and compliance.",
+        "keyPoints": [
+          "Perch: content creation, planning and publishing. Nest: social inbox and customer care. Lumen: insights and listening.",
+          "Wisdom: social-first AI. Parliament: employee advocacy. Vigil: compliance and governance.",
+          "Docs include an API reference and MCP resources for AI assistants."
+        ],
+        "table": {
+          "columns": ["Product", "What it does"],
+          "rows": [
+            ["Perch", "Content creation, planning and publishing"],
+            ["Nest", "Social inbox and customer care"],
+            ["Lumen", "Insights and listening"],
+            ["Wisdom", "Social-first AI and MCP connectors"],
+            ["Parliament", "Employee advocacy"],
+            ["Vigil", "Checks posts against brand and publishing policies before they go live"]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Five plans from Essentials to Enterprise, priced per month with a 14-day trial; most are per user.",
+        "keyPoints": [
+          "Essentials $69 per month: up to 5 social media accounts, 1 user seat.",
+          "Standard $99 per user/month: up to 10 social media accounts and a unified inbox.",
+          "Professional $199 per user/month. Advanced $399 per user/month. Enterprise by sales.",
+          "Prices are marked with an asterisk and the plan table says billed annually."
+        ],
+        "table": {
+          "columns": ["Plan", "Price", "Notes"],
+          "rows": [
+            ["Essentials", "$69 per month", "5 accounts, 1 seat"],
+            ["Standard", "$99 per user/month", "10 accounts, inbox"],
+            ["Professional", "$199 per user/month", "Automates repetitive work"],
+            ["Advanced", "$399 per user/month", "Approvals and cross-team work"],
+            ["Enterprise", "Contact sales", "Not priced"]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A four-step price ladder with a trial on each rung, plus a demo path. A new low-price Essentials plan sits under the old entry point.",
+        "keyPoints": [
+          "Essentials is badged 'New' and carries the lowest price.",
+          "Every self-serve plan repeats 'Free 14-day trial'.",
+          "Clicking 'Start your free trial' on the home page lands on the plan chooser, not on an account form.",
+          "Merchant-facing content tools: Canva and Adobe Express creation, AI images and captions, a content library of approved templates."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A documentation hub covers API, help centre and MCP, and ties the suite to AI assistants.",
+        "keyPoints": [
+          "Docs page lists Hootsuite API documentation, MCP documentation and MCP prompts.",
+          "Product updates are dated and public, for example Vigil and YouTube posts in Perch.",
+          "Built on Next.js."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Enterprise credibility: large brand outcomes, leadership and newsroom pages, nonprofit pricing.",
+        "keyPoints": [
+          "Pricing FAQ mentions discounts for nonprofit organisations.",
+          "Nav includes Careers, Leadership, Newsroom and a social impact page."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Start your free trial' on the home page led to the pricing page ('Pick your plan and try it for free') rather than to an account form. A later click on the FAQ 'Will I be charged at the end of my free trial?' stayed on the same page. No account form was reached.",
+  "signupEnd": "Button 'Start your free trial' led to the plan chooser at /plans. Not reached: account form, card requirement.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home states the job: create, approve, schedule and measure every post in one place.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product pages and updates describe features; no tool was shown running logged out.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Four plans published with prices, accounts, seats and trial length.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 5,
+      "evidence": "Six named products across publishing, inbox, insights, AI, advocacy and compliance.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Docs hub lists API and MCP documentation; not opened.",
+      "step": 4
+    },
+    "friction": {
+      "score": 2,
+      "evidence": "Trial button leads to a plan chooser first; account form not reached.",
+      "step": 6
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Named brand outcomes (46%, $1.5m, 31%) with the customer named.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "'Start your free trial' and 'Request a demo' sit side by side everywhere.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Four published rungs and an enterprise lane; new low entry plan below the old one.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A suite vendor with a published price ladder and a trial on every rung, selling calm and control to organisations while adding a cheaper entry plan for small teams.",
+    "pros": [
+      "Price ladder is public from $69 to $399 with accounts and seats stated.",
+      "Trial and demo buttons both appear on every page.",
+      "Named brand outcomes carry the proof."
+    ],
+    "cons": [
+      "Suite names (Perch, Nest, Lumen, Wisdom, Parliament, Vigil) make the nav hard to read for a newcomer.",
+      "Trial button lands on a plan chooser, adding a step before signup."
+    ],
+    "howItSells": "Sells risk reduction (compliance, approvals) to large teams and a low-price entry plan to small ones, with a trial on each.",
+    "copy": [
+      "Add a cheaper entry tier beneath the old one and badge it new.",
+      "Put a trial button and a demo button side by side."
+    ],
+    "avoid": [
+      "Product names that need a glossary."
+    ],
+    "tactics": ["social_proof", "authority", "risk_reversal"],
+    "confidence": "low",
+    "unknowns": [
+      "Account form fields.",
+      "Whether a card is needed for the trial."
+    ],
+    "hypothesis": {
+      "statement": "Sending 'Start your free trial' straight to the account form for the cheapest plan will raise trial starts.",
+      "metric": "Trial-button click to account-created rate",
+      "guardrail": "Share of trials that choose Standard or above",
+      "decisionRule": "Ship if account creation rises by the agreed margin over four weeks and the mix holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "RATED #1 IN SOCIAL MEDIA MANAGEMENT",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Start your free trial",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 2
+    }
+  ]
+}
