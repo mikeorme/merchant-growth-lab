@@ -1,0 +1,1340 @@
+{
+  "id": "google-analytics",
+  "name": "Google Analytics",
+  "category": "analytics-attribution",
+  "url": "https://marketingplatform.google.com/about/analytics/",
+  "flow": "site survey",
+  "capturedAt": "2026-12-15",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://accounts.google.com/v3/signin/identifier?continue=https://analytics.google.com/analytics/web/%23&followup=https://analytics.google.com/analytics/web/&passive=1209600&service=analytics&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1765557805:1797336878171656",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "Email or phone"
+      },
+      {
+        "type": "select",
+        "label": "hl"
+      }
+    ],
+    "alternatives": [],
+    "submit": [
+      "Next"
+    ],
+    "consent": [],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Analytics Tools & Solutions for Your Business - Google Analytics",
+      "url": "https://marketingplatform.google.com/about/analytics/",
+      "screenshot": "shots/google-analytics/step-1.webp",
+      "textFile": "data/captures/google-analytics/page-1.txt",
+      "elapsedMs": 6141,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Get essential customer insights.",
+        "h2: Get a complete understanding of your customers across devices and platforms. Google Analytics gives you the tools, free of charge, to understand the customer journey and improve marketing ROI.",
+        "h3: See what’s in it for you.",
+        "h3: Google Analytics allows us to look at our data across platforms — web and app — to understand the full journey of our users. We’ve been able to cut our reporting time by 50%.",
+        "h3: Dive into the details.",
+        "h3: Designed to work together.",
+        "h3: Lider increases conversion rate 18X with Google Analytics.",
+        "h3: Resources",
+        "h3: McDonald’s Hong Kong uses Google Analytics 4 to increase in-app orders by 550%",
+        "h3: Control how data is used in Google Analytics",
+        "h3: The Future of Analytics"
+      ],
+      "ctas": [
+        "Get started today"
+      ],
+      "prices": [
+        "ers. We’ve been able to cut our reporting time by 50%. Sara Swaney, Director of Advancement, 412 Food",
+        "users most likely to purchase. The result was an 85% decrease in CPA and 18X conversion rate improveme",
+        "s Google Analytics 4 to increase in-app orders by 550% Read more FEATURE BRIEF Control how data is used"
+      ],
+      "description": "Google Analytics gives you the tools you need to better understand your customers. You can then use those business insights to take action, such as improving your website, creating tailored audience lists, and more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Google Sans",
+            "body": "Google Sans Text",
+            "distinct": [
+              "Roboto",
+              "Google Sans"
+            ]
+          },
+          "h1Px": 76,
+          "bodyPx": 16,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#f8f9fa",
+            "#34a853",
+            "#1a73e8"
+          ],
+          "accents": [
+            "#1a73e8"
+          ],
+          "textColor": "#5f6368",
+          "buttonRadius": "2px",
+          "buttonHeightPx": 45,
+          "images": 10,
+          "videos": 0,
+          "svgs": 43,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6345,
+          "domNodes": 829,
+          "domContentLoadedMs": 1477,
+          "loadMs": 1477
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 53
+        }
+      },
+      "mobileScreenshot": "shots/google-analytics/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "Google Marketing Platform | Google Blog",
+      "url": "https://blog.google/products/marketingplatform/360/",
+      "screenshot": "shots/google-analytics/step-2.webp",
+      "textFile": "data/captures/google-analytics/page-2.txt",
+      "elapsedMs": 12002,
+      "clicks": 0,
+      "via": "nav: Blog",
+      "headings": [
+        "h1: Google Marketing Platform",
+        "h2: Drive your best ROI reaching new holiday shoppers with November’s Google Marketing Platform Drop.",
+        "h2: All the Latest",
+        "h3: Drive your best ROI reaching new holiday shoppers with November’s Google Marketing Platform Drop.",
+        "h3: Explore new ways to drive your best ROI with the first Google Marketing Platform Drop.",
+        "h3: Introducing Vertical Video Unification with Display & Video 360.",
+        "h3: Drive profitable growth with new data and measurement tools",
+        "h3: We’re bringing Walmart Connect to Display & Video 360.",
+        "h3: Albertsons Media Collective brings retail signals to YouTube with Google’s Commerce Media Suite."
+      ],
+      "ctas": [
+        "Explore more articles"
+      ],
+      "prices": [],
+      "description": "Read the latest news and perspectives on the power of ads and analytics from the Google Marketing Platform team.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Google Sans Flex",
+            "body": "Google Sans Text",
+            "distinct": [
+              "Google Sans",
+              "Google Sans Flex"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 16,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#f8f9fa",
+            "#dadce0"
+          ],
+          "accents": [],
+          "textColor": "#5f6368",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 10,
+          "videos": 0,
+          "svgs": 21,
+          "stickyHeader": true,
+          "colorSchemeMeta": "light dark",
+          "pageHeightPx": 4024,
+          "domNodes": 586,
+          "domContentLoadedMs": 236,
+          "loadMs": 1112
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 40
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "About Google Tag Manager | Tag Platform | Google for Developers",
+      "url": "https://developers.google.com/tag-platform/tag-manager?utm_source=marketingplatform.google.com&utm_medium=et&utm_campaign=marketingplatform.google.com%2Fabout%2Fanalytics%2F",
+      "screenshot": "shots/google-analytics/step-3.webp",
+      "textFile": "data/captures/google-analytics/page-3.txt",
+      "elapsedMs": 17152,
+      "clicks": 0,
+      "via": "nav: Tag Manager for developers",
+      "headings": [
+        "h1: About Google Tag Manager",
+        "h2: Page Summary",
+        "h2: Deploy for web pages",
+        "h2: Deploy for mobile apps",
+        "h2: Server-Side Tagging",
+        "h2: Create custom templates",
+        "h2: Automate configuration with the REST API",
+        "h2: Additional resources",
+        "h3: Engage",
+        "h3: Connect",
+        "h3: Build"
+      ],
+      "ctas": [
+        "Get started for web sites",
+        "Get started for Android",
+        "Get started for iOS",
+        "Get started with Server-Side Tagging",
+        "Quick start guide",
+        "Get started with the REST API"
+      ],
+      "prices": [],
+      "description": "Unify Google's ads and marketing site measurement tools under a single implementation.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Google Sans Flex",
+            "body": "Google Sans Text",
+            "distinct": [
+              "Google Sans Flex",
+              "Roboto",
+              "Material Icons"
+            ]
+          },
+          "h1Px": 32,
+          "bodyPx": 16,
+          "bodyLineHeight": "24.8889px",
+          "backgrounds": [
+            "#ffffff",
+            "#e8eaed",
+            "#1a73e8",
+            "#e8f0fe"
+          ],
+          "accents": [],
+          "textColor": "#202124",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 6,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2967,
+          "domNodes": 674,
+          "domContentLoadedMs": 833,
+          "loadMs": 2882
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 74
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "solutions",
+      "title": "Free Business Analytics Solutions - Google Marketing Platform",
+      "url": "https://marketingplatform.google.com/about/small-business/",
+      "screenshot": "shots/google-analytics/step-4.webp",
+      "textFile": "data/captures/google-analytics/page-4.txt",
+      "elapsedMs": 22534,
+      "clicks": 0,
+      "via": "nav: For Small Businesses",
+      "headings": [
+        "h1: Easy-to-use tools for your business.",
+        "h2: Get free tools to make the most of your marketing, from site and app analytics to intuitive testing and more.",
+        "h3: Get better insights to drive your business.",
+        "h3: Google Analytics helped us optimize our art marketplace, resulting in 400% year-over-year revenue growth for our art business.",
+        "h3: Marketing solutions for every business.",
+        "h3: Designed to work together.",
+        "h3: How to build a culture of growth.",
+        "h3: Stay in the know.",
+        "h3: McDonald’s Hong Kong uses Google Analytics 4 to increase in-app orders by 550%",
+        "h3: Control how data is used in Google Analytics",
+        "h3: The Future of Analytics",
+        "h3: Grow with Google Ads.",
+        "h3: Looking for enterprise solutions?"
+      ],
+      "ctas": [
+        "Learn more about Analytics",
+        "Learn more"
+      ],
+      "prices": [
+        "ped us optimize our art marketplace, resulting in 400% year-over-year revenue growth for our art busines",
+        "s Google Analytics 4 to increase in-app orders by 550% Read more FEATURE BRIEF Control how data is used"
+      ],
+      "description": "Grow your business with free analytics and insights for all of your needs. Get free tools to make the most of your marketing, from site and app analytics to intuitive testing and more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Google Sans",
+            "body": "Google Sans Text",
+            "distinct": [
+              "Roboto",
+              "Google Sans"
+            ]
+          },
+          "h1Px": 96,
+          "bodyPx": 16,
+          "bodyLineHeight": "31.5px",
+          "backgrounds": [
+            "#ffffff",
+            "#f8f9fa",
+            "#34a853",
+            "#1a73e8"
+          ],
+          "accents": [
+            "#1a73e8"
+          ],
+          "textColor": "#5f6368",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 12,
+          "videos": 0,
+          "svgs": 40,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7420,
+          "domNodes": 739,
+          "domContentLoadedMs": 284,
+          "loadMs": 577
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 48
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "company",
+      "title": "Marketing and Analytics Resources - Google Marketing Platform",
+      "url": "https://marketingplatform.google.com/about/resources/",
+      "screenshot": "shots/google-analytics/step-5.webp",
+      "textFile": "data/captures/google-analytics/page-5.txt",
+      "elapsedMs": 27403,
+      "clicks": 0,
+      "via": "nav: Resources",
+      "headings": [
+        "h1: Learn more, do more.",
+        "h2: Ready to take things to the next level? Get inspired with news, success stories, insights, and other helpful resources.",
+        "h3: The North Face increased conversions 3X with Google Marketing Platform",
+        "h3: Bain report: How top brands grow with timely customer connections.",
+        "h3: Google Marketing Platform Blog",
+        "h3: Stay in touch.",
+        "h3: Hungry for more?"
+      ],
+      "ctas": [],
+      "prices": [],
+      "description": "Get the latest insights on marketing analytics and measurement from Google Analytics Solutions reports, white papers, infographics, and videos.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Google Sans",
+            "body": "Google Sans Text",
+            "distinct": [
+              "Roboto",
+              "Google Sans"
+            ]
+          },
+          "h1Px": 96,
+          "bodyPx": 16,
+          "bodyLineHeight": "31.5px",
+          "backgrounds": [
+            "#ffffff",
+            "#f8f9fa"
+          ],
+          "accents": [],
+          "textColor": "#5f6368",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 6,
+          "videos": 0,
+          "svgs": 19,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4230,
+          "domNodes": 483,
+          "domContentLoadedMs": 304,
+          "loadMs": 574
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 48
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "product",
+      "title": "Benefits of Analytics for Data-Driven Marketing - Google Analytics",
+      "url": "https://marketingplatform.google.com/about/analytics/benefits/",
+      "screenshot": "shots/google-analytics/step-6.webp",
+      "textFile": "data/captures/google-analytics/page-6.txt",
+      "elapsedMs": 31776,
+      "clicks": 0,
+      "via": "nav: Benefits",
+      "headings": [
+        "h1: Get a complete view.",
+        "h3: Understand your customers.",
+        "h3: Get smarter insights to improve ROI.",
+        "h3: Connect your insights to results.",
+        "h3: Make your data work for you.",
+        "h3: Get better ROI from your marketing."
+      ],
+      "ctas": [
+        "Get started today"
+      ],
+      "prices": [],
+      "description": "Learn the business benefits of using data-driven marketing and analytics solutions to better understand customers, improve business decisions, and grow sales.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Google Sans",
+            "body": "Google Sans Text",
+            "distinct": [
+              "Roboto",
+              "Google Sans"
+            ]
+          },
+          "h1Px": 96,
+          "bodyPx": 16,
+          "bodyLineHeight": "31.5px",
+          "backgrounds": [
+            "#ffffff",
+            "#f8f9fa",
+            "#1a73e8"
+          ],
+          "accents": [
+            "#1a73e8"
+          ],
+          "textColor": "#5f6368",
+          "buttonRadius": "2px",
+          "buttonHeightPx": 45,
+          "images": 2,
+          "videos": 0,
+          "svgs": 19,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3300,
+          "domNodes": 447,
+          "domContentLoadedMs": 190,
+          "loadMs": 475
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 45
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "platform",
+      "title": "Campaign Manager 360 | Google for Developers",
+      "url": "https://developers.google.com/doubleclick-advertisers/?utm_source=marketingplatform.google.com&utm_medium=et&utm_campaign=marketingplatform.google.com%2Fabout%2Fanalytics%2F",
+      "screenshot": "shots/google-analytics/step-7.webp",
+      "textFile": "data/captures/google-analytics/page-7.txt",
+      "elapsedMs": 36062,
+      "clicks": 0,
+      "via": "nav: Campaign Manager 360 for developers",
+      "headings": [
+        "h1: Campaign Manager 360",
+        "h3: Campaign Manager 360 API",
+        "h3: Data Transfer v2.0",
+        "h3: Bulk Sheet",
+        "h3: Tools",
+        "h3: Product Info",
+        "h3: Build"
+      ],
+      "ctas": [
+        "Get started",
+        "library_books",
+        "APIs Explorer"
+      ],
+      "prices": [],
+      "description": "Build applications to efficiently manage large or complex trafficking, reporting, and attribution workflows for Campaign Manager 360.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Google Sans Flex",
+            "body": "Google Sans Text",
+            "distinct": [
+              "Google Sans Flex",
+              "Roboto"
+            ]
+          },
+          "h1Px": 22,
+          "bodyPx": 16,
+          "bodyLineHeight": "24.8889px",
+          "backgrounds": [
+            "#ffffff",
+            "#1e8e3e",
+            "#fcc934",
+            "#1a73e8"
+          ],
+          "accents": [],
+          "textColor": "#202124",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 4,
+          "videos": 0,
+          "svgs": 1,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1332,
+          "domNodes": 460,
+          "domContentLoadedMs": 501,
+          "loadMs": 536
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 40
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "solutions",
+      "title": "Enterprise Advertising & Analytics Solutions - Google Marketing Platform",
+      "url": "https://marketingplatform.google.com/about/enterprise/",
+      "screenshot": "shots/google-analytics/step-8.webp",
+      "textFile": "data/captures/google-analytics/page-8.txt",
+      "elapsedMs": 41468,
+      "clicks": 0,
+      "via": "nav: For Enterprises",
+      "headings": [
+        "h1: Meaningful insights. Smarter marketing. Better results.",
+        "h2: Google Marketing Platform brings together your advertising and analytics to help you make quality customer connections, surface deeper insights, and drive better marketing results.",
+        "h3: A smarter platform for better results.",
+        "h3: The results are incredible, it actually helped us transform our whole vision. We want to be a global brand. Google Marketing Platform facilitates that growth.",
+        "h3: Powerful solutions, together in one platform.",
+        "h3: Designed to work together.",
+        "h3: The Future of Analytics.",
+        "h3: Stay in the know.",
+        "h3: The CTV playbook: how the latest technology can amplify your CTV performance",
+        "h3: The marketer’s playbook for navigating today’s privacy environment",
+        "h3: The Future of Analytics",
+        "h3: Looking for small-business solutions?",
+        "h3: News and insights delivered to your inbox."
+      ],
+      "ctas": [
+        "Talk to Sales",
+        "Learn more about Display & Video 360",
+        "Learn More",
+        "Learn more"
+      ],
+      "prices": [],
+      "description": "Google Marketing Platform offers an enterprise analytics solution to gain insights into your advertising, marketing, customers, and sales.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Google Sans",
+            "body": "Google Sans Text",
+            "distinct": [
+              "Roboto",
+              "Google Sans"
+            ]
+          },
+          "h1Px": 96,
+          "bodyPx": 16,
+          "bodyLineHeight": "31.5px",
+          "backgrounds": [
+            "#ffffff",
+            "#f8f9fa",
+            "#1a73e8"
+          ],
+          "accents": [
+            "#1a73e8"
+          ],
+          "textColor": "#5f6368",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 12,
+          "videos": 0,
+          "svgs": 50,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8258,
+          "domNodes": 832,
+          "domContentLoadedMs": 205,
+          "loadMs": 706
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 53
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "product",
+      "title": "Analytics & Data Analysis Features List - Analytics",
+      "url": "https://marketingplatform.google.com/about/analytics/features/",
+      "screenshot": "shots/google-analytics/step-9.webp",
+      "textFile": "data/captures/google-analytics/page-9.txt",
+      "elapsedMs": 46445,
+      "clicks": 0,
+      "via": "nav: Features",
+      "headings": [
+        "h1: The finer points.",
+        "h3: Built-in Automation",
+        "h3: Reporting",
+        "h3: Advertising Workspace",
+        "h3: Explorations",
+        "h3: Data Collection and Management",
+        "h3: Integrations"
+      ],
+      "ctas": [
+        "Get started today"
+      ],
+      "prices": [],
+      "description": "Google Analytics features are designed to help you understand how people use your sites and apps, so you can take action to improve their experience.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Google Sans",
+            "body": "Google Sans Text",
+            "distinct": [
+              "Roboto",
+              "Google Sans"
+            ]
+          },
+          "h1Px": 96,
+          "bodyPx": 16,
+          "bodyLineHeight": "31.5px",
+          "backgrounds": [
+            "#ffffff",
+            "#f8f9fa",
+            "#1a73e8"
+          ],
+          "accents": [
+            "#1a73e8"
+          ],
+          "textColor": "#5f6368",
+          "buttonRadius": "2px",
+          "buttonHeightPx": 45,
+          "images": 1,
+          "videos": 0,
+          "svgs": 64,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5949,
+          "domNodes": 866,
+          "domContentLoadedMs": 330,
+          "loadMs": 542
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 56
+        }
+      }
+    },
+    {
+      "n": 10,
+      "kind": "product",
+      "title": "Get help with Google Marketing Platform - Google Marketing Platform Help",
+      "url": "https://support.google.com/marketingplatform",
+      "screenshot": "shots/google-analytics/step-10.webp",
+      "textFile": "data/captures/google-analytics/page-10.txt",
+      "elapsedMs": 50950,
+      "clicks": 0,
+      "via": "nav: Help",
+      "headings": [
+        "h2: Choose a Google product",
+        "h3: Display & Video 360",
+        "h3: Search Ads 360",
+        "h3: Campaign Manager 360",
+        "h3: Studio",
+        "h3: Analytics",
+        "h3: Surveys",
+        "h3: Tag Manager",
+        "h3: Platform Home"
+      ],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Google Sans Text",
+            "distinct": [
+              "Google Sans Text",
+              "Google Sans",
+              "Arial"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#f0f4f9",
+            "#0b57d0"
+          ],
+          "accents": [
+            "#0b57d0"
+          ],
+          "textColor": "#1f1f1f",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 8,
+          "videos": 0,
+          "svgs": 16,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1091,
+          "domNodes": 374,
+          "domContentLoadedMs": 675,
+          "loadMs": 1185
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 19
+        }
+      }
+    },
+    {
+      "n": 11,
+      "kind": "signup",
+      "title": "Google Analytics",
+      "url": "https://accounts.google.com/v3/signin/identifier?continue=https://analytics.google.com/analytics/web/%23&followup=https://analytics.google.com/analytics/web/&passive=1209600&service=analytics&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1765557805:1797336878171656",
+      "screenshot": "shots/google-analytics/step-11.webp",
+      "textFile": "data/captures/google-analytics/page-11.txt",
+      "elapsedMs": 10145,
+      "clicks": 1,
+      "via": "click: \"Get started today\"",
+      "headings": [
+        "h1: Sign in"
+      ],
+      "ctas": [
+        "Learn more about using Guest mode"
+      ],
+      "prices": [],
+      "description": "Google Analytics lets you measure your advertising ROI as well as track your Flash, video, and social networking sites and applications.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "arial",
+            "body": "arial",
+            "distinct": [
+              "arial"
+            ]
+          },
+          "h1Px": 24,
+          "bodyPx": 14,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#1a73e8"
+          ],
+          "accents": [
+            "#1a73e8"
+          ],
+          "textColor": "#202124",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 1,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 178,
+          "domContentLoadedMs": 391,
+          "loadMs": 567
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 6
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "Email or phone"
+          },
+          {
+            "type": "select",
+            "label": "hl"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "Next"
+        ],
+        "consent": [],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "For Small Businesses",
+      "href": "https://marketingplatform.google.com/about/small-business/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "For Enterprises",
+      "href": "https://marketingplatform.google.com/about/enterprise/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Resources",
+      "href": "https://marketingplatform.google.com/about/resources/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Blog",
+      "href": "https://blog.google/products/marketingplatform/360/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Overview",
+      "href": "https://marketingplatform.google.com/about/analytics/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Benefits",
+      "href": "https://marketingplatform.google.com/about/analytics/benefits/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Features",
+      "href": "https://marketingplatform.google.com/about/analytics/features/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Overview",
+      "href": "https://marketingplatform.google.com/about/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Support",
+      "href": "https://marketingplatform.google.com/about/support/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Analytics Academy",
+      "href": "https://analytics.google.com/analytics/academy/?utm_source=marketingplatform.google.com&utm_medium=et&utm_campaign=marketingplatform.google.com%2Fabout%2Fanalytics%2F",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Skillshop",
+      "href": "https://skillshop.withgoogle.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Google Marketing Platform Partners",
+      "href": "https://marketingplatform.google.com/about/partners/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Analytics for developers",
+      "href": "https://developers.google.com/analytics/?utm_source=marketingplatform.google.com&utm_medium=et&utm_campaign=marketingplatform.google.com%2Fabout%2Fanalytics%2F",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Tag Manager for developers",
+      "href": "https://developers.google.com/tag-manager/?utm_source=marketingplatform.google.com&utm_medium=et&utm_campaign=marketingplatform.google.com%2Fabout%2Fanalytics%2F",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Campaign Manager 360 for developers",
+      "href": "https://developers.google.com/doubleclick-advertisers/?utm_source=marketingplatform.google.com&utm_medium=et&utm_campaign=marketingplatform.google.com%2Fabout%2Fanalytics%2F",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Google Ads",
+      "href": "https://ads.google.com/home/?utm_source=marketingplatform.google.com&utm_medium=et&utm_campaign=marketingplatform.google.com%2Fabout%2Fanalytics%2F",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Google AdSense",
+      "href": "https://adsense.google.com/start/?subid=ww-en-et-ads-ot-a-marketing_platform!o3&utm_source=internal&utm_medium=et&utm_campaign=marketing_platform",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Google Ad Manager",
+      "href": "https://admanager.google.com/home/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Google Cloud",
+      "href": "https://cloud.google.com/?utm_source=marketingplatform.google.com&utm_medium=et&utm_campaign=marketingplatform.google.com%2Fabout%2Fanalytics%2F",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Firebase",
+      "href": "https://firebase.google.com/?utm_source=marketingplatform.google.com&utm_medium=et&utm_campaign=marketingplatform.google.com%2Fabout%2Fanalytics%2F",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Think with Google",
+      "href": "https://www.thinkwithgoogle.com/?utm_source=marketingplatform.google.com&utm_medium=et&utm_campaign=marketingplatform.google.com%2Fabout%2Fanalytics%2F",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Business Solutions",
+      "href": "https://www.google.com/services/?utm_source=marketingplatform.google.com&utm_medium=et&utm_campaign=marketingplatform.google.com%2Fabout%2Fanalytics%2F",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Google Workspace",
+      "href": "https://workspace.google.com/?utm_source=marketingplatform.google.com&utm_medium=et&utm_campaign=marketingplatform.google.com%2Fabout%2Fanalytics%2F",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "About Google",
+      "href": "https://about.google/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Google Products",
+      "href": "https://about.google/products/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Help",
+      "href": "https://support.google.com/marketingplatform",
+      "area": "footer",
+      "kind": "product"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "marketingplatform.google.com",
+      "ajax.googleapis.com",
+      "www.gstatic.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "sffe",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://marketingplatform.google.com/about/analytics/"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Google Analytics is pitched as a free tool that explains customers across sites and apps, sitting inside the larger Google Marketing Platform. The site speaks to two buyers: a small-business owner and an enterprise marketer.",
+        "keyPoints": [
+          "Home promise: 'Get essential customer insights', with the tool offered 'free of charge'.",
+          "Small-business page: easy tools and 'big results for smaller budgets'.",
+          "Enterprise page: 'Meaningful insights. Smarter marketing. Better results.', with a 'Talk to Sales' button.",
+          "Ecommerce or merchants are not named as a segment in the surveyed pages."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Analytics is one product in a suite. The surveyed pages show Analytics, Tag Manager and the enterprise ad products, but the product detail sits behind Features and Benefits pages.",
+        "keyPoints": [
+          "Features page groups the tool into Built-in Automation, Reporting, Advertising Workspace, Explorations, Data Collection and Management, and Integrations.",
+          "Benefits page promises predictive insights, such as which users are likely to purchase or churn.",
+          "Help centre lists Display & Video 360, Search Ads 360, Campaign Manager 360, Studio, Analytics, Surveys and Tag Manager."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Analytics",
+              "Measures how people use sites and apps"
+            ],
+            [
+              "Tag Manager",
+              "Manages tags without editing site code"
+            ],
+            [
+              "Campaign Manager 360",
+              "Ad serving, with a public API"
+            ],
+            [
+              "Display & Video 360",
+              "Programmatic buying; the blog covers retail media integrations"
+            ]
+          ]
+        },
+        "gaps": [
+          "Search Ads 360, Studio and Surveys were only seen as names in the help centre."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "The only price statement is that Analytics is free. No tier, usage limit or paid-plan price is on any surveyed page, even though a paid 'Analytics 360' is named in a customer story.",
+        "keyPoints": [
+          "Home states the tools are 'free of charge'.",
+          "The enterprise route is a 'Talk to Sales' button, with no figure.",
+          "The North Face story names Google Tag Manager 360 and Analytics 360, the paid versions, but no page says what separates them from the free tool."
+        ],
+        "gaps": [
+          "No pricing page was reachable from the navigation.",
+          "No stated limits on the free tool."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Google merchandises Analytics as a free entry point and routes larger buyers to sales. Merchants get no catalogue or promotion tooling here; the tool measures, it does not sell.",
+        "keyPoints": [
+          "Entry offer is free, so the offer ladder is free tool, then 'Talk to Sales' for 360 products.",
+          "The paid step up is never shown, so a buyer cannot see what they would gain.",
+          "Merchant tools shown are reports, explorations and an advertising workspace, not catalogue, search or recommendations.",
+          "The blog headline pushes seasonal timing: 'reaching new holiday shoppers'."
+        ],
+        "gaps": [
+          "Catalogue, collections, search and promotion tools are not part of this product."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Developer material is split across other Google domains. Tag Manager has web, mobile, server-side and REST API paths; Campaign Manager 360 has an API and bulk sheets.",
+        "keyPoints": [
+          "Tag Manager: deploy for web pages and mobile apps, server-side tagging, custom templates and a REST API.",
+          "Tag Manager lists version control and enterprise collaboration as reasons to use it.",
+          "Campaign Manager 360 API offers Data Transfer v2.0 and a Bulk Sheet for import and export.",
+          "Page scripts include Google Tag Manager and a dataLayer."
+        ],
+        "gaps": [
+          "The Analytics data API and limits were not read."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A clean white Google marketing page with a blue accent and a single branded typeface. Pages inside the suite look similar; the developer and help pages look like different products.",
+        "keyPoints": [
+          "Typeface is Google Sans and Google Sans Text, with a 76px home headline and 16px body text.",
+          "Accent is #1a73e8, with #34a853 and #f8f9fa as supporting colours.",
+          "Buttons have 2px corners and are 45px high.",
+          "The home page is 6345px tall and uses 43 SVGs.",
+          "Developer pages use a different layout from the marketing pages."
+        ],
+        "gaps": [
+          "Merchant design control was not assessed, since Analytics has no storefront."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Presented through customer outcomes and a Google brand, with little company story on the surveyed pages.",
+        "keyPoints": [
+          "Proof is customer results: 550% more in-app orders at McDonald's Hong Kong, 400% year-over-year revenue growth at Minted, and 3X conversions at The North Face.",
+          "Home also cites an 85% decrease in CPA and 18X conversion rate improvement.",
+          "One quote credits Analytics with cutting reporting time by 50%.",
+          "A Bain report is featured on the resources page."
+        ],
+        "gaps": [
+          "No company or mission page was in the surveyed navigation."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Get started today' on the home page leads to a Google sign-in page for Analytics asking for an email or phone number, with a 'Next' button and a 'Create account' link. It is a sign-in box, not an account form. Nothing was entered, so account creation and Analytics setup were not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job (understand the customer journey and improve marketing ROI); small-business and enterprise pages each name a segment job.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Features and Benefits pages describe capabilities in text; no product UI was visible logged out.",
+      "step": 9
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Only 'free of charge'; the paid 360 tier is named on a customer story but never priced or described.",
+      "step": 5
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Suite spans analytics, tag management, ad serving and buying, surveys and studio.",
+      "step": 10
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Tag Manager has web, mobile, server-side, templates and a REST API; Campaign Manager 360 has an API and bulk sheets.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": 3,
+      "evidence": "One click from home to the sign-in page, but a Google account is needed first.",
+      "step": 11
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "Sign-in screen rather than a signup form; a new user must find 'Create account'.",
+      "step": 11
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Google brand, privacy and terms links in the help centre, and a data-controls feature brief on the home page.",
+      "step": 1
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Get essential customer insights' with a free-of-charge line states who and what in the first screen.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Named outcomes (550%, 400%, 3X) but no baseline, period or method on the pages.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "No countdowns or scarcity on the surveyed pages.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "One 'Get started today' for individuals and 'Talk to Sales' for enterprise.",
+      "step": 8
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Same measurement-for-growth story across pages, but no company or mission page surveyed.",
+      "step": 5
+    },
+    "offer_packaging": {
+      "score": 2,
+      "evidence": "A free tool and a paid 360 tier exist, but the difference is not shown.",
+      "step": 5
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Free entry and a sales route, with the middle step missing.",
+      "step": 8
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Analytics is a measurement product; no merchandising tools are part of the offer.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": 4,
+      "evidence": "Clear hierarchy: large headline, one blue button, white space.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": 3,
+      "evidence": "Marketing pages match; developer and help pages look like different products.",
+      "step": 3
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "No storefront or theme tooling is part of the offer.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A free, trusted measurement tool presented as one product in a bigger suite. The free offer is clear. The paid step up is invisible.",
+    "pros": [
+      "Free of charge is stated in the first screen.",
+      "Outcome figures are named and varied: orders, revenue, conversions.",
+      "Developer paths for Tag Manager are public and cover web, mobile and server-side."
+    ],
+    "cons": [
+      "No page says what the paid 360 versions add.",
+      "Customer figures have no baseline or period.",
+      "Merchants and ecommerce are not named as a segment."
+    ],
+    "howItSells": "Sells on brand trust and a free entry, then pushes large buyers to a sales call. Proof is a handful of big-percentage customer stories.",
+    "copy": [
+      "State 'free of charge' in the first screen.",
+      "Give each segment its own page and one clear button."
+    ],
+    "avoid": [
+      "Naming a paid tier in a story without describing it anywhere.",
+      "Outcome percentages with no baseline."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What the 360 versions add and what they cost.",
+      "What happens after account creation.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "A short comparison of the free tool and the paid 360 version on the small-business page will raise qualified sales contacts from growing merchants.",
+      "metric": "Talk-to-Sales submissions per 1,000 small-business page visits",
+      "guardrail": "Free-tool signup starts",
+      "decisionRule": "Ship if submissions rise by a pre-agreed margin over four weeks and signup starts do not fall."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A clean free entry with a sales route, but the paid step is hidden from view.",
+        "pros": [
+          "Free is stated up front.",
+          "Enterprise route is a single clear button."
+        ],
+        "cons": [
+          "No view of what paid adds.",
+          "No merchant catalogue tools, since the product is measurement."
+        ]
+      },
+      "design": {
+        "summary": "Tidy and branded on the marketing pages, with developer and help pages visibly separate.",
+        "pros": [
+          "One typeface and one blue accent.",
+          "Large headline and one button."
+        ],
+        "cons": [
+          "Developer pages break from the marketing look."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Google Analytics gives you the tools, free of charge, to understand the customer journey and improve marketing ROI.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "We’ve been able to cut our reporting time by 50%.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "McDonald’s Hong Kong uses Google Analytics 4 to increase in-app orders by 550%",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Google Analytics helped us optimize our art marketplace, resulting in 400% year-over-year revenue growth for our art business.",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

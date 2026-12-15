@@ -1,0 +1,963 @@
+{
+  "id": "polar-analytics",
+  "name": "Polar Analytics",
+  "category": "analytics-attribution",
+  "url": "https://www.polaranalytics.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-15",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Polar - Your Shopify Analytics. Effortless. Centralized. Smart",
+      "url": "https://www.polaranalytics.com/",
+      "screenshot": "shots/polar-analytics/step-1.webp",
+      "textFile": "data/captures/polar-analytics/page-1.txt",
+      "elapsedMs": 6098,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Scale your brand with agents on trusted data.",
+        "h2: AI fails without the right data and context.",
+        "h3: Your data is everywhere",
+        "h3: Data stacks are hard to set up and hard to use",
+        "h3: Your AI is confidently guessing",
+        "h2: Build the central brain of your brand",
+        "h3: Agents, AI tools and data apps",
+        "h3: Semantic layer",
+        "h3: Business context",
+        "h3: Business logic",
+        "h3: Commerce ontology",
+        "h3: Data warehouse",
+        "h3: Sources",
+        "h2: Use cases",
+        "h3: Keep the month on plan",
+        "h3: Stop sending spend to broken pages",
+        "h3: Move Amazon spend from waste to winners",
+        "h3: Cut search spend that does not sell",
+        "h3: Catch broken flows before revenue slips",
+        "h3: Clear slow stock without giving away margin",
+        "h3: Know what will run short before you order",
+        "h3: See what is left after every cost",
+        "h2: Self-service analytics without logging a ticket with IT or your BI team",
+        "h3: Know the definitions behind every answer",
+        "h3: Ask why",
+        "h3: Easy to use and adopted",
+        "h3: Work where your team works",
+        "h2: The AI Data Platform",
+        "h3: Connect your business",
+        "h3: Model it your way",
+        "h3: Accurate data foundation",
+        "h3: You own the stack",
+        "h2: Support all the way",
+        "h3: Charbel Seif Co-founder & CTO",
+        "h3: Does Polar match Shopify?",
+        "h3: How is Polar different from Triple Whale?",
+        "h3: What does Polar replace?",
+        "h3: Do you connect to NetSuite, Amazon and the rest of our stack?",
+        "h3: How long until we’re up and running?",
+        "h3: Who owns the data? Can we query the warehouse?"
+      ],
+      "ctas": [
+        "Book a demo"
+      ],
+      "prices": [
+        "APP 8:05 AM I checked 38 campaigns against your 32% ACOS target. Here’s what I’d change: Proposed ch",
+        "udget / day Raise budget: efficient but capped 4 +$1,240 Cut budget: over target ACOS 7 −$880 Pause: no sa",
+        "capped 4 +$1,240 Cut budget: over target ACOS 7 −$880 Pause: no sales in 14 days 3 −$360 That moves $1",
+        "target ACOS 7 −$880 Pause: no sales in 14 days 3 −$360 That moves $1,240 a day from wasted spend into c",
+        "80 Pause: no sales in 14 days 3 −$360 That moves $1,240 a day from wasted spend into campaigns running at",
+        "a day from wasted spend into campaigns running at 24% ACOS. Want me to make these changes? Kian Ruiz 8",
+        "e source of truth. Shopify Revenue, last 30 days $412,830 GA4 Revenue, last 30 days $389,120 Meta Ads Reven",
+        ", last 30 days $412,830 GA4 Revenue, last 30 days $389,120 Meta Ads Revenue, last 30 days $455,600 3 tools,",
+        "t 30 days $389,120 Meta Ads Revenue, last 30 days $455,600 3 tools, 3 different answers Data stacks are hard",
+        "nd DATA SETTINGS Exclude cancelled orders Exclude $0.00 orders Exclude gift card orders Ask why Investig",
+        "ed ROAS drop this week?” Blended ROAS (MER) 8.26× 3% Ad spend $1.16M +6% Total sales $9.59M +3% Easy t",
+        "this week?” Blended ROAS (MER) 8.26× 3% Ad spend $1.16M +6% Total sales $9.59M +3% Easy to use and adopt",
+        "ek?” Blended ROAS (MER) 8.26× 3% Ad spend $1.16M +6% Total sales $9.59M +3% Easy to use and adopted E",
+        "AS (MER) 8.26× 3% Ad spend $1.16M +6% Total sales $9.59M +3% Easy to use and adopted Easy enough that pe",
+        "8.26× 3% Ad spend $1.16M +6% Total sales $9.59M +3% Easy to use and adopted Easy enough that people",
+        "Attribution window 7 days Shipping cost / order $4.80 Agency fee 6% CUSTOM METRIC Contribution margin 3",
+        "dow 7 days Shipping cost / order $4.80 Agency fee 6% CUSTOM METRIC Contribution margin 34.2% net_sales",
+        "0 Agency fee 6% CUSTOM METRIC Contribution margin 34.2% net_sales − cogs − shipping − ad_spend − agency_f",
+        "ry metric is defined once. What’s my CAC? CAC is $42.01 SEMANTIC LAYER ad_spend ÷ new_customers Ad spend"
+      ],
+      "description": "Polar Analytics centralizes Shopify, ads, email and marketplace data in your own Snowflake warehouse, with AI analysis, attribution and alerts for ecommerce.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Aeonik",
+            "body": "Aeonik",
+            "distinct": [
+              "Aeonik",
+              "Lato"
+            ]
+          },
+          "h1Px": 58,
+          "bodyPx": 16,
+          "bodyLineHeight": "27.55px",
+          "backgrounds": [
+            "#08080a",
+            "#17161f",
+            "#121218",
+            "#ffffff"
+          ],
+          "accents": [
+            "#5433fb"
+          ],
+          "textColor": "#a6a3b2",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 36,
+          "images": 89,
+          "videos": 0,
+          "svgs": 28,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11714,
+          "domNodes": 1582,
+          "domContentLoadedMs": 1139,
+          "loadMs": 2494
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 4,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 2,
+          "promos": [],
+          "links": 65
+        }
+      },
+      "mobileScreenshot": "shots/polar-analytics/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Polar Analytics Pricing - Plans for Ecommerce Brands & Agencies",
+      "url": "https://www.polaranalytics.com/pricing",
+      "screenshot": "shots/polar-analytics/step-2.webp",
+      "textFile": "data/captures/polar-analytics/page-2.txt",
+      "elapsedMs": 12199,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Pricing",
+        "h3: Polar Data Platform",
+        "h3: No hidden limits",
+        "h3: Unbeatable support",
+        "h2: Plans",
+        "h3: Core Plan",
+        "h3: Custom Plan",
+        "h2: Products",
+        "h3: Business Intelligence",
+        "h3: Includes",
+        "h3: Add-ons",
+        "h3: Incrementality Testing",
+        "h3: Includes",
+        "h3: Klaviyo Audiences",
+        "h3: Includes",
+        "h3: Advertising Signals",
+        "h3: Includes",
+        "h3: Polar Headless MCP",
+        "h3: Includes"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Demographic enrichment"
+      ],
+      "prices": [
+        "ess Intelligence AI Agents Data Activations Saves 20% on individual product costs Book a demo Custom Pl"
+      ],
+      "description": "Explore Polar Analytics pricing. All plans include a dedicated Snowflake database, first-party Pixel, unlimited users, and a dedicated Success Manager.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Aeonik",
+            "body": "Aeonik",
+            "distinct": [
+              "Aeonik"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 19,
+          "bodyLineHeight": "28.8px",
+          "backgrounds": [
+            "#08080a",
+            "#343447",
+            "#5433fb",
+            "#ffffff"
+          ],
+          "accents": [
+            "#5433fb"
+          ],
+          "textColor": "#a6a3b2",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 36,
+          "images": 76,
+          "videos": 0,
+          "svgs": 3,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4266,
+          "domNodes": 761,
+          "domContentLoadedMs": 362,
+          "loadMs": 1360
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 83
+        }
+      },
+      "mobileScreenshot": "shots/polar-analytics/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Klaviyo Flows Enricher - Turn missed abandoned shoppers into net new sales",
+      "url": "https://www.polaranalytics.com/klaviyo-flows-enricher",
+      "screenshot": "shots/polar-analytics/step-3.webp",
+      "textFile": "data/captures/polar-analytics/page-3.txt",
+      "elapsedMs": 19734,
+      "clicks": 0,
+      "via": "nav: Klaviyo AudiencesCapture lost audiences",
+      "headings": [
+        "h1: Turn missed abandoned shoppers into net new sales",
+        "h3: Klaviyo is missing up to 70% of abandoners",
+        "h3: Enrich your Klaviyo Flows with first-party data",
+        "h3: Increase your abandonment flow revenue within 30 days",
+        "h3: How it works",
+        "h3: Frequently Asked Questions",
+        "h3: How much additional revenue could you generate?"
+      ],
+      "ctas": [
+        "Get started",
+        "Try Klaviyo Flows Enricher",
+        "Book a demo"
+      ],
+      "prices": [
+        "ndoned shoppers into net new sales Reclaim up to 70% of Klaviyo flow revenue from missed browse, check",
+        "Get started THE PROBLEM Klaviyo is missing up to 70% of abandoners After Apple's April 2023 updates,",
+        "gaging missed abandoned shoppers. Track at least 70% more abandonment events Accurately track user se",
+        "s with the first party Polar Pixel. Get at least 20% net new sales from Klaviyo flows Send signals ba",
+        "r Closets increases browse abandonment revenue by 54% Over just 28 days, the Flow Enricher enhanced Br",
+        "ificant revenue increase. Fashion brand uncovers 37% revenue with Klaviyo enrichment In just 3 weeks",
+        "y Agency boosts brand’s abandoned cart revenue by 55% By capturing missed abandonment events, the agen",
+        "a first-party Shopify App Pixel – to track up to ~70% more abandonment events that would otherwise go u",
+        "restrictions, Klaviyo by itself can miss up to 60–70% of cart abandoners (for example, if a visitor isn",
+        "venue. For instance, some brands have seen over a 50% increase in recovered cart revenue after enabling",
+        "Enricher. On average, brands can expect around a 20% increase in revenue from their abandonment email",
+        "hows meaningful improvements such as roughly a 10–15% lift in browse abandonment flow revenue, about a",
+        "lift in browse abandonment flow revenue, about a 50% lift in cart abandonment flow revenue, and around",
+        "ft in cart abandonment flow revenue, and around a 15% lift in checkout abandonment flow revenue in that",
+        "increased its browse abandonment email revenue by 54% in just 28 days using the enriched flows, and ano",
+        "s using the enriched flows, and another saw about 55% more cart abandonment revenue after a month. Whil",
+        "? 100,000 What is your AOV (average order value)? $100 What is your CVR (Conversion rate)? 3% Which Aban",
+        "value)? $100 What is your CVR (Conversion rate)? 3% Which Abandonment flows are live? Browse abandonm",
+        "nkie Shop and Dôen on Polar. Estimated Online GMV $300,000.00 $300,000.00 Monthly missed sales without Klaviyo",
+        "d Dôen on Polar. Estimated Online GMV $300,000.00 $300,000.00 Monthly missed sales without Klaviyo Enrichment:",
+        "Monthly missed sales without Klaviyo Enrichment: +$1,500 +$1,500 Per month Polar pays for itself in 30 day",
+        "missed sales without Klaviyo Enrichment: +$1,500 +$1,500 Per month Polar pays for itself in 30 days or you get your"
+      ],
+      "description": "Reclaim up to 70%+ of Klaviyo flow revenue from missed browse, checkout, and cart abandonments using Polar's identity resolution engine.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Aeonik",
+            "body": "Aeonik",
+            "distinct": [
+              "Aeonik"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#fff6e8",
+            "#15433d",
+            "#08080a"
+          ],
+          "accents": [
+            "#f1acc6"
+          ],
+          "textColor": "#141125",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 48,
+          "images": 85,
+          "videos": 0,
+          "svgs": 6,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7838,
+          "domNodes": 686,
+          "domContentLoadedMs": 444,
+          "loadMs": 3601
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 2,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Polar pays for itself in 30 days or you get your money back."
+          ],
+          "links": 66
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Data Apps | Build any interface on your commerce data",
+      "url": "https://www.polaranalytics.com/data-apps",
+      "screenshot": "shots/polar-analytics/step-4.webp",
+      "textFile": "data/captures/polar-analytics/page-4.txt",
+      "elapsedMs": 25700,
+      "clicks": 0,
+      "via": "nav: Data AppsBuild any interface on your data",
+      "headings": [
+        "h1: Stop paying for analytics tools. Build any interface with Data Apps.",
+        "h2: What will you build today?",
+        "h2: Describe it, it gets built.",
+        "h3: Describe it",
+        "h3: It builds itself",
+        "h3: Live numbers on every open",
+        "h3: Shared under your permissions",
+        "h2: Data Apps vs. vibe-coded artifacts.",
+        "h2: Built, not bought",
+        "h3: Leadership trading report",
+        "h3: Daily numbers",
+        "h3: Creative board",
+        "h3: Ad analyser",
+        "h3: Colourway inventory cover",
+        "h3: Top combinations",
+        "h3: Forecast and pacing",
+        "h3: Purchase order planner",
+        "h3: Black Friday pacing",
+        "h3: Value flow map",
+        "h3: Metric tree",
+        "h3: Margin by SKU",
+        "h3: Amazon command centre",
+        "h3: Client reporting for an agency",
+        "h3: Sheets on live data",
+        "h2: Built by any AI. Owned by your team.",
+        "h3: Any AI.",
+        "h3: One set.",
+        "h3: Whole workspace.",
+        "h3: Two levels.",
+        "h2: Questions",
+        "h3: What is a Data App?",
+        "h3: Which AI can build one?",
+        "h3: Why not just use Claude artifacts?",
+        "h3: Where do the numbers come from?",
+        "h3: Do we need our own data warehouse or data team first?",
+        "h3: Who can see what?",
+        "h3: Can we edit an app by hand?",
+        "h3: Can an app change things in Shopify or our ad accounts?",
+        "h3: Can we share an app outside the team?",
+        "h2: See Polar in action."
+      ],
+      "ctas": [
+        "Book a demo"
+      ],
+      "prices": [
+        "have built Alder & Vale Trading report Net sales $412.8k ▲ 8% Margin 31.6% ▲ 1.2 Orders 603 ▲ 5% Sales ag",
+        "t Alder & Vale Trading report Net sales $412.8k ▲ 8% Margin 31.6% ▲ 1.2 Orders 603 ▲ 5% Sales against",
+        "Vale Trading report Net sales $412.8k ▲ 8% Margin 31.6% ▲ 1.2 Orders 603 ▲ 5% Sales against plan Plan Tod",
+        "ales $412.8k ▲ 8% Margin 31.6% ▲ 1.2 Orders 603 ▲ 5% Sales against plan Plan Today $1.7m ±8% Margin br",
+        "1.2 Orders 603 ▲ 5% Sales against plan Plan Today $1.7m ±8% Margin bridge Sales COGS Ads CM soft hours D",
+        "ers 603 ▲ 5% Sales against plan Plan Today $1.7m ±8% Margin bridge Sales COGS Ads CM soft hours Daily",
+        "es COGS Ads CM soft hours Daily numbers Yesterday $48,210 ▲ 12% on plan Month to plan 64% day 18 of 30 Sale",
+        "s CM soft hours Daily numbers Yesterday $48,210 ▲ 12% on plan Month to plan 64% day 18 of 30 Sales by d",
+        "ers Yesterday $48,210 ▲ 12% on plan Month to plan 64% day 18 of 30 Sales by day and channel Site Amazon",
+        "ive board TOP ADS, LAST 3 DAYS #1 Trail drop Hook 48% 4.1× #2 Run club Hook 41% 3.3× #3 Founder story H",
+        "DAYS #1 Trail drop Hook 48% 4.1× #2 Run club Hook 41% 3.3× #3 Founder story Hook 35% 2.7× #4 Pack test",
+        "× #2 Run club Hook 41% 3.3× #3 Founder story Hook 35% 2.7× #4 Pack test Hook 22% 1.6× HOOK RATE 37% ▲ 3",
+        "#3 Founder story Hook 35% 2.7× #4 Pack test Hook 22% 1.6× HOOK RATE 37% ▲ 3 pts THUMB-STOP TO CLICK 1.",
+        "ook 35% 2.7× #4 Pack test Hook 22% 1.6× HOOK RATE 37% ▲ 3 pts THUMB-STOP TO CLICK 1.9% ▲ 0.2 NIGHT SHIF",
+        "2% 1.6× HOOK RATE 37% ▲ 3 pts THUMB-STOP TO CLICK 1.9% ▲ 0.2 NIGHT SHIFT Ad analyser SPEND / ROAS Static",
+        "& pacing Oct to Dec, against budget Budget Today $2.4m ±9% Oct Nov Dec Quarter pace 58% week 7 of 13 Ga",
+        "ng Oct to Dec, against budget Budget Today $2.4m ±9% Oct Nov Dec Quarter pace 58% week 7 of 13 Gap to",
+        "t Budget Today $2.4m ±9% Oct Nov Dec Quarter pace 58% week 7 of 13 Gap to budget +$86k ▲ 3.6% MAREN PO",
+        "Dec Quarter pace 58% week 7 of 13 Gap to budget +$86k ▲ 3.6% MAREN PO planner ASSUMPTIONS Ad spend $32",
+        "arter pace 58% week 7 of 13 Gap to budget +$86k ▲ 3.6% MAREN PO planner ASSUMPTIONS Ad spend $320k CAC $",
+        "$86k ▲ 3.6% MAREN PO planner ASSUMPTIONS Ad spend $320k CAC $38 Lead time 9 wks Deposit 30% CASH POSITIO",
+        "% MAREN PO planner ASSUMPTIONS Ad spend $320k CAC $38 Lead time 9 wks Deposit 30% CASH POSITION Floor T",
+        "NS Ad spend $320k CAC $38 Lead time 9 wks Deposit 30% CASH POSITION Floor Today $610k ±9% UNITS TO ORDE",
+        "time 9 wks Deposit 30% CASH POSITION Floor Today $610k ±9% UNITS TO ORDER Order · Cover — Jan Feb Mar A",
+        "wks Deposit 30% CASH POSITION Floor Today $610k ±9% UNITS TO ORDER Order · Cover — Jan Feb Mar Apr Ma"
+      ],
+      "description": "Describe a forecast planner, a creative board or a trading pack, and Polar builds it. It runs on live numbers and your team shares it under governed permissions.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Aeonik",
+            "body": "Aeonik",
+            "distinct": [
+              "Aeonik"
+            ]
+          },
+          "h1Px": 58,
+          "bodyPx": 16,
+          "bodyLineHeight": "27.55px",
+          "backgrounds": [
+            "#08080a",
+            "#fff3c9",
+            "#0a0d0b",
+            "#e4ebe0"
+          ],
+          "accents": [
+            "#5433fb"
+          ],
+          "textColor": "#a6a3b2",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 36,
+          "images": 69,
+          "videos": 0,
+          "svgs": 208,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9912,
+          "domNodes": 5488,
+          "domContentLoadedMs": 478,
+          "loadMs": 1440
+        },
+        "merch": {
+          "planCards": 5,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 66
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Polar Conversion API (CAPI) Enhancer",
+      "url": "https://www.polaranalytics.com/features/polar-conversion-api-capi-enhancer",
+      "screenshot": "shots/polar-analytics/step-5.webp",
+      "textFile": "data/captures/polar-analytics/page-5.txt",
+      "elapsedMs": 30524,
+      "clicks": 0,
+      "via": "nav: Advertising SignalsSend conversions back",
+      "headings": [
+        "h1: Supercharge your ROAS by 30% with Polar's Conversion API Enhancer",
+        "h3: Why use the Conversion API?",
+        "h3: Achieve 100% Accuracy and Increase Your EMQ Score",
+        "h3: Full Control Over Your Events",
+        "h3: The Frankie Shop increased Meta ROAS by 30% with Polar",
+        "h3: Get started in one click",
+        "h2: Join 4,000+ leading Shopify brands around the world using Polar Analytics to stop manually compiling their data"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Request a demo",
+        "Schedule a demo"
+      ],
+      "prices": [
+        "Supercharge your ROAS by 30% with Polar's Conversion API Enhancer Send first-p",
+        "ing restrictions decrease conversions tracking to 40%. This leads to wasted ad spend and inaccurate rep",
+        "t-party tracking and Lifetime ID, you ensure that 100% of your key events are accurately received by Ad",
+        "received by Ad platforms. Request a demo Achieve 100% Accuracy and Increase Your EMQ Score By capturin",
+        "ase study The Frankie Shop increased Meta ROAS by 30% with Polar After implementing Polar CAPI, The Fr",
+        "r implementing Polar CAPI, The Frankie Shop saw a 30% increase in ROAS and a 22% reduction in Cost Per",
+        "The Frankie Shop saw a 30% increase in ROAS and a 22% reduction in Cost Per Purchase, proving the power"
+      ],
+      "description": "Send first-party data back to ad platforms to train algorithms more efficiently and enhance your ad performance with zero change in ad spend.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Aeonik",
+            "body": "Aeonik",
+            "distinct": [
+              "Aeonik"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 19,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#08080a",
+            "#343447",
+            "#0d0d11",
+            "#5433fb"
+          ],
+          "accents": [
+            "#5433fb",
+            "#343447"
+          ],
+          "textColor": "#a6a3b2",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 36,
+          "images": 37,
+          "videos": 0,
+          "svgs": 2,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4659,
+          "domNodes": 539,
+          "domContentLoadedMs": 297,
+          "loadMs": 1267
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 56
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "AI agents",
+      "href": "https://www.polaranalytics.com/ai",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Data EngineerAny data source, just by asking",
+      "href": "https://www.polaranalytics.com/ai-data-engineer",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Polar MCPLet AI access your data, with context",
+      "href": "https://www.polaranalytics.com/ai/mcp",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Data warehouseYour own Snowflake database",
+      "href": "https://www.polaranalytics.com/data-warehouse",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Data AppsBuild any interface on your data",
+      "href": "https://www.polaranalytics.com/data-apps",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Klaviyo AudiencesCapture lost audiences",
+      "href": "https://www.polaranalytics.com/klaviyo-flows-enricher",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Advertising SignalsSend conversions back",
+      "href": "https://www.polaranalytics.com/features/polar-conversion-api-capi-enhancer",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Customers",
+      "href": "https://www.polaranalytics.com/case-studies",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://www.polaranalytics.com/l/partner-program",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.polaranalytics.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "BlogUnpack insights and build smarter strategies",
+      "href": "https://www.polaranalytics.com/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Help CenterFind answers to master the platform",
+      "href": "https://support.polaranalytics.com/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Book a demo",
+      "href": "https://www.polaranalytics.com/contact",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Business Intelligence",
+      "href": "https://www.polaranalytics.com/business-intelligence",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Incrementality Testing",
+      "href": "https://www.polaranalytics.com/l/causal-lift",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Polar Operator",
+      "href": "https://www.polaranalytics.com/polar-operator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Data Analyst",
+      "href": "https://www.polaranalytics.com/ask-polar",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Connectors",
+      "href": "https://www.polaranalytics.com/connectors",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Semantic layer",
+      "href": "https://www.polaranalytics.com/semantic-layer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Pixel and Lifetime ID",
+      "href": "https://www.polaranalytics.com/features/polar-pixel-and-lifetime-id",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Ecommerce & DTC",
+      "href": "https://www.polaranalytics.com/analytics-ecommerce-brands",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Enterprise",
+      "href": "https://www.polaranalytics.com/solution/enterprise",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Omnichannel",
+      "href": "https://www.polaranalytics.com/solutions/analytics-for-multi-store-shopify-brands",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Maximize Profit",
+      "href": "https://www.polaranalytics.com/solutions/profit-driven-marketing",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Reduce Acquisition Costs",
+      "href": "https://www.polaranalytics.com/solutions/optimize-customer-acquisition",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Increase Retention",
+      "href": "https://www.polaranalytics.com/solutions/increase-retention-and-ltv",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Consolidate Reporting",
+      "href": "https://www.polaranalytics.com/solutions/automate-your-reporting",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Improve Merchandising",
+      "href": "https://www.polaranalytics.com/solutions/improve-merchandising",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Drive Creative Returns",
+      "href": "https://www.polaranalytics.com/solutions/creative-studio",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Benchmarks",
+      "href": "https://www.polaranalytics.com/ecommerce-benchmarks",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Expert Templates",
+      "href": "https://www.polaranalytics.com/ecommerce-kpi-templates",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "All Competitors",
+      "href": "https://www.polaranalytics.com/vs",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "vs. Triple Whale",
+      "href": "https://www.polaranalytics.com/vs/triple-whale",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "vs. Northbeam",
+      "href": "https://www.polaranalytics.com/vs/northbeam",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "vs. Daasity",
+      "href": "https://www.polaranalytics.com/vs/daasity",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "vs. Elevar",
+      "href": "https://www.polaranalytics.com/vs/elevar",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "vs. GA4",
+      "href": "https://www.polaranalytics.com/vs/google-analytics",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "vs. Looker Studio",
+      "href": "https://www.polaranalytics.com/vs/looker-studio",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "vs. Lifetimely",
+      "href": "https://www.polaranalytics.com/vs/lifetimely",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Klaviyo Flows Enricher Revenue Calculator",
+      "href": "https://www.polaranalytics.com/tools/klaviyo-flows-enricher-expected-lift",
+      "area": "footer",
+      "kind": "product"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "widget.usepylon.com",
+      "www.google-analytics.com",
+      "cdn.segment.com",
+      "snap.licdn.com",
+      "www.clarity.ms",
+      "scripts.clarity.ms",
+      "js.hs-banner.com",
+      "js.hsadspixel.net",
+      "js.hs-analytics.net",
+      "js.hscollectedforms.net",
+      "cdn.snitcher.com",
+      "www.googletagmanager.com",
+      "bzrcdn.openai.com",
+      "snid.snitcher.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer",
+      "Segment analytics"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.polaranalytics.com"
+  ],
+  "scores": {
+    "jtbd_fit": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "capability_visible": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Two plans, Core and Custom, both 'Book a demo'; Core says it saves 20% on individual product costs but no price is shown.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Business intelligence, incrementality testing, AI agents, data activations, Klaviyo audiences and advertising signals.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "A Headless MCP product and Data Apps that build interfaces from a description.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "H1 'Scale your brand with agents on trusted data.' is abstract; the chat demo underneath makes it concrete.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "Trusted by 5,540+ brands on pricing but 4,000+ on a feature page; one named 30% ROAS case.",
+      "step": 5
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "'Book a demo' leads on home and pricing; feature pages use 'Get started' and 'Request a demo'.",
+      "step": 3
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "All plans include a Snowflake database, semantic layer, pixel, unlimited users and unlimited historical data; Core bundles three products.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "An ecommerce data platform repositioning around AI agents. The pricing is bundled and demo-only, and the customer count differs between pages.",
+    "pros": [
+      "Every plan includes unlimited users and unlimited historical data, which removes the usual limits worry.",
+      "The home page demo shows a concrete agent action with numbers.",
+      "Core bundle claims a stated 20% saving over buying products one by one."
+    ],
+    "cons": [
+      "No prices.",
+      "Customer counts differ: 5,540+ on pricing, 4,000+ on a feature page.",
+      "The headline is abstract before the demo."
+    ],
+    "howItSells": "Shows an agent chat with real-looking campaign numbers, then bundles products and routes to a demo.",
+    "copy": [
+      "Show the product doing one concrete job on the home page."
+    ],
+    "avoid": [
+      "Two different customer counts on live pages."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Price.",
+      "Signup path: none found.",
+      "Whether the agent demo is a real recording."
+    ],
+    "hypothesis": {
+      "statement": "Reconciling the customer count across pages and adding one concrete price anchor to the Core plan will raise demo requests.",
+      "metric": "Demo requests per 1,000 pricing-page visits",
+      "guardrail": "Demo-to-qualified rate",
+      "decisionRule": "Ship if requests rise by a pre-agreed margin over four weeks and the qualified rate holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Trusted by 5,540+ ecommerce brands and agencies",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Klaviyo is missing up to 70% of abandoners",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

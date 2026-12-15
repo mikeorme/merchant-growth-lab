@@ -1,0 +1,165 @@
+{
+  "scores": {
+    "jtbd_fit": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "capability_visible": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Four plans, but every one says 'CONTACT US FOR A QUOTE' or 'BOOK A DEMO'; plans are sorted by ad spend, with no price.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Multi-touch attribution, media mix modeling, incrementality and Apex are separate products.",
+      "step": 3
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Public docs site with an FAQ, an llms.txt index and a Northbeam MCP named in plans.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "H1 'Make your marketing more profitable.' with a one-line list of attribution, incrementality and media mix modeling.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Home counts ($182 billion attributed revenue, 1000+ companies) and a pricing-page average of +3.5% ROAS with a 180-day window, but no sources.",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "'BOOK A DEMO' on every plan and no self-serve route.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Plans are tiered by ad spend: Starter under $1.5M a year, Growth for under $200K a month with agency support, Professional up to $500K a month, Enterprise.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A demo-led attribution tool for ecommerce brands that sorts buyers by ad spend and never shows a price. The measured claim is modest next to the home headline numbers.",
+    "pros": [
+      "Plans are defined by buyer ad spend, so a visitor can place themselves quickly.",
+      "Docs are public and written around real questions.",
+      "The pricing page states the average improvement and the 180-day window."
+    ],
+    "cons": [
+      "No price anywhere; every plan is a quote or a demo.",
+      "Home counts have no source or period.",
+      "The pricing-page uplift (+3.5% ROAS) sits far from the confident home headline."
+    ],
+    "howItSells": "Leads with scale numbers and category leadership, then qualifies by spend and sends everyone to a demo.",
+    "copy": [
+      "Tier plans by the buyer's own ad spend."
+    ],
+    "avoid": [
+      "Quote-only plans with no range."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Price range.",
+      "What the demo asks for.",
+      "Signup path: none found."
+    ],
+    "hypothesis": {
+      "statement": "Showing an indicative price range beside each spend-based plan will raise demo bookings from qualified visitors.",
+      "metric": "Demo bookings per 1,000 pricing-page visits",
+      "guardrail": "Share of booked demos that fit the target ad-spend band",
+      "decisionRule": "Ship if bookings rise by a pre-agreed margin over four weeks and the qualified share holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "The industry leader in marketing attribution.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "TRUSTED BY 1000+ COMPANIES",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "signupEnd": "Not reached: no signup button was found, and the plans route to a demo booking."
+}

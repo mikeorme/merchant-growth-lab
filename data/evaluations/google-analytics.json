@@ -1,0 +1,326 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Google Analytics is pitched as a free tool that explains customers across sites and apps, sitting inside the larger Google Marketing Platform. The site speaks to two buyers: a small-business owner and an enterprise marketer.",
+        "keyPoints": [
+          "Home promise: 'Get essential customer insights', with the tool offered 'free of charge'.",
+          "Small-business page: easy tools and 'big results for smaller budgets'.",
+          "Enterprise page: 'Meaningful insights. Smarter marketing. Better results.', with a 'Talk to Sales' button.",
+          "Ecommerce or merchants are not named as a segment in the surveyed pages."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Analytics is one product in a suite. The surveyed pages show Analytics, Tag Manager and the enterprise ad products, but the product detail sits behind Features and Benefits pages.",
+        "keyPoints": [
+          "Features page groups the tool into Built-in Automation, Reporting, Advertising Workspace, Explorations, Data Collection and Management, and Integrations.",
+          "Benefits page promises predictive insights, such as which users are likely to purchase or churn.",
+          "Help centre lists Display & Video 360, Search Ads 360, Campaign Manager 360, Studio, Analytics, Surveys and Tag Manager."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Analytics",
+              "Measures how people use sites and apps"
+            ],
+            [
+              "Tag Manager",
+              "Manages tags without editing site code"
+            ],
+            [
+              "Campaign Manager 360",
+              "Ad serving, with a public API"
+            ],
+            [
+              "Display & Video 360",
+              "Programmatic buying; the blog covers retail media integrations"
+            ]
+          ]
+        },
+        "gaps": [
+          "Search Ads 360, Studio and Surveys were only seen as names in the help centre."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "The only price statement is that Analytics is free. No tier, usage limit or paid-plan price is on any surveyed page, even though a paid 'Analytics 360' is named in a customer story.",
+        "keyPoints": [
+          "Home states the tools are 'free of charge'.",
+          "The enterprise route is a 'Talk to Sales' button, with no figure.",
+          "The North Face story names Google Tag Manager 360 and Analytics 360, the paid versions, but no page says what separates them from the free tool."
+        ],
+        "gaps": [
+          "No pricing page was reachable from the navigation.",
+          "No stated limits on the free tool."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Google merchandises Analytics as a free entry point and routes larger buyers to sales. Merchants get no catalogue or promotion tooling here; the tool measures, it does not sell.",
+        "keyPoints": [
+          "Entry offer is free, so the offer ladder is free tool, then 'Talk to Sales' for 360 products.",
+          "The paid step up is never shown, so a buyer cannot see what they would gain.",
+          "Merchant tools shown are reports, explorations and an advertising workspace, not catalogue, search or recommendations.",
+          "The blog headline pushes seasonal timing: 'reaching new holiday shoppers'."
+        ],
+        "gaps": [
+          "Catalogue, collections, search and promotion tools are not part of this product."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Developer material is split across other Google domains. Tag Manager has web, mobile, server-side and REST API paths; Campaign Manager 360 has an API and bulk sheets.",
+        "keyPoints": [
+          "Tag Manager: deploy for web pages and mobile apps, server-side tagging, custom templates and a REST API.",
+          "Tag Manager lists version control and enterprise collaboration as reasons to use it.",
+          "Campaign Manager 360 API offers Data Transfer v2.0 and a Bulk Sheet for import and export.",
+          "Page scripts include Google Tag Manager and a dataLayer."
+        ],
+        "gaps": [
+          "The Analytics data API and limits were not read."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A clean white Google marketing page with a blue accent and a single branded typeface. Pages inside the suite look similar; the developer and help pages look like different products.",
+        "keyPoints": [
+          "Typeface is Google Sans and Google Sans Text, with a 76px home headline and 16px body text.",
+          "Accent is #1a73e8, with #34a853 and #f8f9fa as supporting colours.",
+          "Buttons have 2px corners and are 45px high.",
+          "The home page is 6345px tall and uses 43 SVGs.",
+          "Developer pages use a different layout from the marketing pages."
+        ],
+        "gaps": [
+          "Merchant design control was not assessed, since Analytics has no storefront."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Presented through customer outcomes and a Google brand, with little company story on the surveyed pages.",
+        "keyPoints": [
+          "Proof is customer results: 550% more in-app orders at McDonald's Hong Kong, 400% year-over-year revenue growth at Minted, and 3X conversions at The North Face.",
+          "Home also cites an 85% decrease in CPA and 18X conversion rate improvement.",
+          "One quote credits Analytics with cutting reporting time by 50%.",
+          "A Bain report is featured on the resources page."
+        ],
+        "gaps": [
+          "No company or mission page was in the surveyed navigation."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Get started today' on the home page leads to a Google sign-in page for Analytics asking for an email or phone number, with a 'Next' button and a 'Create account' link. It is a sign-in box, not an account form. Nothing was entered, so account creation and Analytics setup were not seen.",
+  "signupEnd": "Button: 'Get started today'. It led to accounts.google.com sign-in with an email or phone box, 'Forgot email?', 'Next' and 'Create account'. Not reached: the account form and the Analytics property setup.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job (understand the customer journey and improve marketing ROI); small-business and enterprise pages each name a segment job.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Features and Benefits pages describe capabilities in text; no product UI was visible logged out.",
+      "step": 9
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Only 'free of charge'; the paid 360 tier is named on a customer story but never priced or described.",
+      "step": 5
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Suite spans analytics, tag management, ad serving and buying, surveys and studio.",
+      "step": 10
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Tag Manager has web, mobile, server-side, templates and a REST API; Campaign Manager 360 has an API and bulk sheets.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": 3,
+      "evidence": "One click from home to the sign-in page, but a Google account is needed first.",
+      "step": 11
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "Sign-in screen rather than a signup form; a new user must find 'Create account'.",
+      "step": 11
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Google brand, privacy and terms links in the help centre, and a data-controls feature brief on the home page.",
+      "step": 1
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Get essential customer insights' with a free-of-charge line states who and what in the first screen.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Named outcomes (550%, 400%, 3X) but no baseline, period or method on the pages.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "No countdowns or scarcity on the surveyed pages.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "One 'Get started today' for individuals and 'Talk to Sales' for enterprise.",
+      "step": 8
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Same measurement-for-growth story across pages, but no company or mission page surveyed.",
+      "step": 5
+    },
+    "offer_packaging": {
+      "score": 2,
+      "evidence": "A free tool and a paid 360 tier exist, but the difference is not shown.",
+      "step": 5
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Free entry and a sales route, with the middle step missing.",
+      "step": 8
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Analytics is a measurement product; no merchandising tools are part of the offer.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": 4,
+      "evidence": "Clear hierarchy: large headline, one blue button, white space.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": 3,
+      "evidence": "Marketing pages match; developer and help pages look like different products.",
+      "step": 3
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "No storefront or theme tooling is part of the offer.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A free, trusted measurement tool presented as one product in a bigger suite. The free offer is clear. The paid step up is invisible.",
+    "pros": [
+      "Free of charge is stated in the first screen.",
+      "Outcome figures are named and varied: orders, revenue, conversions.",
+      "Developer paths for Tag Manager are public and cover web, mobile and server-side."
+    ],
+    "cons": [
+      "No page says what the paid 360 versions add.",
+      "Customer figures have no baseline or period.",
+      "Merchants and ecommerce are not named as a segment."
+    ],
+    "howItSells": "Sells on brand trust and a free entry, then pushes large buyers to a sales call. Proof is a handful of big-percentage customer stories.",
+    "copy": [
+      "State 'free of charge' in the first screen.",
+      "Give each segment its own page and one clear button."
+    ],
+    "avoid": [
+      "Naming a paid tier in a story without describing it anywhere.",
+      "Outcome percentages with no baseline."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What the 360 versions add and what they cost.",
+      "What happens after account creation.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "A short comparison of the free tool and the paid 360 version on the small-business page will raise qualified sales contacts from growing merchants.",
+      "metric": "Talk-to-Sales submissions per 1,000 small-business page visits",
+      "guardrail": "Free-tool signup starts",
+      "decisionRule": "Ship if submissions rise by a pre-agreed margin over four weeks and signup starts do not fall."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A clean free entry with a sales route, but the paid step is hidden from view.",
+        "pros": [
+          "Free is stated up front.",
+          "Enterprise route is a single clear button."
+        ],
+        "cons": [
+          "No view of what paid adds.",
+          "No merchant catalogue tools, since the product is measurement."
+        ]
+      },
+      "design": {
+        "summary": "Tidy and branded on the marketing pages, with developer and help pages visibly separate.",
+        "pros": [
+          "One typeface and one blue accent.",
+          "Large headline and one button."
+        ],
+        "cons": [
+          "Developer pages break from the marketing look."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Google Analytics gives you the tools, free of charge, to understand the customer journey and improve marketing ROI.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "We’ve been able to cut our reporting time by 50%.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "McDonald’s Hong Kong uses Google Analytics 4 to increase in-app orders by 550%",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Google Analytics helped us optimize our art marketplace, resulting in 400% year-over-year revenue growth for our art business.",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    }
+  ]
+}

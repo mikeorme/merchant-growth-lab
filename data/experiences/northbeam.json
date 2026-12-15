@@ -1,0 +1,829 @@
+{
+  "id": "northbeam",
+  "name": "Northbeam",
+  "category": "analytics-attribution",
+  "url": "https://www.northbeam.io",
+  "flow": "site survey",
+  "capturedAt": "2026-12-15",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Northbeam | Marketing Intelligence for Profitable Growth",
+      "url": "https://www.northbeam.io/",
+      "screenshot": "shots/northbeam/step-1.webp",
+      "textFile": "data/captures/northbeam/page-1.txt",
+      "elapsedMs": 6543,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Make your marketing more profitable.",
+        "h2: The industry leader in marketing attribution.",
+        "h2: Northbeam is your marketing analytics platform for profitable growth.",
+        "h3: Multi-touch attribution.",
+        "h3: Media mix modeling.",
+        "h3: Northbeam Apex.",
+        "h3: Reduce wasted ad spend across all your channels.",
+        "h3: Attribute revenue to top-of-funnel ads.",
+        "h3: Forecast revenue based on your marketing mix.",
+        "h3: Supercharge your ad delivery with Northbeam Apex.",
+        "h3: Attribute revenue to view-through marketing and impressions, not just clicks.",
+        "h2: Unmatched integrations with all your marketing platforms.",
+        "h2: Better data, better marketing.",
+        "h2: Hear what our customers say.",
+        "h2: A newsletter for modern marketers.",
+        "h2: Get the tool designed for profitable growth."
+      ],
+      "ctas": [
+        "BOOK A DEMO",
+        "LEARN MORE",
+        "The Media Buyer Newsletter",
+        "Contact Us"
+      ],
+      "prices": [
+        "LTS The industry leader in marketing attribution. $ 182 billion in ad-attributed revenue $ 36 billion ad",
+        "tribution. $ 182 billion in ad-attributed revenue $ 36 billion ad spend tracked 2.5 trillion impressions",
+        "year, Northbeam Enterprise customers experienced: 24 % Increase in ROAS 8 % Increase in CVR 12 % Decreas",
+        "rise customers experienced: 24 % Increase in ROAS 8 % Increase in CVR 12 % Decrease in CAC CASE STUDIES",
+        "ienced: 24 % Increase in ROAS 8 % Increase in CVR 12 % Decrease in CAC CASE STUDIES Hear what our custom"
+      ],
+      "description": "Northbeam's marketing intelligence platform combines multi-touch attribution, incrementality testing and media mix modeling to help brands grow profitably.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Typetype Tt Commons",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins",
+              "Typetype Tt Commons"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 20,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#01082b",
+            "#161616",
+            "#ffffff",
+            "#bcfbba"
+          ],
+          "accents": [
+            "#4e596e",
+            "#bcfbba"
+          ],
+          "textColor": "#7081ff",
+          "buttonRadius": "120px",
+          "buttonHeightPx": 32,
+          "images": 86,
+          "videos": 0,
+          "svgs": 123,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8619,
+          "domNodes": 2815,
+          "domContentLoadedMs": 1282,
+          "loadMs": 3304
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 104
+        }
+      },
+      "mobileScreenshot": "shots/northbeam/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Northbeam - Pricing",
+      "url": "https://www.northbeam.io/pricing",
+      "screenshot": "shots/northbeam/step-2.webp",
+      "textFile": "data/captures/northbeam/page-2.txt",
+      "elapsedMs": 14272,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Plans and pricing.",
+        "h3: Outperform the competition.",
+        "h2: Growth",
+        "h2: Starter",
+        "h2: Professional",
+        "h2: Enterprise",
+        "h2: Better data, better marketing.",
+        "h3: An evolution in conversion enrichment.",
+        "h3: Get expert strategic support every step of the way.",
+        "h3: Attribute revenue to ads that users view but don’t click.",
+        "h3: A suite of innovative tools for modern growth marketers.",
+        "h3: Media mix modeling made fast, easy, and flexible.",
+        "h2: Frequently asked questions.",
+        "h2: Become more efficient than ever."
+      ],
+      "ctas": [
+        "BOOK A DEMO",
+        "LEARN MORE",
+        "The Media Buyer Newsletter",
+        "Contact Us"
+      ],
+      "prices": [
+        "ad accounts 180 days after activating Northbeam. +3.5% Increase in ROAS -4.9% Decrease in Customer Acqu",
+        "ter activating Northbeam. +3.5% Increase in ROAS -4.9% Decrease in Customer Acquisition Cost +7.2% Incr",
+        "OAS -4.9% Decrease in Customer Acquisition Cost +7.2% Increase in New Customer Transactions Growth For",
+        "ons Growth For seven-figure brands spending under $200K/month on ads that want Northbeam attribution wit",
+        "m pricing built into your agency engagement Up to $50,000 in ad credits from our ad platform partners Start",
+        "rm partners Starter For brands spending less than $1.5M a year on ads, who aspire to scale with laser-ac",
+        "Northbeam C+DV Access to the Northbeam MCP Up to $100,000 in ad credits from our ad platform partners Profe",
+        "Professional For growth marketers spending up to $500K a month on ads. Test and expand into new ad chan",
+        "ime ad optimization Incrementality OPTIONAL Up to $150,000 in ad credits from our ad platform partners Enter",
+        "rprise For sophisticated teams spending more than $500K a month on ads. Scale new ad channels like never",
+        "Modeling+ OPTIONAL Incrementality OPTIONAL Up to $200,000 in ad credits from our ad platform partners TRUST",
+        "year, Northbeam Enterprise customers experienced: 28 % Increase in ROAS 10 % Increase in CVR 15 % Decrea",
+        "rise customers experienced: 28 % Increase in ROAS 10 % Increase in CVR 15 % Decrease in CAC NORTHBEAM AP",
+        "enced: 28 % Increase in ROAS 10 % Increase in CVR 15 % Decrease in CAC NORTHBEAM APEX An evolution in co"
+      ],
+      "description": "World-class features for brands of all sizes. Explore the plan that fits your business.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Typetype Tt Commons",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins",
+              "Typetype Tt Commons"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 20,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#01082b",
+            "#161616",
+            "#ffffff",
+            "#8bf788"
+          ],
+          "accents": [
+            "#8bf788",
+            "#bcfbba"
+          ],
+          "textColor": "#7081ff",
+          "buttonRadius": "120px",
+          "buttonHeightPx": 32,
+          "images": 43,
+          "videos": 0,
+          "svgs": 78,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7227,
+          "domNodes": 2165,
+          "domContentLoadedMs": 1269,
+          "loadMs": 1325
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 45
+        }
+      },
+      "mobileScreenshot": "shots/northbeam/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Multi-Touch Attribution | Northbeam",
+      "url": "https://www.northbeam.io/products/multi-touch-attribution",
+      "screenshot": "shots/northbeam/step-3.webp",
+      "textFile": "data/captures/northbeam/page-3.txt",
+      "elapsedMs": 21875,
+      "clicks": 0,
+      "via": "nav: All features",
+      "headings": [
+        "h1: Focus your marketing spend where it matters most.",
+        "h2: The Northbeam difference.",
+        "h3: Truly independent ad performance data.",
+        "h3: Unlimited flexibility in attribution.",
+        "h3: Cutting-edge tools, one source of truth.",
+        "h3: All your metrics, channels, and campaigns on one dashboard.",
+        "h3: Know which campaigns are driving profitable growth.",
+        "h3: Optimize your ad campaigns on first-party data for maximum effect.",
+        "h3: Attribute revenue to viewthroughs with extreme accuracy.",
+        "h3: Exclusive integrations with all your ad platforms.",
+        "h2: Hear what our customers say.",
+        "h2: Northbeam is the industry leader in marketing attribution.",
+        "h3: MMM+, by Northbeam.",
+        "h3: Media Strategy support.",
+        "h3: The Media Buyer Newsletter.",
+        "h2: The modern growth marketer’s secret weapon."
+      ],
+      "ctas": [
+        "BOOK A DEMO",
+        "LEARN MORE",
+        "The Media Buyer Newsletter",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "Northbeam multi-touch attribution uses first-party data and machine learning to reveal your true omnichannel customer journey so you can scale ads profitably.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Typetype Tt Commons",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins",
+              "Typetype Tt Commons"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 20,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#01082b",
+            "#161616",
+            "#ffffff",
+            "#bcfbba"
+          ],
+          "accents": [
+            "#4e596e",
+            "#bcfbba"
+          ],
+          "textColor": "#7081ff",
+          "buttonRadius": "120px",
+          "buttonHeightPx": 32,
+          "images": 62,
+          "videos": 0,
+          "svgs": 123,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6625,
+          "domNodes": 2619,
+          "domContentLoadedMs": 520,
+          "loadMs": 544
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 102
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "❓Frequently Asked Questions - Northbeam",
+      "url": "https://docs.northbeam.io/docs/frequently-asked-questions",
+      "screenshot": "shots/northbeam/step-4.webp",
+      "textFile": "data/captures/northbeam/page-4.txt",
+      "elapsedMs": 26498,
+      "clicks": 0,
+      "via": "nav: FAQs",
+      "headings": [
+        "h2: Documentation Index",
+        "h3: Numbers don't match",
+        "h3: Tracking & pixel",
+        "h3: FAQ & comparisons",
+        "h2: On this page",
+        "h1: ❓Frequently Asked Questions",
+        "h2: Find where to go when you have specific questions",
+        "h2: Other questions you may have",
+        "h2: Questions about Other Platforms",
+        "h2: Need Help?"
+      ],
+      "ctas": [
+        "Get started",
+        "Playbooks",
+        "Metric Explorer"
+      ],
+      "prices": [],
+      "description": "Here are quick and clear answers to help you navigate Northbeam.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "TT Commons",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "TT Commons"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 14,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f4f5fb",
+            "#0a1130",
+            "#a1a1a5"
+          ],
+          "accents": [],
+          "textColor": "#000000",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 4,
+          "videos": 0,
+          "svgs": 62,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2402,
+          "domNodes": 684,
+          "domContentLoadedMs": 549,
+          "loadMs": 1207
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 2,
+          "promos": [
+            "“How do I audit which discount codes are diving the best LTV.”"
+          ],
+          "links": 79
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "MMM+ Media Mix Modeling | Northbeam",
+      "url": "https://www.northbeam.io/products/mmm-plus",
+      "screenshot": "shots/northbeam/step-5.webp",
+      "textFile": "data/captures/northbeam/page-5.txt",
+      "elapsedMs": 31806,
+      "clicks": 0,
+      "via": "nav: Media Mix Modeling",
+      "headings": [
+        "h1: Media mix modeling, bespoke for modern commerce.",
+        "h2: What sets MMM+ apart?",
+        "h3: Promotional and sales sensitivity.",
+        "h3: Daily optimizations and model training.",
+        "h3: Accurate and flexible data inputs.",
+        "h3: Forecast and maximize your ROI before spending a dime.",
+        "h3: Understand where and how much to spend.",
+        "h3: Integrate Northbeam’s rich MTA data for unparalleled accuracy.",
+        "h3: Keep score of what drives incremental performance.",
+        "h3: Customizable, in-browser views with dynamic dashboards.",
+        "h2: Hear what our customers say.",
+        "h2: Northbeam is the industry leader in marketing attribution.",
+        "h3: Profit Benchmarks.",
+        "h3: Clicks + Deterministic Views.",
+        "h3: Northbeam Apex.",
+        "h2: The modern growth marketer’s secret weapon."
+      ],
+      "ctas": [
+        "BOOK A DEMO",
+        "LEARN MORE",
+        "The Media Buyer Newsletter",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "Northbeam MMM+ builds models specific to your business to forecast revenue, measure each channel's effectiveness and recommend your optimal budget allocation.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Typetype Tt Commons",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins",
+              "Typetype Tt Commons"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 20,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#01082b",
+            "#161616",
+            "#ffffff",
+            "#bcfbba"
+          ],
+          "accents": [
+            "#4e596e",
+            "#bcfbba"
+          ],
+          "textColor": "#7081ff",
+          "buttonRadius": "120px",
+          "buttonHeightPx": 32,
+          "images": 62,
+          "videos": 0,
+          "svgs": 123,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6420,
+          "domNodes": 2620,
+          "domContentLoadedMs": 488,
+          "loadMs": 548
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 102
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Case Studies",
+      "href": "https://www.northbeam.io/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Advertising on Applovin",
+      "href": "https://www.northbeam.io/blog/what-is-applovin-and-how-to-leverage-it-for-marketing-success",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Our Media Strategy team",
+      "href": "https://www.northbeam.io/media-strategy",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "How to optimize ads daily",
+      "href": "https://www.northbeam.io/ebook/daily-ad-optimization-framework",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "The Northbeam Difference",
+      "href": "https://www.northbeam.io/the-northbeam-difference",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "What makes Northbeam data different?",
+      "href": "https://www.northbeam.io/blog/what-makes-northbeam-data-different",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "What to expect when switching to Northbeam",
+      "href": "https://www.northbeam.io/blog/what-to-expect-when-switching-to-northbeam",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "How Northbeam uses AI",
+      "href": "https://www.northbeam.io/blog/how-does-northbeam-use-ai",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "MTA vs Incrementality?",
+      "href": "https://www.northbeam.io/blog/what-is-incrementality-in-marketing",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "All features",
+      "href": "https://www.northbeam.io/products/multi-touch-attribution",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "BOOK A tour today",
+      "href": "https://www.northbeam.io/demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Media Mix Modeling",
+      "href": "https://www.northbeam.io/products/mmm-plus",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Incrementality",
+      "href": "https://www.northbeam.io/products/incrementality",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "About UsLearn more about Team Northbeam.",
+      "href": "https://www.northbeam.io/about-us",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Knowledge Base",
+      "href": "https://docs.northbeam.io/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "FAQs",
+      "href": "https://docs.northbeam.io/docs/frequently-asked-questions",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://www.northbeam.io/contact-us",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Get Support",
+      "href": "https://www.northbeam.io/submit-a-support-ticket",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Chat with us today",
+      "href": "https://www.northbeam.io/partners",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Customer Stories",
+      "href": "https://www.northbeam.io/customer-stories",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Knowledge Base",
+      "href": "https://docs.northbeam.io/docs/what-is-northbeam",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.northbeam.io/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://www.northbeam.io/integrations",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Northbeam Apex",
+      "href": "https://www.northbeam.io/features/apex",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Clicks + Deterministic Views",
+      "href": "https://www.northbeam.io/blog/discover-clicks-deterministic-views",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Compare Northbeam",
+      "href": "https://www.northbeam.io/comparisons",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Measurement Answers",
+      "href": "https://www.northbeam.io/answers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "For Agencies",
+      "href": "https://www.northbeam.io/agency-partnerships",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "The Media Buyer Newsletter",
+      "href": "https://themediabuyer.northbeam.io/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Knowledge Base",
+      "href": "https://docs.northbeam.io/docs/getting-started-with-northbeam",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "GDPR",
+      "href": "https://www.northbeam.io/gdpr",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Data Security",
+      "href": "https://www.northbeam.io/data-security",
+      "area": "header",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "js.hs-analytics.net",
+      "js.hubspot.com",
+      "js.hsadspixel.net",
+      "js.hscollectedforms.net",
+      "js.hs-banner.com",
+      "j.northbeam.io",
+      "cdn.claydar.com",
+      "wisepops.net",
+      "js.partnerstack.com",
+      "sc.lfeeder.com",
+      "connect.facebook.net",
+      "static.hotjar.com",
+      "static.ads-twitter.com",
+      "www.googletagmanager.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.northbeam.io"
+  ],
+  "scores": {
+    "jtbd_fit": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "capability_visible": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Four plans, but every one says 'CONTACT US FOR A QUOTE' or 'BOOK A DEMO'; plans are sorted by ad spend, with no price.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Multi-touch attribution, media mix modeling, incrementality and Apex are separate products.",
+      "step": 3
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Public docs site with an FAQ, an llms.txt index and a Northbeam MCP named in plans.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "H1 'Make your marketing more profitable.' with a one-line list of attribution, incrementality and media mix modeling.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Home counts ($182 billion attributed revenue, 1000+ companies) and a pricing-page average of +3.5% ROAS with a 180-day window, but no sources.",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "'BOOK A DEMO' on every plan and no self-serve route.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Plans are tiered by ad spend: Starter under $1.5M a year, Growth for under $200K a month with agency support, Professional up to $500K a month, Enterprise.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A demo-led attribution tool for ecommerce brands that sorts buyers by ad spend and never shows a price. The measured claim is modest next to the home headline numbers.",
+    "pros": [
+      "Plans are defined by buyer ad spend, so a visitor can place themselves quickly.",
+      "Docs are public and written around real questions.",
+      "The pricing page states the average improvement and the 180-day window."
+    ],
+    "cons": [
+      "No price anywhere; every plan is a quote or a demo.",
+      "Home counts have no source or period.",
+      "The pricing-page uplift (+3.5% ROAS) sits far from the confident home headline."
+    ],
+    "howItSells": "Leads with scale numbers and category leadership, then qualifies by spend and sends everyone to a demo.",
+    "copy": [
+      "Tier plans by the buyer's own ad spend."
+    ],
+    "avoid": [
+      "Quote-only plans with no range."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Price range.",
+      "What the demo asks for.",
+      "Signup path: none found."
+    ],
+    "hypothesis": {
+      "statement": "Showing an indicative price range beside each spend-based plan will raise demo bookings from qualified visitors.",
+      "metric": "Demo bookings per 1,000 pricing-page visits",
+      "guardrail": "Share of booked demos that fit the target ad-spend band",
+      "decisionRule": "Ship if bookings rise by a pre-agreed margin over four weeks and the qualified share holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "The industry leader in marketing attribution.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "TRUSTED BY 1000+ COMPANIES",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

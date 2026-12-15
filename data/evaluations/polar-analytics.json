@@ -1,0 +1,165 @@
+{
+  "scores": {
+    "jtbd_fit": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "capability_visible": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Two plans, Core and Custom, both 'Book a demo'; Core says it saves 20% on individual product costs but no price is shown.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Business intelligence, incrementality testing, AI agents, data activations, Klaviyo audiences and advertising signals.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "A Headless MCP product and Data Apps that build interfaces from a description.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "H1 'Scale your brand with agents on trusted data.' is abstract; the chat demo underneath makes it concrete.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "Trusted by 5,540+ brands on pricing but 4,000+ on a feature page; one named 30% ROAS case.",
+      "step": 5
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "'Book a demo' leads on home and pricing; feature pages use 'Get started' and 'Request a demo'.",
+      "step": 3
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "All plans include a Snowflake database, semantic layer, pixel, unlimited users and unlimited historical data; Core bundles three products.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not enough in the lite survey to judge.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "An ecommerce data platform repositioning around AI agents. The pricing is bundled and demo-only, and the customer count differs between pages.",
+    "pros": [
+      "Every plan includes unlimited users and unlimited historical data, which removes the usual limits worry.",
+      "The home page demo shows a concrete agent action with numbers.",
+      "Core bundle claims a stated 20% saving over buying products one by one."
+    ],
+    "cons": [
+      "No prices.",
+      "Customer counts differ: 5,540+ on pricing, 4,000+ on a feature page.",
+      "The headline is abstract before the demo."
+    ],
+    "howItSells": "Shows an agent chat with real-looking campaign numbers, then bundles products and routes to a demo.",
+    "copy": [
+      "Show the product doing one concrete job on the home page."
+    ],
+    "avoid": [
+      "Two different customer counts on live pages."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Price.",
+      "Signup path: none found.",
+      "Whether the agent demo is a real recording."
+    ],
+    "hypothesis": {
+      "statement": "Reconciling the customer count across pages and adding one concrete price anchor to the Core plan will raise demo requests.",
+      "metric": "Demo requests per 1,000 pricing-page visits",
+      "guardrail": "Demo-to-qualified rate",
+      "decisionRule": "Ship if requests rise by a pre-agreed margin over four weeks and the qualified rate holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Trusted by 5,540+ ecommerce brands and agencies",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Klaviyo is missing up to 70% of abandoners",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ],
+  "signupEnd": "Not reached: no signup button was found, and the plans route to a demo booking."
+}
