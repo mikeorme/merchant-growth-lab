@@ -2408,7 +2408,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 185,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.agorapulse.com/"
@@ -2421,7 +2421,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 186,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://vistasocial.com/"
@@ -2434,10 +2434,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 187,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://publer.com/"
+      "finalUrl": "https://publer.com/",
+      "blockedReason": "lite capture reached only 2 pages (home, pricing); fewer than 4"
     },
     {
       "id": "tailwind",
@@ -2447,7 +2448,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 188,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.tailwindapp.com/"
@@ -2460,7 +2461,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 189,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.iconosquare.com/"
@@ -2473,10 +2474,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 190,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://skedsocial.com/"
+      "finalUrl": "https://skedsocial.com/",
+      "blockedReason": "lite capture reached only the home page; no nav pages or signup CTA found"
     },
     {
       "id": "zoho-social",
@@ -2486,7 +2488,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 191,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.zoho.com/social/"
@@ -2499,7 +2501,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 192,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://linktr.ee/"
@@ -2512,10 +2514,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 193,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://stan.store/"
+      "finalUrl": "https://stan.store/",
+      "blockedReason": "lite capture reached only the home page"
     },
     {
       "id": "dash-hudson",
@@ -2525,10 +2528,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 194,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.dashsocial.com/"
+      "finalUrl": "https://www.dashsocial.com/",
+      "blockedReason": "lite capture reached only 3 pages (home, pricing, platform); fewer than 4"
     },
     {
       "id": "google-analytics",

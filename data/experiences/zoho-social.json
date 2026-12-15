@@ -1,0 +1,1329 @@
+{
+  "id": "zoho-social",
+  "name": "Zoho Social",
+  "category": "social-media-management",
+  "url": "https://www.zoho.com/social/",
+  "flow": "site survey",
+  "capturedAt": "2026-12-15",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "TRY FOR FREE"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Social media management software for all businesses - Zoho Social",
+      "url": "https://www.zoho.com/social/",
+      "screenshot": "shots/zoho-social/step-1.webp",
+      "textFile": "data/captures/zoho-social/page-1.txt",
+      "elapsedMs": 10036,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: AI-Ready Social Media Management For Your Business",
+        "h3: 15-day free trial and no credit card required",
+        "h2: Flexible scheduling that saves you time",
+        "h2: The content calendar you always wanted",
+        "h2: A monitoring dashboard that's sticky",
+        "h2: The best-in-class social analytics",
+        "h2: Direct scheduling to Instagram? Check.",
+        "h2: Zoho Social for Agencies",
+        "h2: Social media management on the go",
+        "h2: Build the best social media presence for your brands",
+        "h2: Frequently asked questions",
+        "h3: Features",
+        "h3: Compare",
+        "h3: Channels",
+        "h3: Solutions",
+        "h3: Resources",
+        "h3: Quick links",
+        "h3: More on Social Media",
+        "h3: Free Tools",
+        "h3: Developer Tools"
+      ],
+      "ctas": [
+        "TRY NOW",
+        "BOOK A DEMO",
+        "Facebook",
+        "Learn more about publishing",
+        "Learn more about content calendar",
+        "Learn more about monitoring",
+        "Learn more about reports",
+        "EXPLORE MORE FEATURES",
+        "Learn more about Instagram",
+        "LEARN MORE",
+        "Learn more",
+        "TRY FOR FREE",
+        "How do I get started with Zoho Social?",
+        "Request a demo"
+      ],
+      "prices": [],
+      "description": "Zoho Social is a social media management tool that helps businesses and agencies grow their presence on social media. Signup for free. No credit card required.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Zoho_Puvi_Bold",
+            "body": "Zoho_Puvi_SemiBold",
+            "distinct": [
+              "Zoho_Puvi_SemiBold",
+              "Zoho_Puvi_Bold",
+              "Zoho_Puvi_Regular",
+              "Arial",
+              "Zoho_Puvi_Medium"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 18,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#2e6135"
+          ],
+          "accents": [
+            "#e42527"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "0px",
+          "buttonHeightPx": 50,
+          "images": 62,
+          "videos": 5,
+          "svgs": 1,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11189,
+          "domNodes": 3115,
+          "domContentLoadedMs": 704,
+          "loadMs": 2564
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "15-day free trial and no credit card required",
+            "15-day free trial. No credit card required. Sign up in seconds."
+          ],
+          "links": 129
+        }
+      },
+      "mobileScreenshot": "shots/zoho-social/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Zoho Social - Plans and Pricing",
+      "url": "https://www.zoho.com/social/pricing.html?src=social-header",
+      "screenshot": "shots/zoho-social/step-2.webp",
+      "textFile": "data/captures/zoho-social/page-2.txt",
+      "elapsedMs": 16982,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: A plan to fit every business.",
+        "h2: Does your company need a customized quote?",
+        "h2: Trusted by more than 150 million users globally",
+        "h2: We are top-rated by industry leaders",
+        "h2: Frequently asked questions",
+        "h3: How does the free trial work?",
+        "h3: What are the available modes of payment?",
+        "h3: What is the difference between \"billed monthly\" and \"billed annually\"?",
+        "h3: How can I view the pricing slabs in my country's currency?",
+        "h3: How to avail a refund for my Zoho Social subscription?",
+        "h3: Is there a discount provided for non-profit organizations?",
+        "h3: How to use Zoho Wallet credits for Zoho Social subscription? Can it be used for renewals etc? (towards the end)",
+        "h3: How can I upgrade to a paid plan?",
+        "h3: Does my account exist after the trial period expires?",
+        "h2: Reach out",
+        "h3: Features",
+        "h3: Compare",
+        "h3: Channels",
+        "h3: Solutions",
+        "h3: Resources",
+        "h3: Quick links",
+        "h3: More on Social Media",
+        "h3: Free Tools",
+        "h3: Developer Tools"
+      ],
+      "ctas": [
+        "TRY NOW",
+        "How does the free trial work?",
+        "Facebook",
+        "Request a demo",
+        "Contact Us",
+        "Free Edition"
+      ],
+      "prices": [
+        "ime For BusinessesFor Agencies MonthlyYearly Save 33% FREE US$0 US$0 /month billed annually TRY NOW 1",
+        "usinessesFor Agencies MonthlyYearly Save 33% FREE US$0 US$0 /month billed annually TRY NOW 1 Brand (6 C",
+        "ssesFor Agencies MonthlyYearly Save 33% FREE US$0 US$0 /month billed annually TRY NOW 1 Brand (6 Channels) 1",
+        "5 AI credits zShare Browser Extension STANDARD US$10 US$10 /month billed annually TRY NOW 1 Brand (14",
+        "credits zShare Browser Extension STANDARD US$10 US$10 /month billed annually TRY NOW 1 Brand (14 Channels) 1",
+        "Editor Add audio Media Optimization PROFESSIONAL US$30 US$30 /month billed annually TRY NOW 1 Brand (14",
+        "r Add audio Media Optimization PROFESSIONAL US$30 US$30 /month billed annually TRY NOW 1 Brand (14 Channels) 1",
+        "bnail Instagram first comment Add-ons Brands at US$14.50 US$14.5 /Brand/month billed annually Team Member",
+        "tagram first comment Add-ons Brands at US$14.50 US$14.5 /Brand/month billed annually Team Members at US$",
+        "4.5 /Brand/month billed annually Team Members at US$10 US$10 /Member/month billed annually MOST POPULAR",
+        "Brand/month billed annually Team Members at US$10 US$10 /Member/month billed annually MOST POPULAR PREMIUM US$4",
+        "mber/month billed annually MOST POPULAR PREMIUM US$40 US$40 /month billed annually TRY NOW 1 Brand (16",
+        "onth billed annually MOST POPULAR PREMIUM US$40 US$40 /month billed annually TRY NOW 1 Brand (16 Channels) 3",
+        "ead generation Bulk Messaging Add-ons Brands at US$19.50 US$19.5 /Brand/month billed annually Team Member",
+        "ation Bulk Messaging Add-ons Brands at US$19.50 US$19.5 /Brand/month billed annually Team Members at US$",
+        "9.5 /Brand/month billed annually Team Members at US$10 US$10 /Member/month billed annually Local taxes",
+        "Brand/month billed annually Team Members at US$10 US$10 /Member/month billed annually Local taxes (VAT, GST, etc"
+      ],
+      "description": "Zoho Social offers true value for money. You may be a small business owner, a marketer or a social media executive at an agency - there's a plan that suits you.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Zoho_Puvi_Bold",
+            "body": "Zoho_Puvi_SemiBold",
+            "distinct": [
+              "Zoho_Puvi_SemiBold",
+              "Zoho_Puvi_Bold",
+              "Zoho_Puvi_Regular",
+              "Arial",
+              "Zoho_Puvi_Medium"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 15,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#2e6135"
+          ],
+          "accents": [
+            "#e42527"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "5px",
+          "buttonHeightPx": 43,
+          "images": 31,
+          "videos": 0,
+          "svgs": 3,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9204,
+          "domNodes": 6735,
+          "domContentLoadedMs": 743,
+          "loadMs": 1984
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 0,
+          "badges": [
+            "Save 33%",
+            "FREE",
+            "MOST POPULAR",
+            "New",
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 130
+        }
+      },
+      "mobileScreenshot": "shots/zoho-social/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Explore All Products | Zoho",
+      "url": "https://www.zoho.com/all-products.html?ireft=social&sec=allproductstop",
+      "screenshot": "shots/zoho-social/step-3.webp",
+      "textFile": "data/captures/zoho-social/page-3.txt",
+      "elapsedMs": 25144,
+      "clicks": 0,
+      "via": "nav: EXPLORE ALL PRODUCTS",
+      "headings": [
+        "h1: All the software you need to run your business",
+        "h3: Sales",
+        "h3: Marketing",
+        "h3: Commerce and POS",
+        "h3: Service",
+        "h3: Finance",
+        "h3: Education",
+        "h3: Email, Storage, and Collaboration",
+        "h3: Human Resources",
+        "h3: Legal",
+        "h3: Security and IT Management",
+        "h3: BI and Analytics",
+        "h3: Project Management",
+        "h3: Developer Platforms",
+        "h3: Suites",
+        "h2: Zoho One",
+        "h3: AI Capability",
+        "h3: AI Infrastructure",
+        "h2: Mobile Apps",
+        "h2: Desktop Apps",
+        "h2: Browser Extensions",
+        "h2: Looking to replace your current software?",
+        "h3: Apps and Extensions",
+        "h3: Learn",
+        "h3: Community",
+        "h3: Company"
+      ],
+      "ctas": [
+        "Sign Up",
+        "TRY ZOHO ONE",
+        "EXPLORE MARKETPLACE",
+        "EXPLORE ALL",
+        "EXPLORE ALL ALTERNATIVES",
+        "Facebook",
+        "Contact Us"
+      ],
+      "prices": [
+        "th custom branded pages. TRY NOW FREE Invoice 100% Free invoicing solution. TRY NOW Solo The all"
+      ],
+      "description": "Whether it's an individual application, integrated bundles, or the unified software suite with 45+ apps—here’s everything you and your team need to put your best work forward.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Zoho_Puvi_Regular",
+            "body": "Zoho_Puvi_Medium",
+            "distinct": [
+              "Zoho_Puvi_Bold",
+              "Zoho_Puvi_Regular",
+              "Arial",
+              "Zoho_Puvi_Medium",
+              "robotoslablight"
+            ]
+          },
+          "h1Px": 50,
+          "bodyPx": 14,
+          "bodyLineHeight": "25.6px",
+          "backgrounds": [
+            "#ffffff"
+          ],
+          "accents": [
+            "#056cb8",
+            "#ee0014"
+          ],
+          "textColor": "#ff3700",
+          "buttonRadius": "2px",
+          "buttonHeightPx": 50,
+          "images": 26,
+          "videos": 0,
+          "svgs": 1,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 24582,
+          "domNodes": 3795,
+          "domContentLoadedMs": 748,
+          "loadMs": 1153
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW",
+            "FREE"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 235
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Zoho Social API | Social Media Publishing API",
+      "url": "https://www.zoho.com/social/api.html?src=dd",
+      "screenshot": "shots/zoho-social/step-4.webp",
+      "textFile": "data/captures/zoho-social/page-4.txt",
+      "elapsedMs": 30478,
+      "clicks": 0,
+      "via": "nav: Zoho Social API",
+      "headings": [
+        "h1: Build any automation for social.",
+        "h2: Works with all major social networks",
+        "h2: What you can build",
+        "h3: Everything you need to automate social at scale",
+        "h3: Schedule & Publish Posts",
+        "h3: Manage Brands & Portals",
+        "h3: Access Connected Social Channels",
+        "h3: Extend Your Publishing Workflow",
+        "h2: From zero to first API call in minutes",
+        "h3: Register your application",
+        "h3: Obtain an access token",
+        "h3: Authenticate your requests",
+        "h3: Make your first call",
+        "h2: Ready to build? Request access.",
+        "h2: Frequently asked questions",
+        "h3: What is the Zoho Social API?",
+        "h3: How does authentication work?",
+        "h3: Which social channels are supported?",
+        "h3: Can I manage multiple brands from one API token?",
+        "h3: Features",
+        "h3: Compare",
+        "h3: Channels",
+        "h3: Solutions",
+        "h3: Resources",
+        "h3: Quick links",
+        "h3: More on Social Media",
+        "h3: Free Tools",
+        "h3: Developer Tools"
+      ],
+      "ctas": [
+        "TRY NOW",
+        "Get Started",
+        "SIGN UP FOR FREE",
+        "Facebook",
+        "Request a demo",
+        "Contact Us",
+        "Free Edition"
+      ],
+      "prices": [],
+      "description": "Integrate Zoho Social with your CMS, CRM, and internal tools. Schedule and publish posts, manage brands, and automate social media workflows.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Zoho_Puvi_Regular",
+            "body": "Zoho_Puvi_SemiBold",
+            "distinct": [
+              "Zoho_Puvi_SemiBold",
+              "Zoho_Puvi_Bold",
+              "Zoho_Puvi_Regular",
+              "Arial",
+              "Zoho_Puvi_Medium"
+            ]
+          },
+          "h1Px": 67,
+          "bodyPx": 17,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#2e6135",
+            "#e42527"
+          ],
+          "accents": [
+            "#e42527"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "2px",
+          "buttonHeightPx": 33,
+          "images": 36,
+          "videos": 0,
+          "svgs": 1,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6313,
+          "domNodes": 2946,
+          "domContentLoadedMs": 255,
+          "loadMs": 810
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 114
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Contact Us | Zoho",
+      "url": "https://www.zoho.com/contactus.html",
+      "screenshot": "shots/zoho-social/step-5.webp",
+      "textFile": "data/captures/zoho-social/page-5.txt",
+      "elapsedMs": 36879,
+      "clicks": 0,
+      "via": "nav: Connect with us",
+      "headings": [
+        "h1: We're here to help.",
+        "h2: Find your way around Zoho with Concierge",
+        "h3: Interested in a product? Talk to our sales team",
+        "h3: Visit our help forum for technical support",
+        "h3: If you can't find what you're looking for...",
+        "h3: Want to get in touch? Drop us a line.",
+        "h3: Public Relations",
+        "h3: Analyst Relations",
+        "h3: Customer Relations",
+        "h3: Abuse Reporting",
+        "h3: Privacy Concerns",
+        "h2: Our offices around the world",
+        "h3: North America",
+        "h3: Texas",
+        "h3: Mexico",
+        "h3: Canada",
+        "h3: Asia-Pacific",
+        "h3: India",
+        "h3: China",
+        "h3: Japan",
+        "h3: Singapore",
+        "h3: Indonesia",
+        "h3: Malaysia",
+        "h3: Vietnam",
+        "h3: Europe",
+        "h3: Netherlands",
+        "h3: United Kingdom",
+        "h3: Germany",
+        "h3: Middle East and North Africa",
+        "h3: Saudi Arabia",
+        "h3: Egypt",
+        "h3: Bahrain",
+        "h3: Qatar",
+        "h3: Africa",
+        "h3: South Africa",
+        "h3: Kenya",
+        "h3: Nigeria",
+        "h3: Mauritius",
+        "h3: South America",
+        "h3: Brazil"
+      ],
+      "ctas": [
+        "Sign Up",
+        "SIGN UP NOW",
+        "Facebook",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "We are here to help you determine what Zoho solutions can best suit your business. Contact us for any sales or support inquiries.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Zoho_Puvi_Regular",
+            "body": "Zoho_Puvi_Medium",
+            "distinct": [
+              "Zoho_Puvi_Bold",
+              "Zoho_Puvi_Regular",
+              "Arial",
+              "Zoho_Puvi_Medium",
+              "robotoslablight"
+            ]
+          },
+          "h1Px": 24,
+          "bodyPx": 16,
+          "bodyLineHeight": "27.2px",
+          "backgrounds": [
+            "#ffffff"
+          ],
+          "accents": [
+            "#056cb8",
+            "#e42527"
+          ],
+          "textColor": "#ff3700",
+          "buttonRadius": "2px",
+          "buttonHeightPx": 50,
+          "images": 21,
+          "videos": 1,
+          "svgs": 1,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12899,
+          "domNodes": 3025,
+          "domContentLoadedMs": 907,
+          "loadMs": 1287
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 102
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Try now",
+      "href": "https://www.zoho.com/linkthread/?src=promobanner",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Skip to product menu",
+      "href": "https://www.zoho.com/social/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Marketing Plus",
+      "href": "https://www.zoho.com/marketingplus/?ireft=social&sec=header",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Linkthread",
+      "href": "https://www.zoho.com/linkthread/?ireft=social&sec=header",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Backstage",
+      "href": "https://www.zoho.com/backstage/?ireft=social&sec=header",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "CRM",
+      "href": "https://www.zoho.com/crm/?ireft=social&sec=header",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Commerce",
+      "href": "https://www.zoho.com/commerce/?ireft=social&sec=header",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Thrive",
+      "href": "https://www.zoho.com/thrive/?ireft=social&sec=header",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Español",
+      "href": "https://www.zoho.com/es-xl/social/?zredirect=f&zsrc=langdropdown",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Português (Brasil)",
+      "href": "https://www.zoho.com/pt-br/social/?zredirect=f&zsrc=langdropdown",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Deutsch",
+      "href": "https://www.zoho.com/de/social/?zredirect=f&zsrc=langdropdown",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Français",
+      "href": "https://www.zoho.com/fr/social/?zredirect=f&zsrc=langdropdown",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Nederlands",
+      "href": "https://www.zoho.com/nl/social/?zredirect=f&zsrc=langdropdown",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "日本語",
+      "href": "https://www.zoho.com/jp/social/?zredirect=f&zsrc=langdropdown",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "العربية",
+      "href": "https://www.zoho.com/ar/social/?zredirect=f&zsrc=langdropdown",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Bahasa Indonesia",
+      "href": "https://www.zoho.com/id/social/?zredirect=f&zsrc=langdropdown",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "ภาษาไทย",
+      "href": "https://www.zoho.com/th/social/?zredirect=f&zsrc=langdropdown",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Tiếng Việt",
+      "href": "https://www.zoho.com/vi/social/?zredirect=f&zsrc=langdropdown",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "עברית",
+      "href": "https://www.zoho.com/he/social/?zredirect=f&zsrc=langdropdown",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Get Started",
+      "href": "https://www.zoho.com/social/signup.html",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Publishing",
+      "href": "https://www.zoho.com/social/social-media-publishing.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Scheduling",
+      "href": "https://www.zoho.com/social/scheduling.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Monitoring",
+      "href": "https://www.zoho.com/social/social-media-monitoring-software.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Analytics",
+      "href": "https://www.zoho.com/social/social-media-analytics.html?src=dd",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Collaboration",
+      "href": "https://www.zoho.com/social/collaboration.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Inbox",
+      "href": "https://www.zoho.com/social/inbox.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Social Media Automation",
+      "href": "https://www.zoho.com/social/social-media-automation.html?src=dd",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Zia -AI Assistant",
+      "href": "https://www.zoho.com/social/zia-openai-integration.html?src=dd",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Zoho Social MCP",
+      "href": "https://www.zoho.com/social/mcp.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Zoho Social API",
+      "href": "https://www.zoho.com/social/api.html?src=dd",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Zoho CRM",
+      "href": "https://www.zoho.com/social/zohocrm-integration.html?src=dd",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Zoho Desk",
+      "href": "https://www.zoho.com/social/zohodesk-integration.html?src=dd",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Canva",
+      "href": "https://www.zoho.com/social/canva.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Mobile",
+      "href": "https://www.zoho.com/social/mobile-app.html?src=dd",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "zShare Browser Extension",
+      "href": "https://www.zoho.com/social/zshare.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "All Features",
+      "href": "https://www.zoho.com/social/features.html?src=dd",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.zoho.com/social/pricing.html?src=social-header",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Customers",
+      "href": "https://www.zoho.com/social/customers.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Agency",
+      "href": "https://www.zoho.com/social/agencies.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Remote Teams",
+      "href": "https://www.zoho.com/social/remote-teams.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Content Creation",
+      "href": "https://www.zoho.com/social/influencer.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Individuals",
+      "href": "https://www.zoho.com/social/personal-profiles.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Travel Agencies",
+      "href": "https://www.zoho.com/social/travel-agency.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Retail",
+      "href": "https://www.zoho.com/social/retail.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Ecommerce",
+      "href": "https://www.zoho.com/social/ecommerce.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Financial Services",
+      "href": "https://www.zoho.com/social/banking.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Real Estate",
+      "href": "https://www.zoho.com/social/real-estate.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Small Business",
+      "href": "https://www.zoho.com/social/social-media-management-for-small-businesses.html?src=dd",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "All Solutions",
+      "href": "https://www.zoho.com/social/solutions/?src=dd",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://www.zoho.com/social/facebook.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "X (formerly Twitter)",
+      "href": "https://www.zoho.com/social/twitter.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.zoho.com/social/linkedIn-marketing.html?src=dd",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.zoho.com/social/instagram.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "WhatsApp",
+      "href": "https://www.zoho.com/social/whatsapp.html?src=dd",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Google Business Profile",
+      "href": "https://www.zoho.com/social/google-my-business.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://www.zoho.com/social/youtube.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pinterest",
+      "href": "https://www.zoho.com/social/pinterest.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "TikTok",
+      "href": "https://www.zoho.com/social/tiktok.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Mastodon",
+      "href": "https://www.zoho.com/social/mastodon.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Threads",
+      "href": "https://www.zoho.com/social/threads.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Bluesky",
+      "href": "https://www.zoho.com/social/bluesky.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Telegram",
+      "href": "https://www.zoho.com/social/telegram.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Snapchat",
+      "href": "https://www.zoho.com/social/snapchat.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Arattai",
+      "href": "https://www.zoho.com/social/arattai.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "All Channels",
+      "href": "https://www.zoho.com/social/channels.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "User Guide",
+      "href": "https://help.zoho.com/portal/en/kb/social?src=social-header",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Navigating Social",
+      "href": "https://www.zoho.com/social/resources/navigating-zoho-social.html?src=dd",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Glossary",
+      "href": "https://www.zoho.com/social/glossary.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Videos",
+      "href": "https://www.zoho.com/social/help-videos.html?src=dd",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://www.zoho.com/social/webinars.html?src=dd",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Blogs",
+      "href": "https://www.zoho.com/blog/social?src=dd",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Social Journal",
+      "href": "https://www.zoho.com/social/journal/?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Community",
+      "href": "https://help.zoho.com/portal/en/community/zoho-social?src=dd",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "What's New",
+      "href": "https://www.zoho.com/social/whats-new.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "FAQs",
+      "href": "https://help.zoho.com/portal/en/kb/social/faqs?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Compare Alternatives",
+      "href": "https://www.zoho.com/social/compare-alternatives.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "All Resources",
+      "href": "https://www.zoho.com/social/help/?src=social-header",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Linkthread",
+      "href": "https://www.zoho.com/linkthread/?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "ToolkitFree",
+      "href": "https://www.zoho.com/social/toolkit/?src=dd",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Free EditionFree",
+      "href": "https://www.zoho.com/social/free-social-media-management-tool.html?src=dd",
+      "area": "header",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "static.zohocdn.com",
+      "salesiq.zohocorppublic.in",
+      "cdn-in.pagesense.io",
+      "pagesense-js.zoho.com",
+      "www.zohowebstatic.com",
+      "accounts.zoho.com",
+      "accounts.zoho.in",
+      "accounts.zoho.eu",
+      "accounts.zoho.com.au",
+      "accounts.zoho.jp",
+      "accounts.zohocloud.ca",
+      "accounts.zoho.sa",
+      "accounts.zoho.ae",
+      "accounts.zoho.sg"
+    ],
+    "signals": [],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.zoho.com/social/"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Zoho Social sells 'AI-Ready Social Media Management' as one part of the wider Zoho business suite, leaning on its CRM link.",
+        "keyPoints": [
+          "Home promise: AI predicts the best time to post and turns comments into CRM leads automatically.",
+          "Two audience tabs, For Businesses and For Agencies, change the plan table.",
+          "Zoho's scale is borrowed: the pricing page cites more than 150 million users globally for the whole company."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A scheduler, calendar, monitoring dashboard and analytics, with Zia as the AI assistant and a public REST API.",
+        "keyPoints": [
+          "The API page says one REST API covers eleven major social platforms and uses OAuth 2.0.",
+          "CRM and Desk integrations turn social messages into leads and tickets.",
+          "The 'All products' page places Social next to dozens of other Zoho apps."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A free plan and three paid plans priced per brand, with brands and team members sold as add-ons. Annual billing saves 33%.",
+        "keyPoints": [
+          "Prices are shown 'billed annually'; local taxes are added on top.",
+          "Standard and Professional both include 1 brand and 14 channels; the extra cost buys features, not capacity.",
+          "Add-on brands cost US$14.50 on Professional and US$19.50 on Premium; extra team members are US$10."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Includes"
+          ],
+          "rows": [
+            [
+              "Free",
+              "US$0",
+              "1 brand (6 channels), 1 team member, 5 AI credits"
+            ],
+            [
+              "Standard",
+              "US$10 per month, billed annually",
+              "1 brand (14 channels), 40 AI credits"
+            ],
+            [
+              "Professional",
+              "US$30 per month, billed annually",
+              "1 brand (14 channels), 40 AI credits, bulk scheduling"
+            ],
+            [
+              "Premium",
+              "US$40 per month, billed annually",
+              "1 brand (16 channels), 3 team members, 80 AI credits, approvals, CRM"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A free plan, a 15-day all-access trial and a MOST POPULAR tag on Premium, with brand and member add-ons raising spend after sign-up.",
+        "keyPoints": [
+          "The trial gives 'all-access' use, so visitors feel the top plan before choosing.",
+          "AI credits (5, 40, 40, 80) are the metered upgrade lever alongside features.",
+          "The quote form on the pricing page asks for the number of channels and which ones, to price a custom package."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The home page carries the signup form itself: company name, email address and password, plus a state list, under 'For Businesses' and 'For Agencies' tabs. Plan buttons say 'TRY NOW'. The form was not submitted.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home states the jobs: scheduling, monitoring, analytics and CRM leads.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Videos and feature pages are public; no live product logged out.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Four plans priced with channel, member and AI-credit limits, and add-on prices.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Publishing, monitoring, analytics, AI and CRM links are each named.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "A public REST API page with OAuth 2.0, eleven platforms and multi-datacentre support.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "The signup form is on the home page; no separate step.",
+      "step": 1
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "The h1 and the sentence under it say what the AI does.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "The 150 million user figure is for all of Zoho, not Zoho Social.",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "A suite-wide number stands in for product proof, though trial terms are plain.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "'TRY NOW' on every plan with 'BOOK A DEMO' for agencies and quotes.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Per-brand plans with add-ons for brands and members.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free plan, 15-day trial, popular tag and brand add-ons.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Instagram first comment and link shortening exist; no catalogue tools.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A social tool that rides the Zoho suite for credibility and CRM value, with a free plan and per-brand pricing. The suite-wide user figure is the weak proof point.",
+    "pros": [
+      "A free plan and an all-access trial.",
+      "A public API page with concrete specs.",
+      "Signup is on the home page."
+    ],
+    "cons": [
+      "'More than 150 million users' describes Zoho, not this product.",
+      "Standard and Professional list the same capacity, so the gap is features only.",
+      "Taxes are added on top of the listed prices."
+    ],
+    "howItSells": "Sells the suite: a social tool that feeds CRM leads, backed by a company-wide user count, with a free plan and a trial.",
+    "copy": [
+      "Put the signup form on the home page.",
+      "Show metered AI credits on each plan."
+    ],
+    "avoid": [
+      "Quoting a parent company's user count on a single product's pricing page.",
+      "Two plans with identical capacity and no stated reason."
+    ],
+    "tactics": [
+      "authority",
+      "commitment_ladder",
+      "reciprocity"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What happens after the form.",
+      "Mobile experience.",
+      "How the product looks inside."
+    ],
+    "hypothesis": {
+      "statement": "Replacing the suite-wide user count with a Zoho Social figure on the pricing page will raise trial starts.",
+      "metric": "Trial-start rate from pricing visits",
+      "guardrail": "Trial-to-paid conversion",
+      "decisionRule": "Ship if trial starts rise over two weeks and conversion holds."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Free plan, all-access trial, a tagged Premium plan and add-ons.",
+        "pros": [
+          "Free plan.",
+          "Clear add-on prices."
+        ],
+        "cons": [
+          "Standard and Professional have the same capacity."
+        ]
+      },
+      "design": {
+        "summary": "Measured: Zoho Puvi type, a red accent; button corners differ between home (0px) and pricing (5px).",
+        "pros": [
+          "Consistent type."
+        ],
+        "cons": [
+          "Button radius differs between pages."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Zoho Social's AI predicts the best time to post, spots engagement spikes before they peak, and turns every comment into a CRM lead, automatically.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Trusted by more than 150 million users globally",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Try our all-access free version for 15 days",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "One REST API. Eleven major social platforms.",
+      "verdict": "plausible",
+      "step": 4,
+      "evidenceStep": 4
+    }
+  ],
+  "focus": "whole-site survey"
+}

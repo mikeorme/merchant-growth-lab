@@ -1,0 +1,278 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Vista Social calls itself 'the #1 AI SMM' and pitches AI agents as extra capacity for agencies and multi-brand teams, not as a feature.",
+    "keyPoints": [
+     "Home promise: 'AI agents turn that into capacity, so your team takes on more clients, bigger brands, and more work'.",
+     "Audience pages cover agencies, small and medium businesses, multi-location brands and creators.",
+     "'Pricing that does not punish growth' is one of four stated reasons teams switch."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "A broad suite: publishing, engagement, ads manager, listening, reputation, link in bio, employee advocacy and an AI assistant called Ask Vista.",
+    "keyPoints": [
+     "Ask Vista runs recurring work and, per the changelog, now picks the right skill on its own and runs ads and employee advocacy agents.",
+     "DM and comment automations answer from a knowledge base called Brain that holds docs, FAQs and brand guidelines.",
+     "The integrations hub lists social networks, review sites, BI, DAM and help desk tools; the changelog adds Power BI and Tableau."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Four plans by profile and user count, a 20% yearly saving, and add-ons for things many rivals bundle. The same feature gates repeat up the ladder.",
+    "keyPoints": [
+     "Every plan starts with a 14-day free trial.",
+     "Add-ons: Employee Advocacy is free to try, then $199/mo; Listening is from $75/mo; each X (Twitter) profile is $29/mo; AI credits are $10/mo per 1,000.",
+     "Agencies pay for headroom: the Scale plan adds white label, client profile connect and 100,000 DM contacts a month."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Profiles and users",
+      "Price"
+     ],
+     "rows": [
+      [
+       "Professional",
+       "15 social profiles, 2 users",
+       "$80 /mo, $950 billed yearly"
+      ],
+      [
+       "Advanced",
+       "30 social profiles, 3 users",
+       "$160 /mo, $1,910 billed yearly"
+      ],
+      [
+       "Scale",
+       "70 social profiles, 4 users",
+       "$360 /mo, $4,310 billed yearly"
+      ],
+      [
+       "Enterprise",
+       "Unlimited profiles, 8+ users",
+       "Custom"
+      ]
+     ]
+    },
+    "gaps": [
+     "The monthly price on each card was not separated from the yearly equivalent."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "A yearly toggle with a Save 20% badge, a Most popular tag on the entry plan, and a short list of paid add-ons that lift the bill.",
+    "keyPoints": [
+     "'Most popular' sits on Professional, the cheapest plan, so the default pick is also the lowest price.",
+     "A 'New' tag marks Ask Vista + MCP and Ads management, pushing the AI features as the reason to buy.",
+     "Add-ons let the entry price stay low while Listening, X and advocacy raise revenue per account."
+    ]
+   }
+  ]
+ },
+ "signupPath": "The 'Try for free' button in the header led back to the pricing page rather than a form. Each plan card has a 'Try free for 14 days' button and the page says no credit card is required. Those plan buttons were not followed, so no account form was seen.",
+ "signupEnd": "Not reached: 'Try for free' returned to the pricing page; the plan buttons were not followed.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home says what the product does for agencies and teams: more clients and more work per team.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Feature pages and a changelog are public; no live demo logged out.",
+   "step": 5
+  },
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Four plans priced with limits; add-on prices listed. Enterprise is custom.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 4,
+   "evidence": "Publishing, engagement, ads, listening, reputation, advocacy and link in bio each have a nav entry.",
+   "step": 1
+  },
+  "platform_depth": {
+   "score": 3,
+   "evidence": "MCP and an integrations hub are listed; no API docs seen.",
+   "step": 4
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "friction": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "trust": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 3,
+   "evidence": "'#1 AI SMM' is jargon; the sentence under it explains the point.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": 2,
+   "evidence": "'#1' has no source and the automation story relies on a single creator example.",
+   "step": 1
+  },
+  "persuasion_integrity": {
+   "score": 4,
+   "evidence": "Trial and yearly terms are stated; no countdowns.",
+   "step": 2
+  },
+  "cta_logic": {
+   "score": 4,
+   "evidence": "One trial button throughout, a demo request beside it for Enterprise.",
+   "step": 2
+  },
+  "company_narrative": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Plans differ by profiles, users and named features; add-ons are separate and priced.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 4,
+   "evidence": "Trial, yearly saving, tagged add-ons and an Enterprise lane make a deliberate ladder.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": 2,
+   "evidence": "Link in bio (Vista Page) and DM automations are offered; no catalogue tools.",
+   "step": 2
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": 4,
+   "evidence": "Same fonts and 8px button radius measured on home and pricing.",
+   "step": 2
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  }
+ },
+ "read": {
+  "summary": "An agency-minded social suite that re-sells itself as AI capacity and prices on profiles rather than seats. The add-on menu is the part most worth studying.",
+  "pros": [
+   "Plans show profile and user counts up front, which suits agencies.",
+   "Priced add-ons keep the entry price low.",
+   "The changelog is dated and public, which shows the product moves."
+  ],
+  "cons": [
+   "'#1 AI SMM' is an unsupported superlative.",
+   "The most-popular tag sits on the cheapest plan, which dilutes it as a signal.",
+   "No signup form was reached."
+  ],
+  "howItSells": "Sells capacity: AI agents plus a long list of included features, with a yearly discount, a trial and add-ons for the extras.",
+  "copy": [
+   "List add-on prices openly on the plan page.",
+   "Price by the unit agencies actually buy (profiles) rather than by seat."
+  ],
+  "avoid": [
+   "A '#1' title with nothing behind it.",
+   "Tagging the cheapest plan as most popular without saying why."
+  ],
+  "tactics": [
+   "anchoring",
+   "commitment_ladder",
+   "social_proof"
+  ],
+  "confidence": "low",
+  "unknowns": [
+   "What the signup form asks for.",
+   "Monthly versus yearly price on each card.",
+   "How the product looks inside."
+  ],
+  "hypothesis": {
+   "statement": "Moving the Most popular tag to the Advanced plan will raise the share of trials started on Advanced.",
+   "metric": "Share of trial starts by plan",
+   "guardrail": "Trial-to-paid conversion",
+   "decisionRule": "Ship if Advanced share rises over two weeks and overall trial-to-paid holds."
+  },
+  "subjects": {
+   "merchandising": {
+    "summary": "Yearly saving, tagged AI features and priced add-ons raise revenue per account.",
+    "pros": [
+     "Add-ons are listed with prices.",
+     "A 'New' tag points at the AI features."
+    ],
+    "cons": [
+     "Most popular tag sits on the cheapest plan."
+    ]
+   },
+   "design": {
+    "summary": "Measured: Manrope with Poppins, a blue accent and 8px button corners on both pages.",
+    "pros": [
+     "Consistent measured styling."
+    ],
+    "cons": [
+     "No screenshot viewed."
+    ]
+   }
+  }
+ },
+ "claims": [
+  {
+   "text": "the #1 AI SMM",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "Pricing that does not punish growth.",
+   "verdict": "plausible",
+   "step": 1,
+   "evidenceStep": 2
+  },
+  {
+   "text": "Everything your team needs to run social, on every plan.",
+   "verdict": "plausible",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "Creators have seen their posts jump from 50 to over 800 comments",
+   "verdict": "unsupported",
+   "step": 3,
+   "evidenceStep": null
+  }
+ ]
+}

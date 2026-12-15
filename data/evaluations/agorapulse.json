@@ -1,0 +1,305 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Agorapulse sells an AI social media platform 'built for business results', aimed at social managers and teams who need to show a return, not only post on a schedule.",
+    "keyPoints": [
+     "Home promise: AI that plans, publishes, engages and reports, so teams can 'prove your return on social media'.",
+     "Competitor comparison pages (Sprout Social, Hootsuite, Meltwater, Brandwatch, Sprinklr) sit in the navigation, so it sells against the big suites by name.",
+     "Industry pages (agencies, B2B enterprises, retail, higher education) split the pitch by buyer."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "A social inbox, publishing, listening and reporting suite, plus a set of free marketing tools and an MCP connector for AI assistants.",
+    "keyPoints": [
+     "The inbox collects comments, mentions, private messages, reviews and ad comments in one place, with an Inbox Assistant for automatic organising.",
+     "Five free tools (Blind Spot Report, LinkedIn Post Checker, Tone of Voice Analyzer, Content to Social, Social Trends) work as lead magnets.",
+     "The MCP page says Agorapulse connects to Claude, ChatGPT or Copilot so the AI assistant can answer the inbox, draft posts and pull reports."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Social inbox",
+       "One inbox for organic and paid comments, messages, mentions and reviews"
+      ],
+      [
+       "Publishing",
+       "Scheduling, calendar, link in bio, Instagram product tagging"
+      ],
+      [
+       "Listening and reporting",
+       "Brand monitoring, competitor benchmarking, ROI reports"
+      ],
+      [
+       "MCP connector",
+       "Lets Claude, ChatGPT or Copilot work inside the workspace"
+      ]
+     ]
+    },
+    "gaps": [
+     "Listening, Advocacy and Reporting pages were in the navigation but not opened."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Three self-serve plans priced per user, plus a Custom tier through a demo request. Annual billing saves up to 20%.",
+    "keyPoints": [
+     "Prices are per user per month, so the bill grows with the team.",
+     "The 'Save' figure shown on each card ($240, $360, $600 a year) is a dollar amount rather than a percentage.",
+     "The first three plans each list 10 social profiles; Custom is unlimited."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Price per user",
+      "Aimed at"
+     ],
+     "rows": [
+      [
+       "Standard",
+       "US $79 per month",
+       "Social media managers handling it all themselves"
+      ],
+      [
+       "Professional",
+       "US $119 per month",
+       "Growing teams who need to move faster together"
+      ],
+      [
+       "Advanced",
+       "US $149 per month",
+       "Teams needing structure and deeper insights"
+      ],
+      [
+       "Custom",
+       "Tailored pricing",
+       "Large teams or enterprises"
+      ]
+     ]
+    },
+    "gaps": [
+     "The monthly (non-annual) price was not read; the toggle was not clicked."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "A 30-day trial with no card, a 'The most popular' tag on the $149 tier, and reporting depth as the main upgrade lever.",
+    "keyPoints": [
+     "The most-popular tag sits on the top self-serve plan, so the visitor is steered to the most expensive card they can buy without a call.",
+     "Upgrade levers are team features: assignments and team reports at Professional; labels, saved replies, moderation rules and ROI analysis at Advanced.",
+     "For merchants the tooling is social, not catalogue: Instagram product tagging and a link-in-bio tool are the only commerce hooks surveyed."
+    ]
+   }
+  ]
+ },
+ "signupPath": "No signup page was captured. 'Try for free now' appears on every plan card and the home page promises 30 days free with no credit card. The buttons were not followed, so what the form asks for was not seen.",
+ "signupEnd": "Not reached: 'Try for free now' was not followed; no form seen.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home names the jobs: plan, publish, engage and report.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "A 'Take a tour' link and free tools are public; the product itself sits behind signup.",
+   "step": 1
+  },
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Three plans priced per user, annual saving shown per plan; Custom is quote only.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 4,
+   "evidence": "Inbox, publishing, listening, reporting, AI and free tools each have a nav entry.",
+   "step": 1
+  },
+  "platform_depth": {
+   "score": 3,
+   "evidence": "An MCP connector page is public, and the Custom plan mentions API access; no developer docs were surveyed.",
+   "step": 4
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "friction": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "trust": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 4,
+   "evidence": "The h1 states what it is and for whom in one line.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "A G2 rating and review count and named customer quotes are shown; the ad-comment claim has no source.",
+   "step": 1
+  },
+  "persuasion_integrity": {
+   "score": 4,
+   "evidence": "Trial terms are stated plainly and no countdowns appear.",
+   "step": 2
+  },
+  "cta_logic": {
+   "score": 4,
+   "evidence": "One repeated trial button with a demo route for the Custom tier.",
+   "step": 2
+  },
+  "company_narrative": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Per-user plans with a feature ladder and an unlimited-profile Custom tier.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 4,
+   "evidence": "Trial, annual saving, a most-popular tag and a custom lane form a clear ladder.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": 2,
+   "evidence": "Instagram product tagging and link in bio are listed; no catalogue or collection tools.",
+   "step": 2
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not assessed from the surveyed pages.",
+   "step": null
+  }
+ },
+ "read": {
+  "summary": "A reporting-led social suite that sells against the big enterprise tools by name and gives away free tools to find buyers. The per-user price is clear; the weakest part is the proof behind the ad-comment claim.",
+  "pros": [
+   "Per-user pricing with the annual saving in dollars on each card.",
+   "Free tools double as lead magnets and show the product's voice and listening skills.",
+   "An MCP page positions the product as the place an AI assistant works, not a rival to it."
+  ],
+  "cons": [
+   "The 'only tool' ad-comment claim carries no source.",
+   "Per-user pricing makes a team's real cost hard to estimate before signup.",
+   "The signup form was not reached from the surveyed pages."
+  ],
+  "howItSells": "Leads with AI and results, then proves it with ratings, named customers and comparison pages against larger suites, and closes on a no-card 30-day trial.",
+  "copy": [
+   "Give away small, useful tools that show the product's skill before signup.",
+   "Put 'versus the market leader' pages in the main navigation."
+  ],
+  "avoid": [
+   "An 'only tool on the market' claim with nothing next to it to check.",
+   "Showing savings only in dollars when buyers compare in percentages."
+  ],
+  "tactics": [
+   "social_proof",
+   "commitment_ladder",
+   "reciprocity"
+  ],
+  "confidence": "low",
+  "unknowns": [
+   "What the signup form asks for.",
+   "Monthly (non-annual) prices.",
+   "How the product looks inside."
+  ],
+  "hypothesis": {
+   "statement": "Showing the annual saving as a percentage next to the dollar amount will raise annual-plan selection.",
+   "metric": "Share of trial starts that choose annual billing",
+   "guardrail": "Trial-to-paid conversion",
+   "decisionRule": "Ship if annual selection rises over two weeks and trial-to-paid does not fall."
+  },
+  "subjects": {
+   "merchandising": {
+    "summary": "A top-self-serve 'most popular' tag and team-feature gating drive the upgrade.",
+    "pros": [
+     "Most-popular tag points at the highest self-serve plan.",
+     "Annual saving shown on every card."
+    ],
+    "cons": [
+     "Per-user pricing hides total team cost."
+    ]
+   },
+   "design": {
+    "summary": "Measured values: Cabin type, an orange accent and 24px-radius buttons on both home and pricing.",
+    "pros": [
+     "Same font and accent across home and pricing."
+    ],
+    "cons": [
+     "No screenshot was viewed, so visual quality is not judged."
+    ]
+   }
+  }
+ },
+ "claims": [
+  {
+   "text": "Free for 30 days. No credit card needed.",
+   "verdict": "plausible",
+   "step": 1,
+   "evidenceStep": 2
+  },
+  {
+   "text": "Over 31K+ social media managers use our tool daily",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "4.5/5 on G2 · 970+ reviews",
+   "verdict": "plausible",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "the only tool on the market to collect 100% of your ad comments",
+   "verdict": "unsupported",
+   "step": 5,
+   "evidenceStep": null
+  }
+ ]
+}

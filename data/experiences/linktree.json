@@ -1,0 +1,1261 @@
+{
+  "id": "linktree",
+  "name": "Linktree",
+  "category": "social-media-management",
+  "url": "https://linktr.ee",
+  "flow": "site survey",
+  "capturedAt": "2026-12-15",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "email-capture",
+    "url": "https://linktr.ee/universal-login#/register?designVariant=control",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "email",
+        "label": "Email"
+      }
+    ],
+    "alternatives": [
+      "Continue with Google",
+      "Continue with Apple"
+    ],
+    "submit": [
+      "Continue",
+      "Continue with Google",
+      "Continue with Apple"
+    ],
+    "consent": [
+      "By clicking Continue, you agree to Linktree's privacy notice, T&Cs and to receive offers, news and updates."
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Link in bio tool: Everything you are, in one simple link | Linktree",
+      "url": "https://linktr.ee/",
+      "screenshot": "shots/linktree/step-1.webp",
+      "textFile": "data/captures/linktree/page-1.txt",
+      "elapsedMs": 7461,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: A link in bio built for you.",
+        "h2: Create and customize your Linktree in minutes",
+        "h2: Share your Linktree anywhere you like!",
+        "h2: Analyze your audience and keep them engaged",
+        "h2: The only link in bio trusted by 70M+ creators",
+        "h3: Share every type of content in limitless ways",
+        "h3: Sell products, collect payments and make monetization simple",
+        "h3: Grow, own and engage your audience across all of your channels",
+        "h2: The fast, friendly and powerful link in bio tool.",
+        "h2: As featured in…",
+        "h2: Questions? Answered",
+        "h2: Jumpstart your corner of the internet today"
+      ],
+      "ctas": [
+        "Sign up free",
+        "Get started for free",
+        "Explore all plans",
+        "Contact",
+        "Explore Templates",
+        "Getting Started"
+      ],
+      "prices": [],
+      "description": "Join 70M+ creators and sell, share & curate everything you do online. One bio link—your Linktree—brings it all together for your audience.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Linksans",
+            "body": "Linksans",
+            "distinct": [
+              "Linksans"
+            ]
+          },
+          "h1Px": 80,
+          "bodyPx": 18,
+          "bodyLineHeight": "27.27px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3f3f1",
+            "#780016",
+            "#502274"
+          ],
+          "accents": [
+            "#1e2330",
+            "#d2e823"
+          ],
+          "textColor": "#254f1a",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 62,
+          "images": 80,
+          "videos": 1,
+          "svgs": 67,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10371,
+          "domNodes": 1691,
+          "domContentLoadedMs": 248,
+          "loadMs": 1080
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 73
+        }
+      },
+      "mobileScreenshot": "shots/linktree/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Linktree Free, Starter, Pro and Premium Pricing",
+      "url": "https://linktr.ee/s/pricing",
+      "screenshot": "shots/linktree/step-2.webp",
+      "textFile": "data/captures/linktree/page-2.txt",
+      "elapsedMs": 13921,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Pick your plan. Make it yours.",
+        "h2: Starter",
+        "h2: Premium",
+        "h3: Teams and Enterprise",
+        "h2: The only link in bio trusted by 70M+ creators",
+        "h2: Your growth starts here.",
+        "h3: Stay consistent on social",
+        "h3: Grow your email list",
+        "h3: Use insights to optimize",
+        "h2: Get more ways to earn.",
+        "h2: All Features",
+        "h2: Everything you need, and then some.",
+        "h3: Enhanced Customization",
+        "h3: Extended Analytics",
+        "h3: Email & SMS Integrations",
+        "h2: Agency or Enterprise",
+        "h2: Frequently asked questions",
+        "h2: Jumpstart your corner of the internet today"
+      ],
+      "ctas": [
+        "Sign up free",
+        "Get started",
+        "Try free for 7 days",
+        "Explore all features",
+        "Get started for free",
+        "Join for free",
+        "Get Starter",
+        "Try Pro for free",
+        "Learn more",
+        "Contact Details Link App",
+        "Contact Form Link App",
+        "Book Link App",
+        "Bookings",
+        "Free Themes"
+      ],
+      "prices": [
+        "with powerful features, cancel anytime. Starter $7 /mo Billed annually, or $9 monthly Get started Eve",
+        "el anytime. Starter $7 /mo Billed annually, or $9 monthly Get started Everything in Free, plus:",
+        "ree Unlimited featured links Basic analytics Pro $14 /mo Billed annually, or $17 monthly Try free for 7",
+        "Basic analytics Pro $14 /mo Billed annually, or $17 monthly Try free for 7 days Everything in Start",
+        "nktree branding Custom designs Sell and earn with 0% fees Mailing list integrations Recommended Premiu",
+        "es Mailing list integrations Recommended Premium $30 /mo Billed annually, or $35 monthly Try free for 7",
+        "Recommended Premium $30 /mo Billed annually, or $35 monthly Try free for 7 days Everything in Pro,",
+        "nd anyone managing multiple Linktrees. Plans from $49/mo. View team plans Free Unlimited basic links Emai",
+        "ly. See here for more details. All Features Free $0 forever Join for free Starter $7 USD/mo Get Start",
+        "ll Features Free $0 forever Join for free Starter $7 USD/mo Get Starter 7-day free trial Pro $14 USD/m",
+        "tarter $7 USD/mo Get Starter 7-day free trial Pro $14 USD/mo Try Pro for free Premium $30 USD/mo Get Pr",
+        "ree trial Pro $14 USD/mo Try Pro for free Premium $30 USD/mo Get Premium Links & Buttons Monetization C",
+        "paid when your followers redeem. Learn more Keep 100% of commissions** Keep 100% of commissions** Digit",
+        "edeem. Learn more Keep 100% of commissions** Keep 100% of commissions** Digital products Sell files or l",
+        "e products only free products only set any price, 0% Linktree fees** set any price, 0% Linktree fees**",
+        "set any price, 0% Linktree fees** set any price, 0% Linktree fees** Bookings Take bookings for calls",
+        "e bookings only free bookings only set any price, 0% Linktree fees** set any price, 0% Linktree fees**",
+        "set any price, 0% Linktree fees** set any price, 0% Linktree fees** Bundles Package digital products",
+        "ree bundles only free bundles only set any price, 0% Linktree fees** set any price, 0% Linktree fees**",
+        "set any price, 0% Linktree fees** set any price, 0% Linktree fees** Inbox Tips & Pay to Unlock Get pa",
+        "files when messaging audience members. Learn more 12% fee 0% fee 0% fee 0% fee Courses Sell courses to",
+        "en messaging audience members. Learn more 12% fee 0% fee 0% fee 0% fee Courses Sell courses to your au",
+        "aging audience members. Learn more 12% fee 0% fee 0% fee 0% fee Courses Sell courses to your audience.",
+        "udience members. Learn more 12% fee 0% fee 0% fee 0% fee Courses Sell courses to your audience. Learn",
+        "ree courses only free courses only set any price, 0% Linktree fees** set any price, 0% Linktree fees**"
+      ],
+      "description": "Free, Starter, Pro and Premium. Get to know the features you can expect in each Linktree™ plan – including greater design control and traffic analytics for your Linktree.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Linksans",
+            "body": "Linksans",
+            "distinct": [
+              "Linksans"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 18,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3f3f1",
+            "#d2e823",
+            "#e9c0e9"
+          ],
+          "accents": [
+            "#1e2330",
+            "#d2e823"
+          ],
+          "textColor": "#040403",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 62,
+          "images": 802,
+          "videos": 0,
+          "svgs": 353,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 19042,
+          "domNodes": 6978,
+          "domContentLoadedMs": 577,
+          "loadMs": 599
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 7,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "7-day free trial",
+            "Discount Code Link App",
+            "Discount Codes",
+            "Create discount codes for your products."
+          ],
+          "links": 139
+        }
+      },
+      "mobileScreenshot": "shots/linktree/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Linktree features: everything you can do from one link",
+      "url": "https://linktr.ee/features",
+      "screenshot": "shots/linktree/step-3.webp",
+      "textFile": "data/captures/linktree/page-3.txt",
+      "elapsedMs": 21578,
+      "clicks": 0,
+      "via": "nav: See all features→",
+      "headings": [
+        "h1: Everything you can do with Linktree",
+        "h2: Trusted by creators and businesses",
+        "h2: Curate, grow and earn with Linktree",
+        "h3: Curate",
+        "h2: Curate your Linktree",
+        "h3: Build",
+        "h3: Display Controls",
+        "h3: Access Controls",
+        "h3: Design",
+        "h3: Credibility",
+        "h2: Grow your audience",
+        "h3: Audience Management",
+        "h3: Sharing",
+        "h3: Social Management",
+        "h3: Insights",
+        "h2: Earn with Linktree",
+        "h3: Physical Products",
+        "h3: Digital Products",
+        "h3: Experiential Products",
+        "h3: Affiliate Products",
+        "h3: Merchandising",
+        "h3: Earnings",
+        "h2: Share, grow and earn from one place",
+        "h2: Common questions about Linktree features",
+        "h2: Jumpstart your corner of the internet today"
+      ],
+      "ctas": [
+        "Sign up free",
+        "Get started for free",
+        "Take paid bookings →",
+        "Learn more",
+        "Contact",
+        "Explore Templates",
+        "Getting Started"
+      ],
+      "prices": [],
+      "description": "See every Linktree feature: build your link in bio, sell digital products, take bookings, auto-reply on Instagram and track every click. Get started for free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Linksans",
+            "body": "Linksans",
+            "distinct": [
+              "Linksans"
+            ]
+          },
+          "h1Px": 80,
+          "bodyPx": 14,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3f3f1",
+            "#e8efd6",
+            "#502274"
+          ],
+          "accents": [
+            "#1e2330",
+            "#d2e823"
+          ],
+          "textColor": "#1e2330",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 62,
+          "images": 16,
+          "videos": 1,
+          "svgs": 72,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 13057,
+          "domNodes": 1345,
+          "domContentLoadedMs": 524,
+          "loadMs": 968
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 94
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Linktree Marketplace: Browse the best apps to customize your link in bio",
+      "url": "https://linktr.ee/marketplace",
+      "screenshot": "shots/linktree/step-4.webp",
+      "textFile": "data/captures/linktree/page-4.txt",
+      "elapsedMs": 26640,
+      "clicks": 0,
+      "via": "nav: Browse all integrations→",
+      "headings": [
+        "h1: Connect more of you",
+        "h2: Grow your following",
+        "h2: Make and collect money",
+        "h2: Join our developer program",
+        "h2: Share your content",
+        "h2: Jumpstart your corner of the internet today"
+      ],
+      "ctas": [
+        "Sign up free",
+        "Contact",
+        "Explore Templates",
+        "Getting Started",
+        "Get started for free"
+      ],
+      "prices": [],
+      "description": "Select the best tools and features to add to your profile to drive visits and engagement to your link in bio.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Linksans",
+            "body": "Linksans",
+            "distinct": [
+              "Linksans"
+            ]
+          },
+          "h1Px": 80,
+          "bodyPx": 18,
+          "bodyLineHeight": "27.27px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3f3f1",
+            "#502274",
+            "#780016"
+          ],
+          "accents": [
+            "#1e2330",
+            "#d2e823"
+          ],
+          "textColor": "#e9c0e9",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 62,
+          "images": 31,
+          "videos": 0,
+          "svgs": 54,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5187,
+          "domNodes": 886,
+          "domContentLoadedMs": 342,
+          "loadMs": 1101
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 69
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Link in Bio: One Link for Everything You Do | Linktree",
+      "url": "https://linktr.ee/features/link-in-bio",
+      "screenshot": "shots/linktree/step-5.webp",
+      "textFile": "data/captures/linktree/page-5.txt",
+      "elapsedMs": 32397,
+      "clicks": 0,
+      "via": "nav: Link in BioThe page your audience lands on",
+      "headings": [
+        "h1: One link in bio for everything you do",
+        "h3: 1.7 billion",
+        "h3: 1.4 billion",
+        "h2: The only link in bio trusted by 70M+ creators",
+        "h2: What is a link in bio?",
+        "h2: Why you need a link in bio.",
+        "h3: Share everything from one link in bio",
+        "h3: Reach your audience directly from your link in bio",
+        "h3: Understand what’s actually working",
+        "h2: What to include on your link in bio page",
+        "h3: Your latest content",
+        "h3: Products or services",
+        "h3: Booking and scheduling",
+        "h3: Email signup",
+        "h3: Social profiles",
+        "h3: Digital products",
+        "h2: A link in bio that matches your brand",
+        "h2: Built-in analytics for your link in bio",
+        "h2: Earn from your audience without building a store.",
+        "h2: How creators and brands use their link in bio",
+        "h2: Examples of link in bio pages",
+        "h3: Real Linktree examples",
+        "h3: Link in bio templates",
+        "h2: Free link in bio vs. Pro: what’s included",
+        "h2: What to look for in a link in bio tool",
+        "h3: Easy to set up and update",
+        "h3: Design that matches your brand",
+        "h3: Built-in analytics",
+        "h3: Tools that help you grow",
+        "h3: Free to start",
+        "h2: How to create your link in bio.",
+        "h3: 1. Sign up for free",
+        "h3: 2. Add your links",
+        "h3: 3. Customize your page",
+        "h3: 4. Copy your Linktree URL",
+        "h3: 5. Paste it in your social bio",
+        "h2: How to add a link in bio on each platform",
+        "h3: Bonus: share your link in bio in Instagram Stories",
+        "h2: Frequently asked questions about link in bio",
+        "h2: Create your link in bio today"
+      ],
+      "ctas": [
+        "Sign up free",
+        "Get started for free",
+        "Get started today",
+        "Contact",
+        "Explore Templates",
+        "Getting Started"
+      ],
+      "prices": [
+        "ights Mailchimp, Kit, Klaviyo, Sheets Yes Yes Yes 9% fee No credit card required. Upgrade when you’re"
+      ],
+      "description": "Create your free link in bio with Linktree. Share everything you do from one link, see what your audience clicks, and earn from your work. Free to start.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Linksans",
+            "body": "Linksans",
+            "distinct": [
+              "Linksans"
+            ]
+          },
+          "h1Px": 80,
+          "bodyPx": 18,
+          "bodyLineHeight": "27.27px",
+          "backgrounds": [
+            "#f3f3f1",
+            "#ffffff",
+            "#d2e823",
+            "#e9c0e9"
+          ],
+          "accents": [
+            "#1e2330",
+            "#d2e823"
+          ],
+          "textColor": "#1e2330",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 62,
+          "images": 98,
+          "videos": 2,
+          "svgs": 116,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 20455,
+          "domNodes": 1973,
+          "domContentLoadedMs": 430,
+          "loadMs": 957
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card required. Upgrade when you’re ready.",
+            "Create your free Linktree account at linktr.ee/register. No credit card required."
+          ],
+          "links": 86
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Log In or Sign Up | Linktree",
+      "url": "https://linktr.ee/universal-login#/register?designVariant=control",
+      "screenshot": "shots/linktree/step-6.webp",
+      "textFile": "data/captures/linktree/page-6.txt",
+      "elapsedMs": 3592,
+      "clicks": 1,
+      "via": "click: \"Sign up free\"",
+      "headings": [
+        "h1: Join Linktree"
+      ],
+      "ctas": [],
+      "prices": [],
+      "description": "Make your next move with Linktree. Sign up or log in to your Linktree to connect your audience to your latest content, products and social profiles, all from one link. Discover ways to earn money with Linktree.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Link Sans Display",
+            "body": "Link Sans Product",
+            "distinct": [
+              "Link Sans Product",
+              "Link Sans Display"
+            ]
+          },
+          "h1Px": 32,
+          "bodyPx": 12,
+          "bodyLineHeight": "19.5px",
+          "backgrounds": [
+            "#225ac0",
+            "#ffffff",
+            "#e5e4e1",
+            "#e5e7eb"
+          ],
+          "accents": [],
+          "textColor": "#6b7280",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 1,
+          "videos": 0,
+          "svgs": 3,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 253,
+          "domContentLoadedMs": 585,
+          "loadMs": 645
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 3
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "email",
+            "label": "Email"
+          }
+        ],
+        "alternatives": [
+          "Continue with Google",
+          "Continue with Apple"
+        ],
+        "submit": [
+          "Continue",
+          "Continue with Google",
+          "Continue with Apple"
+        ],
+        "consent": [
+          "By clicking Continue, you agree to Linktree's privacy notice, T&Cs and to receive offers, news and updates."
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Musicians",
+      "href": "https://linktr.ee/for/musicians",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "YouTubers",
+      "href": "https://linktr.ee/for/youtubers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Podcasters",
+      "href": "https://linktr.ee/for/podcasts",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Creators",
+      "href": "https://linktr.ee/for/creators",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Real Estate Agents",
+      "href": "https://linktr.ee/for/real-estate-agents",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://linktr.ee/for/agencies",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "See all→",
+      "href": "https://linktr.ee/for",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "See all use cases→",
+      "href": "https://linktr.ee/solutions",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Link in BioThe page your audience lands on",
+      "href": "https://linktr.ee/features/link-in-bio",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Digital ProductsSell guides, courses and downloads",
+      "href": "https://linktr.ee/features/digital-products",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "IG Auto ReplyAnswer comments and DMs instantly",
+      "href": "https://linktr.ee/features/instagram-auto-reply",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Short links",
+      "href": "https://linktr.ee/features/link-shortener",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "QR codes",
+      "href": "https://linktr.ee/features/qr-code-generator",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Digital business cards",
+      "href": "https://linktr.ee/features/digital-business-cards",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Affiliate Products",
+      "href": "https://linktr.ee/features/shops",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Courses",
+      "href": "https://linktr.ee/features/courses",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Bookings",
+      "href": "https://linktr.ee/features/bookings",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Social Analytics",
+      "href": "https://linktr.ee/features/analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Audience Manager",
+      "href": "https://linktr.ee/features/audience-management",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "See all features→",
+      "href": "https://linktr.ee/features",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Shopify",
+      "href": "https://linktr.ee/marketplace/integrations/shopify",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Spotify",
+      "href": "https://linktr.ee/marketplace/apps/spotify",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Mailchimp",
+      "href": "https://linktr.ee/marketplace/integrations/integration-mailchimp",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Calendly",
+      "href": "https://linktr.ee/marketplace/apps/calendly",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Link Apps",
+      "href": "https://linktr.ee/marketplace/apps",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Become a Partner",
+      "href": "https://linktr.ee/partners",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Browse all integrations→",
+      "href": "https://linktr.ee/marketplace",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://linktr.ee/help",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Get Started",
+      "href": "https://linktr.ee/help/collections/3020860-getting-started-with-linktree",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Templates",
+      "href": "https://linktr.ee/s/templates",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Guides",
+      "href": "https://linktr.ee/guides",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "https://linktr.ee/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Success Stories",
+      "href": "https://linktr.ee/blogs/categories/success-stories",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "LinkerLab",
+      "href": "https://linktr.ee/s/linkerlab",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Explore",
+      "href": "https://linktr.ee/discover/top-linktree-profiles",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "About",
+      "href": "https://linktr.ee/about",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Newsroom",
+      "href": "https://linktr.ee/newsroom",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Careers",
+      "href": "https://linktr.ee/about/careers",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://linktr.ee/about/contact",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://linktr.ee/s/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Sign up free",
+      "href": "https://linktr.ee/register",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Tools",
+      "href": "https://linktr.ee/tools",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Compare",
+      "href": "https://linktr.ee/vs",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "What's New",
+      "href": "https://linktr.ee/whats-new",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social Good",
+      "href": "https://linktr.ee/about/social-good",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Linktree for Enterprise",
+      "href": "https://linktr.ee/enterprise",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "2023 Creator Report",
+      "href": "https://linktr.ee/creator-report-23/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Charities",
+      "href": "https://linktr.ee/about/charities",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Creator Profile Directory",
+      "href": "https://linktr.ee/discover/profile-directory/c/all/page-1",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Linktree Pro",
+      "href": "https://linktr.ee/s/join-linktree-pro-for-free",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Features & How-Tos",
+      "href": "https://linktr.ee/help/collections/7058291-how-to-s",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Report a Violation",
+      "href": "https://linktr.ee/trust/report",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Trust Center",
+      "href": "https://linktr.ee/trust",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Transparency Report",
+      "href": "https://linktr.ee/transparency-report",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Law Enforcement Access Policy",
+      "href": "https://linktr.ee/trust/law-enforcement-access-request-policy",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Human Rights",
+      "href": "https://linktr.ee/s/human-rights",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Português (Brasil)",
+      "href": "https://linktr.ee/s/portuguese",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "bat.bing.com",
+      "analytics.tiktok.com",
+      "rules.quantcount.com",
+      "cdn.pdst.fm",
+      "bzrcdn.openai.com",
+      "pixel.byspotify.com",
+      "secure.quantserve.com",
+      "connect.facebook.net",
+      "www.redditstatic.com",
+      "www.googletagmanager.com",
+      "linktr.ee",
+      "edge.browser-fp.production.linktr.ee",
+      "assets.production.linktr.ee",
+      "api.consentjs.datagrail.io"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": null,
+    "poweredBy": null
+  },
+  "sources": [
+    "https://linktr.ee"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Linktree sells the link in bio to creators first and to businesses second, and now adds selling, scheduling and auto-replies on top.",
+        "keyPoints": [
+          "Home h1: 'A link in bio built for you', with the line 'The only link in bio trusted by 70M+ creators'.",
+          "Audience pages run from musicians and YouTubers to real estate agents and agencies.",
+          "Features are grouped as Curate, Grow and Earn, which moves it from a page of links toward a small business tool."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A link-in-bio page plus short links, QR codes, digital business cards, digital products, bookings, courses, affiliate products, analytics and an audience manager.",
+        "keyPoints": [
+          "Digital products let creators sell guides, courses and downloads from the page.",
+          "IG Auto Reply answers comments and DMs instantly.",
+          "The marketplace lists 22 apps to grow a following and 15 to make and collect money, including Shopify, Spotify, Mailchimp and Calendly."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A free plan and three paid tiers priced for a person, with team plans from $49/mo. A 7-day trial applies to the two upper tiers.",
+        "keyPoints": [
+          "Starter is $7/mo billed annually or $9 monthly; Pro is $14 or $17; Premium is $30 or $35.",
+          "Pro is where branding goes away and 'Sell and earn with 0% fees' begins.",
+          "Premium adds link rules, AI integrations, data export, social scheduling and unlimited Instagram auto-replies."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price per month",
+            "Adds"
+          ],
+          "rows": [
+            [
+              "Free",
+              "$0 forever",
+              "Unlimited basic links, email and phone sign-ups"
+            ],
+            [
+              "Starter",
+              "$7 billed annually, $9 monthly",
+              "Personalized Linktree, unlimited featured links, basic analytics"
+            ],
+            [
+              "Pro",
+              "$14 billed annually, $17 monthly",
+              "Remove Linktree branding, custom designs, 0% fees, mailing list integrations"
+            ],
+            [
+              "Premium",
+              "$30 billed annually, $35 monthly",
+              "Link rules, AI integrations, all-time analytics, scheduling"
+            ],
+            [
+              "Teams and Enterprise",
+              "From $49/mo",
+              "Agencies and multi-Linktree teams"
+            ]
+          ]
+        },
+        "gaps": [
+          "The fee rate on lower plans was not read."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A free plan as the funnel, then upgrades keyed to three visible things: removing the brand badge, custom design and lower selling fees.",
+        "keyPoints": [
+          "Pro is the 'Recommended' tag's neighbour in the text, with branding removal and 0% fees as its two reasons to buy.",
+          "Selling fees fall to 0% at Pro, which turns a price tier into a money-saving argument for sellers.",
+          "For merchants, the tools are link blocks, a Shopify integration and digital product selling; no catalogue or search."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Sign up free' led to a 'Join Linktree' page with an email box and Continue button, and Google and Apple alternatives. A line below says clicking Continue agrees to the privacy notice, T&Cs and to receiving offers, news and updates. The page is an email box, not yet an account form; the steps after Continue were not reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job: one link for everything you create, curate and sell.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Templates, feature pages and a marketplace are public; the editor is behind signup.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Four tiers with monthly and annual prices; team plan is from-priced.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Links, selling, auto-reply, QR, short links, bookings and analytics.",
+      "step": 3
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "A marketplace of apps and a developer program mention, no API reference seen.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "Email box with Google and Apple alternatives.",
+      "step": 6
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'A link in bio built for you' is clear to its audience.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "70M+ is repeated; monthly view figures differ between pages.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "The signup consent line bundles marketing emails with terms agreement.",
+      "step": 6
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "'Get started for free' repeated; trial buttons only on upper tiers.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Tiers differ by branding, design, fees and analytics.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "A free plan with upgrades that each solve one visible problem.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Digital products, bookings, courses, affiliate links and a Shopify app.",
+      "step": 4
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": 3,
+      "evidence": "Custom designs unlock at Pro; templates are public.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A link-in-bio tool that turned a free profile page into a selling funnel, with upgrades keyed to branding, design and fees. The 0% selling fee on Pro is the best merchandising move on the page.",
+    "pros": [
+      "A free plan with a clear reason for each upgrade.",
+      "Selling fees fall at a known tier, which gives sellers a payback argument.",
+      "Signup is an email box plus Google and Apple."
+    ],
+    "cons": [
+      "The signup consent line bundles marketing emails with terms.",
+      "Monthly view figures differ between the features page (1.3B) and the link-in-bio page (1.7 billion).",
+      "The 70M+ figure is not sourced."
+    ],
+    "howItSells": "Social proof first (70M+ creators, celebrity example pages), then a free start and upgrades tied to looking professional and earning more.",
+    "copy": [
+      "Tie an upgrade to a fee that falls, so the plan pays for itself.",
+      "Show real customer pages as proof."
+    ],
+    "avoid": [
+      "Bundling marketing consent into a terms-agreement line.",
+      "Different headline traffic numbers on different pages."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder",
+      "reciprocity"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Fees on the free and Starter plans.",
+      "What the editor asks after signup.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Showing a fee calculator on the pricing page will lift Pro trial starts among sellers.",
+      "metric": "Pro trial-start rate among visitors who sell",
+      "guardrail": "Trial-to-paid conversion",
+      "decisionRule": "Ship if trial starts rise over two weeks and conversion holds."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Free funnel with three visible upgrade reasons and a fee that drops to 0%.",
+        "pros": [
+          "Fee-based upgrade logic.",
+          "Clear branding gate."
+        ],
+        "cons": [
+          "Fee rates on lower plans not read."
+        ]
+      },
+      "design": {
+        "summary": "Measured: Linksans type, a lime accent and fully rounded 9999px buttons on both pages.",
+        "pros": [
+          "Consistent measurements."
+        ],
+        "cons": [
+          "No screenshot viewed."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "The only link in bio trusted by 70M+ creators",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Simple pricing with powerful features, cancel anytime.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Sell and earn with 0% fees",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Linktree views every month",
+      "verdict": "unsupported",
+      "step": 5,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

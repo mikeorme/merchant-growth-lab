@@ -1,0 +1,1124 @@
+{
+  "id": "iconosquare",
+  "name": "Iconosquare",
+  "category": "social-media-management",
+  "url": "https://www.iconosquare.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-15",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://id.positive.app/realms/positive-group/protocol/openid-connect/auth?response_type=code&client_id=iconosquare&redirect_uri=https%3A%2F%2Fapi.iconosquare.com%2Flogin%2Fpositive-account%2Fcallback&scope=openid%20profile%20email&state=ltzyBwxYbVEYrMqFjTm9hGnGP73B_ZLa52kGYu8tr70&nonce=6_wSaTsizhGO8rNZgOmEt0kRGKmOfV-Ml62VmPrJaZ8&code_challenge=3oKZ_D1RnjcR17ZTqmjh1IR8FF-ZwuMwLqR0Ii1eY_k&code_challenge_method=S256&prompt=create&ui_locales=en&pctx=v1.eyJiIjoiaWNvbm9zcXVhcmUiLCJ0IjoxNzk3MzExNjUzLCJnIjowLCJ1Ijp7ImxwIjoiLyJ9LCJ3Ijp7InNpZCI6InRzdDhjY2RydjVnc3p5cHciLCJkZXYiOiJ5N2Nxc3JoaHY0NW5jeTV1In0sImEiOnsiYyI6IjQ5ODk5MTQ5OS4xNzk3MzExNjIwIiwicyI6IjE3OTczMTE2MjAifX0",
+    "clicks": 1,
+    "from": "home",
+    "fields": [],
+    "alternatives": [],
+    "submit": [],
+    "consent": [
+      "or Password strength I accept the Positive Account Terms of use. * I would like to receive offers and news from Positive",
+      "or Password strength I accept the Positive Account Terms of use. * I would like to receive offers and news from Positive",
+      "I accept the Positive Account Terms of use. *"
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Iconosquare: Analytics-First Social Media Management Tool",
+      "url": "https://www.iconosquare.com/",
+      "screenshot": "shots/iconosquare/step-1.webp",
+      "textFile": "data/captures/iconosquare/page-1.txt",
+      "elapsedMs": 7713,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Analytics-first social media management",
+        "h2: Discover Iconosquare in 5 min with our interactive product tour",
+        "h2: Iconosquare delivers real results for real social media teams",
+        "h3: +1.5M",
+        "h2: The social media management software 10,000+ brands and agencies trust",
+        "h2: Track and benchmark ‍your social media performance",
+        "h2: The social media scheduler that publishes everywhere at once",
+        "h2: Collaborate with your team using social media approval workflows",
+        "h2: Manage every social media conversation in one unified inbox",
+        "h2: Benchmark competitors with social media listening software",
+        "h2: Create content and analyze performance with AI",
+        "h2: Integrations with your favorite social media tools",
+        "h2: Looking for the right social media management software?",
+        "h2: Agencies",
+        "h3: Manage unlimited client",
+        "h3: Collaborate with team",
+        "h3: Generate branded reports",
+        "h3: Benchmark competitors",
+        "h2: Multi-location & Franchises",
+        "h3: Manage user roles",
+        "h3: Track local engagement",
+        "h3: Enforce brand consistency",
+        "h3: Spot top regions",
+        "h2: Small & Medium Businesses",
+        "h3: Manage all social profiles",
+        "h3: Schedule posts in advance",
+        "h3: Generate AI-powered content",
+        "h3: Track performance",
+        "h2: Loved by 10,000+ brands and agencies worldwide",
+        "h2: How Iconosquare works: ‍from setup to social media automation in 28 days",
+        "h3: Get set up in minutes",
+        "h3: Save hours every week",
+        "h3: Prove your ROI",
+        "h2: Free resources to grow your social media skills",
+        "h3: Social media blog",
+        "h3: Help center",
+        "h3: Social media tools",
+        "h3: Social media resources",
+        "h3: 2026 Calendar",
+        "h3: 2026 Trends"
+      ],
+      "ctas": [
+        "Get a demo",
+        "Get started",
+        "Try for free",
+        "Explore analytics tools",
+        "Explore the scheduler",
+        "Explore collaboration tools",
+        "Explore the social inbox",
+        "Explore listening tools",
+        "Explore AI tools",
+        "Try Iconosquare today",
+        "Facebook",
+        "Contact us"
+      ],
+      "prices": [
+        "te program Product updates Help center Contact us 100% EU GDPR compliant © 2026 Iconosquare SAS12 rue A"
+      ],
+      "description": "The all-in-one social media management platform for managers running 3+ profiles. Schedule, analyze, report, listen across every network, from one dashboard.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter Variable Optimized",
+            "body": "Inter Variable",
+            "distinct": [
+              "Inter Variable Optimized",
+              "Inter Variable"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.6px",
+          "backgrounds": [
+            "#18181b",
+            "#000000",
+            "#ffffff",
+            "#783afb"
+          ],
+          "accents": [
+            "#783afb"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 48,
+          "images": 97,
+          "videos": 0,
+          "svgs": 217,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 18044,
+          "domNodes": 2531,
+          "domContentLoadedMs": 805,
+          "loadMs": 890
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card required, cancel anytime."
+          ],
+          "links": 102
+        }
+      },
+      "mobileScreenshot": "shots/iconosquare/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Iconosquare's Plans and Pricing",
+      "url": "https://www.iconosquare.com/plans-and-pricing",
+      "screenshot": "shots/iconosquare/step-2.webp",
+      "textFile": "data/captures/iconosquare/page-2.txt",
+      "elapsedMs": 14006,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Plans that grow with your business",
+        "h2: Starter",
+        "h2: Launch",
+        "h2: Scale",
+        "h2: We’re trusted by more than 10,000 brands and agencies around the world",
+        "h2: Compare our features ‍across all plans",
+        "h2: Unlock more insights with Uma, your AI-powered social media analyst",
+        "h2: Get expert guidance with a dedicated Customer Success Manager",
+        "h2: Discover Iconosquare in 5 min with our interactive product tour",
+        "h2: Frequently Asked Questions",
+        "h3: How long is Iconosquare's free trial?",
+        "h3: What happens after my Iconosquare free trial ends?",
+        "h3: Does Iconosquare have a free plan?",
+        "h3: What payment methods does Iconosquare accept?",
+        "h3: How much does Iconosquare cost per month?",
+        "h3: Does Iconosquare offer annual subscription discounts?",
+        "h3: Can I cancel my Iconosquare subscription anytime?",
+        "h3: Is Iconosquare cheaper than Hootsuite or Sprout Social?",
+        "h3: What's the difference between Iconosquare's Starter, Launch and Scale plans?",
+        "h3: What is Iconosquare's Custom plan?",
+        "h3: What social networks does Iconosquare support?",
+        "h3: Can I add more social profiles to my Iconosquare plan?",
+        "h3: Can I add more users to my Iconosquare plan?",
+        "h3: Do you offer discounts for non-profits organizations?",
+        "h2: Start saving time today"
+      ],
+      "ctas": [
+        "Get a demo",
+        "Get started",
+        "Pay yearly 2 months free",
+        "Create free account",
+        "Start 14-day free trial",
+        "Contact us",
+        "Create for free",
+        "Try for free",
+        "Try Iconosquare today",
+        "Facebook"
+      ],
+      "prices": [
+        "orted social networks Free Stay with us forever $0/month Create free account Up to 2 social profiles 1",
+        "eatures Starter Create and publish content From $10/month Billed yearly (Save $36/year) Start 14-day free",
+        "lish content From $10/month Billed yearly (Save $36/year) Start 14-day free trial Up to 5 social profile",
+        "history View all features Up to 3 profiles for $10/month Up to 5 profiles for $17/month Launch Measure a",
+        "to 3 profiles for $10/month Up to 5 profiles for $17/month Launch Measure and prove results From $39/mont",
+        "17/month Launch Measure and prove results From $39/month Billed yearly (Save $84/year) Start 14-day free",
+        "rove results From $39/month Billed yearly (Save $84/year) Start 14-day free trial Up to 5 social profile",
+        "ar Scale Collaborate and optimize strategy From $79/month Billed yearly (Save $192/year) Start 14-day fre",
+        "ize strategy From $79/month Billed yearly (Save $192/year) Start 14-day free trial Up to 20 social profil",
+        "history View all features Up to 5 profiles for $79/month Up to 10 profiles for $139/month Up to 15 profile",
+        "to 5 profiles for $79/month Up to 10 profiles for $139/month Up to 15 profiles for $199/month Up to 20 profile",
+        "10 profiles for $139/month Up to 15 profiles for $199/month Up to 20 profiles for $259/month Custom Built a",
+        "15 profiles for $199/month Up to 20 profiles for $259/month Custom Built around the way you work, with flex",
+        "ible social profile and team member limits. From $139/month Billed yearly (Save $336/year) 5 to unlimited s",
+        "ber limits. From $139/month Billed yearly (Save $336/year) 5 to unlimited social profiles 1 or unlimited",
+        "by region and currency. Annual plans offer up to 17% discount (2 months free) compared to monthly bill",
+        "nt of 2 months compared to monthly billing (up to 17% discount). You pay for 10 months and get 12 month",
+        "te program Product updates Help center Contact us 100% EU GDPR compliant © 2026 Iconosquare SAS12 rue A"
+      ],
+      "description": "Choose the perfect plan to boost your social media strategy and streamline your workflow with Iconosquare. Start your free trial today!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter Variable Optimized",
+            "body": "Inter Variable",
+            "distinct": [
+              "Inter Variable Optimized",
+              "Inter Variable"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 14,
+          "bodyLineHeight": "19.6px",
+          "backgrounds": [
+            "#000000",
+            "#ffffff",
+            "#f8f8f9",
+            "#783afb"
+          ],
+          "accents": [
+            "#783afb"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 48,
+          "images": 46,
+          "videos": 0,
+          "svgs": 451,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7763,
+          "domNodes": 3666,
+          "domContentLoadedMs": 231,
+          "loadMs": 266
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 0,
+          "badges": [
+            "Most popular",
+            "Free",
+            "Add-on"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start 14-day free trial",
+            "Start 14-day free trial",
+            "Start 14-day free trial",
+            "How long is Iconosquare's free trial?",
+            "What happens after my Iconosquare free trial ends?",
+            "Does Iconosquare offer annual subscription discounts?"
+          ],
+          "links": 94
+        }
+      },
+      "mobileScreenshot": "shots/iconosquare/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Iconosquare's Product Updates",
+      "url": "https://www.iconosquare.com/product-updates",
+      "screenshot": "shots/iconosquare/step-3.webp",
+      "textFile": "data/captures/iconosquare/page-3.txt",
+      "elapsedMs": 20965,
+      "clicks": 0,
+      "via": "nav: Product updates",
+      "headings": [
+        "h1: What’s new at Iconosquare",
+        "h2: Track Instagram Reels Skip Rate in Analytics",
+        "h2: Customize Calendar Event Colors in Your Publishing Calendar",
+        "h2: Add Alt Text to Instagram Posts for Better Accessibility",
+        "h2: Schedule First Comments on Facebook and LinkedIn Posts",
+        "h2: Apply Post Labels Across Multiple Social Profiles at Once",
+        "h2: Start saving time today",
+        "h2: See Iconosquare in action"
+      ],
+      "ctas": [
+        "Get a demo",
+        "Get started",
+        "Try Iconosquare today",
+        "Facebook",
+        "Contact us",
+        "Start the tour"
+      ],
+      "prices": [
+        "te program Product updates Help center Contact us 100% EU GDPR compliant © 2026 Iconosquare SAS12 rue A"
+      ],
+      "description": "Stay informed about the latest enhancements and features of Iconosquare. Discover how our updates can improve your social media experience.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter Variable Optimized",
+            "body": "Inter Variable",
+            "distinct": [
+              "Inter Variable Optimized",
+              "Inter Variable"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.6px",
+          "backgrounds": [
+            "#000000",
+            "#ffffff",
+            "#783afb"
+          ],
+          "accents": [
+            "#783afb"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 48,
+          "images": 31,
+          "videos": 0,
+          "svgs": 137,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5789,
+          "domNodes": 1514,
+          "domContentLoadedMs": 177,
+          "loadMs": 263
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card required, cancel anytime."
+          ],
+          "links": 79
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Iconosquare Integrations, Apps and Social Networks",
+      "url": "https://www.iconosquare.com/integrations",
+      "screenshot": "shots/iconosquare/step-4.webp",
+      "textFile": "data/captures/iconosquare/page-4.txt",
+      "elapsedMs": 25818,
+      "clicks": 0,
+      "via": "nav: All integrations",
+      "headings": [
+        "h1: Connect Iconosquare with every social network and tool you use",
+        "h2: All your tools, all your accounts, one workspace",
+        "h3: Claude",
+        "h3: ChatGPT",
+        "h3: OneDrive",
+        "h3: Dropbox",
+        "h3: Adobe Express",
+        "h2: Schedule, analyze, and engage across every social network",
+        "h3: Instagram",
+        "h3: Facebook",
+        "h3: TikTok",
+        "h3: LinkedIn",
+        "h3: X (Twitter)",
+        "h3: Threads",
+        "h3: Pinterest",
+        "h3: YouTube",
+        "h2: Start saving time today"
+      ],
+      "ctas": [
+        "Get a demo",
+        "Get started",
+        "Try it now",
+        "Learn more",
+        "Try Iconosquare today",
+        "Facebook",
+        "Contact us"
+      ],
+      "prices": [
+        "te program Product updates Help center Contact us 100% EU GDPR compliant © 2026 Iconosquare SAS12 rue A"
+      ],
+      "description": "Connect your favorite apps and social networks with Iconosquare to optimize your workflow and improve your productivity.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter Variable Optimized",
+            "body": "Inter Variable",
+            "distinct": [
+              "Inter Variable Optimized",
+              "Inter Variable"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.6px",
+          "backgrounds": [
+            "#000000",
+            "#ffffff",
+            "#783afb",
+            "#18181b"
+          ],
+          "accents": [
+            "#783afb"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 48,
+          "images": 30,
+          "videos": 0,
+          "svgs": 165,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5108,
+          "domNodes": 1653,
+          "domContentLoadedMs": 178,
+          "loadMs": 210
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card required, cancel anytime."
+          ],
+          "links": 83
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Iconosquare Product Tour | Interactive Platform Demo",
+      "url": "https://www.iconosquare.com/product-tour",
+      "screenshot": "shots/iconosquare/step-5.webp",
+      "textFile": "data/captures/iconosquare/page-5.txt",
+      "elapsedMs": 30524,
+      "clicks": 0,
+      "via": "nav: Product tour",
+      "headings": [
+        "h1: Take an interactive tour of Iconosquare",
+        "h2: Loved by 10,000+ brands and agencies worldwide",
+        "h2: Start saving time today"
+      ],
+      "ctas": [
+        "Get a demo",
+        "Get started",
+        "Try Iconosquare today",
+        "Facebook",
+        "Contact us"
+      ],
+      "prices": [
+        "te program Product updates Help center Contact us 100% EU GDPR compliant © 2026 Iconosquare SAS12 rue A"
+      ],
+      "description": "Take an interactive tour of Iconosquare. See how to schedule, analyze, and report on multiple social profiles, all from one easy-to-use platform.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter Variable Optimized",
+            "body": "Inter Variable",
+            "distinct": [
+              "Inter Variable Optimized",
+              "Inter Variable"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.6px",
+          "backgrounds": [
+            "#000000",
+            "#ffffff",
+            "#783afb",
+            "#18181b"
+          ],
+          "accents": [
+            "#783afb"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 48,
+          "images": 39,
+          "videos": 0,
+          "svgs": 135,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4204,
+          "domNodes": 1445,
+          "domContentLoadedMs": 224,
+          "loadMs": 831
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card required, cancel anytime."
+          ],
+          "links": 70
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Sign in to Positive",
+      "url": "https://id.positive.app/realms/positive-group/protocol/openid-connect/auth?response_type=code&client_id=iconosquare&redirect_uri=https%3A%2F%2Fapi.iconosquare.com%2Flogin%2Fpositive-account%2Fcallback&scope=openid%20profile%20email&state=ltzyBwxYbVEYrMqFjTm9hGnGP73B_ZLa52kGYu8tr70&nonce=6_wSaTsizhGO8rNZgOmEt0kRGKmOfV-Ml62VmPrJaZ8&code_challenge=3oKZ_D1RnjcR17ZTqmjh1IR8FF-ZwuMwLqR0Ii1eY_k&code_challenge_method=S256&prompt=create&ui_locales=en&pctx=v1.eyJiIjoiaWNvbm9zcXVhcmUiLCJ0IjoxNzk3MzExNjUzLCJnIjowLCJ1Ijp7ImxwIjoiLyJ9LCJ3Ijp7InNpZCI6InRzdDhjY2RydjVnc3p5cHciLCJkZXYiOiJ5N2Nxc3JoaHY0NW5jeTV1In0sImEiOnsiYyI6IjQ5ODk5MTQ5OS4xNzk3MzExNjIwIiwicyI6IjE3OTczMTE2MjAifX0",
+      "screenshot": "shots/iconosquare/step-6.webp",
+      "textFile": "data/captures/iconosquare/page-6.txt",
+      "elapsedMs": 7129,
+      "clicks": 1,
+      "via": "click: \"Get started\"",
+      "headings": [],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Inter Variable",
+            "distinct": [
+              "Inter Variable"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#f5f3f1",
+            "#783afb"
+          ],
+          "accents": [],
+          "textColor": "#0b0a09",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 1,
+          "videos": 0,
+          "svgs": 2,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 175,
+          "domContentLoadedMs": 2239,
+          "loadMs": 2240
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 6
+        }
+      },
+      "form": {
+        "fields": [],
+        "alternatives": [],
+        "submit": [],
+        "consent": [
+          "or Password strength I accept the Positive Account Terms of use. * I would like to receive offers and news from Positive",
+          "or Password strength I accept the Positive Account Terms of use. * I would like to receive offers and news from Positive",
+          "I accept the Positive Account Terms of use. *"
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Get my Scrollback →",
+      "href": "https://www.iconosquare.com/free-tools/scrollback",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.iconosquare.com/networks/instagram",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "TikTok",
+      "href": "https://www.iconosquare.com/networks/tiktok",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://www.iconosquare.com/networks/facebook",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.iconosquare.com/networks/linkedin",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "X",
+      "href": "https://www.iconosquare.com/networks/x-twitter",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Threads",
+      "href": "https://www.iconosquare.com/networks/threads",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pinterest",
+      "href": "https://www.iconosquare.com/networks/pinterest",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://www.iconosquare.com/networks/youtube",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Product updates",
+      "href": "https://www.iconosquare.com/product-updates",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product tour",
+      "href": "https://www.iconosquare.com/product-tour",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Listening Track mentions, competitors, hashtags.",
+      "href": "https://www.iconosquare.com/features/listening",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI tools From content to insights, powered by AI.",
+      "href": "https://www.iconosquare.com/features/ai-tools",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://www.iconosquare.com/sectors/agencies",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "SMBs",
+      "href": "https://www.iconosquare.com/sectors/small-businesses",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Retail & e-commerce",
+      "href": "https://www.iconosquare.com/sectors/retail-e-commerce",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Food & beverage",
+      "href": "https://www.iconosquare.com/sectors/food-beverage",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Fashion & beauty",
+      "href": "https://www.iconosquare.com/sectors/fashion-beauty",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Health, wellness & sport",
+      "href": "https://www.iconosquare.com/sectors/wellness-health-sports",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "MCP",
+      "href": "https://www.iconosquare.com/mcp",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "All integrations",
+      "href": "https://www.iconosquare.com/integrations",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.iconosquare.com/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Knowledge base",
+      "href": "https://support.iconosquare.com/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Free tools",
+      "href": "https://www.iconosquare.com/free-tools",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Free resources",
+      "href": "https://www.iconosquare.com/resources",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Customer stories",
+      "href": "https://www.iconosquare.com/customer-stories",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "vs Hootsuite",
+      "href": "https://www.iconosquare.com/alternative/iconosquare-vs-hootsuite",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "vs Sprout Social",
+      "href": "https://www.iconosquare.com/alternative/iconosquare-vs-sprout-social",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "vs Buffer",
+      "href": "https://www.iconosquare.com/alternative/iconosquare-vs-buffer",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "vs Later",
+      "href": "https://www.iconosquare.com/alternative/iconosquare-vs-later",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "vs Agorapulse",
+      "href": "https://www.iconosquare.com/alternative/iconosquare-vs-agorapulse",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "vs Metricool",
+      "href": "https://www.iconosquare.com/alternative/iconosquare-vs-metricool",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "vs Loomly",
+      "href": "https://www.iconosquare.com/alternative/iconosquare-vs-loomly",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.iconosquare.com/plans-and-pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Get a demo",
+      "href": "https://www.iconosquare.com/demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Get started",
+      "href": "https://app.iconosquare.com/create/account",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Français",
+      "href": "https://www.iconosquare.com/fr",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Español",
+      "href": "https://www.iconosquare.com/es",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Deutsch",
+      "href": "https://www.iconosquare.com/de",
+      "area": "header",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "tr.capterra.com",
+      "www.redditstatic.com",
+      "www.iconosquare.com",
+      "cdn.paddle.com",
+      "public.profitwell.com",
+      "marketing-crm.user.com",
+      "connect.facebook.net",
+      "snap.licdn.com",
+      "tracking-api.g2.com",
+      "googleads.g.doubleclick.net",
+      "static.cloudflareinsights.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.iconosquare.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Iconosquare leads with analytics: 'Analytics-first social media management' for brands, agencies and SMBs that must prove results.",
+        "keyPoints": [
+          "Home promise: plan, publish and 'prove what's working' across every network.",
+          "Industry pages cover agencies, retail and e-commerce, food and beverage, fashion and beauty, and health and wellness.",
+          "It is a French company (the footer carries an address and 'EU GDPR compliant') and says support comes in 5 languages."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Analytics, reporting, scheduling, approvals, a unified inbox, listening and AI tools, with MCP links to Claude and ChatGPT.",
+        "keyPoints": [
+          "Uma is the AI analyst, included from the Starter plan.",
+          "Integrations include Claude and ChatGPT through MCP, plus OneDrive, Dropbox and Adobe Express.",
+          "A dated product-updates page shows weekly shipping, for example a Reels skip-rate metric on November 25, 2026."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A free plan plus four paid tiers where the price rises with the number of profiles. Yearly billing is shown as '2 months free'.",
+        "keyPoints": [
+          "Free is $0/month for up to 2 social profiles, 1 user and 10 posts per month per profile.",
+          "Prices on the paid cards are 'From' prices; a profile selector raises the price (for example 5 profiles for $79/month, 20 for $259/month on Scale).",
+          "Every paid plan starts with a 14-day free trial."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "From price",
+            "What changes"
+          ],
+          "rows": [
+            [
+              "Free",
+              "$0/month",
+              "2 profiles, 1 user, 10 posts per month per profile"
+            ],
+            [
+              "Starter",
+              "$10/month",
+              "Up to 5 profiles, 30 posts, Uma AI Analyst"
+            ],
+            [
+              "Launch",
+              "$39/month",
+              "100 posts, automated reports, inbox"
+            ],
+            [
+              "Scale",
+              "$79/month",
+              "Up to 20 profiles, 3 users, unlimited posts, approvals"
+            ],
+            [
+              "Custom",
+              "$139/month",
+              "5 to unlimited profiles, white-label reporting"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A real free tier as the entry offer, a Most popular badge on Scale, and profile-count sliders that make price grow with the account.",
+        "keyPoints": [
+          "Free is a permanent plan ('Stay with us forever'), not a trial, so the first step has no deadline.",
+          "The upgrade steps are posting limits (10, 30, 100, unlimited), a clean volume lever.",
+          "'From' prices plus a slider hide the total until the visitor picks a profile count."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The 'Get started' button led off the site to a shared account page ('Create your account') on a parent-company login service, with a password field and strength meter. A required checkbox accepts that service's terms and an optional one opts into offers and news from the parent company. The form was not submitted.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job as plan, publish and prove what is working.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "An interactive product tour and public product-updates page are available logged out.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Every plan has a 'From' price and limits; the profile selector shows how price rises. Custom needs contact.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Analytics, scheduling, approvals, inbox, listening and AI are each named.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "MCP links and cloud integrations are listed; no API docs seen.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "The 'Get started' path leaves the site for a separate login service with a terms checkbox.",
+      "step": 6
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Analytics-first' tells a buyer how it differs from schedulers.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Specific 2025 volume figures and review ratings; no named customer outcomes on the surveyed pages.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Plain trial and 'no card' wording; no countdowns.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "'Try for free' and 'Get a demo' sit side by side.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Limits by profiles, users and posts are listed for each plan.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free forever, 14-day trials, a most-popular tag and a custom lane.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 1,
+      "evidence": "Social scheduling only; nothing for catalogue or storefront merchandising.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": 4,
+      "evidence": "Same Inter type, #783afb accent and 12px button radius measured on home and pricing.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "An analytics-first social tool with a permanent free plan and usage-based tiers. The free plan and the post-limit ladder are the parts worth copying.",
+    "pros": [
+      "A forever-free plan removes the trial deadline.",
+      "Post limits are a simple upgrade lever.",
+      "The changelog is dated and recent."
+    ],
+    "cons": [
+      "'From' prices make the true cost unclear until a profile count is chosen.",
+      "Signup hands off to a different brand's account page.",
+      "Customer proof is figures, not named outcomes."
+    ],
+    "howItSells": "Leads with analytics and proof by volume (posts, impressions, reports), then offers a free account as the first step.",
+    "copy": [
+      "Offer a free plan with hard limits instead of a time-limited trial.",
+      "Price on the unit that grows with the customer (profiles)."
+    ],
+    "avoid": [
+      "Handing signup to an unfamiliar brand's login page.",
+      "A 'From' price with no total beside it."
+    ],
+    "tactics": [
+      "reciprocity",
+      "commitment_ladder",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What the account page asks beyond a password.",
+      "Mobile experience.",
+      "How the product looks inside."
+    ],
+    "hypothesis": {
+      "statement": "Adding the parent-company name to the signup button will lift completion from the pricing page.",
+      "metric": "Signup-start to account-created rate",
+      "guardrail": "Support tickets about login",
+      "decisionRule": "Ship if completion rises over two weeks and login tickets do not."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A real free tier, a most-popular tag on Scale, and post-limit steps.",
+        "pros": [
+          "Free plan has no deadline.",
+          "Limits are explicit."
+        ],
+        "cons": [
+          "'From' prices hide the total."
+        ]
+      },
+      "design": {
+        "summary": "Measured: Inter, a purple accent and a sticky header on both pages.",
+        "pros": [
+          "Consistent measurements."
+        ],
+        "cons": [
+          "No screenshot viewed."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Analytics-first social media management",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Trusted by +10,000 brands & agencies",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "2 weeks free, no card required",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Stay with us forever",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}
