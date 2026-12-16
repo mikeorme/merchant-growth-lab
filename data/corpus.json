@@ -2581,7 +2581,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 198,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://useamp.com/products/analytics/"
@@ -2594,7 +2594,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 199,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.peelinsights.com/"
@@ -2607,10 +2607,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 200,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://hyros.com/"
+      "finalUrl": "https://hyros.com/",
+      "blockedReason": "Only home page reachable after one retry (1 page captured)"
     },
     {
       "id": "rockerbox",

@@ -1,0 +1,315 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Lifetimely sells itself as an AI profit analyst for Shopify brands: it watches margin, acquisition and retention, then recommends the next move for the merchant to approve.",
+        "keyPoints": [
+          "Home headline: 'Your Shopify store just hired a data analyst.'",
+          "The product is framed as the Profit Agent, which explains what changed and why and recommends an action.",
+          "Pages state that nothing happens without the merchant's approval.",
+          "Scale claim repeated on several pages: $100B+ in GMV across 45,000+ stores."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One analytics product built around the Profit Agent, with report areas for profit and loss, lifetime value, customer journeys and subscriptions. Solution pages turn it into prompts for specific jobs.",
+        "keyPoints": [
+          "Solution pages cover acquisition quality, subscription conversion and churn prevention, each with a prompt the merchant can run.",
+          "Integrations include Shopify, Klaviyo, Recharge and AI clients such as ChatGPT, Claude and Microsoft Copilot Studio.",
+          "The company site also lists sibling apps (Back in Stock, Bundles) in its help centre."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Profit & Loss",
+              "Daily breakdown of revenue, costs, marketing spend and expenses"
+            ],
+            [
+              "Lifetime Value",
+              "Predictive LTV by product, promotion and cohort"
+            ],
+            [
+              "CAC",
+              "Customer acquisition cost and payback period"
+            ],
+            [
+              "Attribution",
+              "Ad spend, revenue, CPC and ROAS across channels"
+            ],
+            [
+              "Profit Agent",
+              "Monitors the store, proposes actions, executes on approval within guardrails"
+            ]
+          ]
+        },
+        "gaps": [
+          "Free tools and the competitor comparison pages were in the nav but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Tiered by monthly order volume with every feature on every paid plan. The pricing page shows a plan selector across seven order bands and a single optional add-on.",
+        "keyPoints": [
+          "Selector bands run 0-50 up to 25K+ orders a month.",
+          "The M plan, up to 3,000 orders a month, is $149 / mo.",
+          "Amazon sales data is an optional add-on at +$75 / mo.",
+          "The page meta description says free up to 50 orders/month, paid plans from $49 and a 14-day free trial; the visible text for the other bands was not captured."
+        ],
+        "table": {
+          "columns": [
+            "Item",
+            "Price"
+          ],
+          "rows": [
+            [
+              "M plan (up to 3,000 orders / month)",
+              "$149 / mo"
+            ],
+            [
+              "Amazon add-on",
+              "+$75 / mo"
+            ]
+          ]
+        },
+        "gaps": [
+          "Prices for the other order bands were behind the selector and not in the saved text."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The offer is packaged as one feature set sold by order band, so the only variable is volume. The Profit Agent is the headline and the add-on is the only upsell.",
+        "keyPoints": [
+          "'All features included' on every paid plan removes feature-gating from the decision.",
+          "FAQ entries cover the free plan, switching plans and a question on why S shows no Book a Demo button.",
+          "Merchant-facing merchandising tooling is not the product; the analytics point at discount and offer decisions (churn offers, subscription discounts)."
+        ],
+        "gaps": [
+          "No catalogue, collections or search tooling; this is an analytics product."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "The platform story is integrations and AI clients rather than a public API: an MCP server and install links for ChatGPT, Claude and Copilot Studio.",
+        "keyPoints": [
+          "Lifetimely MCP brings store-scoped profit, LTV, cohort and product analysis into supported AI clients.",
+          "The help centre has a developer reference for sibling apps, not for Lifetimely.",
+          "Site is served from Vercel with Segment and Google Tag Manager analytics."
+        ],
+        "gaps": [
+          "No public API reference for Lifetimely was seen."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A dark-and-white page with a bright green accent, one typeface and short square-cornered buttons.",
+        "keyPoints": [
+          "Typeface is Figtree on both home and pricing.",
+          "Home background is #030712 with accent #00ff95; pricing is mostly #ffffff.",
+          "Buttons have a 4px radius and are 42px tall on both pages.",
+          "The home page is 8218px tall and pricing is 2965px.",
+          "A holiday banner sits above the nav on several pages."
+        ],
+        "gaps": [
+          "Merchant design control is not part of an analytics product; mobile was not viewed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Amp presents a platform of interconnected apps for eCommerce brands, with leadership bios and a founder story about tool sprawl.",
+        "keyPoints": [
+          "About page mission: build a platform of interconnected, high-performance solutions for eCommerce.",
+          "Leadership team of five is listed with prior employers.",
+          "Customer proof includes a head of eCommerce quoting a 15% sales uplift in three hours.",
+          "The brand is Lifetimely on the product pages and Amp on the company and help-centre pages."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup page was reached: the capture found no signup link. Every 'Try Lifetimely for Free' and 'Start free trial' button was seen but not followed to a form, so what the signup asks for is unknown. The solution pages' 'Install and try it in Lifetimely' suggests the install happens through Shopify.",
+  "signupEnd": "Not reached. The button label is 'Try Lifetimely for Free'; its destination, fields and consent line were not captured.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job: watch margin, acquisition and retention and recommend the next move.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Solution pages show example Profit Agent outputs with real-looking numbers before signup.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Per-band price shown for M ($149 / mo) and the add-on (+$75 / mo), but other bands sit behind a selector.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "One product with report areas and sibling apps; the relationship between Lifetimely and Amp products is loose.",
+      "step": 6
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "MCP and AI-client installs are listed, but no public API reference was seen.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Your Shopify store just hired a data analyst' is clear within a screen.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Scale claim repeated on several pages; customer quote gives a specific figure but sources are not shown.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Pages repeatedly state that nothing happens without the merchant's approval.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "The same trial CTA repeats on every page; solution pages add a prompt-led 'Run it in Lifetimely now'.",
+      "step": 3
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Product pages say Lifetimely, company pages say Amp; the story is consistent on scale (45,000 stores).",
+      "step": 6
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "One feature set on every paid plan, tiered only by volume.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Seven volume bands and a single add-on; upsell paths beyond volume are not shown.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Analytics for discount and offer decisions, but no catalogue or promotion tools.",
+      "step": 3
+    },
+    "visual_craft": {
+      "score": 4,
+      "evidence": "Dark hero with one green accent on a single typeface, measured in the saved design signals.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": 4,
+      "evidence": "Figtree and 4px, 42px buttons repeat on home and pricing.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A focused AI analytics pitch that sells approval-gated action rather than dashboards. Pricing is simple by design but mostly hidden behind a volume selector.",
+    "pros": [
+      "Solution pages pair a prompt with an example output, so the capability is visible before signup.",
+      "Every paid plan includes every feature, which keeps the price decision to order volume.",
+      "Repeated reassurance that the agent acts only on approval."
+    ],
+    "cons": [
+      "Only one band price is readable in the saved text, so the full cost is not knowable from the text.",
+      "The meta description cites a free plan and a lower entry price than the page body shows.",
+      "Product and company pages use different names (Lifetimely, Amp).",
+      "No signup destination was reached."
+    ],
+    "howItSells": "Sells a named agent and a prompt library: each solution page gives the merchant a prompt to run, an example result with dollar figures, and a CTA to try it.",
+    "copy": [
+      "Show an example output next to every prompt.",
+      "Say what the agent will not do without approval.",
+      "Keep one feature set across plans and price by volume."
+    ],
+    "avoid": [
+      "Meta descriptions that quote a different entry price from the page.",
+      "Two brand names across product and company pages."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What signup asks for.",
+      "Prices for the other order bands.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Showing the price for the visitor's order band on the first screen of the pricing page will lift trial starts.",
+      "metric": "Pricing-page to trial-start rate",
+      "guardrail": "Plan mix and support contact rate",
+      "decisionRule": "Ship if trial starts rise by a pre-agreed margin over two weeks and plan mix does not shift to the lowest band."
+    }
+  },
+  "claims": [
+    {
+      "text": "Powered by $100B+ in GMV across 45,000+ stores.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Nothing happens without your approval.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "All features included in every paid plan",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ]
+}

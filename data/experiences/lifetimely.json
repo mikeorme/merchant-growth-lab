@@ -1,0 +1,1611 @@
+{
+  "id": "lifetimely",
+  "name": "Lifetimely",
+  "category": "analytics-attribution",
+  "url": "https://lifetimely.io",
+  "flow": "site survey",
+  "capturedAt": "2026-12-16",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Profit Analytics for Shopify Stores | Lifetimely",
+      "url": "https://useamp.com/products/analytics/",
+      "screenshot": "shots/lifetimely/step-1.webp",
+      "textFile": "data/captures/lifetimely/page-1.txt",
+      "elapsedMs": 9820,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Your Shopify store just hired a data analyst.",
+        "h2: Meet the Profit Agent.",
+        "h2: Your numbers go in. Your next move comes out.",
+        "h3: Connect the sources you trust",
+        "h3: See what changed and why",
+        "h3: Choose what happens next",
+        "h2: How Lifetimely finds and protects profit.",
+        "h3: A cost change starts eating your margin.",
+        "h3: An acquisition channel looks efficient, but isn't.",
+        "h3: A valuable customer cohort starts slipping.",
+        "h3: You're pacing behind target and don't know why.",
+        "h2: Questions about the Profit Agent",
+        "h2: Find the next profit opportunity hiding in your store."
+      ],
+      "ctas": [
+        "Try Lifetimely for Free",
+        "Explore Profit & Loss",
+        "Explore Profit Attribution",
+        "Explore Customer LTV",
+        "Explore Customer Journeys",
+        "Explore Custom Dashboards",
+        "Free Tools"
+      ],
+      "prices": [
+        "t move. You decide what happens next. Powered by $100B+ in GMV across 45,000+ stores. Try Lifetimely f",
+        "o email, pushed a campaign the same day and saw a 15% sales uplift in three hours.\" Leonel, Head of eC"
+      ],
+      "description": "Track your profit & loss, customer CAC:LTV and retention for your business. Grow profitably with AI analytics.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "Figtree",
+              "Inter",
+              "DM Mono"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#030712",
+            "#ffffff",
+            "#00ff95"
+          ],
+          "accents": [
+            "#00ff95"
+          ],
+          "textColor": "#8c75ff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 42,
+          "images": 143,
+          "videos": 0,
+          "svgs": 20,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8218,
+          "domNodes": 1132,
+          "domContentLoadedMs": 1794,
+          "loadMs": 2668
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Revenue, margin, and discount impact against target and your last sale.",
+            "Change the offer, spend, or discount codes while the campaign is still running."
+          ],
+          "links": 46
+        }
+      },
+      "mobileScreenshot": "shots/lifetimely/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Lifetimely Pricing: Profit Analytics & AI Agent for Shopify | Lifetimely",
+      "url": "https://useamp.com/pricing/",
+      "screenshot": "shots/lifetimely/step-2.webp",
+      "textFile": "data/captures/lifetimely/page-2.txt",
+      "elapsedMs": 15765,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Lifetimely Pricing for your Shopify Store's stage of growth.",
+        "h2: Meet Lifetimely, your AI retention teammate",
+        "h2: Frequently Asked Questions"
+      ],
+      "ctas": [
+        "Get free access ›",
+        "Try Lifetimely for Free",
+        "Free Tools"
+      ],
+      "prices": [
+        "-15K 15K-25K 25K+ M up to 3,000 orders / month $149 / mo Try Lifetimely for Free WHAT'S INCLUDED All fe",
+        "and reports on top of any paid Lifetimely plan. +$75 / mo Meet Lifetimely, your AI retention teammate Life",
+        "ur approval — within guardrails you set. Built on $100B+ in GMV across 45,000 stores. Daily Profit and"
+      ],
+      "description": "Lifetimely pricing scales with your store. Free up to 50 orders/month, paid plans from $49. Includes Profit Agent, daily P&L, LTV, CAC and attribution. 14-day free trial.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "Inter",
+              "Figtree"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#030712",
+            "#00ff95",
+            "#e2e8f0"
+          ],
+          "accents": [
+            "#00ff95",
+            "#111827"
+          ],
+          "textColor": "#8c75ff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 42,
+          "images": 20,
+          "videos": 0,
+          "svgs": 49,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2965,
+          "domNodes": 926,
+          "domContentLoadedMs": 327,
+          "loadMs": 425
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "How does the free trial work?"
+          ],
+          "links": 41
+        }
+      },
+      "mobileScreenshot": "shots/lifetimely/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "How to Run Subscription Conversion with the Profit Agent | Lifetimely",
+      "url": "https://useamp.com/solution/subscription-conversion/",
+      "screenshot": "shots/lifetimely/step-3.webp",
+      "textFile": "data/captures/lifetimely/page-3.txt",
+      "elapsedMs": 22514,
+      "clicks": 0,
+      "via": "nav: Turn Repeat Customers into Subscription Revenue",
+      "headings": [
+        "h1: Turn repeat buyers into subscribers. Earn the discount back sooner.",
+        "h2: Find the product where a subscriber beats a repeat buyer",
+        "h2: Three habits that get you an action, not an answer",
+        "h3: Ask for the outcome.",
+        "h3: Name the input.",
+        "h3: Give your guardrails and context.",
+        "h2: Let's take some of your daily jobs off your plate"
+      ],
+      "ctas": [
+        "Try Lifetimely for Free",
+        "Install and try it in Lifetimely",
+        "Start free trial",
+        "Free Tools"
+      ],
+      "prices": [
+        "ally convert? Vanilla refill: subscriber 12m LTV $284, repeat buyer $171. Converts at order 3. 38% still",
+        "lla refill: subscriber 12m LTV $284, repeat buyer $171. Converts at order 3. 38% still subscribed at ord",
+        "LTV $284, repeat buyer $171. Converts at order 3. 38% still subscribed at order 6. Chocolate refill: $2",
+        "8% still subscribed at order 6. Chocolate refill: $212 vs $186, 19% at order 6. Variety pack: $148 vs $1",
+        "subscribed at order 6. Chocolate refill: $212 vs $186, 19% at order 6. Variety pack: $148 vs $152 — subs",
+        "ribed at order 6. Chocolate refill: $212 vs $186, 19% at order 6. Variety pack: $148 vs $152 — subscrib",
+        "fill: $212 vs $186, 19% at order 6. Variety pack: $148 vs $152 — subscribers worth less than repeat buye",
+        "12 vs $186, 19% at order 6. Variety pack: $148 vs $152 — subscribers worth less than repeat buyers. Bui",
+        "· refreshed daily 1,460 customers Value in play $164,980 Create audience and flow Decline Example output."
+      ],
+      "description": "A four-step playbook for finding which products build subscribers, identifying customers who reorder like subscribers, and measuring discount payback with the Profit Agent.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "Figtree",
+              "Inter"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 12,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#030712",
+            "#fbfcfd",
+            "#00ff95"
+          ],
+          "accents": [
+            "#8c75ff",
+            "#00ff95"
+          ],
+          "textColor": "#8c75ff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 42,
+          "images": 149,
+          "videos": 0,
+          "svgs": 33,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3251,
+          "domNodes": 1258,
+          "domContentLoadedMs": 364,
+          "loadMs": 501
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 2,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Earn the discount back sooner.",
+            "The Profit Agent tells you which ones are worth the discount, from their margin and how long they'd stay subscribed.",
+            "Fix the discount",
+            "Start free trial"
+          ],
+          "links": 47
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Shopify Integrations: ChatGPT, Claude & More | Lifetimely",
+      "url": "https://useamp.com/integrations/",
+      "screenshot": "shots/lifetimely/step-4.webp",
+      "textFile": "data/captures/lifetimely/page-4.txt",
+      "elapsedMs": 27408,
+      "clicks": 0,
+      "via": "nav: See all integrations",
+      "headings": [
+        "h1: Connect Lifetimely to the tools you already use.",
+        "h3: Lifetimely MCP",
+        "h3: ChatGPT (OpenAI)",
+        "h3: Claude",
+        "h3: Microsoft Copilot Studio",
+        "h3: Shopify",
+        "h3: Klaviyo",
+        "h3: Recharge",
+        "h3: Stay AI",
+        "h3: Okendo",
+        "h3: Fairing",
+        "h3: Slack",
+        "h3: Sendlane",
+        "h3: Google Ads",
+        "h3: TikTok",
+        "h3: Amazon",
+        "h3: ShipStation",
+        "h3: ShipBob",
+        "h3: QuickBooks Online",
+        "h2: See what actually makes you money."
+      ],
+      "ctas": [
+        "Get free access ›",
+        "Try Lifetimely for Free",
+        "Free Tools"
+      ],
+      "prices": [],
+      "description": "Connect Lifetimely to ChatGPT, Claude, Copilot Studio, Klaviyo, QuickBooks, Slack and more. Bring Shopify profit, LTV and customer analysis into your stack.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "Inter",
+              "Figtree"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#030712",
+            "#f8fafc",
+            "#ffffff",
+            "#00ff95"
+          ],
+          "accents": [
+            "#00ff95",
+            "#111827"
+          ],
+          "textColor": "#8c75ff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 42,
+          "images": 35,
+          "videos": 0,
+          "svgs": 24,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3169,
+          "domNodes": 879,
+          "domContentLoadedMs": 348,
+          "loadMs": 760
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 60
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "solutions",
+      "title": "How to Run Acquisition Quality with the Profit Agent | Lifetimely",
+      "url": "https://useamp.com/solution/acquisition-quality/",
+      "screenshot": "shots/lifetimely/step-5.webp",
+      "textFile": "data/captures/lifetimely/page-5.txt",
+      "elapsedMs": 32096,
+      "clicks": 0,
+      "via": "nav: Acquire High Value Customers",
+      "headings": [
+        "h1: Spend where the customers pay you back. Stop ranking on first-order value.",
+        "h2: Rank on what the customer was worth, not what they spent first",
+        "h2: Three habits that get you an action, not an answer",
+        "h3: Ask for the outcome.",
+        "h3: Name the input.",
+        "h3: Give your guardrails and context.",
+        "h2: Let's take some of your daily jobs off your plate"
+      ],
+      "ctas": [
+        "Try Lifetimely for Free",
+        "Install and try it in Lifetimely",
+        "Start free trial",
+        "Free Tools"
+      ],
+      "prices": [
+        "o email. Pushed a campaign the same day and saw a 15% sales uplift in three hours. Leonel Ador, Head o"
+      ],
+      "description": "A three-step playbook for ranking entry products on 12-month gross profit per customer, checking what discounting does to repeat rate, and finding what stopped paying back.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "Figtree",
+              "Inter"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 12,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#030712",
+            "#fbfcfd",
+            "#00ff95"
+          ],
+          "accents": [
+            "#00ff95",
+            "#8c75ff"
+          ],
+          "textColor": "#8c75ff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 42,
+          "images": 143,
+          "videos": 0,
+          "svgs": 31,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3278,
+          "domNodes": 1190,
+          "domContentLoadedMs": 302,
+          "loadMs": 471
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial"
+          ],
+          "links": 46
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "company",
+      "title": "Building eCommerce Apps for Shopify Since 2013 | Lifetimely",
+      "url": "https://useamp.com/about-us/",
+      "screenshot": "shots/lifetimely/step-6.webp",
+      "textFile": "data/captures/lifetimely/page-6.txt",
+      "elapsedMs": 36935,
+      "clicks": 0,
+      "via": "nav: About Amp",
+      "headings": [
+        "h1: Creating apps that help eCommerce businesses thrive, and having some fun along the way!",
+        "h2: Our leadership team",
+        "h3: Patrick Barnes",
+        "h3: Cameron Priest",
+        "h3: Shefali Thompson",
+        "h3: Laura Daley",
+        "h3: Rohan Walsh",
+        "h2: Our company values"
+      ],
+      "ctas": [
+        "Get free access ›",
+        "Try Lifetimely for Free",
+        "Free Tools"
+      ],
+      "prices": [
+        "to expand their QuickBooks product in 2020 for USD$100M. Shefali Thompson VP OF FINANCE & OPS Ex-KPMG/"
+      ],
+      "description": "Amp has built Shopify apps since 2013, serving 10,000+ merchants. Lifetimely analytics and the Profit Agent help you find missed profit and act on it.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "Inter",
+              "Figtree"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#f1f5f9",
+            "#030712",
+            "#111827"
+          ],
+          "accents": [
+            "#111827",
+            "#00ff95"
+          ],
+          "textColor": "#8c75ff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 42,
+          "images": 29,
+          "videos": 0,
+          "svgs": 22,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3577,
+          "domNodes": 764,
+          "domContentLoadedMs": 316,
+          "loadMs": 417
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 39
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "resources",
+      "title": "Amp Help Docs",
+      "url": "https://help.useamp.com/",
+      "screenshot": "shots/lifetimely/step-7.webp",
+      "textFile": "data/captures/lifetimely/page-7.txt",
+      "elapsedMs": 41962,
+      "clicks": 0,
+      "via": "nav: Support",
+      "headings": [
+        "h2: Back in Stock",
+        "h3: Moving to Shopify Admin",
+        "h3: Getting Started",
+        "h3: Configuration & Settings",
+        "h3: Pre-Orders",
+        "h3: App Integrations",
+        "h3: Troubleshooting & FAQs",
+        "h3: Developer Reference",
+        "h2: Bundles",
+        "h3: Getting Started",
+        "h3: Creating & Managing Campaigns",
+        "h3: Advanced Features & Analytics",
+        "h3: Troubleshooting & FAQs",
+        "h2: Lifetimely",
+        "h3: Getting Started",
+        "h3: MCP Connection",
+        "h3: Profit Agent",
+        "h3: Cost & Expenses",
+        "h3: Profit & Loss Reports",
+        "h3: Lifetime Value Reports",
+        "h3: Customer Behavior Reports",
+        "h3: Attribution Reports",
+        "h3: App Integrations",
+        "h3: Amazon",
+        "h3: Dashboards & Custom Metrics",
+        "h3: Plans & Billing",
+        "h2: Post Purchase Upsell",
+        "h3: Getting Started",
+        "h3: Analytics & Troubleshooting",
+        "h2: SlideCart",
+        "h3: Getting Started",
+        "h3: Cart Features",
+        "h3: Integrations",
+        "h3: Troubleshooting & FAQs",
+        "h2: Upsell",
+        "h3: Getting Started",
+        "h3: Product Page",
+        "h3: Post Purchase",
+        "h3: Thank You & Order Page",
+        "h3: Checkout (Shopify Plus)"
+      ],
+      "ctas": [
+        "Contact"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Helvetica Neue"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "18px",
+          "backgrounds": [
+            "#edf1f4",
+            "#f8f8f8",
+            "#111827",
+            "#ffffff"
+          ],
+          "accents": [
+            "#00ff95"
+          ],
+          "textColor": "#b3b3b3",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 238,
+          "images": 1,
+          "videos": 0,
+          "svgs": 1,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4583,
+          "domNodes": 302,
+          "domContentLoadedMs": 643,
+          "loadMs": 802
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Advanced settings, discount logic, and analytics to optimise your campaigns."
+          ],
+          "links": 53
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "product",
+      "title": "How to Run Churn Prevention with the Profit Agent | Lifetimely",
+      "url": "https://useamp.com/solution/churn-prevention/",
+      "screenshot": "shots/lifetimely/step-8.webp",
+      "textFile": "data/captures/lifetimely/page-8.txt",
+      "elapsedMs": 46496,
+      "clicks": 0,
+      "via": "nav: Subscription Churn Prevention",
+      "headings": [
+        "h1: Save the subscribers worth saving. Stop paying more for a save than it returns.",
+        "h2: Start with the churn nobody chose",
+        "h2: Three habits that get you an action, not an answer",
+        "h3: Ask for the outcome.",
+        "h3: Name the input.",
+        "h3: Give your guardrails and context.",
+        "h2: Let's take some of your daily jobs off your plate"
+      ],
+      "ctas": [
+        "Try Lifetimely for Free",
+        "Install and try it in Lifetimely",
+        "Start free trial",
+        "Free Tools"
+      ],
+      "prices": [
+        "eave. Top reasons by cost: Too much product 186 · $71,424. Too expensive 241 · $52,056. Wanted different pr",
+        "o much product 186 · $71,424. Too expensive 241 · $52,056. Wanted different product 97 · $28,227. Build th",
+        "sive 241 · $52,056. Wanted different product 97 · $28,227. Build the failed payment audience PROFIT AUDIE",
+        "in · refreshed daily 268 customers Value in play $75,040 Create audience Decline Example output. Your num"
+      ],
+      "description": "A four-step playbook for recovering failed payments, matching save offers to cancellation reasons, and measuring what your saves are actually worth with the Profit Agent.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "Figtree",
+              "Inter"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 12,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#030712",
+            "#fbfcfd",
+            "#00ff95"
+          ],
+          "accents": [
+            "#8c75ff",
+            "#00ff95"
+          ],
+          "textColor": "#8c75ff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 42,
+          "images": 144,
+          "videos": 0,
+          "svgs": 33,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2910,
+          "domNodes": 1251,
+          "domContentLoadedMs": 397,
+          "loadMs": 507
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial"
+          ],
+          "links": 46
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "platform",
+      "title": "Klaviyo Segmentation by LTV & Churn Risk | Lifetimely",
+      "url": "https://useamp.com/integrations/klaviyo/",
+      "screenshot": "shots/lifetimely/step-9.webp",
+      "textFile": "data/captures/lifetimely/page-9.txt",
+      "elapsedMs": 51852,
+      "clicks": 0,
+      "via": "nav: Klaviyo",
+      "headings": [
+        "h1: Klaviyo segments built on lifetime value, churn risk and profit",
+        "h2: Convert the customers behind your next $100,000 in profit. Use customer lifetime value, predicted spend, churn risk and profitability to create high-impact Klaviyo segments automatically.",
+        "h2: How the Lifetimely Klaviyo integration works",
+        "h2: Klaviyo segmentation prompts that unlock retention revenue",
+        "h2: Stop targeting customers on what they did.",
+        "h2: Your data knows the answer. Just ask.",
+        "h2: Your audience is already in your data."
+      ],
+      "ctas": [
+        "Get free access ›",
+        "Try Lifetimely for Free",
+        "Free Tools"
+      ],
+      "prices": [
+        "and profit Convert the customers behind your next $100,000 in profit. Use customer lifetime value, predicted",
+        "ou have 3,240 VIP customers, roughly 940 of them (29%) haven't purchased in 60+ days and are showing ea",
+        "n your Summer Sale segment have an average LTV of $184, 23% below your store average of $238. The gap is",
+        "Summer Sale segment have an average LTV of $184, 23% below your store average of $238. The gap is driv",
+        "rage LTV of $184, 23% below your store average of $238. The gap is driven by low repeat rates: 68% bough",
+        "e of $238. The gap is driven by low repeat rates: 68% bought once during the sale and haven't returned."
+      ],
+      "description": "Build Klaviyo segments and lists from Shopify LTV, churn risk and profitability with the Profit Agent, from Lifetimely, a Klaviyo Preferred Partner.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "Inter",
+              "Figtree"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 17,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#030712",
+            "#111827",
+            "#fbfcfd",
+            "#ffffff"
+          ],
+          "accents": [
+            "#00ff95",
+            "#111827"
+          ],
+          "textColor": "#8c75ff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 42,
+          "images": 19,
+          "videos": 0,
+          "svgs": 60,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4906,
+          "domNodes": 1167,
+          "domContentLoadedMs": 293,
+          "loadMs": 704
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 41
+        }
+      }
+    },
+    {
+      "n": 10,
+      "kind": "solutions",
+      "title": "How to Run Repeat Purchase with the Profit Agent | Lifetimely",
+      "url": "https://useamp.com/solution/repeat-purchase/",
+      "screenshot": "shots/lifetimely/step-10.webp",
+      "textFile": "data/captures/lifetimely/page-10.txt",
+      "elapsedMs": 56776,
+      "clicks": 0,
+      "via": "nav: Turn One Time Shoppers into Loyal Customers",
+      "headings": [
+        "h1: Turn one-time shoppers into repeat customers. Hit profitability sooner.",
+        "h2: Start with the entry product most likely to get a second order",
+        "h2: Three habits that get you an action, not an answer",
+        "h3: Ask for the outcome.",
+        "h3: Name the input.",
+        "h3: Give your guardrails and context.",
+        "h2: Let's take some of your daily jobs off your plate"
+      ],
+      "ctas": [
+        "Try Lifetimely for Free",
+        "Install and try it in Lifetimely",
+        "Find your entry product",
+        "Start free trial",
+        "Free Tools"
+      ],
+      "prices": [
+        "timing, and lifetime profit Variety pack leads — 27.1% second order, 41 days, $134 lifetime profit. Star",
+        "Variety pack leads — 27.1% second order, 41 days, $134 lifetime profit. Starter bundle 8.4%, 36 days, $6",
+        "er, 41 days, $134 lifetime profit. Starter bundle 8.4%, 36 days, $61. Single tin 14.2%, 58 days, $79. B",
+        "34 lifetime profit. Starter bundle 8.4%, 36 days, $61. Single tin 14.2%, 58 days, $79. Build the audie",
+        "it. Starter bundle 8.4%, 36 days, $61. Single tin 14.2%, 58 days, $79. Build the audience for Variety pa",
+        "le 8.4%, 36 days, $61. Single tin 14.2%, 58 days, $79. Build the audience for Variety pack buyers PRO",
+        "efreshed daily 312 customers Total value in play $41,808 Approve Review Example output. Your numbers will"
+      ],
+      "description": "A four-step playbook for finding which products build repeat buyers, identifying the real reorder window, and closing the timing gap with live Klaviyo segments.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "Figtree",
+              "Inter"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 12,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#030712",
+            "#fbfcfd",
+            "#00ff95"
+          ],
+          "accents": [
+            "#8c75ff",
+            "#00ff95"
+          ],
+          "textColor": "#8c75ff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 42,
+          "images": 149,
+          "videos": 0,
+          "svgs": 34,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3333,
+          "domNodes": 1299,
+          "domContentLoadedMs": 527,
+          "loadMs": 639
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial"
+          ],
+          "links": 47
+        }
+      }
+    },
+    {
+      "n": 11,
+      "kind": "product",
+      "title": "Profit & Loss Dashboard for Shopify | Lifetimely",
+      "url": "https://useamp.com/products/analytics/profit-loss/",
+      "screenshot": "shots/lifetimely/step-11.webp",
+      "textFile": "data/captures/lifetimely/page-11.txt",
+      "elapsedMs": 62534,
+      "clicks": 0,
+      "via": "nav: Profit & Loss",
+      "headings": [
+        "h1: Make the Fastest, Data-Driven Decisions to Increase Profit",
+        "h2: Factor all your costs for true profit reporting",
+        "h2: Forecast Your Sales with Confidence",
+        "h2: Introducing the Profit Agent.",
+        "h2: Intelligent insights into everything that impacts your bottom line",
+        "h2: Get your insights as a daily email report",
+        "h2: Chosen by the leading brands.",
+        "h2: Supercharge your Profitability with Lifetimely"
+      ],
+      "ctas": [
+        "Get free access ›",
+        "Try Lifetimely for Free",
+        "Free Tools"
+      ],
+      "prices": [
+        "e. The #1 Profit Agent for eCommerce. Powered by $100B+ in GMV across 45,000+ stores. Try Lifetimely f",
+        "o email, pushed a campaign the same day and saw a 15% sales uplift in three hours.\" Leonel, Head of eC"
+      ],
+      "description": "Lifetimely's P&L dashboard gives Shopify merchants a real-time view of revenue, ad spend, COGS, and true net profit - updated daily. No spreadsheets.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "Inter",
+              "Figtree",
+              "DM Mono"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#030712",
+            "#ebe6ff",
+            "#00ff95"
+          ],
+          "accents": [
+            "#111827",
+            "#00ff95"
+          ],
+          "textColor": "#8c75ff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 42,
+          "images": 228,
+          "videos": 0,
+          "svgs": 148,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9654,
+          "domNodes": 1517,
+          "domContentLoadedMs": 395,
+          "loadMs": 825
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 46
+        }
+      }
+    },
+    {
+      "n": 12,
+      "kind": "product",
+      "title": "Customer LTV & CAC Tracking for Shopify | Lifetimely",
+      "url": "https://useamp.com/products/analytics/lifetime-value/",
+      "screenshot": "shots/lifetimely/step-12.webp",
+      "textFile": "data/captures/lifetimely/page-12.txt",
+      "elapsedMs": 68095,
+      "clicks": 0,
+      "via": "nav: Know What Customers Are Worth",
+      "headings": [
+        "h1: Measure CAC and LTV in One Simple Lifetime Value Report",
+        "h2: Stay on track to hit sales targets with detailed LTV reports",
+        "h2: Break it down to find your biggest growth opportunities",
+        "h2: Introducing the Profit Agent.",
+        "h2: AI to predict your future LTV",
+        "h2: Insights into top LTV drivers",
+        "h2: Chosen by the leading brands.",
+        "h2: Supercharge your Profitability with Lifetimely"
+      ],
+      "ctas": [
+        "Get free access ›",
+        "Try Lifetimely for Free",
+        "Free Tools"
+      ],
+      "prices": [
+        "e. The #1 Profit Agent for eCommerce. Powered by $100B+ in GMV across 45,000+ stores. Try Lifetimely f",
+        "o email, pushed a campaign the same day and saw a 15% sales uplift in three hours.\" Leonel, Head of eC"
+      ],
+      "description": "Track customer LTV and CAC for every cohort in your Shopify store. See which customers are most profitable and exactly how much you can spend to acquire more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Figtree",
+            "body": "Figtree",
+            "distinct": [
+              "Inter",
+              "Figtree",
+              "DM Mono"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#030712",
+            "#ffffff",
+            "#ebe6ff",
+            "#00ff95"
+          ],
+          "accents": [
+            "#111827",
+            "#00ff95"
+          ],
+          "textColor": "#8c75ff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 42,
+          "images": 224,
+          "videos": 0,
+          "svgs": 142,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8364,
+          "domNodes": 1474,
+          "domContentLoadedMs": 432,
+          "loadMs": 817
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Understand the long-term impact of your promotions by viewing the CAC & LTV of customers that use different discount codes.",
+            "Use the LTV drivers report to see which products, discount codes, countries, tags and more correlate to a higher (or lower) LTV."
+          ],
+          "links": 46
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Pricing",
+      "href": "https://useamp.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Beauty",
+      "href": "https://useamp.com/customers/industries/beauty/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Supplements & Nutrition",
+      "href": "https://useamp.com/customers/industries/supplements/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Apparel",
+      "href": "https://useamp.com/customers/industries/apparel/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Food",
+      "href": "https://useamp.com/customers/industries/food/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Beverage",
+      "href": "https://useamp.com/customers/industries/beverage/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Coffee",
+      "href": "https://useamp.com/customers/industries/coffee/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Pet",
+      "href": "https://useamp.com/customers/industries/pet/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Home & Household",
+      "href": "https://useamp.com/customers/industries/home-and-household/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Read Nutra Naturals' story ›",
+      "href": "https://useamp.com/customers/nutra-naturals/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "How Nominal Ran Its Biggest-Ever Clearance Sale ›",
+      "href": "https://useamp.com/customers/nominal/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Get free access ›",
+      "href": "https://useamp.com/holiday-get-access/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Lifetimely",
+      "href": "https://useamp.com/products/analytics/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Profit & Loss",
+      "href": "https://useamp.com/products/analytics/profit-loss/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Know What Customers Are Worth",
+      "href": "https://useamp.com/products/analytics/lifetime-value/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "See How Customers Really Buy",
+      "href": "https://useamp.com/products/analytics/customer-journey/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Measure What Drives Growth",
+      "href": "https://useamp.com/products/analytics/attribution/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Build The Metrics You Care About",
+      "href": "https://useamp.com/products/analytics/dashboard/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Acquire High Value Customers",
+      "href": "https://useamp.com/solution/acquisition-quality/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Turn One Time Shoppers into Loyal Customers",
+      "href": "https://useamp.com/solution/repeat-purchase/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Turn Repeat Customers into Subscription Revenue",
+      "href": "https://useamp.com/solution/subscription-conversion/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Subscription Churn Prevention",
+      "href": "https://useamp.com/solution/churn-prevention/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Win-Back",
+      "href": "https://useamp.com/solution/win-back/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Klaviyo",
+      "href": "https://useamp.com/integrations/klaviyo/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Recharge",
+      "href": "https://useamp.com/integrations/recharge/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Slack",
+      "href": "https://useamp.com/integrations/slack/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "See all integrations",
+      "href": "https://useamp.com/integrations/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Blog",
+      "href": "https://useamp.com/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "eCommerce Benchmarks",
+      "href": "https://useamp.com/benchmarks/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Free Tools",
+      "href": "https://useamp.com/tools/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Support",
+      "href": "https://help.useamp.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Technology Partners",
+      "href": "https://techpartners.useamp.com/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Partner Program",
+      "href": "https://useamp.com/partners/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Compare All",
+      "href": "https://useamp.com/products/analytics/compare/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Triple Whale",
+      "href": "https://useamp.com/alternatives/lifetimely-vs-triple-whale/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Polar Analytics",
+      "href": "https://useamp.com/alternatives/lifetimely-vs-polar-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "RetentionX",
+      "href": "https://useamp.com/alternatives/lifetimely-vs-retentionx/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "BeProfit",
+      "href": "https://useamp.com/alternatives/lifetimely-vs-beprofit/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Northbeam",
+      "href": "https://useamp.com/alternatives/lifetimely-vs-northbeam/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "TrueProfit",
+      "href": "https://useamp.com/alternatives/lifetimely-vs-trueprofit/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Hiro Analytics",
+      "href": "https://useamp.com/alternatives/lifetimely-vs-hiro-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "About Amp",
+      "href": "https://useamp.com/about-us/",
+      "area": "footer",
+      "kind": "company"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "bzrcdn.openai.com",
+      "b2bjsstore.s3.us-west-2.amazonaws.com",
+      "connect.facebook.net",
+      "snap.licdn.com",
+      "cdn.segment.com",
+      "dev.visualwebsiteoptimizer.com",
+      "useamp.com",
+      "d1b3llzbo1rqxo.cloudfront.net",
+      "www.googletagmanager.com",
+      "cdn.jsdelivr.net"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer",
+      "Segment analytics"
+    ],
+    "server": "Vercel",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://lifetimely.io"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Lifetimely sells itself as an AI profit analyst for Shopify brands: it watches margin, acquisition and retention, then recommends the next move for the merchant to approve.",
+        "keyPoints": [
+          "Home headline: 'Your Shopify store just hired a data analyst.'",
+          "The product is framed as the Profit Agent, which explains what changed and why and recommends an action.",
+          "Pages state that nothing happens without the merchant's approval.",
+          "Scale claim repeated on several pages: $100B+ in GMV across 45,000+ stores."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One analytics product built around the Profit Agent, with report areas for profit and loss, lifetime value, customer journeys and subscriptions. Solution pages turn it into prompts for specific jobs.",
+        "keyPoints": [
+          "Solution pages cover acquisition quality, subscription conversion and churn prevention, each with a prompt the merchant can run.",
+          "Integrations include Shopify, Klaviyo, Recharge and AI clients such as ChatGPT, Claude and Microsoft Copilot Studio.",
+          "The company site also lists sibling apps (Back in Stock, Bundles) in its help centre."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Profit & Loss",
+              "Daily breakdown of revenue, costs, marketing spend and expenses"
+            ],
+            [
+              "Lifetime Value",
+              "Predictive LTV by product, promotion and cohort"
+            ],
+            [
+              "CAC",
+              "Customer acquisition cost and payback period"
+            ],
+            [
+              "Attribution",
+              "Ad spend, revenue, CPC and ROAS across channels"
+            ],
+            [
+              "Profit Agent",
+              "Monitors the store, proposes actions, executes on approval within guardrails"
+            ]
+          ]
+        },
+        "gaps": [
+          "Free tools and the competitor comparison pages were in the nav but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Tiered by monthly order volume with every feature on every paid plan. The pricing page shows a plan selector across seven order bands and a single optional add-on.",
+        "keyPoints": [
+          "Selector bands run 0-50 up to 25K+ orders a month.",
+          "The M plan, up to 3,000 orders a month, is $149 / mo.",
+          "Amazon sales data is an optional add-on at +$75 / mo.",
+          "The page meta description says free up to 50 orders/month, paid plans from $49 and a 14-day free trial; the visible text for the other bands was not captured."
+        ],
+        "table": {
+          "columns": [
+            "Item",
+            "Price"
+          ],
+          "rows": [
+            [
+              "M plan (up to 3,000 orders / month)",
+              "$149 / mo"
+            ],
+            [
+              "Amazon add-on",
+              "+$75 / mo"
+            ]
+          ]
+        },
+        "gaps": [
+          "Prices for the other order bands were behind the selector and not in the saved text."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The offer is packaged as one feature set sold by order band, so the only variable is volume. The Profit Agent is the headline and the add-on is the only upsell.",
+        "keyPoints": [
+          "'All features included' on every paid plan removes feature-gating from the decision.",
+          "FAQ entries cover the free plan, switching plans and a question on why S shows no Book a Demo button.",
+          "Merchant-facing merchandising tooling is not the product; the analytics point at discount and offer decisions (churn offers, subscription discounts)."
+        ],
+        "gaps": [
+          "No catalogue, collections or search tooling; this is an analytics product."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "The platform story is integrations and AI clients rather than a public API: an MCP server and install links for ChatGPT, Claude and Copilot Studio.",
+        "keyPoints": [
+          "Lifetimely MCP brings store-scoped profit, LTV, cohort and product analysis into supported AI clients.",
+          "The help centre has a developer reference for sibling apps, not for Lifetimely.",
+          "Site is served from Vercel with Segment and Google Tag Manager analytics."
+        ],
+        "gaps": [
+          "No public API reference for Lifetimely was seen."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A dark-and-white page with a bright green accent, one typeface and short square-cornered buttons.",
+        "keyPoints": [
+          "Typeface is Figtree on both home and pricing.",
+          "Home background is #030712 with accent #00ff95; pricing is mostly #ffffff.",
+          "Buttons have a 4px radius and are 42px tall on both pages.",
+          "The home page is 8218px tall and pricing is 2965px.",
+          "A holiday banner sits above the nav on several pages."
+        ],
+        "gaps": [
+          "Merchant design control is not part of an analytics product; mobile was not viewed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Amp presents a platform of interconnected apps for eCommerce brands, with leadership bios and a founder story about tool sprawl.",
+        "keyPoints": [
+          "About page mission: build a platform of interconnected, high-performance solutions for eCommerce.",
+          "Leadership team of five is listed with prior employers.",
+          "Customer proof includes a head of eCommerce quoting a 15% sales uplift in three hours.",
+          "The brand is Lifetimely on the product pages and Amp on the company and help-centre pages."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup page was reached: the capture found no signup link. Every 'Try Lifetimely for Free' and 'Start free trial' button was seen but not followed to a form, so what the signup asks for is unknown. The solution pages' 'Install and try it in Lifetimely' suggests the install happens through Shopify.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job: watch margin, acquisition and retention and recommend the next move.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Solution pages show example Profit Agent outputs with real-looking numbers before signup.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Per-band price shown for M ($149 / mo) and the add-on (+$75 / mo), but other bands sit behind a selector.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "One product with report areas and sibling apps; the relationship between Lifetimely and Amp products is loose.",
+      "step": 6
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "MCP and AI-client installs are listed, but no public API reference was seen.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Your Shopify store just hired a data analyst' is clear within a screen.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Scale claim repeated on several pages; customer quote gives a specific figure but sources are not shown.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Pages repeatedly state that nothing happens without the merchant's approval.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "The same trial CTA repeats on every page; solution pages add a prompt-led 'Run it in Lifetimely now'.",
+      "step": 3
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Product pages say Lifetimely, company pages say Amp; the story is consistent on scale (45,000 stores).",
+      "step": 6
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "One feature set on every paid plan, tiered only by volume.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Seven volume bands and a single add-on; upsell paths beyond volume are not shown.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Analytics for discount and offer decisions, but no catalogue or promotion tools.",
+      "step": 3
+    },
+    "visual_craft": {
+      "score": 4,
+      "evidence": "Dark hero with one green accent on a single typeface, measured in the saved design signals.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": 4,
+      "evidence": "Figtree and 4px, 42px buttons repeat on home and pricing.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A focused AI analytics pitch that sells approval-gated action rather than dashboards. Pricing is simple by design but mostly hidden behind a volume selector.",
+    "pros": [
+      "Solution pages pair a prompt with an example output, so the capability is visible before signup.",
+      "Every paid plan includes every feature, which keeps the price decision to order volume.",
+      "Repeated reassurance that the agent acts only on approval."
+    ],
+    "cons": [
+      "Only one band price is readable in the saved text, so the full cost is not knowable from the text.",
+      "The meta description cites a free plan and a lower entry price than the page body shows.",
+      "Product and company pages use different names (Lifetimely, Amp).",
+      "No signup destination was reached."
+    ],
+    "howItSells": "Sells a named agent and a prompt library: each solution page gives the merchant a prompt to run, an example result with dollar figures, and a CTA to try it.",
+    "copy": [
+      "Show an example output next to every prompt.",
+      "Say what the agent will not do without approval.",
+      "Keep one feature set across plans and price by volume."
+    ],
+    "avoid": [
+      "Meta descriptions that quote a different entry price from the page.",
+      "Two brand names across product and company pages."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What signup asks for.",
+      "Prices for the other order bands.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Showing the price for the visitor's order band on the first screen of the pricing page will lift trial starts.",
+      "metric": "Pricing-page to trial-start rate",
+      "guardrail": "Plan mix and support contact rate",
+      "decisionRule": "Ship if trial starts rise by a pre-agreed margin over two weeks and plan mix does not shift to the lowest band."
+    }
+  },
+  "claims": [
+    {
+      "text": "Powered by $100B+ in GMV across 45,000+ stores.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Nothing happens without your approval.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "All features included in every paid plan",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}

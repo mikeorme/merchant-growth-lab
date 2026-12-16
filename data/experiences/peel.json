@@ -1,0 +1,1005 @@
+{
+  "id": "peel",
+  "name": "Peel",
+  "category": "analytics-attribution",
+  "url": "https://www.peelinsights.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-16",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "email-capture",
+    "url": "https://app.peelinsights.com/signup/?_gl=1*1qfa8d1*_gcl_au*MTcxMDMzODEwOC4xNzk3NDIzMjgyLjEzNTQ1ODU5NC4xNzk3NDIzMjkxLjE3OTc0MjMyOTA.*_ga*MTk1NzgzOTk4MS4xNzk3NDIzMjgy*_ga_6ZNX3LXKH2*czE3OTc0MjMyODIkbzEkZzEkdDE3OTc0MjMzMTQkajI4JGwwJGgw",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "email",
+        "label": "Enter your email address"
+      }
+    ],
+    "alternatives": [],
+    "submit": [],
+    "consent": [],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Automated Analytics for Shopify Stores | Peel",
+      "url": "https://www.peelinsights.com/",
+      "screenshot": "shots/peel/step-1.webp",
+      "textFile": "data/captures/peel/page-1.txt",
+      "elapsedMs": 6231,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: 80% reduction in time looking for data.",
+        "h2: Dashboards built from your source of truth",
+        "h2: Finally, trust your data.",
+        "h2: Recently Shipped",
+        "h3: Integrate all your data in one click",
+        "h2: Purpose-built reports you can’t get anywhere else",
+        "h2: Accurate. Simple to slice. Easy to export.",
+        "h2: Get ready to drive real results, real fast.",
+        "h3: Once upon a farm",
+        "h3: True Classic",
+        "h3: Vita Coco",
+        "h3: Oats Overnight",
+        "h3: Maude",
+        "h3: Prima",
+        "h2: Ben Yahalom",
+        "h2: Louise Bak",
+        "h2: Emeric Harney",
+        "h2: Jennifer Berglund",
+        "h2: Chris Carter",
+        "h2: Cynthia Plotch",
+        "h1: We Guarantee a Successful Setup",
+        "h2: Peel today. Retain to Gain tomorrow."
+      ],
+      "ctas": [
+        "Book a demo",
+        "Get Started",
+        "Free 30 Day Risk-Free Trial",
+        "Sign up"
+      ],
+      "prices": [
+        "80% reduction in time looking for data. The all-in-on",
+        "ming category on DTC. Revenue from bundles is up +236% from last year as a result!” Maude United States",
+        "fast. Once upon a farm Increased subscriptions by 43% Read Story True Classic Built smarter cohorts wit",
+        "ead Story Maude Increased revenue from bundles by 230% YoY Read Story Prima Revamped their influencer st",
+        "OFFEE “ROI from returning customers has increased 130% since using the platform.” Emeric Harney MARKETIN"
+      ],
+      "description": "Do More with Your ecommerce data. Convert, engage, and retain more customers by using Peel's automated ecommerce analytics. Focus on growth rather than crunching the numbers.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "RomanaBT",
+            "body": "Area Normal",
+            "distinct": [
+              "Area Normal",
+              "system-ui",
+              "Bitstream romana bt",
+              "RomanaBT",
+              "Romanabt"
+            ]
+          },
+          "h1Px": 144,
+          "bodyPx": 18,
+          "bodyLineHeight": "25px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#e3ecfb",
+            "#f7f7f7"
+          ],
+          "accents": [
+            "#00de8c"
+          ],
+          "textColor": "#4a4a4a",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 44,
+          "images": 154,
+          "videos": 1,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11191,
+          "domNodes": 1203,
+          "domContentLoadedMs": 636,
+          "loadMs": 2087
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card required",
+            "Free 30 Day Risk-Free Trial"
+          ],
+          "links": 41
+        }
+      },
+      "mobileScreenshot": "shots/peel/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing | Peel Insights",
+      "url": "https://www.peelinsights.com/pricing",
+      "screenshot": "shots/peel/step-2.webp",
+      "textFile": "data/captures/peel/page-2.txt",
+      "elapsedMs": 13045,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Peel scales with your business needs",
+        "h3: Essentials",
+        "h3: Accelerate",
+        "h3: Tailored",
+        "h3: > 6,000 Monthly Orders",
+        "h3: > 16,000 Monthly orders",
+        "h3: > 29,000 Monthly orders",
+        "h3: >= 62,000 Monthly orders",
+        "h2: Every feature, on every plan",
+        "h3: Data Connectors",
+        "h3: Subscription Connectors",
+        "h3: Customer Segments",
+        "h3: DTC Analytics",
+        "h3: Custom Reports",
+        "h3: Dashboards",
+        "h3: Automated Insights",
+        "h3: Data access",
+        "h3: Revenue & Cost Intelligence",
+        "h2: What changes as you scale",
+        "h3: CSM Onboarding",
+        "h3: CSM Email Support",
+        "h3: CSM Chat Support",
+        "h3: Monthly Product Training",
+        "h3: Dedicated Slack Channel",
+        "h3: Custom report credits*",
+        "h2: Get Peel Free with Any 2 Relay Apps",
+        "h3: Popups",
+        "h3: Social Proof",
+        "h3: Predictive Flows",
+        "h3: Email & SMS",
+        "h3: Package Protection",
+        "h3: Subscriptions",
+        "h2: Have large-scale needs?",
+        "h3: How frequently is my data updated?",
+        "h3: What do I get in my 30-day free trial?",
+        "h3: Does Peel connect with my subscription platform and provide deeper insights?",
+        "h3: How do I know which plan is right for my business?",
+        "h3: Can I change my plan after signing up?",
+        "h3: Can I connect multiple data sources?",
+        "h3: How long does the setup take?"
+      ],
+      "ctas": [
+        "Book a demo",
+        "Get Started",
+        "Start Your Free 30-Day Trial →",
+        "Prefer a walkthrough? Book a demo",
+        "Start Free Trial",
+        "Contact Us",
+        "Book A Call →",
+        "Get 30-day free trial"
+      ],
+      "prices": [
+        "ended plan is Core For 0 orders billed monthly at $199 MONTH-TO-MONTH or from $179/mo on an annual plan",
+        "rs billed monthly at $199 MONTH-TO-MONTH or from $179/mo on an annual plan, billed monthly Start Your Fre",
+        "rough? Book a demo Plans Orders Core Starting at $199/mo MONTH-TO-MONTH or $179/mo on an annual plan, bill",
+        "rders Core Starting at $199/mo MONTH-TO-MONTH or $179/mo on an annual plan, billed monthly Start Free Tria",
+        "monthly Start Free Trial Essentials Starting at $499/mo MONTH-TO-MONTH or $449/mo on an annual plan, bill",
+        "Essentials Starting at $499/mo MONTH-TO-MONTH or $449/mo on an annual plan, billed monthly Start Free Tria",
+        "monthly Start Free Trial Accelerate Starting at $899/mo MONTH-TO-MONTH or $809/mo on an annual plan, bill",
+        "Accelerate Starting at $899/mo MONTH-TO-MONTH or $809/mo on an annual plan, billed monthly Start Free Tria"
+      ],
+      "description": "Pricing for Peel's automated ecommerce analytics platform with unlimited users, stores, metrics, segments, goals, integrations, cohort analysis, & more!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Bitstream romana bt",
+            "body": "Area Normal",
+            "distinct": [
+              "Area Normal",
+              "system-ui",
+              "Bitstream romana bt",
+              "RomanaBT"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 18,
+          "bodyLineHeight": "19.2px",
+          "backgrounds": [
+            "#ffffff",
+            "#f7f7f7",
+            "#000000",
+            "#eef6ff"
+          ],
+          "accents": [
+            "#3578ea"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 44,
+          "images": 48,
+          "videos": 0,
+          "svgs": 33,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6432,
+          "domNodes": 985,
+          "domContentLoadedMs": 1109,
+          "loadMs": 1564
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 5,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Try Peel free for 30 days · No credit card required",
+            "No credit card required · Cancel anytime · Your 30 days start once your data's loaded",
+            "Start Free Trial",
+            "Start Free Trial",
+            "Start Free Trial",
+            "What do I get in my 30-day free trial?"
+          ],
+          "links": 26
+        }
+      },
+      "mobileScreenshot": "shots/peel/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Peel Features & Product Updates | Peel Insights",
+      "url": "https://www.peelinsights.com/features",
+      "screenshot": "shots/peel/step-3.webp",
+      "textFile": "data/captures/peel/page-3.txt",
+      "elapsedMs": 19907,
+      "clicks": 0,
+      "via": "nav: See all features",
+      "headings": [
+        "h1: More than meets the dashboard",
+        "h2: Fresh from Peel.",
+        "h3: PAL, your AI retention analyst",
+        "h3: Your new analytics homepage",
+        "h3: The full picture of BFCM performance",
+        "h3: Daily metrics delivered to you",
+        "h2: Less wondering. More knowing."
+      ],
+      "ctas": [
+        "Book a demo",
+        "Get Started",
+        "Explore What's New"
+      ],
+      "prices": [],
+      "description": "See what's new in Peel: the latest features, reports and product updates for Shopify analytics, retention, subscriptions and Peel Intelligence.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Bitstream romana bt",
+            "body": "Area Normal",
+            "distinct": [
+              "Area Normal",
+              "system-ui",
+              "Bitstream romana bt"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 19,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#ffffff",
+            "#f7f7f7",
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#34344a",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 44,
+          "images": 55,
+          "videos": 4,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3002,
+          "domNodes": 466,
+          "domContentLoadedMs": 320,
+          "loadMs": 1301
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 32
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Getting Started with Peel",
+      "url": "https://help.peelinsights.com/docs/getting-started-with-peel",
+      "screenshot": "shots/peel/step-4.webp",
+      "textFile": "data/captures/peel/page-4.txt",
+      "elapsedMs": 27361,
+      "clicks": 0,
+      "via": "nav: FAQ",
+      "headings": [
+        "h2: DOCUMENTATION",
+        "h2: FEATURES",
+        "h2: METRICS (DETAILED)",
+        "h2: INTEGRATIONS (DETAILED)",
+        "h1: Getting Started with Peel",
+        "h1: General FAQ",
+        "h2: What is Peel and how does it work?",
+        "h2: How do I setup Peel on my Shopify account?",
+        "h2: How long does my initial download of data to take?",
+        "h2: How often does Peel update the data?",
+        "h2: How much does Peel cost?",
+        "h1: Additional FAQ",
+        "h2: Workflows, Tips and Best Practices",
+        "h2: Security and Privacy",
+        "h2: Amazon",
+        "h2: Attribution",
+        "h2: Cohort Analysis",
+        "h2: Costs (COGS, Discounts, Refunds, Shipping, Taxes)",
+        "h2: Filters (Data Cleaning + Organization)",
+        "h2: Integrations",
+        "h2: LTV + Revenue",
+        "h2: One-time Purchases + Subscribers",
+        "h2: Slack, Email and Messaging",
+        "h2: Subscription and Non-Subscription Data",
+        "h2: Retention and Repurchase",
+        "h3: What’s Next"
+      ],
+      "ctas": [
+        "Explore",
+        "Google & Facebook & Tiktok Ads",
+        "Getting Started with Peel"
+      ],
+      "prices": [],
+      "description": "Learn everything you need to know about using Peel with our handy frequently asked questions pages (FAQ). We cover everything from common general account questions to FAQs on specific feature-based inquiries.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Twemoji Country Flags",
+            "body": "Twemoji Country Flags",
+            "distinct": [
+              "Twemoji Country Flags",
+              "Arial",
+              "Font Awesome 7 Pro"
+            ]
+          },
+          "h1Px": 31,
+          "bodyPx": 15,
+          "bodyLineHeight": "22.5px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#2b353b"
+          ],
+          "accents": [
+            "#2b353b"
+          ],
+          "textColor": "#32343a",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 32,
+          "images": 2,
+          "videos": 0,
+          "svgs": 7,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 1315,
+          "domContentLoadedMs": 3638,
+          "loadMs": 4445
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "COGS, Discounts, Refunds, Shipping, Taxes",
+            "Costs (COGS, Discounts, Refunds, Shipping, Taxes)",
+            "Costs (COGS, Discounts, Refunds, Shipping, Taxes)"
+          ],
+          "links": 134
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Peel Subscription Analysis | Predictable Revenue for DTC",
+      "url": "https://www.peelinsights.com/subscription-analytics",
+      "screenshot": "shots/peel/step-5.webp",
+      "textFile": "data/captures/peel/page-5.txt",
+      "elapsedMs": 31957,
+      "clicks": 0,
+      "via": "nav: Subscription Analytics",
+      "headings": [
+        "h1: Subscription Analytics Hub built to scale Shopify stores",
+        "h2: Is there a 3-step path to predictable subscription revenue?",
+        "h2: Yes, let’s learn how.",
+        "h2: Peel back our subscription stack to discover",
+        "h2: Deeper insights with every tier",
+        "h2: Peel today. Retain to Gain tomorrow."
+      ],
+      "ctas": [
+        "Book a demo",
+        "Get Started",
+        "Get free trial",
+        "Book a product demo",
+        "Sign up"
+      ],
+      "prices": [],
+      "description": "Unlock predictable revenue for your subscription business on Shopify and Amazon stores. With Peel Insights, simultask by tracking churn & LTV, converting one-time buyers to subscribers, and pushing segments to Klaviyo or Slack.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "RomanaBT",
+            "body": "Area Normal",
+            "distinct": [
+              "Area Normal",
+              "system-ui",
+              "Bitstream romana bt",
+              "RomanaBT"
+            ]
+          },
+          "h1Px": 90,
+          "bodyPx": 18,
+          "bodyLineHeight": "27px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#f7f7f7",
+            "#f7f8f9"
+          ],
+          "accents": [],
+          "textColor": "#000000",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 44,
+          "images": 39,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4160,
+          "domNodes": 601,
+          "domContentLoadedMs": 327,
+          "loadMs": 1491
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Get free trial",
+            "Visualize one-time buyers converting to subscribers, right down to SKU, campaign, or discount code,",
+            "All plans include white-glove data ingestion and a 30-day free trial—no credit card required."
+          ],
+          "links": 18
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Signup - Peel",
+      "url": "https://app.peelinsights.com/signup/?_gl=1*1qfa8d1*_gcl_au*MTcxMDMzODEwOC4xNzk3NDIzMjgyLjEzNTQ1ODU5NC4xNzk3NDIzMjkxLjE3OTc0MjMyOTA.*_ga*MTk1NzgzOTk4MS4xNzk3NDIzMjgy*_ga_6ZNX3LXKH2*czE3OTc0MjMyODIkbzEkZzEkdDE3OTc0MjMzMTQkajI4JGwwJGgw",
+      "screenshot": "shots/peel/step-6.webp",
+      "textFile": "data/captures/peel/page-6.txt",
+      "elapsedMs": 10202,
+      "clicks": 1,
+      "via": "click: \"Get Started\"",
+      "headings": [
+        "h3: Get Started for Free"
+      ],
+      "ctas": [
+        "Book a Product Demo"
+      ],
+      "prices": [],
+      "description": "Peel - Grow your revenue by seeing what's happening and why : Cohort Analysis, LTV, Repurchase Rate, Subscription analysis, across all your segments + more",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Circular Std",
+            "distinct": [
+              "Circular Std",
+              "Open Sans"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 13,
+          "bodyLineHeight": "19.5px",
+          "backgrounds": [
+            "#f9f9f9",
+            "#4b5563",
+            "#ffffff",
+            "#6515dd"
+          ],
+          "accents": [
+            "#6515dd"
+          ],
+          "textColor": "#212529",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 42,
+          "images": 2,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 286,
+          "domContentLoadedMs": 1912,
+          "loadMs": 2105
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 4
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "email",
+            "label": "Enter your email address"
+          }
+        ],
+        "alternatives": [],
+        "submit": [],
+        "consent": [],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "PAL, your AI retention analystSee latest update",
+      "href": "https://www.peelinsights.com/features/pal",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Why Peel",
+      "href": "https://www.peelinsights.com/why-peel",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Your new analytics homepageRevenue, LTV & Profit",
+      "href": "https://www.peelinsights.com/features/new-analytics-homepage",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "See all features",
+      "href": "https://www.peelinsights.com/features",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Magic Dash",
+      "href": "https://www.peelinsights.com/magic-dash",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Templates Library",
+      "href": "https://www.peelinsights.com/templates-library",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "E-Commerce ROAS",
+      "href": "https://www.peelinsights.com/solutions/roas-ecommerce",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Subscription Analytics",
+      "href": "https://www.peelinsights.com/subscription-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "All Solutions",
+      "href": "https://www.peelinsights.com/solutions",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.peelinsights.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.peelinsights.com/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://www.peelinsights.com/customers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Peel Plays",
+      "href": "https://www.peelinsights.com/plays",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Ecommerce Analytics Explained",
+      "href": "https://www.peelinsights.com/glossary",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Events",
+      "href": "https://www.peelinsights.com/events",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://www.peelinsights.com/integrations",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Documentation",
+      "href": "https://help.peelinsights.com/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "FAQ",
+      "href": "https://help.peelinsights.com/docs/getting-started-with-peel",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Try for free",
+      "href": "https://app.peelinsights.com/signup/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "About",
+      "href": "https://www.peelinsights.com/company",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "News",
+      "href": "https://www.peelinsights.com/news",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Partners",
+      "href": "https://www.peelinsights.com/partners",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Book a demo",
+      "href": "https://www.peelinsights.com/start-demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Partner Agreement",
+      "href": "https://www.peelinsights.com/partner-agreement",
+      "area": "footer",
+      "kind": "platform"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "snap.licdn.com",
+      "connect.facebook.net",
+      "www.googletagmanager.com",
+      "js.hs-banner.com",
+      "js.hubspot.com",
+      "js.hsadspixel.net",
+      "js.hs-analytics.net",
+      "js.hscollectedforms.net",
+      "js.usemessages.com",
+      "edge.fullstory.com",
+      "ddwl4m2hdecbv.cloudfront.net",
+      "cdn.mxpnl.com",
+      "scripts.clarity.ms",
+      "www.clarity.ms"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.peelinsights.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Peel sells automated analytics to Shopify brands, anchored on a single outcome metric and the promise of data you can trust.",
+        "keyPoints": [
+          "Home headline: '80% reduction in time looking for data.'",
+          "Positioned as the all-in-one analytics software for LTV questions.",
+          "Features page frames the product as one that explains numbers and then says what to do next."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three published plans scaled by monthly orders plus a sales-led Tailored plan. Every feature is on every plan; higher plans add support and report credits.",
+        "keyPoints": [
+          "Core starts at $199/mo month-to-month or $179/mo on an annual plan.",
+          "Essentials starts at $499/mo, or $449/mo annual.",
+          "Accelerate starts at $899/mo, or $809/mo annual.",
+          "30-day free trial, no credit card required, starting once data is loaded.",
+          "Bundle offer: Peel free with any 2 Relay apps."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Month-to-month",
+            "Annual (billed monthly)"
+          ],
+          "rows": [
+            [
+              "Core",
+              "$199/mo",
+              "$179/mo"
+            ],
+            [
+              "Essentials",
+              "$499/mo",
+              "$449/mo"
+            ],
+            [
+              "Accelerate",
+              "$899/mo",
+              "$809/mo"
+            ],
+            [
+              "Tailored",
+              "Contact sales",
+              "Contact sales"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A good-better-best ladder where the only differences are order volume and support level, with a partner bundle as an alternate entry route.",
+        "keyPoints": [
+          "'Every feature, on every plan' removes feature gating.",
+          "Plans differ by CSM support level and monthly custom report credits.",
+          "Free-with-two-Relay-apps is a distinct entry offer."
+        ],
+        "gaps": [
+          "No merchant-facing catalogue or promotion tooling; this is analytics."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A white page with a green accent and very large home type, a rounder pill button style, and a different blue accent on pricing.",
+        "keyPoints": [
+          "Home h1 is 144px; pricing h1 is 40px.",
+          "Home accent is #00de8c; pricing accent is #3578ea.",
+          "Buttons are pill-shaped (100px radius), 44px tall, on both pages."
+        ],
+        "gaps": [
+          "Lite survey; no screenshots viewed."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The signup page is an email box, not a full account form. It shows a 'Work email' field with 'Register with Email' and 'Register with Google' options, a 'Book a Product Demo' alternative, and a line saying that registering means agreeing to the Terms & Conditions and the Data Processing Agreement. Nothing was entered, so what follows registration was not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home states the job: answer hard LTV questions for Shopify brands.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three plan prices with annual alternatives published; Tailored is sales-led.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "Signup is a single work-email box or Google.",
+      "step": 6
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Customer stories with percentage outcomes on the home page, unsourced.",
+      "step": 1
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Headline names one measurable outcome.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Case-study percentages such as +236% for bundles are quoted, with different figures across tiles.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Trial and demo are paired on home, pricing and signup.",
+      "step": 6
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Every feature on every plan; differences are volume and support.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": 3,
+      "evidence": "Large display type on home; home and pricing use different accent colours.",
+      "step": 2
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A clear, published three-tier ladder with an unusual 'every feature, every plan' rule and a low-friction email-only signup. Proof is percentage-led and unsourced.",
+    "pros": [
+      "Prices and annual discounts are published.",
+      "Single email box or Google to start.",
+      "Trial starts only when data is loaded."
+    ],
+    "cons": [
+      "Home and pricing use different accent colours.",
+      "Customer outcome percentages are not sourced."
+    ],
+    "howItSells": "Leads with one time-saving number, then a 30-day no-card trial and a demo option, backed by customer percentage stories.",
+    "copy": [
+      "Start the trial clock when the data is loaded.",
+      "Say plainly that every feature is on every plan."
+    ],
+    "avoid": [
+      "Unsourced customer percentages."
+    ],
+    "tactics": [
+      "social_proof",
+      "risk_reversal"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What happens after registration.",
+      "Mobile and accessibility."
+    ],
+    "hypothesis": {
+      "statement": "Adding the order-band price to the home hero will lift trial starts.",
+      "metric": "Home to trial-start rate",
+      "guardrail": "Demo bookings",
+      "decisionRule": "Ship if trial starts rise without a drop in demo bookings over two weeks."
+    }
+  },
+  "claims": [
+    {
+      "text": "80% reduction in time looking for data.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "No credit card required",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 6
+    }
+  ],
+  "focus": "whole-site survey"
+}
