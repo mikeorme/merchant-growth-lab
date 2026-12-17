@@ -1,0 +1,954 @@
+{
+  "id": "rockerbox",
+  "name": "Rockerbox",
+  "category": "analytics-attribution",
+  "url": "https://www.rockerbox.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-17",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Rockerbox: Multi-Touch Attribution, Marketing Mix Modeling, & Testing | Rockerbox",
+      "url": "https://www.rockerbox.com/",
+      "screenshot": "shots/rockerbox/step-1.webp",
+      "textFile": "data/captures/rockerbox/page-1.txt",
+      "elapsedMs": 6872,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h2: MTA, MMM, and Incrementality Testing",
+        "h3: Clarity for Every Marketing Decision",
+        "h3: Why Choose Rockerbox?",
+        "h2: Multi-Touch Attribution, Marketing Mix Modeling, & Incrementality Testing All-in-One Platform",
+        "h3: The Core Challenge",
+        "h2: How Unified Measurement Works",
+        "h3: Case Study",
+        "h2: How Away Travel Doubled Meta Investment During BFCM",
+        "h2: The Better Approach to Measurement",
+        "h2: Make Better Marketing Decisions with Rockerbox",
+        "h2: From Rockerbox",
+        "h2: [Webinar] Stop Guessing, Start Leading: A Guide to Navigating Multiple Measurement Solutions",
+        "h2: Don't Let Your Media Spend Get Lost: How to Maximize ROI in Big Promotional Moments",
+        "h3: Product",
+        "h3: Company",
+        "h3: Resources"
+      ],
+      "ctas": [
+        "Get a Demo",
+        "Request a Demo",
+        "Contact Us"
+      ],
+      "prices": [
+        "make decisions based on evidence, not guesswork. $9.89B+ in tracked marketing channel spend across top b",
+        "tracked marketing channel spend across top brands $300M+ of dollars saved in wasted ad spend in 2025 1.6"
+      ],
+      "description": "Understand what’s working across your marketing channels. Rockerbox unifies attribution, MMM, and incrementality testing to drive smarter decisions.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Roboto Condensed",
+            "distinct": [
+              "Roboto Condensed",
+              "Roboto",
+              "Red Hat Text"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 18,
+          "bodyLineHeight": "27px",
+          "backgrounds": [
+            "#6e2cb5",
+            "#000000",
+            "#14113b",
+            "#ffffff"
+          ],
+          "accents": [
+            "#df6c26",
+            "#80d9d4"
+          ],
+          "textColor": "#322966",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 61,
+          "images": 68,
+          "videos": 0,
+          "svgs": 4,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6419,
+          "domNodes": 970,
+          "domContentLoadedMs": 2288,
+          "loadMs": 3112
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 44
+        }
+      },
+      "mobileScreenshot": "shots/rockerbox/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "DV Rockerbox: Prove That Your Advertising is Effective",
+      "url": "https://doubleverify.com/products/advertisers/prove?requestedPath=product",
+      "screenshot": "shots/rockerbox/step-2.webp",
+      "textFile": "data/captures/rockerbox/page-2.txt",
+      "elapsedMs": 15405,
+      "clicks": 0,
+      "via": "nav: Product",
+      "headings": [
+        "h1: Prove That Your Advertising is Effective",
+        "h3: Rockerbox Product Fact Sheet",
+        "h2: Gain Insights into What Drives Campaign Outcomes",
+        "h3: Multi-Touch Attribution",
+        "h3: Marketing Mix Modeling",
+        "h3: Incrementality Testing",
+        "h2: Marketing Data Foundation",
+        "h2: Centralize Data",
+        "h2: Improve Planning",
+        "h2: Drive Outcomes",
+        "h2: Powerful Partnerships",
+        "h2: Core Integrations",
+        "h2: DV Rockerbox in Action",
+        "h3: Case Study: How Away Built a Unified Measurement Framework with DV Rockerbox",
+        "h3: Optimizing Programmatic Buying with DV Rockerbox and DV Scibids AI: WeightWatchers' Success Story",
+        "h3: Case Study: How SimplePractice Cut Social and Performance CAC by 30% with DV Rockerbox MMM",
+        "h2: Make Your Advertising More Successful",
+        "h3: Sign up for our newsletter"
+      ],
+      "ctas": [
+        "Get Started",
+        "Learn More",
+        "Learn more."
+      ],
+      "prices": [
+        "help of Rockerbox data, we increased gross sales 45% year over year… Shopify gross ROAS improved about",
+        "year over year… Shopify gross ROAS improved about 22% year over year, and then we had a 15% increase in",
+        "roved about 22% year over year, and then we had a 15% increase in new customers year over year for that",
+        "SimplePractice Cut Social and Performance CAC by 30% with DV Rockerbox MMM Case Study Learn More More"
+      ],
+      "description": "Streamline cross-channel marketing measurement by combining multi-touch attribution, marketing-mix modeling and incrementality testing into one platform.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Roboto Condensed",
+            "body": "Roboto Condensed",
+            "distinct": [
+              "Roboto",
+              "Roboto Condensed"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 23,
+          "bodyLineHeight": "22.4px",
+          "backgrounds": [
+            "#f5f0fa",
+            "#ffffff",
+            "#000000",
+            "#1c1954"
+          ],
+          "accents": [
+            "#c70099",
+            "#6e2cb5"
+          ],
+          "textColor": "#14113b",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 35,
+          "images": 59,
+          "videos": 0,
+          "svgs": 18,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7311,
+          "domNodes": 1119,
+          "domContentLoadedMs": 1469,
+          "loadMs": 2085
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 68
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "DV Rockerbox: Plan Smarter. Invest with Confidence.",
+      "url": "https://doubleverify.com/products/advertisers/prove/mmm",
+      "screenshot": "shots/rockerbox/step-3.webp",
+      "textFile": "data/captures/rockerbox/page-3.txt",
+      "elapsedMs": 25739,
+      "clicks": 0,
+      "via": "nav: Marketing Mix Modeling (MMM)",
+      "headings": [
+        "h1: Plan Smarter. Invest with Confidence.",
+        "h3: Rockerbox MMM Product Fact Sheet",
+        "h2: Understand What Drives Performance",
+        "h2: Forecast Future Outcomes",
+        "h2: Optimize Budget Allocation",
+        "h2: Measure Beyond Digital Media",
+        "h2: Turn Historical Data into Forward-Looking Decisions",
+        "h2: DV Rockerbox in Action",
+        "h3: Case Study: How Away Built a Unified Measurement Framework with DV Rockerbox",
+        "h3: Optimizing Programmatic Buying with DV Rockerbox and DV Scibids AI: WeightWatchers' Success Story",
+        "h3: Case Study: How SimplePractice Cut Social and Performance CAC by 30% with DV Rockerbox MMM",
+        "h2: Make Your Advertising More Successful",
+        "h3: Sign up for our newsletter"
+      ],
+      "ctas": [
+        "Get Started",
+        "Learn More"
+      ],
+      "prices": [
+        "SimplePractice Cut Social and Performance CAC by 30% with DV Rockerbox MMM Case Study Learn More More"
+      ],
+      "description": "DV Rockerbox™ Marketing Mix Modeling (MMM) uses historical data to show how channels drive performance, so you can forecast outcomes and optimize budget allocation.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Roboto Condensed",
+            "body": "Roboto Condensed",
+            "distinct": [
+              "Roboto",
+              "Roboto Condensed"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 21,
+          "bodyLineHeight": "22.4px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#f5f0fa",
+            "#1c1954"
+          ],
+          "accents": [
+            "#c70099",
+            "#6e2cb5"
+          ],
+          "textColor": "#14113b",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 35,
+          "images": 33,
+          "videos": 0,
+          "svgs": 10,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5933,
+          "domNodes": 807,
+          "domContentLoadedMs": 459,
+          "loadMs": 790
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 63
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "DV Rockerbox: Build a Marketing Data Foundation You Can Trust",
+      "url": "https://doubleverify.com/products/advertisers/prove/marketing-data-foundation",
+      "screenshot": "shots/rockerbox/step-4.webp",
+      "textFile": "data/captures/rockerbox/page-4.txt",
+      "elapsedMs": 32656,
+      "clicks": 0,
+      "via": "nav: Marketing Data Foundation",
+      "headings": [
+        "h1: Build a Marketing Data Foundation You Can Trust",
+        "h3: Rockerbox Data Foundation Product Fact Sheet",
+        "h2: Turn Fragmented Marketing Data into a Connected Foundation",
+        "h3: Connect",
+        "h3: Standardize",
+        "h3: Deliver",
+        "h2: Create a Unified View of Marketing",
+        "h2: Improve Data Consistency",
+        "h2: Power Trusted Measurement",
+        "h2: Connect to Your Existing Data Stack",
+        "h2: See Marketing Performance More Clearly",
+        "h2: DV Rockerbox in Action",
+        "h3: Case Study: How Away Built a Unified Measurement Framework with DV Rockerbox",
+        "h3: Optimizing Programmatic Buying with DV Rockerbox and DV Scibids AI: WeightWatchers' Success Story",
+        "h3: Case Study: How SimplePractice Cut Social and Performance CAC by 30% with DV Rockerbox MMM",
+        "h2: Make Your Advertising More Successful",
+        "h3: Sign up for our newsletter"
+      ],
+      "ctas": [
+        "Get Started",
+        "Learn More"
+      ],
+      "prices": [
+        "SimplePractice Cut Social and Performance CAC by 30% with DV Rockerbox MMM Case Study Learn More More"
+      ],
+      "description": "DV Rockerbox™ unifies spend, performance and conversion data across online and offline channels into one trusted foundation for MTA, MMM and incrementality.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Roboto Condensed",
+            "body": "Roboto Condensed",
+            "distinct": [
+              "Roboto",
+              "Roboto Condensed"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 18,
+          "bodyLineHeight": "22.4px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#f5f0fa",
+            "#1c1954"
+          ],
+          "accents": [
+            "#c70099",
+            "#6e2cb5"
+          ],
+          "textColor": "#14113b",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 35,
+          "images": 33,
+          "videos": 0,
+          "svgs": 10,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6594,
+          "domNodes": 838,
+          "domContentLoadedMs": 371,
+          "loadMs": 703
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 63
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Product",
+      "href": "https://www.rockerbox.com/product",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Multi-Touch Attribution (MTA)",
+      "href": "https://www.rockerbox.com/multi-touch-attribution-software",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Marketing Mix Modeling (MMM)",
+      "href": "https://www.rockerbox.com/mmm",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Incrementality Testing",
+      "href": "https://www.rockerbox.com/testing",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Marketing Data Foundation",
+      "href": "https://www.rockerbox.com/marketing-data-foundation",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Marketing Analysis",
+      "href": "https://www.rockerbox.com/marketing-analysis",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Professional Services",
+      "href": "https://www.rockerbox.com/professional-services",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Google",
+      "href": "https://www.rockerbox.com/marketing-measurement-google-ads",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://www.rockerbox.com/marketing-measurement-facebook",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.rockerbox.com/marketing-measurement-instagram",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "TikTok",
+      "href": "https://www.rockerbox.com/marketing-measurement-tiktok",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Snapchat",
+      "href": "https://www.rockerbox.com/marketing-measurement-snapchat",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Reddit",
+      "href": "https://www.rockerbox.com/marketing-measurement-reddit",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Pinterest",
+      "href": "https://www.rockerbox.com/marketing-measurement-pinterest",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "View 100+ More",
+      "href": "https://www.rockerbox.com/integrations",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Social",
+      "href": "https://www.rockerbox.com/social-media-attribution",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Affiliate",
+      "href": "https://www.rockerbox.com/marketing-measurement-for-affiliates",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "OTT/TV",
+      "href": "https://www.rockerbox.com/marketing-measurement-for-ott",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Programmatic",
+      "href": "https://www.rockerbox.com/marketing-measurement-for-programmatic",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Direct Mail",
+      "href": "https://www.rockerbox.com/marketing-measurement-for-direct-mail",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Marketing Mix Modeling",
+      "href": "https://www.rockerbox.com/marketing-mix-modeling",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Data Warehousing",
+      "href": "https://www.rockerbox.com/data-warehousing",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Data Centralization",
+      "href": "https://www.rockerbox.com/data-centralization",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Channel Measurement",
+      "href": "https://www.rockerbox.com/channel-measurement",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Marketing Analysis",
+      "href": "https://www.rockerbox.com/marketing-analysis-tools",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Company",
+      "href": "https://www.rockerbox.com/our-culture",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://www.rockerbox.com/contact-us",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.rockerbox.com/careers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Press",
+      "href": "https://www.rockerbox.com/press-and-awards",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Agency Partners",
+      "href": "https://www.rockerbox.com/agency-partners",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Become an Integration Partner",
+      "href": "https://www.rockerbox.com/integration-partner-request",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Resources",
+      "href": "https://www.rockerbox.com/resources",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://www.rockerbox.com/customers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://www.rockerbox.com/webinars",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Past Events On-Demand",
+      "href": "https://www.rockerbox.com/past-event-sessions",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.rockerbox.com/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "FAQs",
+      "href": "https://www.rockerbox.com/faq",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Help Docs",
+      "href": "https://help.rockerbox.com/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Plans",
+      "href": "https://www.rockerbox.com/plans",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Get a Demo",
+      "href": "https://www.rockerbox.com/demo?utm_term=getdemo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Get a Demo",
+      "href": "https://www.rockerbox.com/demo",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": "HubSpot",
+    "scriptHosts": [
+      "js.hs-banner.com",
+      "js.hubspot.com",
+      "js.hs-analytics.net",
+      "js.hscollectedforms.net",
+      "www.googletagmanager.com",
+      "acsbapp.com",
+      "code.jquery.com",
+      "cdnjs.cloudflare.com",
+      "www.rockerbox.com",
+      "7052064.fs1.hubspotusercontent-na1.net",
+      "static.hsappstatic.net",
+      "consent.trustarc.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.rockerbox.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Rockerbox sells one measurement platform that combines multi-touch attribution, marketing mix modeling and incrementality testing, so a marketer can compare methods instead of arguing over one number. The home page speaks as an independent company, while every product page sits on DoubleVerify's domain under the name DV Rockerbox.",
+        "keyPoints": [
+          "Home headline frames it as the platform of record for all marketing measurement.",
+          "The pitch is that different methods answer different questions: MTA for day-to-day, MMM for budget planning, testing for causal proof.",
+          "Buyers can start with one method and add others without migrating the data foundation.",
+          "Product pages move to doubleverify.com and tie the product to DV's quality and activation tools."
+        ],
+        "gaps": [
+          "No audience segmentation beyond marketing teams was visible in the surveyed pages."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Four named offers: attribution, mix modeling, incrementality testing and a shared marketing data foundation that feeds the other three.",
+        "keyPoints": [
+          "Incrementality testing is described as customised, white-glove work rather than self-serve.",
+          "The data foundation connects online and offline channels and pushes data to the buyer's warehouse and reporting tools."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Multi-Touch Attribution",
+              "Connects touchpoints from first exposure to final conversion"
+            ],
+            [
+              "Marketing Mix Modeling",
+              "Models channel contribution and forecasts budget scenarios"
+            ],
+            [
+              "Incrementality Testing",
+              "Controlled tests of whether spend drives new sales"
+            ],
+            [
+              "Marketing Data Foundation",
+              "Centralises and standardises spend, touchpoint and conversion data"
+            ]
+          ]
+        },
+        "gaps": [
+          "Professional Services, Data Warehousing and per-channel pages in the nav were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No prices appear in the surveyed pages. Every call to action is a demo or 'Get Started' request.",
+        "keyPoints": [
+          "The nav lists a Plans item, but no plan content was in the captured text.",
+          "Onboarding and training are described as tailored to each business."
+        ],
+        "gaps": [
+          "No price, tier, trial or free option was found.",
+          "The Plans page was not captured."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The offer is packaged as a land-and-expand ladder: start with the method you need today and add others later on one data foundation. Pricing and plans are not shown, so the ladder is described but not priced.",
+        "keyPoints": [
+          "The data foundation is the anchor that makes adding a second or third method feel cheap.",
+          "Calls to action are demo requests, with a fact sheet per product.",
+          "Case studies carry the upsell argument: Away Travel is shown moving from last-click to unified measurement.",
+          "For merchants the product is a measurement tool, not a storefront tool; no catalogue, search or promotion features apply."
+        ],
+        "gaps": [
+          "No plan or add-on structure was visible."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Platform",
+        "summary": "The marketing site runs on HubSpot behind Cloudflare. Public developer documentation was not found in the survey; the nav points to Help Docs and an integration partner programme.",
+        "keyPoints": [
+          "Site generator is HubSpot, with Google Tag Manager and a TrustArc consent script.",
+          "The home page says 100+ integrations, and the nav offers 'View 100+ More'.",
+          "The nav includes a route to become an integration partner."
+        ],
+        "gaps": [
+          "No API reference or public docs were captured."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "The home page uses a dark purple and navy palette with an orange accent and a condensed display font. Product pages move to a different domain, so the look was not confirmed to carry across; no screenshots were viewed.",
+        "keyPoints": [
+          "Measured home page colours include #6e2cb5, #14113b and #000000, with accents #df6c26 and #80d9d4.",
+          "Body text measured 18px with Roboto Condensed as the font.",
+          "Buttons measured 8px corner radius and 61px height.",
+          "The header is sticky."
+        ],
+        "gaps": [
+          "No images viewed, so layout and cross-domain consistency are untested."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Rockerbox is presented as a measurement partner with SOC2-certified data, and elsewhere as part of DoubleVerify. The two framings sit side by side.",
+        "keyPoints": [
+          "Home page carries aggregate claims: 100+ integrations and $9.89B+ in tracked marketing channel spend.",
+          "Named customers appear with outcome quotes, including WeightWatchers and Away Travel.",
+          "Press and Careers sit in the nav but were not opened."
+        ],
+        "gaps": [
+          "Ownership by DoubleVerify is visible only through the domain and product naming, not an explained story."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup path was found. The home page offers 'Get a Demo' and the product pages offer 'Get Started', but the capture found no signup button to follow, so nothing past the first click was seen. Nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home states the job: compare attribution, MMM and testing to decide where to spend.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 2,
+      "evidence": "Pages describe capabilities in text; no demo, sandbox or product screens in the captured text.",
+      "step": 2
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "No price, plan or trial in any surveyed page; calls to action are demo requests.",
+      "step": 1
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Four products with a clear job each, with fact sheets per product.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "No docs or API reference captured.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named customers with quotes and a SOC2 claim, but the SOC2 claim has no linked report in the captured text.",
+      "step": 1
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Home explains which method answers which question in short paired lines.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Named customers with outcome figures, but figures are quotes and the home aggregates have no source.",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Argues that methods may disagree and shows how to act on that, rather than a single claimed answer.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Demo request on home, 'Get Started' on product pages; clear but generic.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 2,
+      "evidence": "Home speaks as Rockerbox; product pages are DV Rockerbox on DoubleVerify's domain with no explanation of the move.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": 2,
+      "evidence": "Four products are named but no plans or inclusions are shown.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Start with one method and add others on one data foundation.",
+      "step": 1
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not applicable to what is surveyed.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No images viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "No images viewed.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not applicable to what is surveyed.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A measurement platform whose pitch is that methods should be compared, not crowned. It is clear on the job and silent on price, and the move from Rockerbox to DV Rockerbox is not explained.",
+    "pros": [
+      "Home pairs each method with the question it answers.",
+      "Admits that methods can disagree and says what to do then.",
+      "Named customers give outcome figures."
+    ],
+    "cons": [
+      "No prices, plans or trial anywhere surveyed.",
+      "Product pages live on another company's domain without an explanation.",
+      "No public docs or API seen."
+    ],
+    "howItSells": "Sells analytical honesty first, then expansion: start with one method and add others on a shared data foundation. Proof is customer quotes and aggregate spend figures.",
+    "copy": [
+      "Say which question each method answers, in one line each.",
+      "Show what to do when two numbers disagree."
+    ],
+    "avoid": [
+      "Switching brand and domain between home and product pages without a line of explanation.",
+      "Aggregate figures with no source."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "Price and plans.",
+      "What a demo request asks for.",
+      "Public documentation.",
+      "Mobile and visual quality."
+    ],
+    "hypothesis": {
+      "statement": "Adding one sentence on the home page that explains the DV Rockerbox name and domain will raise demo-request completion among visitors who open a product page.",
+      "metric": "Demo-request completion rate for home visitors who reach a product page",
+      "guardrail": "Home-page bounce rate and demo-request quality",
+      "decisionRule": "Keep the sentence if completion rises over a two-week test and quality holds."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A land-and-expand ladder with no visible prices. The data foundation is the anchor that makes adding methods feel cheap.",
+        "pros": [
+          "Clear order: start with one method, add others.",
+          "A fact sheet per product."
+        ],
+        "cons": [
+          "No plans, prices or inclusions.",
+          "Only demo-style calls to action."
+        ]
+      },
+      "design": {
+        "summary": "Measured signals only: dark purple, navy and an orange accent, with a condensed display font and large buttons. No screenshots were viewed.",
+        "pros": [
+          "Sticky header.",
+          "Large, consistent buttons."
+        ],
+        "cons": [
+          "Cross-domain consistency was not checked."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "THE PLATFORM OF RECORD FOR ALL MARKETING MEASUREMENT",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Rockerbox is a unified measurement platform built on a centralized, SOC2-certified data foundation.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Rockerbox revealed Meta's revenue impact was 6x higher than last-click showed",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Customized, white-glove testing reveals whether your marketing dollars are truly driving new sales",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}
