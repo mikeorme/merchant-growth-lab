@@ -120,7 +120,13 @@
       "Signup form contents.",
       "Customer proof.",
       "Mobile and design coherence."
-    ]
+    ],
+    "hypothesis": {
+      "statement": "Showing the Growth calculator result on the home page beside 'Get Started Free' will raise free-to-Growth upgrades.",
+      "metric": "Free-to-Growth upgrade rate within 30 days of signup",
+      "guardrail": "Free signup rate",
+      "decisionRule": "Ship if upgrades rise by a pre-agreed margin over four weeks and free signups hold."
+    }
   },
   "claims": [
     {
