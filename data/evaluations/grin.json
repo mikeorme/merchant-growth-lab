@@ -1,0 +1,222 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "GRIN sells an AI teammate, Gia, that runs creator programs so a small team can run a bigger one.",
+        "keyPoints": [
+          "Home headline: A bigger creator program. Without a bigger team.",
+          "Gia finds creators, handles outreach and runs gifting, affiliate and paid programs, with one wallet for creator payments.",
+          "Proof: $1.2B+ in creator-driven GMV, 5,000 brands since 2017, 700K+ creators."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Four tiers: a plan fee that falls in relative terms as a management fee on creator deposits drops from 10% to 5%.",
+        "keyPoints": [
+          "Starter $200 /mo + 10% management fee on deposits; 100 gifts a month, then $5 each.",
+          "Growth $500 /mo + 7% fee; 300 gifts a month, then $4 each.",
+          "Scale $1,500 /mo + 5% fee; 1,000 gifts a month, then $3 each.",
+          "Enterprise is custom.",
+          "A calculator example: Starter at $1,450 a month is Plan $200 + fee $1,000 + gifts $250.",
+          "Trial wording: 14-day free trial, no card needed on pricing; first month of Starter free on home."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Management fee"
+          ],
+          "rows": [
+            [
+              "Starter",
+              "$200 /mo",
+              "10%"
+            ],
+            [
+              "Growth",
+              "$500 /mo",
+              "7%"
+            ],
+            [
+              "Scale",
+              "$1,500 /mo",
+              "5%"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "scores": {
+    "jtbd_fit": {
+      "score": 5,
+      "evidence": "Home maps Find, Launch and report to the job of running a creator program.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "A public marketplace of brand programs shows the creator side with real offers.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "Plan prices, fee percentages, gift allowances and a worked cost example are all published.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "Signup is a work email with a verification code and a role choice.",
+      "step": 4
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "One line states the outcome and the constraint.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Large aggregate numbers with no source.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Trial terms differ between home (first month free) and pricing (14 days).",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Start free trial with Talk to sales for the top tier.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 5,
+      "evidence": "Fee falls as plan rises; a calculator shows total cost.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 5,
+      "evidence": "Self-serve ladder with a trial, a recommended tier and an enterprise lane.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Gifting, affiliate and paid programs with creator offers; no catalogue tools.",
+      "step": 3
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A price page that shows the total cost: a plan fee plus a management fee that falls with tier, plus gifts, with a calculator to add it up.",
+    "pros": [
+      "The calculator turns a two-part price into one monthly number.",
+      "The fee drops as the plan goes up, which rewards upgrading.",
+      "Signup asks only a work email first."
+    ],
+    "cons": [
+      "The trial is described two ways (14 days vs. first month).",
+      "GMV and creator totals are unsourced."
+    ],
+    "howItSells": "Labour replacement: Gia does the jobs, the team keeps control, and the price page shows the sum.",
+    "copy": [
+      "Show a worked example of the total bill when pricing has several parts.",
+      "Lower the variable fee as the plan fee rises."
+    ],
+    "avoid": [
+      "Two trial lengths on two pages."
+    ],
+    "tactics": [
+      "anchoring",
+      "risk_reversal",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What happens after the verification code.",
+      "How the trial handles the management fee."
+    ],
+    "hypothesis": {
+      "statement": "Using one trial term across home and pricing raises trial-start trust and completion.",
+      "metric": "Trial start to activation rate",
+      "guardrail": "Trial start volume",
+      "decisionRule": "Ship if activation rises and starts fall less than 5%."
+    }
+  },
+  "claims": [
+    {
+      "text": "One plan price, plus a management fee on what you fund for creators.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "14-day free trial. No card needed.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 4
+    },
+    {
+      "text": "A bigger creator program. Without a bigger team.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "signupPath": "\"Start free trial\" opens an app.grin.ai account page titled Create your account. It asks for a work email, with a choice of I'm a Brand, I'm an Agency or I'm a Creator, and says it will email a verification code. Nothing was entered."
+}

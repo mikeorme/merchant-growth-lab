@@ -1,0 +1,873 @@
+{
+  "id": "glew",
+  "name": "Glew",
+  "category": "analytics-attribution",
+  "url": "https://www.glew.io",
+  "flow": "site survey",
+  "capturedAt": "2026-12-18",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "pricing",
+    "clicked": "Start free trial"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Glew: Your All-in-One Commerce Data Platform",
+      "url": "https://www.glew.io/",
+      "screenshot": "shots/glew/step-1.webp",
+      "textFile": "data/captures/glew/page-1.txt",
+      "elapsedMs": 5553,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: All Your Commerce Data + AI, One Automated Platform.",
+        "h2: Automate 100% of Your Commerce Data Journey",
+        "h3: 20,000+",
+        "h3: 30,000+",
+        "h3: 3,250+",
+        "h2: All Your Commerce Data in One Place",
+        "h2: Data Accuracy and Availability",
+        "h2: Multi-Brand & Omni-Channel Aggregation",
+        "h2: Tailor Reports For Your Needs with a No-Code Platform",
+        "h2: Connect Data from Acoss Your Business",
+        "h3: By Audience",
+        "h3: Brands",
+        "h3: Merchants",
+        "h3: Agencies",
+        "h3: By Department",
+        "h3: Marketing Analytics",
+        "h3: Operational Analytics",
+        "h3: Financial Analytics",
+        "h3: Ecommerce Analytics",
+        "h3: Customer Analytics",
+        "h3: Product Analytics",
+        "h3: Inventory Analytics",
+        "h3: Retail Analytics",
+        "h3: Merchandising Analytics",
+        "h3: Elevate your Commerce Intelligence with Glew.",
+        "h2: Stay ahead of the curve with the latest insights and best practices on retail intelligence.",
+        "h3: Introducing Glew's TikTok Shop Integration: Unified Analytics for Smarter Social Commerce",
+        "h3: Last-Minute Holiday Prep Checklist for Omni-Channel & Multi-Brand Retailers",
+        "h3: Mastering Omni-Channel Retail: Strategies from Our Unified Data Playbook"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Learn more"
+      ],
+      "prices": [
+        "Automate 100% of Your Commerce Data Journey Glew’s Commerce Dat"
+      ],
+      "description": "Unify, analyze, and optimize your commerce data with Glew's platform. Make data-driven decisions, accelerate growth & gain a competitive edge. Request a demo.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "DM Sans",
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#fefdef",
+            "#000000",
+            "#ab3baf"
+          ],
+          "accents": [
+            "#00f4b0",
+            "#ab3baf"
+          ],
+          "textColor": "#475467",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 46,
+          "images": 44,
+          "videos": 0,
+          "svgs": 98,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9215,
+          "domNodes": 1543,
+          "domContentLoadedMs": 381,
+          "loadMs": 1898
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 78
+        }
+      },
+      "mobileScreenshot": "shots/glew/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Glew Pricing",
+      "url": "https://www.glew.io/pricing",
+      "screenshot": "shots/glew/step-2.webp",
+      "textFile": "data/captures/glew/page-2.txt",
+      "elapsedMs": 10868,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h2: Glew Pricing Plans to Meet Your Needs",
+        "h2: Glew Pro",
+        "h2: Glew Plus",
+        "h2: Glew Pro",
+        "h2: Glew Plus",
+        "h3: Elevate your Commerce Intelligence with Glew."
+      ],
+      "ctas": [
+        "Request a demo",
+        "Start free trial",
+        "Reqest a demo"
+      ],
+      "prices": [
+        "sights and reporting. Requires annual prepayment. $250 /mo FEATURES 250+ KPIs Sync with Klaviyo and Mailchim"
+      ],
+      "description": "Pricing for Glew's business intelligence products. Straightforward pricing for businesses of all sizes, for powerful analytics and reporting for less.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#00f4b0",
+            "#fff07c"
+          ],
+          "accents": [
+            "#00f4b0",
+            "#fff07c"
+          ],
+          "textColor": "#475467",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 46,
+          "images": 15,
+          "videos": 0,
+          "svgs": 52,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4462,
+          "domNodes": 849,
+          "domContentLoadedMs": 93,
+          "loadMs": 336
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 1,
+          "badges": [
+            "Popular"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial",
+            "Start free trial"
+          ],
+          "links": 49
+        }
+      },
+      "mobileScreenshot": "shots/glew/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Powerful Analytics and Reporting Features | Glew",
+      "url": "https://www.glew.io/features",
+      "screenshot": "shots/glew/step-3.webp",
+      "textFile": "data/captures/glew/page-3.txt",
+      "elapsedMs": 17671,
+      "clicks": 0,
+      "via": "nav: More features",
+      "headings": [
+        "h1: Get data-driven insights that drive growth",
+        "h2: Why Glew",
+        "h3: Data you can trust",
+        "h3: Data ready when you are",
+        "h3: Streamlined insights without the complexity",
+        "h3: See the bigger picture",
+        "h3: Insights on your schedule",
+        "h3: Unified view of your entire business",
+        "h3: Specialized knowledge at your service",
+        "h3: Tailored for your industry",
+        "h2: Daily Snapshot",
+        "h2: Custom Reports",
+        "h2: Scheduled Reports",
+        "h2: Subscription Analytics",
+        "h2: Ecommerce Dashboards",
+        "h3: Elevate your Commerce Intelligence with Glew.",
+        "h2: Stay ahead of the curve with the latest insights and best practices on retail intelligence.",
+        "h3: Introducing Glew's TikTok Shop Integration: Unified Analytics for Smarter Social Commerce",
+        "h3: Last-Minute Holiday Prep Checklist for Omni-Channel & Multi-Brand Retailers",
+        "h3: Mastering Omni-Channel Retail: Strategies from Our Unified Data Playbook"
+      ],
+      "ctas": [
+        "Request a demo"
+      ],
+      "prices": [],
+      "description": "Power your reporting with alerts and automation, performance analytics and enterprise business intelligence—for ecommerce, retail, agencies and more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "DM Sans",
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#f9ebfc",
+            "#00f4b0"
+          ],
+          "accents": [
+            "#00f4b0",
+            "#ab3baf"
+          ],
+          "textColor": "#475467",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 46,
+          "images": 22,
+          "videos": 0,
+          "svgs": 51,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6833,
+          "domNodes": 942,
+          "domContentLoadedMs": 91,
+          "loadMs": 319
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 61
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Integrations and Data Connections | Glew",
+      "url": "https://www.glew.io/integrations",
+      "screenshot": "shots/glew/step-4.webp",
+      "textFile": "data/captures/glew/page-4.txt",
+      "elapsedMs": 23111,
+      "clicks": 0,
+      "via": "nav: Integrations",
+      "headings": [
+        "h2: Integrations",
+        "h3: ActiveCampaign",
+        "h3: Acumatica",
+        "h3: AdRoll",
+        "h3: AdTraction",
+        "h3: Afterpay",
+        "h3: AIMS360",
+        "h3: Aircall",
+        "h3: Akeneo",
+        "h3: Amazon",
+        "h3: Amazon Ads",
+        "h3: Amazon Vendor Central",
+        "h3: Attentive",
+        "h3: Australia Post",
+        "h3: Autoship Subscriptions",
+        "h3: Avantlink",
+        "h3: BazaarVoice",
+        "h3: BigCommerce",
+        "h3: Bing Ads",
+        "h3: Blast Ramp",
+        "h3: Bluecore",
+        "h3: Braintree",
+        "h3: Brightpearl",
+        "h3: Bronto",
+        "h3: Carthook",
+        "h3: Centro",
+        "h3: Channel Advisor",
+        "h3: CJ Affiliate",
+        "h3: Commerce Layer",
+        "h3: Cordial",
+        "h3: Crazy Egg",
+        "h3: Criteo",
+        "h3: CustomCart",
+        "h3: DEAR Systems",
+        "h3: Delighted",
+        "h3: Deputy",
+        "h3: Dotdigital",
+        "h3: DoubleClick",
+        "h3: Easy Clocking",
+        "h3: Ecwid"
+      ],
+      "ctas": [
+        "Request a demo"
+      ],
+      "prices": [],
+      "description": "Discover Glew's integrations with ecommerce platforms and tools. Streamline your data flow and boost your analytics capabilities for better business insights.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#fafbfc",
+            "#000000",
+            "#00f4b0"
+          ],
+          "accents": [
+            "#00f4b0"
+          ],
+          "textColor": "#475467",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 46,
+          "images": 409,
+          "videos": 0,
+          "svgs": 37,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9553,
+          "domNodes": 4581,
+          "domContentLoadedMs": 248,
+          "loadMs": 337
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "Most Popular",
+            "Coming soon"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 87
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Product Updates | Glew",
+      "url": "https://www.glew.io/product-updates",
+      "screenshot": "shots/glew/step-5.webp",
+      "textFile": "data/captures/glew/page-5.txt",
+      "elapsedMs": 27652,
+      "clicks": 0,
+      "via": "nav: Product Updates",
+      "headings": [
+        "h2: Product Updates",
+        "h3: Introducing Glew's TikTok Shop Integration: Unified Analytics for Smarter Social Commerce",
+        "h3: Leveraging Glew's Integration with Google Sheets for Enhanced Data Management and Analysis",
+        "h3: Glew Commerce Data Cloud Now Integrates with Narvar",
+        "h3: Glew Commerce Data Cloud and Amazon Vendor & Seller Central Integrations Unleash Insights for Global Brands",
+        "h3: Glew + Looker Partnership",
+        "h3: Meet Glew Starter!",
+        "h3: New Feature: Google Ads",
+        "h3: New Feature: Customer Segments 2.0",
+        "h3: New Feature: Subscription Analytics",
+        "h3: Customer Groups and Tags: Why You Should Use Them (and How You Can in Glew)",
+        "h3: New in Glew: Integrate Your Shipping Data",
+        "h3: What's New in Glew: Channel Mapping"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Meet Glew Starter!"
+      ],
+      "prices": [],
+      "description": "Stay updated with the latest product enhancements from Glew. Discover new features and improvements designed to optimize your ecommerce analytics experience.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#f9ebfc",
+            "#00f4b0"
+          ],
+          "accents": [
+            "#00f4b0",
+            "#ab3baf"
+          ],
+          "textColor": "#475467",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 46,
+          "images": 21,
+          "videos": 0,
+          "svgs": 49,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3508,
+          "domNodes": 868,
+          "domContentLoadedMs": 116,
+          "loadMs": 332
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 82
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "More features",
+      "href": "https://www.glew.io/features",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Marketing Analytics",
+      "href": "https://www.glew.io/solutions/marketing-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Operational Analytics",
+      "href": "https://www.glew.io/solutions/operational-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Financial Analytics",
+      "href": "https://www.glew.io/solutions/financial-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Ecommerce Analytics",
+      "href": "https://www.glew.io/solutions/ecommerce-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Customer Analytics",
+      "href": "https://www.glew.io/solutions/customer-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product Analytics",
+      "href": "https://www.glew.io/solutions/product-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Inventory Analytics",
+      "href": "https://www.glew.io/solutions/inventory-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Retail Analytics",
+      "href": "https://www.glew.io/solutions/retail-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Merchandising Analytics",
+      "href": "https://www.glew.io/solutions/merchandising-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Guides",
+      "href": "https://www.glew.io/guides",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Resource Center",
+      "href": "https://www.glew.io/resources",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Articles",
+      "href": "https://www.glew.io/articles",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://www.glew.io/case-studies",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Product Updates",
+      "href": "https://www.glew.io/product-updates",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.glew.io/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Request a demo",
+      "href": "https://www.glew.io/schedule-a-demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Platform Overview",
+      "href": "https://www.glew.io/platform-overview",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://www.glew.io/integrations",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Data Pipeline",
+      "href": "https://www.glew.io/products/data-pipeline",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Data Warehouse",
+      "href": "https://www.glew.io/products/data-warehouse",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Commerce Intelligence",
+      "href": "https://www.glew.io/products/commerce-intelligence",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Brands",
+      "href": "https://www.glew.io/solutions/brands",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Merchants",
+      "href": "https://www.glew.io/solutions/merchants",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://www.glew.io/solutions/agencies",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "BigCommerce Analytics",
+      "href": "https://www.glew.io/integrations/bigcommerce-analytics-reporting",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Shopify Analytics",
+      "href": "https://www.glew.io/integrations/shopify-analytics-reporting",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "WooCommerce Analytics",
+      "href": "https://www.glew.io/integrations/woocommerce-analytics-reporting",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Magento Analytics",
+      "href": "https://www.glew.io/integrations/magento-analytics-advanced-reporting",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Salesforce Analytics",
+      "href": "https://www.glew.io/integrations/salesforce-analytics-reporting",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "About Us",
+      "href": "https://www.glew.io/company/about",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "News",
+      "href": "https://www.glew.io/news",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Partners",
+      "href": "https://www.glew.io/company/partners",
+      "area": "footer",
+      "kind": "platform"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "connect.facebook.net",
+      "snap.licdn.com",
+      "www.googletagmanager.com",
+      "js.usemessages.com",
+      "js.hs-banner.com",
+      "js.hsadspixel.net",
+      "js.hubspot.com",
+      "js.hs-analytics.net",
+      "www.google-analytics.com",
+      "googleads.g.doubleclick.net",
+      "d3e54v103j8qbb.cloudfront.net",
+      "cdn.prod.website-files.com",
+      "js.hs-scripts.com",
+      "js.zi-scripts.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.glew.io"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Glew sells commerce data consolidation: it pulls data from many commerce tools into one place with reports and a warehouse.",
+        "keyPoints": [
+          "Home headline: all your commerce data plus AI in one automated platform.",
+          "Solutions are split into Brands, Merchants and Agencies; analytics pages by function (marketing, financial, inventory, merchandising).",
+          "Product updates page shows recent integrations, including a TikTok Shop one."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Two plans: a published monthly price for Pro and a custom quote for Plus, which bundles a data pipeline, warehouse and Looker.",
+        "keyPoints": [
+          "Glew Pro $250 /mo, with annual prepayment required.",
+          "Glew Plus is custom-priced, labelled Popular, and sold through a demo request.",
+          "Pro includes 250+ KPIs, 30 pre-built customer segments and 40 of the top integrations."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup page was captured in the lite survey. The pricing page offers a free trial on Pro and a demo request on Plus.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names a job (one place for all commerce data) and the pricing page ties each plan to a team need.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Features page, integration directory and product updates are public; no demo dashboard was opened.",
+      "step": 4
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Pro is priced at $250 /mo; Plus is custom.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Analytics pages by function, a data pipeline, a warehouse and an integration directory.",
+      "step": 3
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "A categorised integration directory and API mentions; no API reference opened.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "\"Commerce Data Cloud\" and \"data journey\" are abstract for a store owner.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Counts on the home page (20,000+ users, 3,250+ stores) with a named customer quote on pricing; integration counts vary by page (170+, 150+, 180+).",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Start free trial on Pro and Request a demo on Plus.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Two plans, one priced, one custom; Pro has an annual prepayment condition.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Self-serve Pro with a sales-led upper tier.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A data-aggregation vendor with a simple two-plan ladder, where the upper tier is a services-heavy managed pipeline sold by demo.",
+    "pros": [
+      "A real price for the entry plan.",
+      "Integration directory is filterable by category.",
+      "Plan descriptions say who each is for."
+    ],
+    "cons": [
+      "The integration count differs by page (170+, 150+, 180+).",
+      "Home language (\"data journey\", \"Commerce Data Cloud\") hides what a merchant gets."
+    ],
+    "howItSells": "Breadth: a very long integration list and a function-by-function analytics menu, then a managed upgrade.",
+    "copy": [
+      "Say who each plan is for in one line.",
+      "Publish the entry price even if the top tier is custom."
+    ],
+    "avoid": [
+      "Quoting the same integration count differently on home and pricing."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Signup flow; not captured.",
+      "What the Pro trial includes."
+    ],
+    "hypothesis": {
+      "statement": "Replacing \"Commerce Data Cloud\" with a plain job statement above the fold raises demo requests.",
+      "metric": "Demo request rate",
+      "guardrail": "Qualified-lead share",
+      "decisionRule": "Ship if demo requests rise and qualified share holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "is the only end-to-end retail intelligence platform",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Requires annual prepayment.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}

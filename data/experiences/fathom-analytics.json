@@ -1,0 +1,801 @@
+{
+  "id": "fathom-analytics",
+  "name": "Fathom Analytics",
+  "category": "analytics-attribution",
+  "url": "https://usefathom.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-18",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Start free trial"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Fathom Analytics: Privacy-First Google Analytics Alternative",
+      "url": "https://usefathom.com/",
+      "screenshot": "shots/fathom-analytics/step-1.webp",
+      "textFile": "data/captures/fathom-analytics/page-1.txt",
+      "elapsedMs": 6585,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: The simple, privacy-first alternative to Google Analytics",
+        "h2: European analytics",
+        "h2: See more of your visitors",
+        "h2: Our script is fast",
+        "h2: We sell software, not data",
+        "h2: See traffic from AI tools",
+        "h2: See all of your sites at a glance",
+        "h2: Ads and newsletter campaigns",
+        "h2: Measure your conversions",
+        "h2: Invite your whole team for free",
+        "h2: No cookie banners",
+        "h2: Send email reports",
+        "h2: Unlimited data retention",
+        "h2: A lightweight script for a fast website",
+        "h2: Trusted by 1,000,000+ websites and counting",
+        "h2: Getting started with Fathom is easy",
+        "h3: Sign up for an account",
+        "h3: Add our script",
+        "h3: See your stats",
+        "h2: Fathom integrates easily with all content management systems and developer frameworks",
+        "h2: Frequently asked questions",
+        "h2: Website analytics deserved better, so we built something better",
+        "h2: Website analytics",
+        "h2: Product",
+        "h2: Company",
+        "h2: Resources",
+        "h2: Fathom Analytics"
+      ],
+      "ctas": [
+        "Start free trial",
+        "View a live demo",
+        "Invite your whole team for free",
+        "Contact"
+      ],
+      "prices": [
+        "e trial View a live demo 7-day free trial · From $15/month · Unlimited team members Learn how our dashboard",
+        "t with a 7-day free trial, then pricing starts at $15/month. Step 2 Add our script It's a single line of co",
+        "tart with a 7-day free trial, then plans start at $15/month. Start free trial View a live demo"
+      ],
+      "description": "Simple, cookieless website analytics. See your top pages, referrers, AI traffic and conversions on one dashboard. A privacy-first Google Analytics alternative.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "-apple-system",
+            "body": "-apple-system",
+            "distinct": [
+              "-apple-system",
+              "jb"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 18,
+          "bodyLineHeight": "16.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#f4f6f5",
+            "#eceeed",
+            "#6a51ec"
+          ],
+          "accents": [
+            "#6a51ec"
+          ],
+          "textColor": "#4e5551",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 31,
+          "images": 48,
+          "videos": 0,
+          "svgs": 19,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8269,
+          "domNodes": 933,
+          "domContentLoadedMs": 451,
+          "loadMs": 452
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial",
+            "Start free trial",
+            "7-day free trial",
+            "Start free trial"
+          ],
+          "links": 76
+        }
+      },
+      "mobileScreenshot": "shots/fathom-analytics/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing: plans from $15/month - Fathom Analytics",
+      "url": "https://usefathom.com/pricing",
+      "screenshot": "shots/fathom-analytics/step-2.webp",
+      "textFile": "data/captures/fathom-analytics/page-2.txt",
+      "elapsedMs": 12101,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Simple and sustainable pricing",
+        "h2: Every plan includes",
+        "h2: Unmatched service uptime",
+        "h3: Used by thousands of companies",
+        "h2: Frequently asked questions",
+        "h2: Give Fathom a try on your own website",
+        "h2: Website analytics",
+        "h2: Product",
+        "h2: Company",
+        "h2: Resources",
+        "h2: Fathom Analytics"
+      ],
+      "ctas": [
+        "Start free trial",
+        "Get 2 months free (switch to yearly)",
+        "View a live demo",
+        "Contact"
+      ],
+      "prices": [
+        "unlimited team members, and a 7-day free trial. $15/month Up to 100,000 monthly pageviews $25/month Up to 2",
+        "trial. $15/month Up to 100,000 monthly pageviews $25/month Up to 200,000 monthly pageviews $45/month Up to 5",
+        "geviews $25/month Up to 200,000 monthly pageviews $45/month Up to 500,000 monthly pageviews Get 2 months free",
+        ". Charli Marie, Creative director of ConvertKit 99.999% Unmatched service uptime That covers both colle",
+        "s, and you can add extra sites in packs of 50 for $10/month. See all our features. Used by thousands of comp"
+      ],
+      "description": "Fathom Analytics starts at $15/month for 100,000 pageviews and 50 sites, with every feature and unlimited team members. Start a 7-day free trial.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "-apple-system",
+            "body": "-apple-system",
+            "distinct": [
+              "-apple-system"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 14,
+          "bodyLineHeight": "16.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#f4f6f5",
+            "#6a51ec",
+            "#eceeed"
+          ],
+          "accents": [
+            "#6a51ec",
+            "#80ffd5"
+          ],
+          "textColor": "#4e5551",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 31,
+          "images": 23,
+          "videos": 0,
+          "svgs": 6,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4493,
+          "domNodes": 566,
+          "domContentLoadedMs": 176,
+          "loadMs": 176
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 3,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial",
+            "7-day free trial",
+            "Start free trial",
+            "7-day free trial. Card required, and we’ll email you before your plan starts billing. Cancel anytime in your account settings.",
+            "Start free trial"
+          ],
+          "links": 51
+        }
+      },
+      "mobileScreenshot": "shots/fathom-analytics/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "How can we help? - Fathom Analytics",
+      "url": "https://usefathom.com/docs",
+      "screenshot": "shots/fathom-analytics/step-3.webp",
+      "textFile": "data/captures/fathom-analytics/page-3.txt",
+      "elapsedMs": 18199,
+      "clicks": 0,
+      "via": "nav: Help centreLearn how to use Fathom Analytics",
+      "headings": [
+        "h1: How can we help?",
+        "h2: Start here",
+        "h2: Need a hand?",
+        "h2: Website analytics",
+        "h2: Product",
+        "h2: Company",
+        "h2: Resources",
+        "h2: Fathom Analytics"
+      ],
+      "ctas": [
+        "Start free trial",
+        "Contact support",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Find help with installing Fathom, understanding your analytics, and managing your account.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "-apple-system",
+            "body": "-apple-system",
+            "distinct": [
+              "-apple-system"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 14,
+          "bodyLineHeight": "16.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#f4f6f5",
+            "#f0edff",
+            "#6a51ec"
+          ],
+          "accents": [
+            "#6a51ec"
+          ],
+          "textColor": "#4e5551",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 31,
+          "images": 3,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1538,
+          "domNodes": 581,
+          "domContentLoadedMs": 201,
+          "loadMs": 202
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial"
+          ],
+          "links": 110
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Fathom Analytics API",
+      "url": "https://usefathom.com/api/v1",
+      "screenshot": "shots/fathom-analytics/step-4.webp",
+      "textFile": "data/captures/fathom-analytics/page-4.txt",
+      "elapsedMs": 22516,
+      "clicks": 0,
+      "via": "nav: API",
+      "headings": [
+        "h1: Fathom Analytics API",
+        "h2: Resources",
+        "h2: Need a hand?",
+        "h2: Website analytics",
+        "h2: Product",
+        "h2: Company",
+        "h2: Resources",
+        "h2: Fathom Analytics"
+      ],
+      "ctas": [
+        "Start free trial",
+        "Contact support",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "REST API for Fathom Analytics. Manage sites, events and milestones, and pull custom reports.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "-apple-system",
+            "body": "-apple-system",
+            "distinct": [
+              "-apple-system",
+              "jb"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 14,
+          "bodyLineHeight": "16.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#f4f6f5",
+            "#9580ff",
+            "#6a51ec"
+          ],
+          "accents": [
+            "#6a51ec",
+            "#9580ff"
+          ],
+          "textColor": "#4e5551",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 31,
+          "images": 3,
+          "videos": 0,
+          "svgs": 6,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1913,
+          "domNodes": 525,
+          "domContentLoadedMs": 266,
+          "loadMs": 450
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial"
+          ],
+          "links": 73
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Changelog - Fathom Analytics",
+      "url": "https://usefathom.com/changelog",
+      "screenshot": "shots/fathom-analytics/step-5.webp",
+      "textFile": "data/captures/fathom-analytics/page-5.txt",
+      "elapsedMs": 27796,
+      "clicks": 0,
+      "via": "nav: ChangelogRecent updates to our analytics software",
+      "headings": [
+        "h1: Changelog",
+        "h2: Unlimited Team Members on Every Plan",
+        "h2: Scan Any Website for Cookies",
+        "h2: Remove Unwanted Visits",
+        "h2: Meet Luna, Our AI Assistant",
+        "h2: Goodbye, Goal Codes",
+        "h2: Give Everyone Their Own Share Link",
+        "h2: Choose the best Google Analytics alternative Start a 7-day free trial for Fathom Analytics today",
+        "h2: Website analytics",
+        "h2: Product",
+        "h2: Company",
+        "h2: Resources",
+        "h2: Fathom Analytics"
+      ],
+      "ctas": [
+        "Start free trial",
+        "Entry & Exit Pages",
+        "New, live demo",
+        "View a live demo",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Updates and improvements to Fathom Analytics, shaped by customer feedback.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "-apple-system",
+            "body": "-apple-system",
+            "distinct": [
+              "-apple-system"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 15,
+          "bodyLineHeight": "16.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#f4f6f5",
+            "#dce0dd",
+            "#6a51ec"
+          ],
+          "accents": [
+            "#6a51ec"
+          ],
+          "textColor": "#4e5551",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 31,
+          "images": 9,
+          "videos": 0,
+          "svgs": 3,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5344,
+          "domNodes": 668,
+          "domContentLoadedMs": 265,
+          "loadMs": 414
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial",
+            "Start a 7-day free trial for Fathom Analytics today",
+            "Start free trial"
+          ],
+          "links": 137
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Pricing",
+      "href": "https://usefathom.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "EU data isolationHow we handle EU traffic",
+      "href": "https://usefathom.com/features/data-isolation",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Our data journeyHow we anonymously process data",
+      "href": "https://usefathom.com/data",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "New Unlimited team members on every plan",
+      "href": "https://usefathom.com/changelog/teams",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "About us100% independently owned, zero VC pressure",
+      "href": "https://usefathom.com/about",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "SaaS companies",
+      "href": "https://usefathom.com/why-fathom-analytics/saas-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "European companies",
+      "href": "https://usefathom.com/why-fathom-analytics/for-european-companies",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://usefathom.com/why-fathom-analytics/agency-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Google Analytics",
+      "href": "https://usefathom.com/features/vs-google-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Matomo",
+      "href": "https://usefathom.com/features/vs-matomo",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Cloudflare Web Analytics",
+      "href": "https://usefathom.com/features/vs-cloudflare-web-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Jetpack Stats",
+      "href": "https://usefathom.com/features/vs-jetpack-stats",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Help centreLearn how to use Fathom Analytics",
+      "href": "https://usefathom.com/docs",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "ChangelogRecent updates to our analytics software",
+      "href": "https://usefathom.com/changelog",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "UTM builderCreate campaign links you can measure",
+      "href": "https://usefathom.com/utm-builder",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Start free trial",
+      "href": "https://app.usefathom.com/register",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Simple web analytics",
+      "href": "https://usefathom.com/why-fathom-analytics/simple-web-analytics",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Learn",
+      "href": "https://usefathom.com/learn",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Features",
+      "href": "https://usefathom.com/features",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Why Fathom?",
+      "href": "https://usefathom.com/why-fathom-analytics/web-analytics-software",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "API",
+      "href": "https://usefathom.com/api",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Podcast",
+      "href": "https://usefathom.com/podcast",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Contact",
+      "href": "https://usefathom.com/about/contact",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Affiliates",
+      "href": "https://usefathom.com/affiliates",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "quick-esteemed.usefathom.com",
+      "usefathom.com"
+    ],
+    "signals": [],
+    "server": "Vercel",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://usefathom.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Fathom is another privacy-first Google Analytics alternative, with an EU data-isolation angle and a \"we sell software, not data\" line. Its latest change makes team seats free on every plan.",
+        "keyPoints": [
+          "Home: the simple, privacy-first alternative to Google Analytics.",
+          "Recent changelog entry: unlimited team members on every plan, with no seat fees.",
+          "Nav has a UTM builder and a free cookie scanner as lead-in tools."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Pricing is by monthly pageviews across all sites, with every feature on every plan and a 7-day trial that needs a card.",
+        "keyPoints": [
+          "$15/month for up to 100,000 monthly pageviews, $25/month for up to 200,000, $45/month for up to 500,000.",
+          "Get 2 months free by switching to yearly.",
+          "7-day free trial; card required, with an email before billing starts.",
+          "Extra sites can be added in packs of 50 for $10/month."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup page was captured in the lite survey. Pricing says the 7-day trial needs a card and that Fathom will email before the plan starts billing.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home says what it replaces and what you see: where visitors come from, which pages they read, what converts.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Live demo link and public changelog; the dashboard itself was not opened.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "Pageview tiers and prices, trial terms, yearly discount and extra-site price are all on one page.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Public API reference with a base URL and a stated rule that API calls count as pageviews; no SDK list read.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 5,
+      "evidence": "One sentence, one competitor named.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Trial terms are stated, including that a card is required.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Start free trial is primary and View a live demo is the alternative.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 5,
+      "evidence": "Every plan has every feature; the only variable is pageviews.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "One axis of upgrade (pageviews), a yearly discount and extra site packs.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A one-variable price list: pick your pageviews, get everything. Making seats free is a deliberate move against per-seat tools.",
+    "pros": [
+      "The pricing page removes the feature-matrix decision entirely.",
+      "Trial terms are plain, including the card requirement.",
+      "The API page states exactly how calls are billed."
+    ],
+    "cons": [
+      "A card is required for a 7-day trial, a higher barrier than rivals that ask for none.",
+      "Only three plan prices are shown before \"Show more plans\"."
+    ],
+    "howItSells": "Simplicity and independence: one price axis, no seat fees, and a stance on not selling data.",
+    "copy": [
+      "Price on one variable and say so.",
+      "Announce a pricing-model change (free seats) in the changelog and on the home page.",
+      "State how API usage is metered."
+    ],
+    "avoid": [
+      "Requiring a card on a very short trial without saying why."
+    ],
+    "tactics": [
+      "risk_reversal",
+      "anchoring"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Signup flow; not captured.",
+      "Trial-to-paid rate."
+    ],
+    "hypothesis": {
+      "statement": "Dropping the card requirement from the 7-day trial raises trial starts.",
+      "metric": "Trial start rate",
+      "guardrail": "Trial-to-paid conversion",
+      "decisionRule": "Ship if trial starts rise more than paid conversion falls, measured on revenue per visitor."
+    }
+  },
+  "claims": [
+    {
+      "text": "Every plan includes every feature, unlimited team members, and a 7-day free trial.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Fathom now has teams, with unlimited team members on every plan.",
+      "verdict": "proven",
+      "step": 5,
+      "evidenceStep": 5
+    },
+    {
+      "text": "Each request counts towards your monthly pageviews.",
+      "verdict": "proven",
+      "step": 4,
+      "evidenceStep": 4
+    }
+  ],
+  "focus": "whole-site survey"
+}

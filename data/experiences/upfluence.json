@@ -1,0 +1,898 @@
+{
+  "id": "upfluence",
+  "name": "Upfluence",
+  "category": "influencer-affiliate-ugc",
+  "url": "https://www.upfluence.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-18",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Get Started"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Influencer Marketing Platform | Upfluence",
+      "url": "https://www.upfluence.com/",
+      "screenshot": "shots/upfluence/step-1.webp",
+      "textFile": "data/captures/upfluence/page-1.txt",
+      "elapsedMs": 7767,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Influencer Marketing Platform",
+        "h2: Creator Programs on Autopilot",
+        "h2: AI-Powered Influencer Marketing",
+        "h3: Jaice is the first AI campaign co-pilot that works like a true teammate",
+        "h2: Find the best influencers",
+        "h3: Creators who already love your brand",
+        "h3: Not just any creators. The right ones",
+        "h3: Data driven tracking",
+        "h3: Let creators come to you.",
+        "h2: Upfluence Marketplace: AI-Driven Campaigns Without Compromise",
+        "h3: Campaigns that launch in hours, not weeks",
+        "h3: 15+ million creators, ready to work",
+        "h3: Integrated AI that saves you 20h+ weekly",
+        "h2: Save time on influencer management",
+        "h3: Experience the most powerful creator workflow",
+        "h3: Easily hire influencers and affiliates",
+        "h3: Generate unique promo codes automatically",
+        "h2: Drive ROI with Influencer Marketing on Amazon",
+        "h3: Simplify your affiliate campaigns",
+        "h3: Stand out in a crowded market",
+        "h3: Structure motivating rewards for creators",
+        "h2: Pay Any Creator. Anywhere. No Headaches.",
+        "h3: Worldwide Creator Payments at Scale, Made Simple",
+        "h3: Paying 100 Creators Should Not Mean 100 Manual Transfers",
+        "h2: Measure influencer & affiliate campaigns",
+        "h3: Track sales and ROI automatically",
+        "h3: Aggregate campaign results in a custom dashboard",
+        "h3: Know which influencers perform the best",
+        "h2: Integrate your own marketing stack",
+        "h2: Our users love us.",
+        "h2: Our clients success stories.",
+        "h2: What is an influencer marketing platform?"
+      ],
+      "ctas": [
+        "Learn more →",
+        "Get Started",
+        "Learn more about influencer search",
+        "Learn more about Amazon Attribution",
+        "Learn more about campaign analytics",
+        "Learn more about Upfluence integrations",
+        "Contact us",
+        "Sign up"
+      ],
+      "prices": [
+        "ick pay. And it's done! Easily pay creators in a 100% secure and compliant way, in any currency. Payin",
+        "ly lifting our brand onto a higher shelf. 10x ROI 10% BRB +25% customers 60% growth Helena Younes Digit",
+        "g our brand onto a higher shelf. 10x ROI 10% BRB +25% customers 60% growth Helena Younes Digital Market",
+        "to a higher shelf. 10x ROI 10% BRB +25% customers 60% growth Helena Younes Digital Marketing Director,",
+        "have our full and complete satisfaction. 20X ROI $384k+ Sales 14 Creators 5,3k Purchases Cecilia Giraud",
+        "he future. 1,86M+ Reach 119 posts 154k Engagement $0.02 CPV Joshua Cabrera Head of Strategic Partnership,",
+        "to make sure these results were really accurate! +25% Sales +600% partnerships +280% efficiency Megan C",
+        "e these results were really accurate! +25% Sales +600% partnerships +280% efficiency Megan Cody Director",
+        "e really accurate! +25% Sales +600% partnerships +280% efficiency Megan Cody Director of Brand Marketing",
+        "heir sales has been incredibly beneficial. 2x ROI $250k sales (1 creator) 50% creator-driven sales Joshu",
+        "edibly beneficial. 2x ROI $250k sales (1 creator) 50% creator-driven sales Joshua Weidling Social media",
+        "luence, doesn’t understand influencer marketing! +75% efficiency 3x creator activations Doug Hill Partn",
+        "from our customer’s client lists is staggering! +350% Sales 86% Ad Cost 75% faster creator discovery Er",
+        "ustomer’s client lists is staggering! +350% Sales 86% Ad Cost 75% faster creator discovery Eric Brodsky",
+        "ient lists is staggering! +350% Sales 86% Ad Cost 75% faster creator discovery Eric Brodsky Senior Dire",
+        "rove transactions for our brand. 553k impressions 22% CR +32% combined engagement Angel Ng Account Dire",
+        "nsactions for our brand. 553k impressions 22% CR +32% combined engagement Angel Ng Account Director Con",
+        "tiple campaigns simultaneously, all in one tool! +40% outreach +80% efficiency 130% engagement KPI Adri",
+        "s simultaneously, all in one tool! +40% outreach +80% efficiency 130% engagement KPI Adrien Darracq Per",
+        "y, all in one tool! +40% outreach +80% efficiency 130% engagement KPI Adrien Darracq Performance Marketi"
+      ],
+      "description": "Upfluence is the influencer and affiliate marketing platform for ecommerce and DTC brands, powered by Jaice AI. Find, manage and pay creators for a fixed fee, never a % of sales.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter-289814c20e0f53e7",
+            "body": "Inter-289814c20e0f53e7",
+            "distinct": [
+              "Inter",
+              "Inter-289814c20e0f53e7",
+              "Reddit Sans Condensed-163d1b2143f095b7",
+              "Sen-1ce8896d02d6f476"
+            ]
+          },
+          "h1Px": 12,
+          "bodyPx": 14,
+          "bodyLineHeight": "20.15px",
+          "backgrounds": [
+            "#ffffff",
+            "#fffdf9",
+            "#fffef9",
+            "#00003d"
+          ],
+          "accents": [
+            "#00003d",
+            "#ff4331"
+          ],
+          "textColor": "#4b5563",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 36,
+          "images": 145,
+          "videos": 2,
+          "svgs": 68,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12575,
+          "domNodes": 1891,
+          "domContentLoadedMs": 1119,
+          "loadMs": 1120
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 73
+        }
+      },
+      "mobileScreenshot": "shots/upfluence/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Upfluence Pricing 2026: Pay Only for What You Need",
+      "url": "https://www.upfluence.com/pricing/",
+      "screenshot": "shots/upfluence/step-2.webp",
+      "textFile": "data/captures/upfluence/page-2.txt",
+      "elapsedMs": 13350,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Custom Pricing: Pay Only For What You Need",
+        "h2: How Upfluence pricing works",
+        "h3: Find High-Impact Creators",
+        "h3: Scale Creator Programs",
+        "h3: Run Programs on Autopilot",
+        "h2: Compare Our Plans",
+        "h2: They drove growth with Upfluence",
+        "h2: Frequently Asked Questions",
+        "h2: Put your creator programs on autopilot.",
+        "h2: Everything you need, in one place"
+      ],
+      "ctas": [
+        "Get Started",
+        "Contact us",
+        "Book a Demo",
+        "Sign up"
+      ],
+      "prices": [
+        "ly lifting our brand onto a higher shelf. 10x ROI 10% BRB +25% customers 60% growth Helena Younes Digit",
+        "g our brand onto a higher shelf. 10x ROI 10% BRB +25% customers 60% growth Helena Younes Digital Market",
+        "to a higher shelf. 10x ROI 10% BRB +25% customers 60% growth Helena Younes Digital Marketing Director,",
+        "have our full and complete satisfaction. 20X ROI $384k+ Sales 14 Creators 5,3k Purchases Cecilia Giraud",
+        "he future. 1,86M+ Reach 119 posts 154k Engagement $0.02 CPV Joshua Cabrera Head of Strategic Partnership,",
+        "to make sure these results were really accurate! +25% Sales +600% partnerships +280% efficiency Megan C",
+        "e these results were really accurate! +25% Sales +600% partnerships +280% efficiency Megan Cody Director",
+        "e really accurate! +25% Sales +600% partnerships +280% efficiency Megan Cody Director of Brand Marketing",
+        "heir sales has been incredibly beneficial. 2x ROI $250k sales (1 creator) 50% creator-driven sales Joshu",
+        "edibly beneficial. 2x ROI $250k sales (1 creator) 50% creator-driven sales Joshua Weidling Social media",
+        "luence, doesn’t understand influencer marketing! +75% efficiency 3x creator activations Doug Hill Partn",
+        "from our customer’s client lists is staggering! +350% Sales 86% Ad Cost 75% faster creator discovery Er",
+        "ustomer’s client lists is staggering! +350% Sales 86% Ad Cost 75% faster creator discovery Eric Brodsky",
+        "ient lists is staggering! +350% Sales 86% Ad Cost 75% faster creator discovery Eric Brodsky Senior Dire",
+        "rove transactions for our brand. 553k impressions 22% CR +32% combined engagement Angel Ng Account Dire",
+        "nsactions for our brand. 553k impressions 22% CR +32% combined engagement Angel Ng Account Director Con",
+        "tiple campaigns simultaneously, all in one tool! +40% outreach +80% efficiency 130% engagement KPI Adri",
+        "s simultaneously, all in one tool! +40% outreach +80% efficiency 130% engagement KPI Adrien Darracq Per",
+        "y, all in one tool! +40% outreach +80% efficiency 130% engagement KPI Adrien Darracq Performance Marketi"
+      ],
+      "description": "Upfluence pricing is modular and custom-quoted: pay a fixed platform fee for the modules you need, never a % of your creator sales.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Reddit Sans Condensed-163d1b2143f095b7",
+            "body": "Inter-289814c20e0f53e7",
+            "distinct": [
+              "Inter-289814c20e0f53e7",
+              "Reddit Sans Condensed-163d1b2143f095b7",
+              "Arial"
+            ]
+          },
+          "h1Px": 80,
+          "bodyPx": 14,
+          "bodyLineHeight": "20.15px",
+          "backgrounds": [
+            "#ffffff",
+            "#f1f3ff",
+            "#eff6ff",
+            "#fff8f9"
+          ],
+          "accents": [
+            "#ff4331",
+            "#535efc"
+          ],
+          "textColor": "#4b5563",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 36,
+          "images": 152,
+          "videos": 0,
+          "svgs": 53,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6144,
+          "domNodes": 1893,
+          "domContentLoadedMs": 140,
+          "loadMs": 438
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Affiliation and discount",
+            "Is there a free trial?"
+          ],
+          "links": 88
+        }
+      },
+      "mobileScreenshot": "shots/upfluence/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Free Influencer Marketing Certification | Upfluence",
+      "url": "https://academy.upfluence.com/",
+      "screenshot": "shots/upfluence/step-3.webp",
+      "textFile": "data/captures/upfluence/page-3.txt",
+      "elapsedMs": 20125,
+      "clicks": 0,
+      "via": "nav: Influencer Marketing Certification",
+      "headings": [
+        "h1: Influencer Marketing 101",
+        "h2: What's Included",
+        "h3: 2 Comprehensive Courses",
+        "h3: Interactive Evaluations",
+        "h3: Certificate of Completion",
+        "h3: Free Upfluence Access",
+        "h3: Expert-Led Content",
+        "h2: Explore Courses",
+        "h3: Course 1: Influencer Marketing 101",
+        "h3: Course 2: Launch a Campaign"
+      ],
+      "ctas": [
+        "Sign Up/Sign In",
+        "ENROLL FOR FREE",
+        "Start Learning"
+      ],
+      "prices": [],
+      "description": "Get certified in influencer marketing for free. Learn strategy, campaign management, and measurement from Upfluence, the #1 influencer platform.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 14,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#190bd5",
+            "#ff4433",
+            "#180bd7"
+          ],
+          "accents": [
+            "#190bd5",
+            "#180bd7"
+          ],
+          "textColor": "#190bd5",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 44,
+          "images": 1,
+          "videos": 0,
+          "svgs": 10,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1711,
+          "domNodes": 165,
+          "domContentLoadedMs": 932,
+          "loadMs": 933
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 0
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Upfluence API Documentation",
+      "url": "https://docs.upfluence.co/docs/introduction",
+      "screenshot": "shots/upfluence/step-4.webp",
+      "textFile": "data/captures/upfluence/page-4.txt",
+      "elapsedMs": 24672,
+      "clicks": 0,
+      "via": "nav: API Documentation",
+      "headings": [
+        "h2: Upfluence API",
+        "h1: Introduction",
+        "h2: Using These Docs with an AI Assistant",
+        "h2: Overview",
+        "h2: Request Headers",
+        "h2: Core Concepts",
+        "h2: Deprecated Platforms",
+        "h2: Authentication",
+        "h2: Data Model and Responses",
+        "h2: Versioning",
+        "h2: Rate Limits"
+      ],
+      "ctas": [],
+      "prices": [],
+      "description": "Complete API documentation for Upfluence platform with examples and references",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "ui-sans-serif",
+            "body": "ui-sans-serif",
+            "distinct": [
+              "ui-sans-serif"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 16,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#1e1e1e",
+            "#f4f4f6",
+            "#0d0de7"
+          ],
+          "accents": [
+            "#0d0de7"
+          ],
+          "textColor": "#2b2b3b",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 21,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 361,
+          "domContentLoadedMs": 659,
+          "loadMs": 659
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 3,
+          "promos": [],
+          "links": 9
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Affiliate Marketing Software | Track & Automate | Upfluence",
+      "url": "https://www.upfluence.com/affiliate-marketing/",
+      "screenshot": "shots/upfluence/step-5.webp",
+      "textFile": "data/captures/upfluence/page-5.txt",
+      "elapsedMs": 40405,
+      "clicks": 0,
+      "via": "nav: For Affiliate Programs",
+      "headings": [
+        "h1: Affiliate marketing software that turns creators into revenue",
+        "h2: End-to-end affiliate marketing software for e-commerce",
+        "h3: Unlock new revenue",
+        "h3: Drive brand growth",
+        "h3: Reclaim 20h+ weekly",
+        "h2: AI-Powered Affiliate Marketing",
+        "h3: Meet Jaice, your AI campaign co-pilot",
+        "h2: Drive affiliate sales with influencers",
+        "h2: Optimize campaigns with affiliate marketing software built to scale",
+        "h2: Automate workflows and campaigns",
+        "h2: Our clients affiliate success stories",
+        "h3: Simply Bread drove 50% of their sales using creators on Upfluence",
+        "h3: Valabasas drives 14x ROI turning influential customers into brand affiliates",
+        "h3: How DRMTLGY simplified affiliate marketing to boost ROI with Upfluence",
+        "h3: How BeautyLab generated $1.4M sales in just 6 months using Upfluence",
+        "h2: Frequently Asked Questions",
+        "h3: What is affiliate marketing software?",
+        "h3: What does affiliate marketing software do?",
+        "h3: How is affiliate marketing software different from an affiliate network?",
+        "h3: How much does affiliate marketing software cost?",
+        "h2: Trusted by e-commerce leaders",
+        "h2: Everything you need, in one place"
+      ],
+      "ctas": [
+        "Get Started",
+        "Explore Upfluence now",
+        "Contact us",
+        "Book a Demo",
+        "Sign up"
+      ],
+      "prices": [
+        "ver every Sunday, plus the tools I actually use. 84% Female 97% Real 43k 4.8% 563k 2.1% DIY Projects H",
+        "unday, plus the tools I actually use. 84% Female 97% Real 43k 4.8% 563k 2.1% DIY Projects Home Decor H",
+        "he tools I actually use. 84% Female 97% Real 43k 4.8% 563k 2.1% DIY Projects Home Decor Home Improvemen",
+        "actually use. 84% Female 97% Real 43k 4.8% 563k 2.1% DIY Projects Home Decor Home Improvement Hannah B",
+        "jects on a budget. Collabs: hello@hannahmakes.co 90% Female 88% Real 28k 1.6% 313k 4.0% DIY Projects G",
+        "budget. Collabs: hello@hannahmakes.co 90% Female 88% Real 28k 1.6% 313k 4.0% DIY Projects General Craf",
+        "bs: hello@hannahmakes.co 90% Female 88% Real 28k 1.6% 313k 4.0% DIY Projects General Crafting Lifestyle",
+        "hannahmakes.co 90% Female 88% Real 28k 1.6% 313k 4.0% DIY Projects General Crafting Lifestyle Marco Bia",
+        "from Milan. New video every Tuesday and Friday. 54% Female 94% Real 56k 4.0% 109k 0.5% 35k 2.2% Food",
+        ". New video every Tuesday and Friday. 54% Female 94% Real 56k 4.0% 109k 0.5% 35k 2.2% Food Influencers",
+        "very Tuesday and Friday. 54% Female 94% Real 56k 4.0% 109k 0.5% 35k 2.2% Food Influencers Food Photogra",
+        "ay and Friday. 54% Female 94% Real 56k 4.0% 109k 0.5% 35k 2.2% Food Influencers Food Photography Recipe",
+        "iday. 54% Female 94% Real 56k 4.0% 109k 0.5% 35k 2.2% Food Influencers Food Photography Recipe Sharing",
+        "reviews and simple routines for sensitive skin. 84% Female 91% Real 35k 2.1% 616k 4.4% Clean Beauty S",
+        "d simple routines for sensitive skin. 84% Female 91% Real 35k 2.1% 616k 4.4% Clean Beauty Skincare Mak",
+        "ines for sensitive skin. 84% Female 91% Real 35k 2.1% 616k 4.4% Clean Beauty Skincare Makeup Liam Carte",
+        "ensitive skin. 84% Female 91% Real 35k 2.1% 616k 4.4% Clean Beauty Skincare Makeup Liam Carter Canada L",
+        "ekend escapes across Canada. Based in Vancouver. 62% Male 89% Real 82k 2.4% 171k 5.5% Travel Lifestyle",
+        "apes across Canada. Based in Vancouver. 62% Male 89% Real 82k 2.4% 171k 5.5% Travel Lifestyle Coffee 2",
+        "anada. Based in Vancouver. 62% Male 89% Real 82k 2.4% 171k 5.5% Travel Lifestyle Coffee 25 JA Q1 Market",
+        "ed in Vancouver. 62% Male 89% Real 82k 2.4% 171k 5.5% Travel Lifestyle Coffee 25 JA Q1 Marketing Campai",
+        "e customers selling through affiliate creators. +87% AOV is the average for our e-commerce customers",
+        "Our clients affiliate success stories 1 creator, $250k sales Simply Bread drove 50% of their sales usin",
+        "stories 1 creator, $250k sales Simply Bread drove 50% of their sales using creators on Upfluence Read s",
+        "ate Marketing at DRMTLGY How BeautyLab generated $1.4M sales in just 6 months using Upfluence Read stor"
+      ],
+      "description": "Upfluence affiliate marketing software finds creators, automates outreach, tracks sales, and pays commissions. Our customers average 6.5x ROI.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter-289814c20e0f53e7",
+            "body": "Inter-289814c20e0f53e7",
+            "distinct": [
+              "Inter-289814c20e0f53e7",
+              "Arial"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 14,
+          "bodyLineHeight": "20.15px",
+          "backgrounds": [
+            "#ffffff",
+            "#f9fafb",
+            "#1c20ff",
+            "#e5e7eb"
+          ],
+          "accents": [
+            "#ff4331"
+          ],
+          "textColor": "#4b5563",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 36,
+          "images": 177,
+          "videos": 0,
+          "svgs": 55,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9425,
+          "domNodes": 3046,
+          "domContentLoadedMs": 10420,
+          "loadMs": 10722
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 92
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "For Affiliate Programs",
+      "href": "https://www.upfluence.com/affiliate-marketing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "For E-Commerce",
+      "href": "https://www.upfluence.com/ecommerce-influencer-marketing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "For Agencies",
+      "href": "https://www.upfluence.com/campaign-management/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "For UGC Programs",
+      "href": "https://www.upfluence.com/ugc-platform/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Agency",
+      "href": "https://www.upfluence.com/influencer-marketing-agency/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.upfluence.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Industry Reports",
+      "href": "https://www.upfluence.com/research/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.upfluence.com/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Free Tools",
+      "href": "https://www.upfluence.com/free-influencer-marketing-tools/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Client Success Stories",
+      "href": "https://www.upfluence.com/case-studies/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Partner Program",
+      "href": "https://www.upfluence.com/partner-program/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Affiliate Program",
+      "href": "https://www.upfluence.com/affiliate-program/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Influencer Marketing Certification",
+      "href": "https://academy.upfluence.com/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "For Creators",
+      "href": "https://creators.upfluence.com/sign-up",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Get Started",
+      "href": "https://www.upfluence.com/get-started/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Find & attract creators",
+      "href": "https://www.upfluence.com/influencer-search/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Manage creators",
+      "href": "https://www.upfluence.com/manage-influencers/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Track & Pay",
+      "href": "https://www.upfluence.com/analytics/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Build your own: API, MCP",
+      "href": "https://www.upfluence.com/influencer-marketing-api/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Jaice AI, the first agent for creator marketing.",
+      "href": "https://www.upfluence.com/jaice-ai-influencer-marketing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Influencer Payments Platform",
+      "href": "https://www.upfluence.com/upfluence-pay/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Data methodology",
+      "href": "https://www.upfluence.com/data-methodology/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Guides",
+      "href": "https://www.upfluence.com/resources/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://help.upfluence.co/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "API Documentation",
+      "href": "https://docs.upfluence.co/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Meet the Team",
+      "href": "https://www.upfluence.com/the-team/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Press Kit",
+      "href": "https://www.upfluence.com/press-media/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://www.upfluence.com/contact-us/",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "x.clearbitjs.com",
+      "www.clarity.ms",
+      "script.getreditus.com",
+      "connect.facebook.net",
+      "www.googletagmanager.com",
+      "www.redditstatic.com",
+      "bat.bing.com",
+      "snap.licdn.com",
+      "tr.capterra.com",
+      "scripts.clarity.ms",
+      "www.upfluence.com",
+      "package.leadjourney.io",
+      "googleads.g.doubleclick.net",
+      "tag.clearbitscripts.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "Vercel",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.upfluence.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Upfluence sells creator programs on autopilot, led by an AI co-pilot named Jaice, and has been acquired by Awin.",
+        "keyPoints": [
+          "Home headline: Influencer Marketing Platform; Creator Programs on Autopilot.",
+          "Banner: Upfluence is now part of Awin.",
+          "Product pages by use: affiliate programs, e-commerce, agency, UGC, payments."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Pricing is modular and custom-quoted, with three modules and a Recommended middle tier.",
+        "keyPoints": [
+          "Modules: Find High-Impact Creators, Scale Creator Programs (recommended, zero fees on tracked sales) and Run Programs on Autopilot.",
+          "No prices are published.",
+          "A free certification course includes 1 month free access to the platform."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup page was captured in the lite survey. Every call to action is Get Started; the free course offers 1 month of platform access.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and affiliate pages name the jobs: find creators, run programs, track and pay.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product mock-ups on the affiliate page and a public API doc; no demo.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "Pricing is custom-quoted; no figures.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Discovery, programs, tracking, payments and an AI agent.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public API docs with an MCP server and AI-friendly markdown pages.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Customer metrics are specific but self-reported.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Get Started everywhere, including on a custom-quote pricing page.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Modular quote with a recommended middle; free course gives one month of access.",
+      "step": 3
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A modular, custom-quoted offer with a Recommended middle module and a free education product that grants a month of platform access.",
+    "pros": [
+      "The API docs ship an MCP server and markdown pages for AI assistants.",
+      "The certification course is a free way in."
+    ],
+    "cons": [
+      "The pricing page has no numbers.",
+      "Get Started on a page with no price hides what comes next."
+    ],
+    "howItSells": "AI co-pilot framing and customer outcome stats, with a services-style quote.",
+    "copy": [
+      "Make docs machine-readable for AI assistants.",
+      "Use a free certification to hand out trial access."
+    ],
+    "avoid": [
+      "A \"Pricing\" page without prices."
+    ],
+    "tactics": [
+      "social_proof",
+      "reciprocity"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Actual prices.",
+      "Signup flow."
+    ],
+    "hypothesis": {
+      "statement": "Publishing a starting-from price for the middle module raises Get Started clicks from qualified visitors.",
+      "metric": "Qualified lead rate",
+      "guardrail": "Lead volume",
+      "decisionRule": "Ship if qualified rate rises with volume down less than the gain."
+    }
+  },
+  "claims": [
+    {
+      "text": "Upfluence pricing is modular and custom-quoted.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Upfluence is now part of Awin",
+      "verdict": "proven",
+      "step": 1,
+      "evidenceStep": 1
+    },
+    {
+      "text": "Turn 8 hours of work into 8 minutes with our AI-copilot Jaice",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

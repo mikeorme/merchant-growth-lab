@@ -1,0 +1,1043 @@
+{
+  "id": "amplitude",
+  "name": "Amplitude",
+  "category": "analytics-attribution",
+  "url": "https://amplitude.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-17",
+  "rubricVersion": "1.1.0",
+  "status": "captured",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Get started"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Amplitude | A new era for product teams",
+      "url": "https://amplitude.com/",
+      "screenshot": "shots/amplitude/step-1.webp",
+      "textFile": "data/captures/amplitude/page-1.txt",
+      "elapsedMs": 6756,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: A new era for product teams",
+        "h2: Trusted by teams shaping the future",
+        "h2: Every customer signal becomes a better product decision.",
+        "h2: Set up Amplitude where you build",
+        "h2: Amplitude is the highest performing analytics agent on the market",
+        "h2: The platform for building self-improving products",
+        "h3: AI Agents",
+        "h3: AI Feedback",
+        "h3: Agent Analytics",
+        "h2: Teams ship with Amplitude",
+        "h2: Featured resources",
+        "h3: 2026 AI Benchmark Report",
+        "h3: 2026 Product Benchmark Report",
+        "h3: The North Star Playbook: AI Edition",
+        "h3: Speedrunning Software: How We 3x'd PRs",
+        "h2: The industry's most generous free plans"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Get started",
+        "Startups",
+        "Explore Hub",
+        "Sign Up",
+        "Start for free",
+        "Talk to sales",
+        "Free Chart Maker",
+        "Contact Us"
+      ],
+      "prices": [
+        "mmends what to do next. “Setup abandonment is up 37% after the new signup flow ” › “Checkout errors ar",
+        "w signup flow ” › “Checkout errors are driving an 11% drop in purchases” › “Your latest onboarding rele",
+        "latest onboarding release cut week-2 retention by 21%” › Setup abandonment is up 37% after the new sign",
+        "eek-2 retention by 21%” › Setup abandonment is up 37% after the new signup flow Analyzing signup-to-set",
+        "low Analyzing signup-to-setup funnel (last 7d)... 67% of signups never start setup 3,241 signups / 1,84",
+        "this week Root cause: empty state at first login 31% exit within 90 sec, no action taken Analyze the d",
+        "lytics agent on the market Global Agent resolves 76% of customer issues on average across 4,900+ custo",
+        "ss 4,900+ customers, with many already surpassing 85%. And it keeps improving, pushing average resoluti",
+        "ving, pushing average resolution rates up another 1% each month. Amplitude's Global Agent: Overall ta",
+        "ll task success rate Q3 '25 Q4 '25 Q1 '26 Q2 '26 0% 10% 20% 30% 40% 50% 60% 70% 80% Users interact th",
+        "task success rate Q3 '25 Q4 '25 Q1 '26 Q2 '26 0% 10% 20% 30% 40% 50% 60% 70% 80% Users interact throug",
+        "success rate Q3 '25 Q4 '25 Q1 '26 Q2 '26 0% 10% 20% 30% 40% 50% 60% 70% 80% Users interact through AI",
+        "cess rate Q3 '25 Q4 '25 Q1 '26 Q2 '26 0% 10% 20% 30% 40% 50% 60% 70% 80% Users interact through AI 41.",
+        "rate Q3 '25 Q4 '25 Q1 '26 Q2 '26 0% 10% 20% 30% 40% 50% 60% 70% 80% Users interact through AI 41.7% U",
+        "e Q3 '25 Q4 '25 Q1 '26 Q2 '26 0% 10% 20% 30% 40% 50% 60% 70% 80% Users interact through AI 41.7% Users",
+        "3 '25 Q4 '25 Q1 '26 Q2 '26 0% 10% 20% 30% 40% 50% 60% 70% 80% Users interact through AI 41.7% Users int",
+        "5 Q4 '25 Q1 '26 Q2 '26 0% 10% 20% 30% 40% 50% 60% 70% 80% Users interact through AI 41.7% Users interac",
+        "'25 Q1 '26 Q2 '26 0% 10% 20% 30% 40% 50% 60% 70% 80% Users interact through AI 41.7% Users interact th",
+        "30% 40% 50% 60% 70% 80% Users interact through AI 41.7% Users interact through AI Weekly AI interactions",
+        "ng. How we led with data to increase conversions 27% Cliff Kim VP of Data and Analytics How we improve",
+        "Data and Analytics How we improved onboarding for 40% higher activation Madison Lukaczyk Senior Manager",
+        "of Business Intelligence How we grew subscribers 40% with personalized content David Gao Principal Pro"
+      ],
+      "description": "From analytics to feedback to code, Amplitude brings AI into every step of building self-improving products. Start free with 2M events per month.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Twemoji Country Flags",
+            "body": "Twemoji Country Flags",
+            "distinct": [
+              "IBM Plex Sans",
+              "Twemoji Country Flags"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#f5f7fa",
+            "#0a0f29"
+          ],
+          "accents": [
+            "#0a0f29",
+            "#1a1f23"
+          ],
+          "textColor": "#50565b",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 40,
+          "images": 88,
+          "videos": 3,
+          "svgs": 59,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7639,
+          "domNodes": 1825,
+          "domContentLoadedMs": 483,
+          "loadMs": 1555
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 150
+        }
+      },
+      "mobileScreenshot": "shots/amplitude/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Amplitude Pricing",
+      "url": "https://amplitude.com/pricing?siteLocation=nav",
+      "screenshot": "shots/amplitude/step-2.webp",
+      "textFile": "data/captures/amplitude/page-2.txt",
+      "elapsedMs": 13869,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Build better products with a system that actually learns.",
+        "h2: Compare all plan features",
+        "h3: Frequently asked questions"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Get started",
+        "Startups",
+        "Explore Hub",
+        "Sign Up",
+        "Start for free",
+        "Talk to sales",
+        "Does Amplitude have a free plan?",
+        "startups page",
+        "startup offer",
+        "Does Amplitude offer a free trial?",
+        "Free Chart Maker",
+        "Contact Us"
+      ],
+      "prices": [
+        "d product-market fit with room to grow Starts at $0 First 2M Events/month free. Get started Credit",
+        "age startup looking to grow? Startups with under $10M in funding and fewer than 20 employees receive o",
+        "nel PostHog 1.5M 2M 3M 5M 10M 12.5M 15M 17.5M 20M $0K $6K $12K $18K $24K $30K The lowest-cost way to s",
+        "PostHog 1.5M 2M 3M 5M 10M 12.5M 15M 17.5M 20M $0K $6K $12K $18K $24K $30K The lowest-cost way to scale",
+        "Hog 1.5M 2M 3M 5M 10M 12.5M 15M 17.5M 20M $0K $6K $12K $18K $24K $30K The lowest-cost way to scale prod",
+        ".5M 2M 3M 5M 10M 12.5M 15M 17.5M 20M $0K $6K $12K $18K $24K $30K The lowest-cost way to scale product a",
+        "M 3M 5M 10M 12.5M 15M 17.5M 20M $0K $6K $12K $18K $24K $30K The lowest-cost way to scale product analyt",
+        "5M 10M 12.5M 15M 17.5M 20M $0K $6K $12K $18K $24K $30K The lowest-cost way to scale product analytics",
+        "ags, with no credit card required. Plus starts at $0, with the first 2 million events each month free;",
+        "and 2-year analytics data access. Plus starts at $0, requires a credit card, and supports up to 70 mil",
+        "artups with fewer than 20 employees and less than $10 million raised can receive one year of the Growth"
+      ],
+      "description": "Find the plan that's right for you to start growing your business and building better products and experiences with Amplitude's digital analytics platform.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Twemoji Country Flags",
+            "body": "Twemoji Country Flags",
+            "distinct": [
+              "IBM Plex Sans",
+              "Twemoji Country Flags"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#f2f4f8",
+            "#1a1f23"
+          ],
+          "accents": [
+            "#1a1f23"
+          ],
+          "textColor": "#50565b",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 40,
+          "images": 49,
+          "videos": 0,
+          "svgs": 319,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11212,
+          "domNodes": 4864,
+          "domContentLoadedMs": 428,
+          "loadMs": 903
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [
+            "Free",
+            "Included"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No Credit Card required.",
+            "Does Amplitude offer discounts for startups?",
+            "Does Amplitude offer a free trial?"
+          ],
+          "links": 146
+        }
+      },
+      "mobileScreenshot": "shots/amplitude/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Self-Improving Products | Amplitude",
+      "url": "https://amplitude.com/self-improving-products?siteLocation=nav",
+      "screenshot": "shots/amplitude/step-3.webp",
+      "textFile": "data/captures/amplitude/page-3.txt",
+      "elapsedMs": 22535,
+      "clicks": 0,
+      "via": "nav: Platform",
+      "headings": [
+        "h1: Build self-improving products",
+        "h2: What’s a self-improving product...?",
+        "h2: Three ways to run the loop",
+        "h2: Your data feeds the loop",
+        "h2: Run the loop from your favorite surfaces",
+        "h2: See more surfaces",
+        "h2: You choose your role in the loop",
+        "h2: Wave is the future of self-improving products",
+        "h2: We run the loops ourselves, too",
+        "h2: Frequently asked questions"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Get started",
+        "Startups",
+        "Explore Hub",
+        "Sign Up",
+        "Start for free",
+        "Sign up for free",
+        "What does it cost, and how do I start?",
+        "Free Chart Maker",
+        "Contact Us"
+      ],
+      "prices": [
+        "irst-run flow, ready for your review. Projected +18% setup completion. Up next... CSV export, reques",
+        "completion. Up next... CSV export, requested by 41% of active accounts. Review Flow Open CSV export",
+        "t fixes to bigger product bets. Agent homepage +160% card-driven sends Before 5 days After 15 minu",
+        "Before 5 days After 15 minutes Onboarding +3% onboarding completion Before ~6% completion Af",
+        "Onboarding +3% onboarding completion Before ~6% completion After ~9% completion Blog +45 sign",
+        "rding completion Before ~6% completion After ~9% completion Blog +45 signups per week Before A",
+        "og +45 signups per week Before After Search +6% searches that surface results Before Searches t",
+        "results Before Searches that surface results: ~92% After Searches that surface results: ~97-98% F",
+        ": ~92% After Searches that surface results: ~97-98% Frequently asked questions What is a self-improv"
+      ],
+      "description": "A self-improving product gets better on its own. Amplitude reads your data, finds what’s worth building, opens the PRs, and measures the result. Run your self-improving product loop with Amplitude.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Twemoji Country Flags",
+            "body": "Twemoji Country Flags",
+            "distinct": [
+              "IBM Plex Sans",
+              "Twemoji Country Flags",
+              "cascadiaCode"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "22px",
+          "backgrounds": [
+            "#f2f4f8",
+            "#000000",
+            "#0052f2",
+            "#ffffff"
+          ],
+          "accents": [
+            "#0052f2",
+            "#1a1f23"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 40,
+          "images": 89,
+          "videos": 0,
+          "svgs": 70,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10417,
+          "domNodes": 3457,
+          "domContentLoadedMs": 431,
+          "loadMs": 1220
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 136
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Amplitude Documentation",
+      "url": "https://amplitude.com/docs?siteLocation=nav",
+      "screenshot": "shots/amplitude/step-4.webp",
+      "textFile": "data/captures/amplitude/page-4.txt",
+      "elapsedMs": 27996,
+      "clicks": 0,
+      "via": "nav: Developer Hub",
+      "headings": [
+        "h1: Send your first event in under five minutes.",
+        "h2: Explore by product area",
+        "h3: AI-powered insights and predictions",
+        "h3: Find and prioritize product improvements",
+        "h3: Govern your event taxonomy",
+        "h3: Understand product behavior",
+        "h3: Watch real user sessions",
+        "h3: Analyze engagement within page regions",
+        "h3: Visualize where users click and scroll",
+        "h3: Test and optimize web experiences",
+        "h3: Run feature flags + A/B tests",
+        "h3: In-product AI support that takes action",
+        "h3: Engage users in-product",
+        "h2: Pick a guide tailored to your role",
+        "h3: Instrument, ship, and debug",
+        "h3: Answer product questions, fast",
+        "h3: Drive campaigns from real behavior",
+        "h3: Govern, validate, and export",
+        "h2: Learn one skill at a time",
+        "h2: Client + server libraries"
+      ],
+      "ctas": [
+        "Get Started",
+        "Get started",
+        "Get started with Data",
+        "Quick start",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "Official documentation for Amplitude analytics, SDKs, and APIs",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Roboto Mono"
+            ]
+          },
+          "h1Px": 44,
+          "bodyPx": 13,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#f7f8fa",
+            "#ebebfa"
+          ],
+          "accents": [
+            "#1e61f0"
+          ],
+          "textColor": "#171717",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 36,
+          "images": 1,
+          "videos": 0,
+          "svgs": 102,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4393,
+          "domNodes": 921,
+          "domContentLoadedMs": 599,
+          "loadMs": 843
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 157
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Amplitude Agent Analytics",
+      "url": "https://amplitude.com/agent-analytics?siteLocation=nav",
+      "screenshot": "shots/amplitude/step-5.webp",
+      "textFile": "data/captures/amplitude/page-5.txt",
+      "elapsedMs": 34084,
+      "clicks": 0,
+      "via": "nav: Agent Analytics",
+      "headings": [
+        "h1: What’s the real impact of your AI agent?",
+        "h3: Sessions",
+        "h2: Building AI features creates new blind spots",
+        "h2: Go beyond observability",
+        "h2: Trace turns automatically become Amplitude events",
+        "h2: The questions you can finally answer",
+        "h2: The Agent Analytics maturity model",
+        "h2: Inside Agent Analytics",
+        "h3: Evaluators",
+        "h3: Monitor",
+        "h2: Customer Stories",
+        "h2: Instrument any LLM provider",
+        "h2: Content-optional analytics",
+        "h2: Stop shipping on vibes",
+        "h3: Frequently asked questions",
+        "h2: A new era of analytics",
+        "h3: Overview",
+        "h3: Evaluators",
+        "h3: Datasets",
+        "h3: Sessions"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Get started",
+        "Startups",
+        "Explore Hub",
+        "Sign Up",
+        "Watch Demo",
+        "Get Started",
+        "Get started today.",
+        "Cashbook",
+        "Free Chart Maker",
+        "Contact Us"
+      ],
+      "prices": [
+        "ncy Retention 4h ago Why did session length drop ~18% for free users after the Tuesday deploy? 6 65bede",
+        "s Add to dataset 1 of 12 I need a 3-row SUV under $45k with top safety ratings. What should I look at?",
+        "safety bar: Best match: 2024 Kia Telluride EX — $43,190, IIHS Top Safety Pick+ Runner-up: 2024 Honda Pilot",
+        "p Safety Pick+ Runner-up: 2024 Honda Pilot EX-L — $44,700, seats 8 Watch out: the Highlander XLE clears $46,",
+        "700, seats 8 Watch out: the Highlander XLE clears $46,800 once you add all-wheel drive Two Tellurides are",
+        "Kia. Want me to book a test drive this weekend? $0.42 · 3:22:48 PM Yes — book the Telluride test drive",
+        ":23 PM Info Evaluators Traces SUMMARY Matched a $45k 3-row SUV request to three models and booked a S",
+        "turday test drive for the Telluride. USAGE Cost $0.2390 Tokens 413.4k Latency 31.9s Last run 5m ago CONF",
+        "istant ··· Today Find me hotels in Montreal under $300 a night for my June trip. Done. Here are 3 stays",
+        "treal that fit your budget. Every option is under $300/night. All under $300 Hôtel Saint-Laurent Vieux-Montréa",
+        "dget. Every option is under $300/night. All under $300 Hôtel Saint-Laurent Vieux-Montréal 4.6 · 1,204 r",
+        "Saint-Laurent Vieux-Montréal 4.6 · 1,204 reviews $189 / night Maison Plateau Le Plateau-Mont-Royal 4.7 · 876 r",
+        "Plateau Le Plateau-Mont-Royal 4.7 · 876 reviews $245 / night Auberge Mont-Royal Mile End 4.5 · 1,530 reviews",
+        "Auberge Mont-Royal Mile End 4.5 · 1,530 reviews $279 / night Message Mira… On budget 9:41 Trips Mira Travel as",
+        "istant ··· Today Find me hotels in Montreal under $300 a night for my June trip. Here are the top-rated",
+        "k! Le Ritz Boutique Downtown 4.8 · 2,011 reviews $385 / night Grand Hôtel Place-des-Arts Quartier des Spectacle",
+        "Arts Quartier des Spectacles 4.7 · 1,442 reviews $420 / night These are all over $300. I need under $300. Got i",
+        "· 1,442 reviews $420 / night These are all over $300. I need under $300. Got it! Here’s another great",
+        "420 / night These are all over $300. I need under $300. Got it! Here’s another great Montreal option you",
+        "r great Montreal option you might like. Over your $300 budget Message Mira… Over budget Building AI feat",
+        "[Agent]25.0s elapsed Session Ended [Session]cost $0.24 · 33.5s Trace turns automatically become Amplitud",
+        "23 PM Info Evaluators Traces Turn 1 412.3k / 1.1k $0.24 33.5s System prompt 412.3k / 1.1k ~$0.24 33.5s Us",
+        "k / 1.1k $0.24 33.5s System prompt 412.3k / 1.1k ~$0.24 33.5s User prompt Tool calls 3 1 error 31.2s sear",
+        "ent_type str \"tool\" llm_completion 412.3k / 1.1k ~$0.24 33.5s session_end Turn 2 38.1k / 0.4k $0.05 6.2s",
+        "1.1k ~$0.24 33.5s session_end Turn 2 38.1k / 0.4k $0.05 6.2s Evaluators Evaluators BETA Give Feedback New"
+      ],
+      "description": "Agent Analytics turns agent traces and evals into product events, so you can tie agent quality to conversion, retention, and revenue.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Twemoji Country Flags",
+            "body": "Twemoji Country Flags",
+            "distinct": [
+              "IBM Plex Sans",
+              "Twemoji Country Flags",
+              "Inter"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 18,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#000000",
+            "#ffffff",
+            "#f7f7f8",
+            "#1e275a"
+          ],
+          "accents": [
+            "#1a1f23",
+            "#0052f2"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 40,
+          "images": 37,
+          "videos": 1,
+          "svgs": 319,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12715,
+          "domNodes": 4949,
+          "domContentLoadedMs": 413,
+          "loadMs": 765
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 10,
+          "badges": [
+            "BETA",
+            "Beta"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 156
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Platform",
+      "href": "https://amplitude.com/self-improving-products?siteLocation=nav",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Wave",
+      "href": "https://amplitude.com/wave?siteLocation=nav",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Agents",
+      "href": "https://amplitude.com/ai-agents?siteLocation=nav",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Headless Amplitude",
+      "href": "https://amplitude.com/headless",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Agent Analytics",
+      "href": "https://amplitude.com/agent-analytics?siteLocation=nav",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Amplitude MCP",
+      "href": "https://amplitude.com/mcp-server?siteLocation=nav",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Feedback",
+      "href": "https://amplitude.com/ai-feedback?siteLocation=nav",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Early Access Program",
+      "href": "https://amplitude.com/early-access-program?siteLocation=nav",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Product Analytics",
+      "href": "https://amplitude.com/amplitude-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Marketing Analytics",
+      "href": "https://amplitude.com/web-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Session Replay",
+      "href": "https://amplitude.com/session-replay?siteLocation=nav",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Heatmaps",
+      "href": "https://amplitude.com/heatmaps",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Guides and Surveys",
+      "href": "https://amplitude.com/guides-and-surveys",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Feature Experimentation",
+      "href": "https://amplitude.com/amplitude-experiment",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Web Experimentation",
+      "href": "https://amplitude.com/web-experimentation",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Feature Management",
+      "href": "https://amplitude.com/feature-management",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Activation",
+      "href": "https://amplitude.com/activation",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Data Governance",
+      "href": "https://amplitude.com/data-governance",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://amplitude.com/integrations",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Solutions",
+      "href": "https://amplitude.com/solutions",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Financial Services",
+      "href": "https://amplitude.com/industry/financial-services",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "B2B",
+      "href": "https://amplitude.com/industry/b2b-saas",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Media",
+      "href": "https://amplitude.com/industry/media",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Healthcare",
+      "href": "https://amplitude.com/industry/healthcare",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Ecommerce",
+      "href": "https://amplitude.com/industry/ecommerce",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Acquisition",
+      "href": "https://amplitude.com/solutions/user-acquisition",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Retention",
+      "href": "https://amplitude.com/solutions/retention",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Monetization",
+      "href": "https://amplitude.com/solutions/monetization",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Product",
+      "href": "https://amplitude.com/solutions/product",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Data",
+      "href": "https://amplitude.com/solutions/data",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Engineering",
+      "href": "https://amplitude.com/solutions/engineering",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketing",
+      "href": "https://amplitude.com/solutions/marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Startups",
+      "href": "https://amplitude.com/startups",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Enterprise",
+      "href": "https://amplitude.com/enterprise",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Resources",
+      "href": "https://amplitude.com/resources",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "https://amplitude.com/blog?siteLocation=nav",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Compare",
+      "href": "https://amplitude.com/compare",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Explore Hub",
+      "href": "https://amplitude.com/explore",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Community",
+      "href": "https://amplitude.com/community",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Events",
+      "href": "https://amplitude.com/events",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Customers",
+      "href": "https://amplitude.com/customers?siteLocation=nav",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Partners",
+      "href": "https://amplitude.com/partner-program?siteLocation=nav",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Customer Help Center",
+      "href": "https://gethelp.amplitude.com/hc/en-us?siteLocation=nav",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Developer Hub",
+      "href": "https://www.docs.developers.amplitude.com/?siteLocation=nav",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Product Updates",
+      "href": "https://amplitude.com/releases?siteLocation=nav",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Academy & Training",
+      "href": "https://academy.amplitude.com/?siteLocation=nav",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Customer Success",
+      "href": "https://amplitude.com/services",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Benchmarks",
+      "href": "https://amplitude.com/benchmarks/product-performance",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Prompt Library",
+      "href": "https://amplitude.com/prompt-library?siteLocation=nav",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Templates",
+      "href": "https://amplitude.com/templates",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Tracking Guides",
+      "href": "https://amplitude.com/track",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Maturity Model",
+      "href": "https://amplitude.com/digital-maturity-model",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Event Taxonomy Generator",
+      "href": "https://amplitude.com/taxonomy-generator?siteLocation=nav",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://amplitude.com/pricing?siteLocation=nav",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Contact sales",
+      "href": "https://amplitude.com/sales-contact?siteLocation=nav",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Get started",
+      "href": "https://app.amplitude.com/signup?siteLocation=nav&deviceId=967593cf-1f47-4756-aa7f-387ad6cc606d",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Sign Up",
+      "href": "https://amplitude.com/get-started",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Turn customer behavior into your next big win.→",
+      "href": "https://amplitude.com/wave?siteLocation=hero_eyebrow",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Start for free",
+      "href": "https://app.amplitude.com/signup?siteLocation=hero&deviceId=967593cf-1f47-4756-aa7f-387ad6cc606d",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Talk to sales",
+      "href": "https://amplitude.com/sales-contact?siteLocation=hero",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Wave",
+      "href": "https://amplitude.com/wave?siteLocation=footer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Agents",
+      "href": "https://amplitude.com/ai?siteLocation=footer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Agent Analytics",
+      "href": "https://amplitude.com/agent-analytics?siteLocation=footer",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Feedback",
+      "href": "https://amplitude.com/ai-feedback?siteLocation=footer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Amplitude MCP",
+      "href": "https://amplitude.com/mcp-server?siteLocation=footer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Session Replay",
+      "href": "https://amplitude.com/session-replay",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Adobe",
+      "href": "https://amplitude.com/compare/adobe-analytics?siteLocation=footer",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Google Analytics",
+      "href": "https://amplitude.com/compare/google-analytics?siteLocation=footer",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Contentsquare",
+      "href": "https://amplitude.com/compare/contentsquare",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Fullstory",
+      "href": "https://amplitude.com/compare/fullstory?siteLocation=footer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Heap",
+      "href": "https://amplitude.com/compare/heap?siteLocation=footer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "LaunchDarkly",
+      "href": "https://amplitude.com/compare/launchdarkly",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Mixpanel",
+      "href": "https://amplitude.com/compare/mixpanel?siteLocation=footer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Optimizely",
+      "href": "https://amplitude.com/compare/optimizely",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Pendo",
+      "href": "https://amplitude.com/compare/pendo",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "PostHog",
+      "href": "https://amplitude.com/compare/posthog",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://amplitude.com/blog?siteLocation=footer",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Agent Prompt Library",
+      "href": "https://amplitude.com/prompt-library?siteLocation=footer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Product Updates",
+      "href": "https://amplitude.com/releases?siteLocation=footer",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Early Access Program",
+      "href": "https://amplitude.com/early-access-program?siteLocation=footer",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "bat.bing.com",
+      "connect.facebook.net",
+      "tags.clickagy.com",
+      "www.googletagmanager.com",
+      "j.6sc.co",
+      "www.google-analytics.com",
+      "bzrcdn.openai.com",
+      "ddzuuyx7zj81k.cloudfront.net",
+      "static.ads-twitter.com",
+      "snap.licdn.com",
+      "www.redditstatic.com",
+      "cdn-app.pathfactory.com",
+      "munchkin.marketo.net",
+      "amplitude.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "nginx/1.30.7",
+    "poweredBy": "Next.js"
+  },
+  "sources": [
+    "https://amplitude.com"
+  ]
+}

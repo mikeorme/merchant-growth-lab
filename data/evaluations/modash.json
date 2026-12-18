@@ -1,0 +1,219 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Modash is a Shopify-first influencer marketing platform with a large creator dataset, also sold as an API.",
+        "keyPoints": [
+          "Home headline: Manage and Grow Your Influencer Program.",
+          "Sold as one platform for gifting, affiliates and paid partnerships; 2,800+ in-house teams.",
+          "Data coverage page: 380M+ profiles across Instagram, TikTok and YouTube."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three published tiers with a 14-day trial and no credit card; yearly billing is the shown default.",
+        "keyPoints": [
+          "Essentials $199 / month billed yearly at $2,388 (Save 33%).",
+          "Performance $499 / month billed yearly at $5,988 (Save 17%), marked Most popular.",
+          "Enterprise starts at $1,225 / month billed yearly.",
+          "Payments and affiliates sit in the upper tiers."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Billed yearly"
+          ],
+          "rows": [
+            [
+              "Essentials",
+              "$199 / month",
+              "$2,388"
+            ],
+            [
+              "Performance",
+              "$499 / month",
+              "$5,988"
+            ],
+            [
+              "Enterprise",
+              "from $1,225 / month",
+              "Custom"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home lists Manage, Discover and Email, with gifting, affiliates and paid partnerships.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Free email finder tool shows real output logged out.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "Three tiers with monthly, yearly and savings shown, plus enterprise starting price.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Discover, Manage, Email, Track, Pay, Gift plus an API line.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public API docs with Discovery and Raw APIs and an AI Search endpoint.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "friction": {
+      "score": 5,
+      "evidence": "Signup is Continue with Google or a work email.",
+      "step": 6
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Dataset counts are specific; origin unsourced.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Try for free is paired with Request a demo.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Seats, opened profiles, emails and tracked creators are all itemised per tier.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 5,
+      "evidence": "Self-serve tiers, a most-popular tier, a free tool that gives 5 email searches and an enterprise lane.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A clean self-serve ladder with a free utility (email finder) as the top-of-funnel hook.",
+    "pros": [
+      "Prices and limits are published per tier.",
+      "The email finder shows real value before signup.",
+      "Signup is one field or a Google click."
+    ],
+    "cons": [
+      "Upper-tier features such as payments and affiliates are reserved for higher tiers."
+    ],
+    "howItSells": "Try-for-free with a no-card trial, a free tool for proof, and tiered limits.",
+    "copy": [
+      "Offer a free micro-tool that demonstrates the core data.",
+      "Itemise limits in each tier."
+    ],
+    "avoid": [
+      "Hiding enterprise cost entirely; Modash shows a starting price."
+    ],
+    "tactics": [
+      "reciprocity",
+      "risk_reversal",
+      "anchoring"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What the trial includes.",
+      "Post-signup activation."
+    ],
+    "hypothesis": {
+      "statement": "Raising the free email-search limit from 5 increases trial starts.",
+      "metric": "Trial start rate",
+      "guardrail": "Cost per lead",
+      "decisionRule": "Ship if trial starts rise enough to offset data cost."
+    }
+  },
+  "claims": [
+    {
+      "text": "You can search for 5 emails without starting a free trial.",
+      "verdict": "proven",
+      "step": 5,
+      "evidenceStep": 5
+    },
+    {
+      "text": "Shopify-first influencer marketing platform",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Largest Creator",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ],
+  "signupPath": "\"Try for free\" opens a LOG IN OR SIGN UP page with Continue with Google and a work email box, plus a terms line. Nothing was entered, so what comes after was not seen."
+}

@@ -1,0 +1,523 @@
+{
+  "id": "lucky-orange",
+  "name": "Lucky Orange",
+  "category": "analytics-attribution",
+  "url": "https://www.luckyorange.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-17",
+  "rubricVersion": "1.1.0",
+  "status": "captured",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "email-capture",
+    "url": "https://app.luckyorange.com/create-account?_gl=1%2awqxfm0%2a_gcl_au%2aMTkxNDg4OTU0OS4xNzk3NDg0OTY3%2a_ga%2aMTYzNTc3MzMxMy4xNzk3NDg0OTY3%2a_ga_DDH9DZ2BGF%2aczE3OTc0ODQ5NjckbzEkZzEkdDE3OTc0ODQ5OTAkajM3JGwwJGg4Njg0NzE4MDE.",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "email",
+        "label": "Email"
+      }
+    ],
+    "alternatives": [],
+    "submit": [
+      "Get Started Today"
+    ],
+    "consent": [],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Lucky Orange Heatmaps, Recordings, Surveys",
+      "url": "https://www.luckyorange.com/",
+      "screenshot": "shots/lucky-orange/step-1.webp",
+      "textFile": "data/captures/lucky-orange/page-1.txt",
+      "elapsedMs": 5719,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: You don't need more website data. You need answers.",
+        "h2: Trusted by over 500,000 websites worldwide",
+        "h2: Start by asking Discovery AI what's going on.",
+        "h2: Use heatmaps to put a visual on what Discovery flagged.",
+        "h2: Watch session recordings to see the visitor behind the pattern.",
+        "h2: Confirm your hypothesis with live visitors.",
+        "h2: Works with the tools you already use.",
+        "h2: Your visitors are telling you something. Are you listening?",
+        "h2: Frequently Asked Questions"
+      ],
+      "ctas": [
+        "Book a Demo",
+        "Start My Free Trial",
+        "Explore Discovery AI",
+        "Explore Communication Tools",
+        "Start My Free 7-Day Trial"
+      ],
+      "prices": [],
+      "description": "Lucky Orange gives you heatmaps, session recordings, funnels, surveys, and Discovery AI — connected tools that show you where visitors drop off and what to fix first.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Avenir Next Demi Bold",
+            "body": "Inter",
+            "distinct": [
+              "sans-serif",
+              "Inter",
+              "Avenir Next Demi Bold",
+              "Avenir Next Regular",
+              "Avenir Next Medium"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 15,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#faf9f6",
+            "#ffffff",
+            "#320132",
+            "#f0f0ef"
+          ],
+          "accents": [],
+          "textColor": "#320132",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 44,
+          "images": 50,
+          "videos": 0,
+          "svgs": 20,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7684,
+          "domNodes": 895,
+          "domContentLoadedMs": 522,
+          "loadMs": 1183
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start My Free Trial",
+            "Start My Free Trial"
+          ],
+          "links": 39
+        }
+      },
+      "mobileScreenshot": "shots/lucky-orange/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Lucky Orange Pricing — Plans from Free to Enterprise",
+      "url": "https://www.luckyorange.com/pricing",
+      "screenshot": "shots/lucky-orange/step-2.webp",
+      "textFile": "data/captures/lucky-orange/page-2.txt",
+      "elapsedMs": 11214,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Try Lucky Orange free for 7 days",
+        "h2: See it before you sign up",
+        "h2: Compare plans",
+        "h2: Frequently Asked Questions",
+        "h2: Trusted by over 500,000 websites worldwide"
+      ],
+      "ctas": [
+        "Book a Demo",
+        "Start My Free Trial",
+        "Get Started",
+        "Get started"
+      ],
+      "prices": [
+        "can add extra storage, websites and more. Build $39 /mo Get started Expand $249 /mo Get started",
+        "and more. Build $39 /mo Get started Expand $249 /mo Get started Scale $1,049 /mo Get Starte",
+        "t started Expand $249 /mo Get started Scale $1,049 /mo Get Started FEATURE Monthly Sessions Trac",
+        "mited Unlimited Unlimited Additional Websites $5/site $5/site $5/site Frequently Asked Questions Wh",
+        "limited Unlimited Additional Websites $5/site $5/site $5/site Frequently Asked Questions What is inc",
+        "Unlimited Additional Websites $5/site $5/site $5/site Frequently Asked Questions What is included in"
+      ],
+      "description": "Try every feature free for 7 days. Plans start at $32/mo — heatmaps, session recordings, funnels, surveys, and Discovery AI included.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Avenir Next Demi Bold",
+            "body": "Inter",
+            "distinct": [
+              "sans-serif",
+              "Inter",
+              "Avenir Next Demi Bold",
+              "Avenir Next Regular",
+              "Avenir Next Medium"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 15,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#faf9f6",
+            "#ffffff",
+            "#320132",
+            "#ffe2db"
+          ],
+          "accents": [],
+          "textColor": "#320132",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 44,
+          "images": 9,
+          "videos": 0,
+          "svgs": 7,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5903,
+          "domNodes": 836,
+          "domContentLoadedMs": 96,
+          "loadMs": 302
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 10,
+          "badges": [
+            "Popular",
+            "Add-On"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start My Free Trial",
+            "7-Day Free Trial",
+            "What is included in the Lucky Orange free trial?"
+          ],
+          "links": 36
+        }
+      },
+      "mobileScreenshot": "shots/lucky-orange/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Website Analytics — Traffic Data to Conversion Insight | Lucky Orange",
+      "url": "https://www.luckyorange.com/analytics",
+      "screenshot": "shots/lucky-orange/step-3.webp",
+      "textFile": "data/captures/lucky-orange/page-3.txt",
+      "elapsedMs": 17865,
+      "clicks": 0,
+      "via": "nav: Analytics",
+      "headings": [
+        "h1: See what's happening. Know where to act.",
+        "h2: See your traffic at a glance. Dig in when something moves.",
+        "h2: Land on a page. Understand it before you open anything else.",
+        "h2: See exactly where your form breaks down.",
+        "h2: Your visitors are telling you something. Are you listening?",
+        "h2: Frequently Asked Questions"
+      ],
+      "ctas": [
+        "Book a Demo",
+        "Start My Free Trial",
+        "Start My Free 7-Day Trial"
+      ],
+      "prices": [],
+      "description": "Form Analytics, Page Insights, and your Analytics Dashboard in one place. See aggregate behavioral patterns, find where the numbers point, and know which tool to open next.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Avenir Next Demi Bold",
+            "body": "Inter",
+            "distinct": [
+              "sans-serif",
+              "Inter",
+              "Avenir Next Demi Bold",
+              "Avenir Next Medium",
+              "Avenir Next Regular"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 15,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#faf9f6",
+            "#ffffff",
+            "#f0f0ef",
+            "#320132"
+          ],
+          "accents": [],
+          "textColor": "#320132",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 44,
+          "images": 35,
+          "videos": 0,
+          "svgs": 20,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5278,
+          "domNodes": 603,
+          "domContentLoadedMs": 70,
+          "loadMs": 275
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start My Free Trial",
+            "Start My Free Trial"
+          ],
+          "links": 33
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Lucky Orange Integrations | Shopify, HubSpot, GA4",
+      "url": "https://www.luckyorange.com/integrations",
+      "screenshot": "shots/lucky-orange/step-4.webp",
+      "textFile": "data/captures/lucky-orange/page-4.txt",
+      "elapsedMs": 22227,
+      "clicks": 0,
+      "via": "nav: Integrations",
+      "headings": [
+        "h1: Lucky Orange Works With Your Entire Stack",
+        "h2: Your visitors are telling you something. Are you listening?"
+      ],
+      "ctas": [
+        "Book a Demo",
+        "Start My Free Trial",
+        "Start My Free 7-Day Trial"
+      ],
+      "prices": [],
+      "description": "Connect Lucky Orange with your favorite tools through our seamless integrations to enhance analytics, streamline workflows, & maximize conversion insights.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Avenir Next Demi Bold",
+            "body": "Inter",
+            "distinct": [
+              "sans-serif",
+              "Inter",
+              "Avenir Next Demi Bold",
+              "Avenir Next Regular",
+              "Avenir Next Medium"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 15,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#faf9f6",
+            "#ffffff",
+            "#320132",
+            "#f0f0ef"
+          ],
+          "accents": [],
+          "textColor": "#320132",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 44,
+          "images": 19,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3099,
+          "domNodes": 584,
+          "domContentLoadedMs": 61,
+          "loadMs": 304
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start My Free Trial"
+          ],
+          "links": 47
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "signup",
+      "title": "Create Account - Lucky Orange",
+      "url": "https://app.luckyorange.com/create-account?_gl=1%2awqxfm0%2a_gcl_au%2aMTkxNDg4OTU0OS4xNzk3NDg0OTY3%2a_ga%2aMTYzNTc3MzMxMy4xNzk3NDg0OTY3%2a_ga_DDH9DZ2BGF%2aczE3OTc0ODQ5NjckbzEkZzEkdDE3OTc0ODQ5OTAkajM3JGwwJGg4Njg0NzE4MDE.",
+      "screenshot": "shots/lucky-orange/step-5.webp",
+      "textFile": "data/captures/lucky-orange/page-5.txt",
+      "elapsedMs": 3811,
+      "clicks": 1,
+      "via": "click: \"Start My Free Trial\"",
+      "headings": [
+        "h2: Start your free trial."
+      ],
+      "ctas": [
+        "Get Started Today",
+        "Get Started with Shopify"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Avenir Next",
+            "distinct": [
+              "Avenir Next"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#f8f8f7",
+            "#ffffff",
+            "#ffe2db",
+            "#f0f0ef"
+          ],
+          "accents": [],
+          "textColor": "#320132",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 44,
+          "images": 4,
+          "videos": 0,
+          "svgs": 18,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 253,
+          "domContentLoadedMs": 588,
+          "loadMs": 997
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start your free trial."
+          ],
+          "links": 2
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "email",
+            "label": "Email"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "Get Started Today"
+        ],
+        "consent": [],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Pricing",
+      "href": "https://www.luckyorange.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Start My Free Trial",
+      "href": "https://app.luckyorange.com/create-account",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Learn About Discovery AI",
+      "href": "https://www.luckyorange.com/discovery",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Session Recordings",
+      "href": "https://www.luckyorange.com/recordings",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Dynamic Heatmaps",
+      "href": "https://www.luckyorange.com/website-heatmap-tool",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Analytics",
+      "href": "https://www.luckyorange.com/analytics",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Communicate",
+      "href": "https://www.luckyorange.com/communicate",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.luckyorange.com/blog",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://www.luckyorange.com/integrations",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Recipes",
+      "href": "https://www.luckyorange.com/recipes",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://help-preview.luckyorange.com/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://www.luckyorange.com/agencies",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": "Framer ee7263c",
+    "scriptHosts": [
+      "www.redditstatic.com",
+      "connect.facebook.net",
+      "bat.bing.com",
+      "www.googletagmanager.com",
+      "tracking.g2crowd.com",
+      "googleads.g.doubleclick.net",
+      "events.framer.com",
+      "framerusercontent.com",
+      "tools.luckyorange.com",
+      "www.dwin1.com",
+      "cdn.mida.so",
+      "lantern.roeyecdn.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "Framer/4ef7f18",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.luckyorange.com"
+  ]
+}

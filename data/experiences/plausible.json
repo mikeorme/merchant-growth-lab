@@ -1,0 +1,734 @@
+{
+  "id": "plausible",
+  "name": "Plausible",
+  "category": "analytics-attribution",
+  "url": "https://plausible.io",
+  "flow": "site survey",
+  "capturedAt": "2026-12-18",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Start free trial"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Plausible Analytics | Simple, privacy-friendly Google Analytics alternative",
+      "url": "https://plausible.io/",
+      "screenshot": "shots/plausible/step-1.webp",
+      "textFile": "data/captures/plausible/page-1.txt",
+      "elapsedMs": 5324,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Easy to use and privacy-friendly Google Analytics alternative",
+        "h2: Why use Plausible Analytics?",
+        "h2: People ❤️ Plausible",
+        "h2: It's time to ditch Google Analytics",
+        "h3: Simple analytics at a glance",
+        "h3: Lightweight script that keeps your site speed fast",
+        "h3: No need for cookie banners or GDPR consent",
+        "h2: Traffic based plans that match your growth",
+        "h3: Starter",
+        "h3: Growth",
+        "h3: Business",
+        "h3: Enterprise",
+        "h3: Ready to ditch Google Analytics? Start your free trial today"
+      ],
+      "ctas": [
+        "Start free trial",
+        "View live demo",
+        "live demo",
+        "try Plausible",
+        "Contact us",
+        "Paid vs free",
+        "Contact"
+      ],
+      "prices": [
+        "bers 23k Events stored 332B Uptime (Last 90 days) 99.99% Clem Delangue Co-founder and CEO at Hugging Face",
+        "rus Shepard SEO consultant and former Moz lead My 100% favorite GA4 alternative so far is Plausible. Not",
+        "the data is near real-time. A good solution for ~70% of websites struggling with GA4. Rob Hope Product",
+        "Up to 10k monthly pageviews 10k 10k 10M+ Starter $9 /month Start free trial One site No retention limit Intu",
+        "otations AI integration (300 MCP calls/hr) Growth $14 /month Start free trial Everything in Starter Up to 3 si",
+        "oards Shared Segments Shared Annotations Business $19 /month Start free trial Everything in Growth Up to 10 si"
+      ],
+      "description": "Plausible is a lightweight and open-source Google Analytics alternative. Your website data is 100% yours and the privacy of your visitors is respected.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "system-ui",
+            "body": "system-ui",
+            "distinct": [
+              "system-ui"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 18,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f4f5f7",
+            "#f9fafb",
+            "#252f3f"
+          ],
+          "accents": [
+            "#5850ec",
+            "#252f3f"
+          ],
+          "textColor": "#161e2e",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 42,
+          "images": 10,
+          "videos": 0,
+          "svgs": 58,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6413,
+          "domNodes": 728,
+          "domContentLoadedMs": 314,
+          "loadMs": 317
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 3,
+          "badges": [],
+          "billingToggles": [
+            "Monthly",
+            "Yearly"
+          ],
+          "tables": 0,
+          "promos": [
+            "Start free trial",
+            "Start free trial",
+            "Sign up for 30-day free trial. No credit card required.",
+            "Start free trial",
+            "Start free trial",
+            "Start free trial"
+          ],
+          "links": 74
+        }
+      },
+      "mobileScreenshot": "shots/plausible/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "White label web analytics for SaaS platforms and website builders | Plausible Analytics",
+      "url": "https://plausible.io/white-label-web-analytics",
+      "screenshot": "shots/plausible/step-2.webp",
+      "textFile": "data/captures/plausible/page-2.txt",
+      "elapsedMs": 11715,
+      "clicks": 0,
+      "via": "nav: White-label analytics",
+      "headings": [
+        "h1: White label web analytics for SaaS platforms and website builders",
+        "h2: Built for products where every customer needs analytics #",
+        "h2: Operate one integration instead of an analytics product #",
+        "h2: How Prezly uses Plausible in production #",
+        "h2: How a multi-tenant integration works #",
+        "h3: Provision one site for each customer #",
+        "h3: Send each customer’s events to the matching site #",
+        "h3: Show the analytics inside your product #",
+        "h2: Embed our dashboard or build your own #",
+        "h3: Embed dashboard for the quickest path #",
+        "h3: Stats API for a custom interface #",
+        "h2: Run the integration across your customer base #",
+        "h2: Plans and pricing #",
+        "h2: Ready to integrate? #",
+        "h2: Frequently asked questions #",
+        "h3: Ready to give every customer their own analytics? Start your free trial today"
+      ],
+      "ctas": [
+        "Start free trial",
+        "View live demo",
+        "Start a 30-day free trial",
+        "Paid vs free",
+        "Contact"
+      ],
+      "prices": [
+        "an add extra sites in blocks: up to 500 sites for $50 a month. How extra sites work Ready to integrate?"
+      ],
+      "description": "Embed a white-label analytics dashboard into your website builder, hosting service, SaaS platform or marketplace. No Plausible branding, no cookies, no analytics consent banner.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "system-ui",
+            "body": "system-ui",
+            "distinct": [
+              "system-ui"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#f9fafb",
+            "#252f3f",
+            "#5850ec",
+            "#ffffff"
+          ],
+          "accents": [
+            "#5850ec"
+          ],
+          "textColor": "#161e2e",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 42,
+          "images": 4,
+          "videos": 0,
+          "svgs": 14,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7628,
+          "domNodes": 488,
+          "domContentLoadedMs": 524,
+          "loadMs": 525
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial",
+            "Start free trial",
+            "Start a 30-day free trial",
+            "Start your free trial today",
+            "Start free trial"
+          ],
+          "links": 98
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Plausible Analytics documentation | Plausible docs",
+      "url": "https://plausible.io/docs",
+      "screenshot": "shots/plausible/step-3.webp",
+      "textFile": "data/captures/plausible/page-3.txt",
+      "elapsedMs": 16648,
+      "clicks": 0,
+      "via": "nav: - Documentation",
+      "headings": [
+        "h1: Plausible Analytics documentation",
+        "h3: New to Plausible? Start here",
+        "h3: Stats dashboard",
+        "h3: Website settings",
+        "h3: Account settings",
+        "h3: Team and sharing",
+        "h3: Billing",
+        "h3: Goals and conversion tracking",
+        "h3: APIs and data access",
+        "h2: Ready to ditch Google Analytics?"
+      ],
+      "ctas": [
+        "Start free trial",
+        "Get Started",
+        "live demo",
+        "View live demo",
+        "Agencies and freelancers",
+        "How the free trial works",
+        "Contact us",
+        "Paid vs free",
+        "Contact"
+      ],
+      "prices": [],
+      "description": "Plausible Analytics documentation. No cookies, no personal data, no consent banners. Get started with setup guides, dashboard explanations and feature references.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "system-ui",
+            "body": "system-ui",
+            "distinct": [
+              "system-ui",
+              "Arial"
+            ]
+          },
+          "h1Px": 43,
+          "bodyPx": 13,
+          "bodyLineHeight": "25.08px",
+          "backgrounds": [
+            "#1f2937",
+            "#f9fafb",
+            "#ffffff",
+            "#e0e7ff"
+          ],
+          "accents": [
+            "#615fff",
+            "#4f46e5"
+          ],
+          "textColor": "#1c1e21",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 39,
+          "images": 2,
+          "videos": 0,
+          "svgs": 8,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3638,
+          "domNodes": 754,
+          "domContentLoadedMs": 399,
+          "loadMs": 584
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial",
+            "Setting up Plausible for the first time? Start a free trial, then follow the guides below",
+            "Start free trial",
+            "How the free trial works",
+            "Start your free trial today",
+            "Start free trial"
+          ],
+          "links": 153
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "Enterprise web analytics without the compliance headaches | Plausible Analytics",
+      "url": "https://plausible.io/enterprise-web-analytics",
+      "screenshot": "shots/plausible/step-4.webp",
+      "textFile": "data/captures/plausible/page-4.txt",
+      "elapsedMs": 22724,
+      "clicks": 0,
+      "via": "nav: Enterprise",
+      "headings": [
+        "h1: Enterprise web analytics without the compliance headaches",
+        "h2: The consent blind spot: see the traffic GA4 can’t show you #",
+        "h2: Built for large teams and high-traffic sites #",
+        "h2: Easy compliance #",
+        "h2: Reliable security #",
+        "h2: Privacy-first analytics by default #",
+        "h2: Enterprise-only features for advanced needs #",
+        "h3: Single Sign-On (SSO) for centralized access control #",
+        "h3: Managed proxy for more complete data #",
+        "h3: Scheduled raw event data exports for deeper analysis #",
+        "h3: Sites API #",
+        "h3: Other Enterprise features #",
+        "h2: Business plan features included #",
+        "h2: Self-hosting #",
+        "h2: Talk to us about an Enterprise plan #",
+        "h3: Ready to simplify your analytics stack? Start your free trial today"
+      ],
+      "ctas": [
+        "Start free trial",
+        "View live demo",
+        "Talk to us about an Enterprise plan",
+        "Start a free trial",
+        "live demo",
+        "Paid vs free",
+        "Contact"
+      ],
+      "prices": [
+        "erprise scale this is not a rounding error. If 30-40% of visitors decline consent, a large share of you",
+        "with around 115,000 users, GA4 failed to capture 55.6% of traffic compared with Plausible when consent b"
+      ],
+      "description": "See the traffic GA4 loses to cookie consent and ad blockers. Plausible is used by Stripe, Mozilla, Hugging Face, MongoDB, Harvard and 600+ other enterprise accounts. No cookies, no consent banners, EU hosting, DPA included.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "system-ui",
+            "body": "system-ui",
+            "distinct": [
+              "system-ui"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#f9fafb",
+            "#252f3f",
+            "#5850ec",
+            "#ffffff"
+          ],
+          "accents": [
+            "#5850ec"
+          ],
+          "textColor": "#161e2e",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 42,
+          "images": 4,
+          "videos": 0,
+          "svgs": 14,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9843,
+          "domNodes": 530,
+          "domContentLoadedMs": 225,
+          "loadMs": 618
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start free trial",
+            "Start free trial",
+            "Start a free trial",
+            "Start your free trial today",
+            "Start free trial"
+          ],
+          "links": 118
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Ecommerce",
+      "href": "https://plausible.io/for-ecommerce",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "SaaS",
+      "href": "https://plausible.io/for-saas",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Agencies",
+      "href": "https://plausible.io/for-freelancers-agencies",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Creators & publishers",
+      "href": "https://plausible.io/for-bloggers-creators",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Public sector",
+      "href": "https://plausible.io/for-public-sector",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "White-label analytics",
+      "href": "https://plausible.io/white-label-web-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Enterprise",
+      "href": "https://plausible.io/enterprise-web-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "vs Google Analytics",
+      "href": "https://plausible.io/vs-google-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Migrate from GA4",
+      "href": "https://plausible.io/migrate-from-google-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "vs Matomo",
+      "href": "https://plausible.io/vs-matomo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "vs Cloudflare Analytics",
+      "href": "https://plausible.io/vs-cloudflare-web-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Start free trial",
+      "href": "https://plausible.io/register",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "My dashboard",
+      "href": "https://plausible.io/sites",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "- Simple analytics dashboard",
+      "href": "https://plausible.io/simple-web-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "- Lightweight script",
+      "href": "https://plausible.io/lightweight-web-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "- Open source",
+      "href": "https://plausible.io/open-source-website-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "- EU-hosted",
+      "href": "https://plausible.io/eu-hosted-web-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "- Documentation",
+      "href": "https://plausible.io/docs",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "- Blog",
+      "href": "https://plausible.io/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "- Tools",
+      "href": "https://plausible.io/tools",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "- Status",
+      "href": "https://plausible.io/status",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "- Product updates",
+      "href": "https://plausible.io/changelog",
+      "area": "header",
+      "kind": "product"
+    }
+  ],
+  "stack": {
+    "generator": "Jekyll v3.9.2",
+    "scriptHosts": [
+      "plausible.io"
+    ],
+    "signals": [],
+    "server": "BunnyCDN-DEN1-919",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://plausible.io"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Plausible sells itself as the simple, EU-hosted, cookie-free alternative to Google Analytics. The pitch is that most site owners do not need what GA4 offers.",
+        "keyPoints": [
+          "Home headline: easy to use and privacy-friendly Google Analytics alternative; no cookies, no consent banners.",
+          "Separate pages for white-label (SaaS and website builders) and enterprise (SSO, managed proxy, raw data exports).",
+          "The Ecommerce solution sits in the nav beside SaaS, Agencies, Creators & publishers and Public sector."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Traffic-based plans from $9 a month, with a free trial that needs no credit card. White-label adds extra sites in blocks.",
+        "keyPoints": [
+          "Starter $9 /month for one site; Growth $14 /month for up to 3 sites; Business $19 /month for up to 10 sites.",
+          "Plans scale with monthly pageviews, with a monthly or yearly toggle.",
+          "White-label: extra sites in blocks, up to 500 sites for $50 a month.",
+          "Home page offers a trial with no credit card required."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup page was captured in the lite survey. The home and docs pages send visitors to a free trial; the home page says no credit card is required. What the account form asks for was not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job (replace GA4, no consent banners) and splits solutions by segment.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Live demo link, public docs and public product pages are all readable logged out.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three plan prices are published on the home page; white-label extra-site price is stated; enterprise is not priced.",
+      "step": 1
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Docs cover install guides, a Stats API and white-label embedding; no API reference was opened.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 5,
+      "evidence": "One sentence says what it is and what it replaces.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Named logos and a 55.6% GA4 gap claim on the enterprise page; the data behind it was not shown.",
+      "step": 4
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "No countdowns; privacy claims are the lever, and the trial says no credit card.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Start free trial is primary and View live demo is the soft alternative on every page.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Three self-serve tiers, a white-label lane and an enterprise lane form a clear ladder.",
+      "step": 1
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A narrow, well-argued positioning: do less than Google Analytics on purpose, and make the price and the trial easy to read. The white-label page shows the company selling to platforms, not just site owners.",
+    "pros": [
+      "Three prices are on the home page, so a small business can self-qualify.",
+      "The trial asks for no credit card.",
+      "The enterprise page quantifies the cost of the incumbent (consent loss) instead of only listing features."
+    ],
+    "cons": [
+      "The 55.6% GA4 gap is one customer case, not a general rate.",
+      "Ecommerce is a nav item, but the surveyed pages show no store-specific analytics such as revenue or product reports."
+    ],
+    "howItSells": "Sells against Google Analytics: simplicity, privacy and EU hosting. Social proof from named organisations, then a cheap, no-card trial.",
+    "copy": [
+      "Name the incumbent and the specific burden you remove.",
+      "Publish plan prices on the home page.",
+      "Open a platform lane (white-label, per-customer provisioning) beside the self-serve plans."
+    ],
+    "avoid": [
+      "Presenting one customer case as a general traffic gap."
+    ],
+    "tactics": [
+      "authority",
+      "risk_reversal",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What the trial converts at.",
+      "Whether ecommerce goals and revenue tracking work without extra setup.",
+      "Signup flow; not captured."
+    ],
+    "hypothesis": {
+      "statement": "Showing the price of the plan that fits a visitor's traffic on the home page raises trial starts from price-sensitive visitors.",
+      "metric": "Trial start rate",
+      "guardrail": "Trial-to-paid rate",
+      "decisionRule": "Ship if trial starts rise without a drop in paid conversion over four weeks."
+    }
+  },
+  "claims": [
+    {
+      "text": "No cookies, just insights.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 1
+    },
+    {
+      "text": "Plausible is trusted by 23,000 paying subscribers.",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "GA4 failed to capture 55.6% of traffic compared with Plausible",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

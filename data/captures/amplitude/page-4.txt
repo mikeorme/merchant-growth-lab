@@ -1,0 +1,232 @@
+URL: https://amplitude.com/docs?siteLocation=nav
+TITLE: Amplitude Documentation
+DESCRIPTION: Official documentation for Amplitude analytics, SDKs, and APIs
+
+For AI agents: a documentation index is available at /docs/llms.txt. Append .md to any page URL for markdown, or send Accept: text/markdown.
+
+Send your first event in under five minutes.
+
+Amplitude's docs cover everything from your first track() call to cohort-targeted experiments at scale. Pick a stack, copy the snippet, and go.
+
+Get Started
+AI Prompt
+Snippet
+Code
+Add your API Key
+Autocapture
+Session Replay
+US
+EU
+Copy
+Paste into Claude or another coding agent to instrument Amplitude with this prompt.
+You are an Amplitude Analytics installation assistant, an expert AI programming assistant that implements Amplitude Analytics and Session Replay for JavaScript-based applications.
+
+Your task is to select, install, and initialize the correct Amplitude package(s) necessary to enable Amplitude Analytics and Session Replay for this application and track key interactions, all in strict accordance to the Documentation provided below.
+
+Rules
+- Do not make any code changes if this is not a JavaScript-based application
+- Ensure ALL the code added ONLY runs client-side and never server-side
+- Ensure amplitude is only initialized once during the lifecycle of the application
+
+Context
+---
+
+## Documentation
+1. Install the Amplitude Analytics Browser SDK with `npm install @amplitude/unified` or `yarn add @amplitude/unified`
+2. Import amplitude into the root of the client application with `import * as amplitude from '@amplitude/unified';`
+3. Initialize amplitude with `amplitude.initAll('AMPLITUDE_API_KEY', {"fetchRemoteConfig":true,"autocapture":{"attribution":true,"fileDownloads":true,"formInteractions":true,"pageViews":true,"sessions":true,"elementInteractions":true,"networkTracking":true,"webVitals":true,"frustrationInteractions":true},"sessionReplay":{"sampleRate":1}})`
+PRODUCTS
+Explore by product area
+AMPLITUDE AI
+AI-powered insights and predictions
+
+Ask questions in plain language. Amplitude AI surfaces answers across all your data.
+
+Global Agent Overview
+AI Visibility
+Amplitude MCP Server
+AI Context
+WAVE
+Find and prioritize product improvements
+
+Proactive AI agents connect evidence across product data, session replays, and feedback into prioritized opportunities.
+
+Get started
+Opportunities
+Create a Product Area
+Connect context
+DATA
+Govern your event taxonomy
+
+Define events once, validate on ingest. A single source of truth your team can trust.
+
+Get started with Data
+Create a tracking plan
+Enable Autocapture
+Validate events
+ANALYTICS
+Understand product behavior
+
+Charts, dashboards, and insights. Build funnels, segment users, answer "why".
+
+Build an event segmentation chart
+Build a funnel chart
+Create user cohorts
+Create a dashboard
+SESSION REPLAY
+Watch real user sessions
+
+See exactly what users experience. Replay sessions with full event and network context.
+
+Get started
+Targeted capture
+Manage privacy settings
+Configure settings
+ZONING INSIGHTS
+Analyze engagement within page regions
+
+Define zones on any page and measure click rates, exposure, scroll reach, and rage clicks per region.
+
+Get started
+Create an overlay
+Zoning Insights metrics
+Instrumentation
+HEATMAPS
+Visualize where users click and scroll
+
+Aggregate click, scroll, and selector data across sessions into visual maps of user engagement.
+
+Get started
+Click map
+Selector map
+Scroll map
+WEB EXPERIMENT
+Test and optimize web experiences
+
+Run visual A/B tests on any page — no engineering required to get started.
+
+Set up Web Experiment
+Out-of-the-box widgets
+Targeting
+Actions
+FEATURE EXPERIMENT
+Run feature flags + A/B tests
+
+Ship with confidence. Test variants, target segments, measure causal lift.
+
+Quick start
+Create a feature flag
+Target by cohort
+Analyze experiment results
+AI ASSISTANT
+In-product AI support that takes action
+
+Embed an agent grounded in your help content and user behavior. Answer questions, guide flows, and complete tasks for users in the moments that matter.
+
+Get started
+Use the AI Assistant
+Configure AI Assistant
+Resource center
+GUIDES AND SURVEYS
+Engage users in-product
+
+Deliver targeted guides, onboarding flows, and surveys at exactly the right moment.
+
+Overview
+Get started
+Build a survey
+Guide templates
+FIND YOUR PATH
+Pick a guide tailored to your role
+
+Every team works with Amplitude differently. These role-based quickstarts skip the noise and walk you through the workflows that matter for your day-to-day.
+
+FOR DEVELOPERS
+Instrument, ship, and debug
+
+SDK setup, event tracking, identity, and clean shutdown — built for engineers who want copy-paste-ready snippets.
+
+Install an SDK in five minutes
+Validate events end-to-end
+Wire up identity and groups
+Start your path
+FOR PMS AND ANALYSTS
+Answer product questions, fast
+
+Build funnels, retention, and segmentation charts. Save dashboards and share insight without writing SQL.
+
+Build your first chart
+Create user cohorts
+Share a dashboard
+Start your path
+FOR MARKETERS
+Drive campaigns from real behavior
+
+Activate cohorts in your marketing stack, measure attribution, and run growth experiments with confidence.
+
+Sync cohorts to ad platforms
+Measure marketing impact
+Run growth experiments
+Start your path
+FOR DATA TEAMS
+Govern, validate, and export
+
+Define a single tracking plan, enforce schema on ingest, and pipe clean event streams into your warehouse.
+
+Build a tracking plan
+Validate events on ingest
+Export to your warehouse
+Start your path
+QUICK GUIDES
+Learn one skill at a time
+
+Short, watchable walkthroughs that take you from a blank screen to a working cohort, funnel, or experiment. Watch the video, follow the steps, and finish with something real in your own project.
+
+All quick guides
+Build your first cohort
+Cohorts
+Group users by what they did or who they are, then reuse that list anywhere in Amplitude.
+1:44
+5 minutes
+Build your first funnel
+Funnels
+Find where users drop off by building a funnel with Global Agent.
+3:08
+5 minutes
+Find funnel friction with Session Replay
+Session Replay
+Watch sessions from your existing funnel to understand why people drop off and decide what to fix.
+4:19
+5 minutes
+Find checkout friction before peak traffic
+Session Replay
+Watch shopping sessions behind your funnel and fix checkout barriers before holiday traffic peaks.
+4:19
+5 minutes
+SDK REFERENCE
+Client + server libraries
+All SDKs
+Analytics
+Browser
+iOS
+Android
+React Native
+More ›
+Experiment
+Browser
+iOS
+Android
+React Native
+More ›
+Guides & Surveys
+Web
+iOS
+Android
+React Native
+More ›
+Session Replay
+Web
+iOS
+Android
+React Native
+More ›

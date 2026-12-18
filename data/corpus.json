@@ -2752,7 +2752,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 211,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://plausible.io/"
@@ -2765,7 +2765,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 212,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://usefathom.com/"
@@ -2778,7 +2778,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 213,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.glew.io/"
@@ -2791,10 +2791,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 214,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.daasity.com/"
+      "finalUrl": "https://www.daasity.com/",
+      "blockedReason": "lite capture reached only 3 pages"
     },
     {
       "id": "segment",
@@ -2804,7 +2805,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 215,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.twilio.com/en-us/segment"
@@ -2817,10 +2818,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 216,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://varos.com/"
+      "finalUrl": "https://varos.com/",
+      "blockedReason": "lite capture reached only 1 page"
     },
     {
       "id": "aspire",
@@ -2830,7 +2832,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 217,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.aspire.io/"
@@ -2843,7 +2845,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 218,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://grin.co/"
@@ -2856,7 +2858,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 219,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.upfluence.com/"
@@ -2869,7 +2871,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 220,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.modash.io/"

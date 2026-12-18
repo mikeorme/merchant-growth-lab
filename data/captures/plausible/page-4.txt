@@ -1,0 +1,154 @@
+URL: https://plausible.io/enterprise-web-analytics
+TITLE: Enterprise web analytics without the compliance headaches | Plausible Analytics
+DESCRIPTION: See the traffic GA4 loses to cookie consent and ad blockers. Plausible is used by Stripe, Mozilla, Hugging Face, MongoDB, Harvard and 600+ other enterprise accounts. No cookies, no consent banners, EU hosting, DPA included.
+
+Large organizations need reliable analytics without creating more compliance work. Google Analytics makes that harder: consent banners and ad blockers leave gaps in reporting, while GA4’s modeling makes it harder to tell which numbers were measured and which were inferred.
+
+Plausible takes a simpler, privacy-first approach. We don’t use cookies or collect personal data about website visitors, so our analytics don’t need a consent banner. All visitor data is processed and stored on European-owned infrastructure and never leaves the EEA.
+
+Organizations like Stripe, Mozilla, Hugging Face, MongoDB, Basecamp, Sentry, the Python Software Foundation, the Steve Jobs Archive, Harvard University and the UK, Scottish and Welsh governments use Plausible.
+
+"We're massive users of Plausible here at Hugging Face."
+
+Clem Delangue, Co-founder and CEO at Hugging Face
+
+"Been a very happy customer of Plausible at Basecamp."
+
+DHH, Co-founder and CTO at 37signals
+Start free trial
+View live demo
+
+If your organization needs accurate, complete analytics without the compliance burden of traditional tools, here’s what Plausible offers.
+
+The consent blind spot: see the traffic GA4 can’t show you
+Built for large teams and high-traffic sites
+Easy compliance
+Reliable security
+Privacy-first analytics by default
+Enterprise-only features for advanced needs
+Single Sign-On (SSO) for centralized access control
+Managed proxy for more complete data
+Scheduled raw event data exports for deeper analysis
+Sites API
+Other Enterprise features
+Business plan features included
+Self-hosting
+Talk to us about an Enterprise plan
+The consent blind spot: see the traffic GA4 can’t show you
+#
+
+On sites using cookie consent banners, GA4 does not fully measure visitors who decline or ignore them. With basic Consent Mode, those visitors are not measured. With advanced Consent Mode, Google receives cookieless signals and uses modeled estimates to fill some of the gap. Add the visitors whose browsers and ad blockers block the GA script entirely, and the gap between your reports and your real traffic keeps growing.
+
+At enterprise scale this is not a rounding error. If 30-40% of visitors decline consent, a large share of your attribution, conversion and traffic reporting depends on incomplete signals or modeling rather than directly measured visits.
+
+Plausible removes that source of data loss. There are no cookies and no personal data collection, so no consent banner is needed for the analytics. When Plausible is configured independently of other consent-gated tools, declining those tools does not prevent a visit from being measured. Our script is also less likely to be blocked than Google’s.
+
+In one comparison covering a GA4 property with around 115,000 users, GA4 failed to capture 55.6% of traffic compared with Plausible when consent banners were shown. Results vary depending on the site and consent setup.
+
+Plausible measures traffic directly instead of using behavioral modeling to fill gaps. Our bot detection system filters out bot and spam traffic automatically, and new events appear in real time.
+
+We also never alter historical data, so your numbers stay stable and directly comparable over time. That makes Plausible suitable for long-term reporting, forecasting and internal reviews. On dashboard views above 10 million pageviews, limited sampling applies to keep load times fast: you can always narrow the date range to see exact counts.
+
+See the detailed breakdown of how Plausible compares to Google Analytics on accuracy.
+
+Built for large teams and high-traffic sites
+#
+
+Plausible can handle any volume of pageviews and events. The largest site in our network gets around one billion pageviews per month, and that’s not the upper limit. Just contact us with your requirements.
+
+You can have any number of sites and teams on your Plausible account. Your data stays accurate and easy to understand, whether you are analyzing one site or hundreds.
+
+If your monthly usage exceeds 10 million pageviews and custom events combined, or you need higher API limits, a custom Enterprise plan is required.
+
+Setup is straightforward. Plausible runs from a single lightweight script tag added to your site. No heavy SDK, no complex configuration required.
+
+We aim for continuous availability and you can check current and historical uptime on our status page.
+
+Easy compliance
+#
+
+Plausible is designed to comply with relevant privacy laws by default. Because we don’t collect personal data, use cookies or build individual user profiles, Plausible aligns with regulations like GDPR, PECR and CCPA for many common use cases, as confirmed by an independent review by a data protection lawyer.
+
+All visitor data is stored exclusively on European-owned infrastructure and never leaves the EEA. See our EU hosting page for details.
+
+For procurement teams comparing vendors, we also explain why EU-hosted and EU-owned analytics are not the same thing.
+
+You can even avoid cookie consent banners entirely, which simplifies compliance and removes friction for your visitors.
+
+We offer a Data Processing Agreement (DPA) and clear documentation around how data is handled and retained so your legal and compliance teams can review and approve the arrangement. You always retain ownership of your analytics data. For security and privacy reviews, see our security and compliance documentation. For vendor details, payment information and purchasing documents, see our procurement page.
+
+While Plausible is engineered to support regulatory compliance out of the box, this information does not constitute legal advice. We recommend that you review our documentation and consult your legal team to confirm suitability for your specific context.
+
+Reliable security
+#
+
+We built security into Plausible at every layer. Our infrastructure is configured with strong access controls, encrypted connections and continuous monitoring to help prevent and detect threats.
+
+Access to production systems is limited to a small set of trusted team members, and we regularly review our practices. We also monitor dependencies and apply updates proactively to reduce risk.
+
+Being open source means our entire code base is available for public scrutiny and can be independently audited by third-party experts for security or compliance.
+
+Plausible is updated several times a week. We run a growing set of automated tests after every code change to help ensure the software stays reliable and high quality.
+
+For more details on how we secure our systems and infrastructure, see our full security documentation.
+
+Privacy-first analytics by default
+#
+
+Plausible was built to respect privacy at every level, while still giving you meaningful, accurate and complete insights. We do not collect personal data or use cookies, and we never track individuals across sites, devices or over time.
+
+Our dashboard presents aggregated statistics focused on overall trends, not on identifying people. You get all information on a simple and useful dashboard without ever having to worry about your customers’ privacy.
+
+You fully own and control your website data. We claim no rights to it, never sell or share your data, and always respect your visitors’ privacy.
+
+To learn more about how this works and why it matters, see our privacy-focused analytics page.
+
+For large organizations operating across multiple regions, this approach also simplifies privacy reviews and lowers your long-term risk.
+
+Enterprise-only features for advanced needs
+#
+
+These enterprise-only features are available depending on the plan you choose.
+
+Single Sign-On (SSO) for centralized access control
+#
+
+We can enable Single Sign-On (SSO) for your team to log in to Plausible using your existing identity provider.
+
+This removes the need to create and manage separate user accounts, streamlines onboarding and offboarding, and aligns with internal security and compliance requirements.
+
+Plausible supports the SAML 2.0 protocol, which works with most identity providers like Google Workspace, Okta and Microsoft Entra ID (Azure AD), so you can manage access through your corporate identity platform. See the full SSO documentation.
+
+Managed proxy for more complete data
+#
+
+Some browsers and adblockers block requests to analytics services by default, which can lead to gaps in your data.
+
+A proxy lets you run Plausible’s tracking script and event API through your own domain instead of sending them directly to plausible.io, essentially making analytics look like a first-party connection from your site. This helps reduce blocking and gives you a more complete picture of user behavior.
+
+With Managed Proxy on the Enterprise plan, we handle the setup and maintenance for you. You simply point a CNAME from your domain to the proxy endpoint we provide and update the script snippet on your site.
+
+We take care of the rest behind the scenes, so you get the benefits of a first-party connection without the operational overhead.
+
+Scheduled raw event data exports for deeper analysis
+#
+
+You can get access to the raw event data so you can run custom queries, build your own reports, or feed internal dashboards and data warehouses.
+
+Exports include all events tracked by Plausible (pageviews and custom events) in a simple format that works with tools like BigQuery, Snowflake, Redshift, or your own internal systems.
+
+Once set up, these exports run automatically and deliver your data where you need it, without manual steps. This makes it easier to combine Plausible data with other sources, perform deeper analysis, and meet internal reporting or compliance requirements.
+
+See how scheduled raw event data exports work.
+
+Sites API
+#
+
+The Sites API lets you create and manage sites in your account programmatically. This is useful if you run many websites or if you’re offering a web analytics dashboard powered by Plausible to your customers.
+
+You can learn more about white labeling Plausible for your customers.
+
+Other Enterprise features
+#
+
+In addition to the features above

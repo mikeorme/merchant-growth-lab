@@ -1,0 +1,919 @@
+{
+  "id": "heap",
+  "name": "Heap",
+  "category": "analytics-attribution",
+  "url": "https://www.heap.io",
+  "flow": "site survey",
+  "capturedAt": "2026-12-17",
+  "rubricVersion": "1.1.0",
+  "status": "captured",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://heapanalytics.com/signup?utm_placement=main_nav&_gl=1*1v1xjn6*_gcl_au*MTM5MzY5NTU2NS4xNzk3NDg0ODI4LjkzODcxOTQ2MC4xNzk3NDg0ODI5LjE3OTc0ODQ4NjE.&_ga=2.15090742.1620133039.1797484829-1543355669.1797484829",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "First Name *"
+      },
+      {
+        "type": "text",
+        "label": "Last Name *"
+      },
+      {
+        "type": "email",
+        "label": "Work Email *"
+      },
+      {
+        "type": "password",
+        "label": "Password *"
+      },
+      {
+        "type": "tel",
+        "label": "Phone Number (optional)"
+      },
+      {
+        "type": "text",
+        "label": "Company Name *"
+      },
+      {
+        "type": "select",
+        "label": "Company Size *"
+      },
+      {
+        "type": "select",
+        "label": "Storage Region *"
+      }
+    ],
+    "alternatives": [],
+    "submit": [
+      "Start Free Trial"
+    ],
+    "consent": [
+      "By registering, you confirm you have read and agree to Heap's Terms of Service.*",
+      "By registering, you confirm you have read and agree to Heap's Terms of Service.*",
+      "By registering, you confirm you have read and agree to Heap's Terms of Service.*"
+    ],
+    "pageHeightPx": 4300,
+    "passwordAsked": true
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Heap - Better Insights. Faster. | Heap",
+      "url": "https://www.heap.io/",
+      "screenshot": "shots/heap/step-1.webp",
+      "textFile": "data/captures/heap/page-1.txt",
+      "elapsedMs": 7829,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Better Insights. Faster.",
+        "h2: Discover Product Analytics Sense Chat",
+        "h2: NEW! Product Analytics Buyer's Guide",
+        "h2: $225k",
+        "h2: Heap + Contentsquare now give you better insights, faster",
+        "h2: Complete data, automatically",
+        "h2: Spot hidden opportunities",
+        "h2: See problems in action",
+        "h2: Down the Funnel",
+        "h3: Humans lead, AI assists: how product teams embrace generative AI at work",
+        "h3: Heap x Contentsquare: Meet the Future of Experience Analytics",
+        "h3: Top SaaS growth metrics for improving retention",
+        "h2: See what makes Heap + Contentsquare so powerful",
+        "h2: Speed to Insight = Speed to Success",
+        "h3: Integrations across the stack",
+        "h3: Direction on key investments",
+        "h3: A single platform for data-driven decisions",
+        "h2: Top-Ranked Everywhere",
+        "h3: Top Data Startups",
+        "h3: Top Rated Product Analytics Tool",
+        "h3: Best Value for Price",
+        "h3: Top 100 Best Software",
+        "h3: Most Implementable",
+        "h3: Momentum Leader",
+        "h2: Getting Started is Easy",
+        "h3: Request a Demo",
+        "h2: Better insights. Faster."
+      ],
+      "ctas": [
+        "Free Trial",
+        "Request Demo",
+        "Contact Sales",
+        "Learn more about our integrations",
+        "Learn more about Heap Illuminate",
+        "Start here",
+        "Playbooks",
+        "Contact Us"
+      ],
+      "prices": [
+        "retention, and deliver a great user experience. 20% INCREASED ADOPTION HEAP.IO 30% INCREASED CONVE",
+        "ser experience. 20% INCREASED ADOPTION HEAP.IO 30% INCREASED CONVERSIONS HUEL LOGO $1M+ INCREASED",
+        "ON HEAP.IO 30% INCREASED CONVERSIONS HUEL LOGO $1M+ INCREASED PERSONAL LOAN VOLUME LENDING CLUB L",
+        "INCREASED PERSONAL LOAN VOLUME LENDING CLUB LOGO $225k SAVED PER MONTH HEAP.IO Learn more about the E"
+      ],
+      "description": "Heap by Contentsquare is the only digital insights platform that shows everything users do on your site, revealing the \"unknown unknowns\" that stay invisible with other tools.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Circular Standard",
+            "body": "Circular Standard",
+            "distinct": [
+              "Lettera Text",
+              "Circular Standard"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#100841",
+            "#f6f6f7",
+            "#f7f7f7"
+          ],
+          "accents": [],
+          "textColor": "#6b707a",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 25,
+          "videos": 3,
+          "svgs": 79,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9662,
+          "domNodes": 1607,
+          "domContentLoadedMs": 442,
+          "loadMs": 1466
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 84
+        }
+      },
+      "mobileScreenshot": "shots/heap/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing | Heap",
+      "url": "https://www.heap.io/pricing",
+      "screenshot": "shots/heap/step-2.webp",
+      "textFile": "data/captures/heap/page-2.txt",
+      "elapsedMs": 13998,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Pricing Plans",
+        "h2: Growth",
+        "h2: Premier",
+        "h2: Compare Plans",
+        "h2: Add-Ons",
+        "h3: Experience Analytics",
+        "h3: Heap Connect",
+        "h3: Heap Activate",
+        "h3: Projects",
+        "h3: Data History",
+        "h3: Professional Services",
+        "h2: Frequently Asked Questions",
+        "h2: Forrester Study: The Total Economic Impact of Heap",
+        "h2: Contact us about pricing",
+        "h3: Contact us",
+        "h2: Better insights. Faster."
+      ],
+      "ctas": [
+        "Free Trial",
+        "Request Demo",
+        "Get Started",
+        "Contact Us",
+        "Learn More",
+        "Playbooks"
+      ],
+      "prices": [
+        "sprint cycles needed for product enhancements by 40% Saved developers nearly 3,000 hours of manual ta",
+        "3,000 hours of manual tagging annually Generated $1.7 million in incremental revenue over three years"
+      ],
+      "description": "Pricing plans for every digital experience.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Circular Standard",
+            "body": "Circular Standard",
+            "distinct": [
+              "Lettera Text",
+              "Circular Standard"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6f6f7",
+            "#ecfff3",
+            "#31d891"
+          ],
+          "accents": [],
+          "textColor": "#6b707a",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 9,
+          "videos": 0,
+          "svgs": 271,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6923,
+          "domNodes": 3847,
+          "domContentLoadedMs": 179,
+          "loadMs": 1563
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [
+            "Free",
+            "Add-on"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 76
+        }
+      },
+      "mobileScreenshot": "shots/heap/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Request Product Analytics Demo - Heap | Heap",
+      "url": "https://www.heap.io/request-product-analytics-demo?utm_placement=main_nav",
+      "screenshot": "shots/heap/step-3.webp",
+      "textFile": "data/captures/heap/page-3.txt",
+      "elapsedMs": 20549,
+      "clicks": 0,
+      "via": "nav: Request Demo",
+      "headings": [
+        "h2: Want to see what a Digital Insights Platform can do for you?",
+        "h3: Request Free Demo",
+        "h2: Helping over 8,000 companies deliver unparalleled digital experiences",
+        "h2: Better insights. Faster."
+      ],
+      "ctas": [
+        "Free Trial",
+        "Request Demo",
+        "Start here",
+        "Playbooks",
+        "Contact Us"
+      ],
+      "prices": [
+        "we increased our buyer adoption rate by more than 50%. — MARCEL SANDOVAL ASSOCIATE PRODUCT DIRECTOR"
+      ],
+      "description": "Heap is the only digital insights platform that shows everything users do on your site, revealing the \"unknown unknowns\" that stay invisible with other tools.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Circular Standard",
+            "distinct": [
+              "Lettera Text",
+              "Circular Standard"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#100841",
+            "#31d891",
+            "#f6f6f7"
+          ],
+          "accents": [],
+          "textColor": "#6b707a",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 13,
+          "videos": 0,
+          "svgs": 69,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2860,
+          "domNodes": 1259,
+          "domContentLoadedMs": 292,
+          "loadMs": 601
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 65
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Homebase for developing on Heap | Heap",
+      "url": "https://www.heap.io/platform/developer",
+      "screenshot": "shots/heap/step-4.webp",
+      "textFile": "data/captures/heap/page-4.txt",
+      "elapsedMs": 25665,
+      "clicks": 0,
+      "via": "nav: Developers",
+      "headings": [
+        "h1: Homebase for developing on Heap",
+        "h2: Bring behavioral segmentation data into your app",
+        "h2: Join a growing community of builders",
+        "h2: Become a Heap Partner",
+        "h3: Specialized Trainings",
+        "h3: Co-Marketing",
+        "h3: Co-Selling",
+        "h2: Getting started is easy",
+        "h2: Better insights. Faster."
+      ],
+      "ctas": [
+        "Free Trial",
+        "Request Demo",
+        "Playbooks",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "Join the Heacosystem by requesting access to the Developer Hub and building on our new API capabilities.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Circular Standard",
+            "body": "Circular Standard",
+            "distinct": [
+              "Lettera Text",
+              "Circular Standard"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6f6f7",
+            "#100841",
+            "#ebff00"
+          ],
+          "accents": [],
+          "textColor": "#6b707a",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 9,
+          "videos": 0,
+          "svgs": 68,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4442,
+          "domNodes": 1000,
+          "domContentLoadedMs": 193,
+          "loadMs": 450
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 65
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Why Product Analytics - Heap | Heap",
+      "url": "https://www.heap.io/why-heap/why-product-analytics",
+      "screenshot": "shots/heap/step-5.webp",
+      "textFile": "data/captures/heap/page-5.txt",
+      "elapsedMs": 31534,
+      "clicks": 0,
+      "via": "nav: Why Product Analytics And what can it do for you?",
+      "headings": [
+        "h1: Why Product Analytics",
+        "h2: What is Product Analytics, and what is it for?",
+        "h2: What types of data does Product Analytics include?",
+        "h2: Why Product Analytics is even stronger with Contentsquare",
+        "h2: Who uses Product Analytics?",
+        "h2: Get insights that let you answer questions like",
+        "h2: Build better products, faster",
+        "h2: Better insights. Faster."
+      ],
+      "ctas": [
+        "Free Trial",
+        "Request Demo",
+        "Video Demo Hub!",
+        "Want a deeper dive? Learn more here",
+        "Start Free Trial",
+        "Playbooks",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "Building a digital experience is hard. Product Analytics makes it easier.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Circular Standard",
+            "body": "Circular Standard",
+            "distinct": [
+              "Lettera Text",
+              "Circular Standard"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 18,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#100841",
+            "#f6f6f7",
+            "#efefff"
+          ],
+          "accents": [],
+          "textColor": "#6b707a",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 7,
+          "videos": 0,
+          "svgs": 69,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6309,
+          "domNodes": 1235,
+          "domContentLoadedMs": 346,
+          "loadMs": 1788
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start Free Trial"
+          ],
+          "links": 77
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Sign Up - Heap | Mobile and Web Analytics",
+      "url": "https://heapanalytics.com/signup?utm_placement=main_nav&_gl=1*1v1xjn6*_gcl_au*MTM5MzY5NTU2NS4xNzk3NDg0ODI4LjkzODcxOTQ2MC4xNzk3NDg0ODI5LjE3OTc0ODQ4NjE.&_ga=2.15090742.1620133039.1797484829-1543355669.1797484829",
+      "screenshot": "shots/heap/step-6.webp",
+      "textFile": "data/captures/heap/page-6.txt",
+      "elapsedMs": 4939,
+      "clicks": 1,
+      "via": "click: \"Free Trial\"",
+      "headings": [
+        "h1: Sign up for free",
+        "h3: Grow faster with Heap. You're in good company.",
+        "h1: Try Heap For Free"
+      ],
+      "ctas": [
+        "Contact Us",
+        "Sign Up",
+        "Start Free Trial"
+      ],
+      "prices": [
+        "We were able to increase adoption of templates by 20% by making the feature more discoverable and makin"
+      ],
+      "description": "Heap builds analytics infrastructure for every online business. We automate the annoying parts of user analytics. No more manual anything. Just insights.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Heap Circular",
+            "body": "Lettera",
+            "distinct": [
+              "GT America",
+              "Heap Circular",
+              "Lettera"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#100841",
+            "#ffffff",
+            "#fcfaf6",
+            "#ecedfe"
+          ],
+          "accents": [],
+          "textColor": "#000000",
+          "buttonRadius": "30px",
+          "buttonHeightPx": 45,
+          "images": 13,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4300,
+          "domNodes": 283,
+          "domContentLoadedMs": 427,
+          "loadMs": 1040
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start Free Trial",
+            "Start Free Trial"
+          ],
+          "links": 32
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "First Name *"
+          },
+          {
+            "type": "text",
+            "label": "Last Name *"
+          },
+          {
+            "type": "email",
+            "label": "Work Email *"
+          },
+          {
+            "type": "password",
+            "label": "Password *"
+          },
+          {
+            "type": "tel",
+            "label": "Phone Number (optional)"
+          },
+          {
+            "type": "text",
+            "label": "Company Name *"
+          },
+          {
+            "type": "select",
+            "label": "Company Size *"
+          },
+          {
+            "type": "select",
+            "label": "Storage Region *"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "Start Free Trial"
+        ],
+        "consent": [
+          "By registering, you confirm you have read and agree to Heap's Terms of Service.*",
+          "By registering, you confirm you have read and agree to Heap's Terms of Service.*",
+          "By registering, you confirm you have read and agree to Heap's Terms of Service.*"
+        ],
+        "pageHeightPx": 4300,
+        "passwordAsked": true
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Why Product Analytics And what can it do for you?",
+      "href": "https://www.heap.io/why-heap/why-product-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "How Heap Works A video guide",
+      "href": "https://www.heap.io/why-heap/how-heap-works",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "How Heap Compares Heap vs. competitors",
+      "href": "https://www.heap.io/compare",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Watch a Demo",
+      "href": "https://www.heap.io/demo-hub",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Journeys Visual maps of all user flows",
+      "href": "https://www.heap.io/platform/journey-maps",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Sense AI Analytics for everyone",
+      "href": "https://www.heap.io/platform/artificial-intelligence",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Web Analytics Integrate key web metrics",
+      "href": "https://www.heap.io/platform/web-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Heatmaps Visualize user behavior instantly",
+      "href": "https://www.heap.io/platform/heatmaps",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Segments User cohorts for actionable insights",
+      "href": "https://www.heap.io/platform/segments",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Dashboards Share insights on critical metrics",
+      "href": "https://www.heap.io/platform/dashboards",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Charts Analyze everything about your users",
+      "href": "https://www.heap.io/platform/charts",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Playbooks Plug-and-play templates and analyses",
+      "href": "https://www.heap.io/platform/playbooks",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Capture Automatic event tracking and apis",
+      "href": "https://www.heap.io/platform/capture",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Mobile Track and analyze your users across devices",
+      "href": "https://www.heap.io/platform/mobile",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Enrichment Add context to your data",
+      "href": "https://www.heap.io/platform/enrichment",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Governance Keep data clean and trusted",
+      "href": "https://www.heap.io/platform/governance",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Infrastructure How we build for scale",
+      "href": "https://www.heap.io/platform/infrastructure",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "User Behavior Understand what your users do",
+      "href": "https://www.heap.io/use-case/user-behavior",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Product Led Growth Manage PLG with data",
+      "href": "https://www.heap.io/use-case/product-led-growth",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Financial Services Raise share of wallet and LTV",
+      "href": "https://www.heap.io/use-case/financial-services",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Data Teams Optimize behavioral data without code",
+      "href": "https://www.heap.io/solutions-data-teams",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.heap.io/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Heap University Video Tutorials",
+      "href": "https://learn.heap.io/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Help Center How to use Heap",
+      "href": "https://help.heap.io/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Professional Services",
+      "href": "https://www.heap.io/professional-services/service-offerings",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Webinars & Events Events and webinar recordings",
+      "href": "https://www.heap.io/resources/webinars-events",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Press News from and about Heap",
+      "href": "https://www.heap.io/press",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Careers Join us",
+      "href": "https://www.heap.io/careers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Partners Technology and Solutions Partners",
+      "href": "https://www.heap.io/partners",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Developers",
+      "href": "https://www.heap.io/platform/developer",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Free Trial",
+      "href": "https://heapanalytics.com/signup?utm_placement=main_nav",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Request Demo",
+      "href": "https://www.heap.io/request-product-analytics-demo?utm_placement=main_nav",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Visit Down the Funnel",
+      "href": "https://www.heap.io/resources",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Request Demo",
+      "href": "https://www.heap.io/request-product-sandbox-and-demo",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://www.heap.io/platform/integrations",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Heap Illuminate",
+      "href": "https://www.heap.io/platform/illuminate",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Funnel Optimization",
+      "href": "https://www.heap.io/use-case/funnel-optimization",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Product Adoption",
+      "href": "https://www.heap.io/use-case/product-adoption",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Customer 360",
+      "href": "https://www.heap.io/use-case/customer-360",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "SaaS",
+      "href": "https://www.heap.io/use-case/saas",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Retail and eComm",
+      "href": "https://www.heap.io/use-case/ecommerce",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "CRO Analyzer",
+      "href": "https://www.heap.io/roi-calculator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Topics",
+      "href": "https://www.heap.io/topics",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Community",
+      "href": "https://community.heap.io/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "About",
+      "href": "https://www.heap.io/about",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Customers",
+      "href": "https://www.heap.io/customer-stories",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "DEI",
+      "href": "https://www.heap.io/dei-at-heap",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://www.heap.io/contact-sales",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Trust",
+      "href": "https://www.heap.io/trust-center",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "cdn.us.heap-api.com",
+      "connect.facebook.net",
+      "www.googletagmanager.com",
+      "x.clearbitjs.com",
+      "assets.rampmetrics.com",
+      "snap.licdn.com",
+      "cdn.cookielaw.org",
+      "www.heap.io",
+      "cdn.jsdelivr.net",
+      "www.redditstatic.com",
+      "www.google-analytics.com",
+      "j.6sc.co",
+      "marketo.clearbit.com",
+      "tracking.g2crowd.com"
+    ],
+    "signals": [
+      "Next.js",
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "Vercel",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.heap.io"
+  ]
+}

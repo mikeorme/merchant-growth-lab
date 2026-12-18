@@ -1,0 +1,154 @@
+URL: https://www.fullstory.com/
+TITLE: Fullstory | The Intelligent Digital Experience Company
+DESCRIPTION: Fullstory automatically captures every user interaction, giving teams and AI agents the context to spot problems and fix friction before it compounds.
+
+How to navigate this page
+
+This page is decorated with the Fullstory Skills framework. Every meaningful interactive element has been enriched with semantic attributes so agents can navigate the accessibility tree directly instead of guessing from layout or coordinates.
+
+Element names
+
+Every interactive element has a data-fs-element attribute with a human-readable name (for example: "Get Demo CTA", "Search Input", "Submit Contact Form", "Blog Post Card: Article Title"). The same name is mirrored into aria-label. Use these names to identify and reference elements rather than relying on visual position.
+
+Interactive elements
+
+Buttons render as <button> with role="button". Selectable options (radio / tab / accordion) carry role and aria-checked / aria-selected / aria-expanded. aria-disabled="true" means the element is present but cannot be interacted with right now.
+
+Page structure
+
+The page uses landmark roles: role="banner" for the header, role="navigation" for nav and breadcrumbs, role="main" for the primary content, role="contentinfo" for the footer. The data-section attribute groups elements into logical regions ("hero", "footer", "main-content", a section name).
+
+Business data
+
+Cards and content blocks carry structured business data via individual data-* attributes. The data-fs-properties-schema attribute on the same element is a JSON schema describing the available properties and their types: str (string), real (decimal number), int (integer), bool (boolean), date (ISO date).
+
+Lists and position
+
+Items in repeated lists (cards, search results, plan tiers) carry a data-position attribute with a 1-based index. Use it to reference "the third plan card" or "the second result".
+
+Primary actions
+
+Elements with data-role-hint="primary-action" are the page's primary calls to action (sign up, request demo, submit form). Other hints: submit, cancel, close, open-modal, navigate.
+
+Navigation tips
+To find a named element: search for data-fs-element with the element name.
+To check current selection: read aria-checked / aria-selected.
+To click a button: interact with elements that have role="button" or are <button> tags.
+To select an option: click the element within the role="radiogroup"; aria-checked updates.
+To read business data: read data-* attributes on the element.
+#Bash_ is a wrap. See what we launched and how Wingstop, Bilt, and others ship faster. Watch it all on demand
+Intelligent digital experiences. Powered by human context.
+
+Capture real user behavior and put it to work, so your AI moves faster, and your experience improves.
+
+GET A DEMO
+The most trusted name in AI analytics
+OUR PRODUCTS
+Intelligent digital experiences across your stack
+Customer Journey
+
+Uncover digital behaviors to remove friction and improve user experience.
+
+Fullstory Analytics →
+
+Employee Experience
+
+Improve workflows that shape your employees' experience.
+
+Fullstory Workforce →
+
+Data Activation
+
+Activate your data to create personalized user experiences.
+
+Fullstory Anywhere →
+
+BEHAVIORAL INTELLIGENCE
+The data layer that makes your AI more precise
+AI Agents
+
+Agents detect friction, flag anomalies, and execute fixes, before you even need to ask.
+
+Explore
+Fullstory MCP
+
+Instantly uncover where users drop off, the revenue impact, and what to do next.
+
+Explore
+StoryAI Opportunities
+
+Instantly uncover where users drop off, the revenue impact, and what to do next.
+
+Explore
+Workflow Intelligence
+
+See how your workforce moves and where AI investments actually pay off.
+
+Explore
+COMPREHENSIVE VIDEO PRODUCT TOURS NOW AVAILABLE! START NOW
+Get the full power of AI-driven insights and automations
+The context AI needs to understand product usage
+
+Fullcapture delivers complete, privacy-first behavioral data from every interaction, and your custom events join it in the same context. Teams can move faster, make smarter decisions, and build AI on a foundation they can trust.
+
+Learn more about Fullcapture →
+
+Answers based on behavior, not assumptions
+
+Get clear, accurate answers to the questions that move your business forward. StoryAI turns behavioral data into insights you can trust, so teams spend less time digging and more time deciding.
+
+Learn more about StoryAI →
+
+Where insight becomes impact
+
+Guides and Surveys helps teams deliver in-product guidance like product tours, collect contextual feedback with NPS and surveys, and validate improvements so changes actually move the experience forward.
+
+Learn more about Guides and Surveys →
+
+SOLUTIONS
+
+Intelligence built for every industry
+
+Retail
+Food & Bev
+Travel
+FinServ
+Gaming
+SaaS
+Fix cart and checkout friction that costs sales.
+Deliver the experience each shopper demands
+Give support the context to help shoppers fast.
+Klarna uses Fullstory to make data come alive
+Read their story
+Chipotle reclaims over 71% of lost revenue
+Read their story
+Pizza Hut increases total transactions by 6.5%
+Read their story
+Finicity increases funnel conversions by 15%
+Read their story
+YankeeCandle identifies 100+ opportunities across journeys
+Read their story
+VividSeats saves 10K conversions per error thanks to faster detection and fixes
+Read their story
+ServiceTitan saves 100+ hours with Fullstory
+Read their story
+Addison Lee sees 80% reduction in booking time
+Read their story
+TBC increases conversion rate by 145%
+Read their story
+Additional resources
+Your data isn't late because it's slow. It's late because it's looking backward.
+
+Faster reports don’t fix delayed insight. Presence does. Here’s why seeing behavior in real time changes how teams work.
+
+Read the blog
+The invisible work behind every digital experience
+
+Claire Fang explains how behavioral insights expose hidden user struggles and how real-time guidance can replace friction to lead users forward.
+
+Read the blog
+The new currency of digital business
+
+Turn behavioral data into a strategic asset that drives faster decisions and measurable returns.
+
+Watch now

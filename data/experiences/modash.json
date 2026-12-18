@@ -1,0 +1,1088 @@
+{
+  "id": "modash",
+  "name": "Modash",
+  "category": "influencer-affiliate-ugc",
+  "url": "https://www.modash.io",
+  "flow": "site survey",
+  "capturedAt": "2026-12-18",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "email-capture",
+    "url": "https://marketer.modash.io/identity/login?_gl=1*faouzt*_gcl_au*ODc0NjkwNTQwLjE3OTc2MzAyMzY.",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "email",
+        "label": "Work email address"
+      }
+    ],
+    "alternatives": [
+      "Continue with Google"
+    ],
+    "submit": [
+      "Continue with Google",
+      "Continue"
+    ],
+    "consent": [
+      "LOG IN OR SIGN UP Continue with Google or Work email address Continue By signing up, you agree to Modash’s Privacy policy & Terms of service",
+      "LOG IN OR SIGN UP Continue with Google or Work email address Continue By signing up, you agree to Modash’s Privacy policy & Terms of service",
+      "LOG IN OR SIGN UP Continue with Google or Work email address Continue By signing up, you agree to Modash’s Privacy policy & Terms of service"
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Modash.io | Influencer Marketing Platform",
+      "url": "https://www.modash.io/",
+      "screenshot": "shots/modash/step-1.webp",
+      "textFile": "data/captures/modash/page-1.txt",
+      "elapsedMs": 7519,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Manage and Grow Your Influencer Program",
+        "h2: 2,800+ in-house teams already run paid partnerships, gifting, and affiliates with Modash",
+        "h2: Modash brings everything under one roof",
+        "h2: Run paid partnerships, affiliate, and gifting from the same platform",
+        "h3: Gifting",
+        "h3: Affiliates",
+        "h3: Paid partnerships",
+        "h2: Built for brands using Shopify",
+        "h2: Here’s what customers say",
+        "h2: Get great at your job with these resources",
+        "h3: Modash Live",
+        "h3: TikTok",
+        "h3: Research",
+        "h2: Newsletter",
+        "h3: Subscribe",
+        "h2: Readers’ favorites",
+        "h3: Why always-on influencer campaigns",
+        "h3: Enthusiasts watch, trust, and buy from creators more than anyone else",
+        "h3: Why influencer marketing needs a brand-building era",
+        "h2: Frequently asked questions",
+        "h2: Bring everything under one roof"
+      ],
+      "ctas": [
+        "Request a demo Request a demo",
+        "Try for free Try for free",
+        "Explore Manage Explore Manage",
+        "Explore Discover Explore Discover",
+        "Explore Email Explore Email",
+        "Explore Track Explore Track",
+        "Explore Pay Explore Pay",
+        "Learn more Learn more",
+        "Explore more past issues",
+        "Request a demo"
+      ],
+      "prices": [],
+      "description": "High performing marketing teams use Modash to find, analyze, and monitor influencers at scale all over the world. Join them today.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Mosans-51b069e98a81eff1",
+            "body": "Inter-fbfb31d0cc86fefa",
+            "distinct": [
+              "Inter-fbfb31d0cc86fefa",
+              "Mosans-51b069e98a81eff1"
+            ]
+          },
+          "h1Px": 175,
+          "bodyPx": 16,
+          "bodyLineHeight": "18px",
+          "backgrounds": [
+            "#ffffff",
+            "#141414",
+            "#f7f7f7",
+            "#ffc6b2"
+          ],
+          "accents": [
+            "#ffa3d1"
+          ],
+          "textColor": "#141414",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 40,
+          "images": 58,
+          "videos": 0,
+          "svgs": 26,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10787,
+          "domNodes": 1327,
+          "domContentLoadedMs": 365,
+          "loadMs": 483
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "14-day free trial • No credit card required",
+            "Create and manage discount codes from Modash.",
+            "Is there a free trial?",
+            "14-day free trial • No credit card required"
+          ],
+          "links": 74
+        }
+      },
+      "mobileScreenshot": "shots/modash/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Plans and Pricing | Modash.io",
+      "url": "https://www.modash.io/pricing",
+      "screenshot": "shots/modash/step-2.webp",
+      "textFile": "data/captures/modash/page-2.txt",
+      "elapsedMs": 13054,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Simple & Transparent",
+        "h2: Essentials",
+        "h2: Performance",
+        "h2: Enterprise",
+        "h2: Wondering which plan fits?",
+        "h2: Built for brands. Better for creators",
+        "h3: No sign up required",
+        "h3: Easy for creators",
+        "h3: Outreach",
+        "h3: Real relationships",
+        "h3: Zero chasing",
+        "h3: Automatic tracking",
+        "h3: Full transparency",
+        "h3: Human support",
+        "h2: Frequently asked questions",
+        "h2: Bring everything under one roof"
+      ],
+      "ctas": [
+        "Request a demo Request a demo",
+        "Try for free Try for free",
+        "Talk to sales Talk to sales",
+        "Request a demo"
+      ],
+      "prices": [
+        "alidate influencer marketing before you scale. ‍ $199 / month Save 33% billed yearly $2,388 Try for f",
+        "arketing before you scale. ‍ $199 / month Save 33% billed yearly $2,388 Try for free Try for free 2",
+        "u scale. ‍ $199 / month Save 33% billed yearly $2,388 Try for free Try for free 2 team members 300 open",
+        "50 creators. Scale your program with confidence. $499 / month Save 17% billed yearly $5,988 Try for f",
+        "our program with confidence. $499 / month Save 17% billed yearly $5,988 Try for free Try for free 5",
+        "onfidence. $499 / month Save 17% billed yearly $5,988 Try for free Try for free 5 team members 800 open",
+        "ntions New Everything in Essentials + Payments (0% fee on payouts up to $10K/yr) Shopify integratio",
+        "n Essentials + Payments (0% fee on payouts up to $10K/yr) Shopify integration Affiliate management (",
+        "K/yr) Shopify integration Affiliate management (0% fee on payouts up to $10K/yr) Support 24/7 chat",
+        "on Affiliate management (0% fee on payouts up to $10K/yr) Support 24/7 chat, email, and Help Center",
+        "marketing as a global growth engine. Starts at $1,225 / month (billed yearly) Customizable Starts at",
+        "/ month (billed yearly) Customizable Starts at $14,700 / year Talk to sales Talk to sales More team members Mo",
+        "Everything in Performance + Payments (starts at 0% fee on payouts up to $100K/yr) Custom domain for",
+        "ce + Payments (starts at 0% fee on payouts up to $100K/yr) Custom domain for links Shopify integration",
+        "pify integration Affiliate management (starts at 0% fee on payouts up to $100K/yr) Support 24/7 cha",
+        "ate management (starts at 0% fee on payouts up to $100K/yr) Support 24/7 chat, email, and Help Center"
+      ],
+      "description": "Modash's subscription-based pricing plans and custom options make it the must-have influencer marketing platform.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Mosans-51b069e98a81eff1",
+            "body": "Inter-fbfb31d0cc86fefa",
+            "distinct": [
+              "Inter-fbfb31d0cc86fefa",
+              "Mosans-51b069e98a81eff1"
+            ]
+          },
+          "h1Px": 113,
+          "bodyPx": 16,
+          "bodyLineHeight": "18px",
+          "backgrounds": [
+            "#ffffff",
+            "#141414",
+            "#f7f7f7",
+            "#c9b8ff"
+          ],
+          "accents": [
+            "#ffa3d1"
+          ],
+          "textColor": "#141414",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 40,
+          "images": 17,
+          "videos": 0,
+          "svgs": 384,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5985,
+          "domNodes": 3308,
+          "domContentLoadedMs": 82,
+          "loadMs": 82
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 6,
+          "badges": [
+            "free",
+            "Save 33%",
+            "New",
+            "Most popular",
+            "Save 17%"
+          ],
+          "billingToggles": [
+            "Yearly billing",
+            "Yearly billing"
+          ],
+          "tables": 1,
+          "promos": [
+            "What’s included in the free trial?",
+            "14-day free trial • No credit card required"
+          ],
+          "links": 56
+        }
+      },
+      "mobileScreenshot": "shots/modash/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Creator Data Coverage | Modash API",
+      "url": "https://www.modash.io/influencer-marketing-api/coverage",
+      "screenshot": "shots/modash/step-3.webp",
+      "textFile": "data/captures/modash/page-3.txt",
+      "elapsedMs": 20549,
+      "clicks": 0,
+      "via": "nav: Data coverageLargest creator dataset on the planet",
+      "headings": [
+        "h1: Largest Creator Dataset on the Planet",
+        "h2: Complete coverage on every platform that matters",
+        "h2: Track brand and creator collaborations at scale",
+        "h3: Distinct brands for collaborations",
+        "h3: Collaborations mapped",
+        "h3: Years of collab history",
+        "h3: Creators with at least one collaboration",
+        "h2: One query in, tons of data out",
+        "h3: Who they are & how to reach out",
+        "h3: Who actually follows them",
+        "h3: How their content performs",
+        "h3: Who they work with",
+        "h3: Audience in their words",
+        "h3: ...and more ‍",
+        "h2: Robust AI infrastructure to serve at scale",
+        "h3: 2.7B+ unique posts analyzed for AI Search",
+        "h2: Frequently asked questions",
+        "h2: THE DATA LAYER FOR YOUR CREATOR PLATFORM AND TOOLS"
+      ],
+      "ctas": [
+        "Request a demo Request a demo",
+        "Try for free Try for free",
+        "Request demo Request demo",
+        "Request a demo"
+      ],
+      "prices": [
+        "mages analyzed 17.6M+ hours of video processed 99.99% uptime in last 12 months Frequently asked quest"
+      ],
+      "description": "Explore the largest creator dataset available via API. 380M+ profiles across Instagram, TikTok & YouTube. See the coverage numbers by size, location, and platform.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Mosans-51b069e98a81eff1",
+            "body": "Inter-fbfb31d0cc86fefa",
+            "distinct": [
+              "Inter-fbfb31d0cc86fefa",
+              "Mosans-51b069e98a81eff1"
+            ]
+          },
+          "h1Px": 175,
+          "bodyPx": 16,
+          "bodyLineHeight": "18px",
+          "backgrounds": [
+            "#ffffff",
+            "#141414",
+            "#f7f7f7",
+            "#c9b8ff"
+          ],
+          "accents": [
+            "#ffa3d1"
+          ],
+          "textColor": "#141414",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 40,
+          "images": 21,
+          "videos": 0,
+          "svgs": 24,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9721,
+          "domNodes": 992,
+          "domContentLoadedMs": 130,
+          "loadMs": 130
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 61
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Modash.io API (1.5.0)",
+      "url": "https://docs.modash.io/",
+      "screenshot": "shots/modash/step-4.webp",
+      "textFile": "data/captures/modash/page-4.txt",
+      "elapsedMs": 25416,
+      "clicks": 0,
+      "via": "nav: API docs",
+      "headings": [
+        "h2: Modash.io API (1.5.0)",
+        "h2: Authentication",
+        "h2: Error codes",
+        "h3: Rate Limiting Errors",
+        "h3: Billing for Failed Requests",
+        "h1: Start exploring our APIs",
+        "h3: Explore our Discovery API",
+        "h3: Explore our RAW API"
+      ],
+      "ctas": [
+        "Get a demo",
+        "explore all endpoints",
+        "Contact us",
+        "Explore our Discovery API",
+        "Explore our RAW API",
+        "Start exploring our APIs"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "system-ui",
+            "body": "system-ui",
+            "distinct": [
+              "system-ui",
+              "Open Sans"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#fbfbfc",
+            "#ededf2",
+            "#141414"
+          ],
+          "accents": [],
+          "textColor": "#3b3c45",
+          "buttonRadius": "12px",
+          "buttonHeightPx": 40,
+          "images": 2,
+          "videos": 0,
+          "svgs": 32,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3435,
+          "domNodes": 539,
+          "domContentLoadedMs": 499,
+          "loadMs": 1043
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [],
+          "links": 46
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Free Instagram Email Finder Tool by Modash",
+      "url": "https://www.modash.io/instagram-email-finder",
+      "screenshot": "shots/modash/step-5.webp",
+      "textFile": "data/captures/modash/page-5.txt",
+      "elapsedMs": 31345,
+      "clicks": 0,
+      "via": "nav: Influencer email finder",
+      "headings": [
+        "h1: Instagram Email Finder Tool",
+        "h2: Use Modash to analyze Instagram creators & their audiences",
+        "h2: Creator discovery is step one. Modash helps you vet and reach out at scale.",
+        "h3: Find creators in bulk, not one by one",
+        "h3: Validate fit before you reach out",
+        "h3: Run outreach and track replies in one place",
+        "h2: Find influencer emails on other platforms",
+        "h2: An influencer marketing platform to scale with you",
+        "h3: Find influencers",
+        "h3: Analyze profiles",
+        "h3: Send emails",
+        "h3: Manage relationships",
+        "h3: Collect content",
+        "h3: Measure results",
+        "h2: Use Modash to find and vet creators — then reach out",
+        "h2: Frequently asked questions",
+        "h3: How do I find an Instagram creator's email address?",
+        "h3: Is it legal to use an Instagram email finder?",
+        "h3: Why do some Instagram creators not have public emails?",
+        "h3: How accurate is the Instagram email finder?",
+        "h3: Can I find emails for any size Instagram creator?",
+        "h3: Where does an Instagram email finder get email addresses from?",
+        "h3: Can an Instagram email finder find emails for personal (non-business) accounts?",
+        "h3: What do I need to use an Instagram email finder?",
+        "h3: What if I found an email—how do I increase my chances of getting a reply?",
+        "h3: More tools",
+        "h3: Top influencers",
+        "h3: Company",
+        "h3: Capabilities",
+        "h3: Use cases",
+        "h3: Legal",
+        "h3: Support"
+      ],
+      "ctas": [
+        "Request a demo Request a demo",
+        "Try for free Try for free",
+        "Try it for free",
+        "Try for free",
+        "Get a 14-day free trial",
+        "All free tools",
+        "Request a Demo"
+      ],
+      "prices": [
+        "Followers Profile details @brookemonk Engagement 3.27% Avg. likes 504.8K Avg. views 1.8M Modash lets yo",
+        "@friendsinreality.com Copy Audience gender female 38.82% male 61.18% Top performing Reels Wish it was summ",
+        "ality.com Copy Audience gender female 38.82% male 61.18% Top performing Reels Wish it was summertime 939.3",
+        "Median Audience location by country United States 43.49% United Kingdom 5.38% Philippines 4.48% Canada 4.2",
+        "on by country United States 43.49% United Kingdom 5.38% Philippines 4.48% Canada 4.2% Germany 3.2% Want",
+        "ed States 43.49% United Kingdom 5.38% Philippines 4.48% Canada 4.2% Germany 3.2% Want creator data progr",
+        "49% United Kingdom 5.38% Philippines 4.48% Canada 4.2% Germany 3.2% Want creator data programmatically?",
+        "ngdom 5.38% Philippines 4.48% Canada 4.2% Germany 3.2% Want creator data programmatically? Check out ou"
+      ],
+      "description": "Find verified email addresses on Instagram for free with Modash's Email Finder. Fast, accurate, and built for influencer outreach.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Mo Sans",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Mo Sans"
+            ]
+          },
+          "h1Px": 144,
+          "bodyPx": 16,
+          "bodyLineHeight": "18px",
+          "backgrounds": [
+            "#ffffff",
+            "#141414",
+            "#f7f5f3",
+            "#c9b8ff"
+          ],
+          "accents": [],
+          "textColor": "#141414",
+          "buttonRadius": "32px",
+          "buttonHeightPx": 40,
+          "images": 18,
+          "videos": 0,
+          "svgs": 45,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7853,
+          "domNodes": 970,
+          "domContentLoadedMs": 290,
+          "loadMs": 797
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Get a 14-day free trial"
+          ],
+          "links": 50
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Influencer marketing made simple | Modash.io",
+      "url": "https://marketer.modash.io/identity/login?_gl=1*faouzt*_gcl_au*ODc0NjkwNTQwLjE3OTc2MzAyMzY.",
+      "screenshot": "shots/modash/step-6.webp",
+      "textFile": "data/captures/modash/page-6.txt",
+      "elapsedMs": 3850,
+      "clicks": 1,
+      "via": "click: \"Try for free Try for free\"",
+      "headings": [
+        "h1: LOG IN OR SIGN UP"
+      ],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Mo Sans",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Mo Sans"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 12,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#313134",
+            "#000000",
+            "#e6e6e9"
+          ],
+          "accents": [],
+          "textColor": "#19191e",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 0,
+          "videos": 0,
+          "svgs": 3,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 887,
+          "domContentLoadedMs": 717,
+          "loadMs": 1030
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 3
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "email",
+            "label": "Work email address"
+          }
+        ],
+        "alternatives": [
+          "Continue with Google"
+        ],
+        "submit": [
+          "Continue with Google",
+          "Continue"
+        ],
+        "consent": [
+          "LOG IN OR SIGN UP Continue with Google or Work email address Continue By signing up, you agree to Modash’s Privacy policy & Terms of service",
+          "LOG IN OR SIGN UP Continue with Google or Work email address Continue By signing up, you agree to Modash’s Privacy policy & Terms of service",
+          "LOG IN OR SIGN UP Continue with Google or Work email address Continue By signing up, you agree to Modash’s Privacy policy & Terms of service"
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Pricing",
+      "href": "https://www.modash.io/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Request a demoRequest a demo",
+      "href": "https://www.modash.io/book-demo?utm_source=book-demo&utm_campaign=nav",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Try for freeTry for free",
+      "href": "https://marketer.modash.io/register/marketer",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "API pricingSimple pricing for powerful APIs",
+      "href": "https://www.modash.io/influencer-marketing-api/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Data coverageLargest creator dataset on the planet",
+      "href": "https://www.modash.io/influencer-marketing-api/coverage",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "CustomersManage and grow your paid partnerships",
+      "href": "https://www.modash.io/customers",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Request a demoRequest a demo",
+      "href": "https://www.modash.io/book-demo?utm_source=book-demo&utm_campaign=homepage-demo",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Fake follower check",
+      "href": "https://www.modash.io/fake-follower-check",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Strategy breakdowns",
+      "href": "https://www.modash.io/breakdowns",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Engagement rate calculator",
+      "href": "https://www.modash.io/engagement-rate-calculator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Find influencers",
+      "href": "https://www.modash.io/find-influencers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Influencer email finder",
+      "href": "https://www.modash.io/instagram-email-finder",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Average views calculator",
+      "href": "https://www.modash.io/instagram-average-views-calculator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sponsored content examples",
+      "href": "https://www.modash.io/content-library",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Influencer pricing calculator",
+      "href": "https://www.modash.io/instagram-influencer-pricing-calculator",
+      "area": "footer",
+      "kind": "pricing"
+    },
+    {
+      "label": "Top Instagram influencers",
+      "href": "https://www.modash.io/top-100-instagram-influencers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Top TikTok influencers",
+      "href": "https://www.modash.io/top-100-tiktok-influencers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Top YouTube influencers",
+      "href": "https://www.modash.io/top-100-youtube-influencers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.modash.io/blog",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Newsletter",
+      "href": "https://www.modash.io/newsletter",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.modash.io/careers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Our data",
+      "href": "https://www.modash.io/data",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Switch to Modash",
+      "href": "https://www.modash.io/switch-to-modash",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Discover",
+      "href": "https://www.modash.io/features/influencer-discovery",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Manage",
+      "href": "https://www.modash.io/features/influencer-management",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Email",
+      "href": "https://www.modash.io/features/inbox",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Gift",
+      "href": "https://www.modash.io/use-cases/influencer-gifting-platform",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Affiliates",
+      "href": "https://www.modash.io/use-cases/influencer-affiliates",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Track",
+      "href": "https://www.modash.io/features/influencer-tracking",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Pay",
+      "href": "https://www.modash.io/influencer-payments",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Modash API",
+      "href": "https://www.modash.io/influencer-marketing-api",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Discovery API",
+      "href": "https://www.modash.io/influencer-marketing-api/discovery",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Raw API",
+      "href": "https://www.modash.io/influencer-marketing-api/raw",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Search API",
+      "href": "https://www.modash.io/influencer-marketing-api/ai-search",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "API guides",
+      "href": "https://www.modash.io/build",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "API docs",
+      "href": "https://docs.modash.io/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Product tour",
+      "href": "https://www.modash.io/product-tour",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://help.modash.io/en/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Request a demo",
+      "href": "https://www.modash.io/book-demo?utm_source=book-demo&utm_campaign=footer",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "www.clarity.ms",
+      "js-na1.hs-scripts.com",
+      "js.hs-banner.com",
+      "js.hscollectedforms.net",
+      "js.hs-analytics.net",
+      "js.hsadspixel.net",
+      "js.hs-scripts.com",
+      "rsoc.modash.io",
+      "analytics.tiktok.com",
+      "connect.facebook.net",
+      "snap.licdn.com",
+      "widget.intercom.io",
+      "s3.amazonaws.com",
+      "www.googletagmanager.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "Vercel",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.modash.io"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Modash is a Shopify-first influencer marketing platform with a large creator dataset, also sold as an API.",
+        "keyPoints": [
+          "Home headline: Manage and Grow Your Influencer Program.",
+          "Sold as one platform for gifting, affiliates and paid partnerships; 2,800+ in-house teams.",
+          "Data coverage page: 380M+ profiles across Instagram, TikTok and YouTube."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three published tiers with a 14-day trial and no credit card; yearly billing is the shown default.",
+        "keyPoints": [
+          "Essentials $199 / month billed yearly at $2,388 (Save 33%).",
+          "Performance $499 / month billed yearly at $5,988 (Save 17%), marked Most popular.",
+          "Enterprise starts at $1,225 / month billed yearly.",
+          "Payments and affiliates sit in the upper tiers."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Billed yearly"
+          ],
+          "rows": [
+            [
+              "Essentials",
+              "$199 / month",
+              "$2,388"
+            ],
+            [
+              "Performance",
+              "$499 / month",
+              "$5,988"
+            ],
+            [
+              "Enterprise",
+              "from $1,225 / month",
+              "Custom"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "signupPath": "\"Try for free\" opens a LOG IN OR SIGN UP page with Continue with Google and a work email box, plus a terms line. Nothing was entered, so what comes after was not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home lists Manage, Discover and Email, with gifting, affiliates and paid partnerships.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Free email finder tool shows real output logged out.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "Three tiers with monthly, yearly and savings shown, plus enterprise starting price.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Discover, Manage, Email, Track, Pay, Gift plus an API line.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public API docs with Discovery and Raw APIs and an AI Search endpoint.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "friction": {
+      "score": 5,
+      "evidence": "Signup is Continue with Google or a work email.",
+      "step": 6
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Dataset counts are specific; origin unsourced.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Try for free is paired with Request a demo.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Seats, opened profiles, emails and tracked creators are all itemised per tier.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 5,
+      "evidence": "Self-serve tiers, a most-popular tier, a free tool that gives 5 email searches and an enterprise lane.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A clean self-serve ladder with a free utility (email finder) as the top-of-funnel hook.",
+    "pros": [
+      "Prices and limits are published per tier.",
+      "The email finder shows real value before signup.",
+      "Signup is one field or a Google click."
+    ],
+    "cons": [
+      "Upper-tier features such as payments and affiliates are reserved for higher tiers."
+    ],
+    "howItSells": "Try-for-free with a no-card trial, a free tool for proof, and tiered limits.",
+    "copy": [
+      "Offer a free micro-tool that demonstrates the core data.",
+      "Itemise limits in each tier."
+    ],
+    "avoid": [
+      "Hiding enterprise cost entirely; Modash shows a starting price."
+    ],
+    "tactics": [
+      "reciprocity",
+      "risk_reversal",
+      "anchoring"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What the trial includes.",
+      "Post-signup activation."
+    ],
+    "hypothesis": {
+      "statement": "Raising the free email-search limit from 5 increases trial starts.",
+      "metric": "Trial start rate",
+      "guardrail": "Cost per lead",
+      "decisionRule": "Ship if trial starts rise enough to offset data cost."
+    }
+  },
+  "claims": [
+    {
+      "text": "You can search for 5 emails without starting a free trial.",
+      "verdict": "proven",
+      "step": 5,
+      "evidenceStep": 5
+    },
+    {
+      "text": "Shopify-first influencer marketing platform",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Largest Creator",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

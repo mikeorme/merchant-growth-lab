@@ -1,0 +1,191 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Segment is now a product line inside Twilio. The old home page is a notice that the site has merged into Twilio.com.",
+        "keyPoints": [
+          "Home headline: Segment ❤️ Twilio. We're finally moving in together on Twilio.com!",
+          "The page says the same CDP, documentation and resources are available on Twilio.com.",
+          "Twilio frames the whole platform as a customer engagement platform joining communications, customer data and AI."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Offerings",
+        "summary": "Twilio's catalogue groups products as Conversations, Communications, Authentication, Customer data and Builder tools.",
+        "keyPoints": [
+          "Customer data is one of five groups; Segment appears under it.",
+          "Conversational AI page leads with persistent memory across channels."
+        ]
+      }
+    ]
+  },
+  "scores": {
+    "jtbd_fit": {
+      "score": 3,
+      "evidence": "The Segment page has no job beyond \"go to Twilio.com\"; Twilio's product page names the platform job.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Public docs and product pages; the dashboard is behind signup.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "product_breadth": {
+      "score": 5,
+      "evidence": "Five product groups across communications, data, authentication and builder tools.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public docs with API reference, quickstarts, SDKs and code samples.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "Signup asks first name, last name, email and password, then email and phone verification.",
+      "step": 5
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "The old brand promise is replaced by a merge notice.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "\"No strings attached\" sits beside a note that trials can be limited by time, features and usage caps.",
+      "step": 5
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Start for free and View pricing are paired on the products page.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Segment is absorbed into a larger platform story.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Build now, buy later positions the free trial as the entry.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A brand consolidation case study: an acquired product's site becomes a redirect page to the parent. The useful part is how the parent still presents the acquired product (as one of five groups).",
+    "pros": [
+      "The notice states that products and docs remain supported.",
+      "Signup states trial limits in a footnote."
+    ],
+    "cons": [
+      "The Segment page itself no longer explains the product.",
+      "The trial promise (\"no strings attached\") is qualified by a footnote."
+    ],
+    "howItSells": "The parent sells breadth: one platform, five product groups, and a build-now-buy-later entry.",
+    "copy": [
+      "When merging a brand into a parent, say plainly that product and docs continue."
+    ],
+    "avoid": [
+      "Pairing \"no strings attached\" with a limits footnote."
+    ],
+    "tactics": [
+      "commitment_ladder",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "How much of the Segment product catalogue is visible on Twilio.com.",
+      "Pricing."
+    ],
+    "hypothesis": {
+      "statement": "Linking from the Segment notice directly to the customer data product page rather than Twilio home raises existing-customer task completion.",
+      "metric": "Click-through to Customer data pages",
+      "guardrail": "Support contacts",
+      "decisionRule": "Ship if click-through rises and contacts do not."
+    }
+  },
+  "claims": [
+    {
+      "text": "Same CDP, new home base.",
+      "verdict": "proven",
+      "step": 1,
+      "evidenceStep": 1
+    },
+    {
+      "text": "Start your free trial today to test out the Twilio platform with no strings attached",
+      "verdict": "plausible",
+      "step": 5,
+      "evidenceStep": 5
+    },
+    {
+      "text": "Free trials may be limited by time, features, and usage caps",
+      "verdict": "proven",
+      "step": 5,
+      "evidenceStep": 5
+    }
+  ],
+  "signupPath": "\"Start for free\" opens a Twilio signup form asking first name, last name, email address and password, with a terms line. The page says no credit card is required and lists email and phone verification as the next steps. Nothing was entered."
+}

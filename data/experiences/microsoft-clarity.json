@@ -1,0 +1,494 @@
+{
+  "id": "microsoft-clarity",
+  "name": "Microsoft Clarity",
+  "category": "analytics-attribution",
+  "url": "https://clarity.microsoft.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-17",
+  "rubricVersion": "1.1.0",
+  "status": "captured",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Sign up"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Microsoft Clarity - Free Heatmaps & Session Recordings",
+      "url": "https://clarity.microsoft.com/",
+      "screenshot": "shots/microsoft-clarity/step-1.webp",
+      "textFile": "data/captures/microsoft-clarity/page-1.txt",
+      "elapsedMs": 7221,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: From clicks to clarity—",
+        "h1: with AI",
+        "h2: Watch real users on your site",
+        "h2: Visualize what grabs attention",
+        "h2: Summarize key takeaways with AI",
+        "h2: Chat with your data",
+        "h2: See how AI experiences surface your brand",
+        "h2: Boost sales with Brand agents",
+        "h3: Trusted by millions of customers",
+        "h2: Customers love Clarity!",
+        "h2: Integrations",
+        "h2: Mobile apps analytics",
+        "h2: Clarity connected",
+        "h3: MCP server",
+        "h3: Clarity browser extension",
+        "h2: Stop guessing. Get Clarity.",
+        "h2: FOLLOW US ON",
+        "h2: PRODUCTS",
+        "h2: RESOURCES",
+        "h2: WHY CLARITY",
+        "h2: CONTACT US"
+      ],
+      "ctas": [
+        "Sign up",
+        "Learn more",
+        "Get started",
+        "See live demo",
+        "Explore all integrations",
+        "Sign up for Clarity"
+      ],
+      "prices": [
+        "by millions of customers Customers love Clarity! +63% page views “As a digital marketer, Microsoft Cla",
+        "Kieran Singh Digital Marketing Manager Read more +80% form submissions \"Clarity is now part of how we",
+        "” Dimosthenis Avgeris Head of Product Read more +10% RSVP conversions \"Watching real users interact w"
+      ],
+      "description": "Clarity is a free user behavior analytics tool that helps you understand how users are interacting with your website through session replays and heatmaps.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Segoe UI",
+            "body": "Segoe UI",
+            "distinct": [
+              "Segoe UI",
+              "-apple-system"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#009af9",
+            "#ffffff",
+            "#f2f2f2",
+            "#eaeaff"
+          ],
+          "accents": [
+            "#6a5ae0"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 32,
+          "images": 24,
+          "videos": 0,
+          "svgs": 52,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8267,
+          "domNodes": 1142,
+          "domContentLoadedMs": 814,
+          "loadMs": 2286
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 41
+        }
+      },
+      "mobileScreenshot": "shots/microsoft-clarity/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing - Clarity",
+      "url": "https://clarity.microsoft.com/pricing",
+      "screenshot": "shots/microsoft-clarity/step-2.webp",
+      "textFile": "data/captures/microsoft-clarity/page-2.txt",
+      "elapsedMs": 14291,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: It's free, forever",
+        "h2: Why is it free?",
+        "h2: Benefits, unlimited",
+        "h2: All features, at no cost",
+        "h2: Clarity offers so much more…",
+        "h3: Powerful insights",
+        "h3: Instant heatmaps",
+        "h3: Google Analytics",
+        "h2: Frequently asked questions",
+        "h2: Can I track multiple domains with Clarity?",
+        "h2: Will Clarity decrease my site’s performance?",
+        "h2: If I have the same link in multiple places on a page, will the data be combined for that link?",
+        "h2: What Clarity users say",
+        "h2: Stop guessing. Get Clarity.",
+        "h2: FOLLOW US ON",
+        "h2: PRODUCTS",
+        "h2: RESOURCES",
+        "h2: WHY CLARITY",
+        "h2: CONTACT US"
+      ],
+      "ctas": [
+        "Sign up",
+        "Get started",
+        "See live demo",
+        "Learn more",
+        "Sign up for Clarity"
+      ],
+      "prices": [],
+      "description": "Clarity is a free user behavior analytics tool that helps you understand how users are interacting with your website through session replays and heatmaps.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Segoe UI",
+            "body": "Segoe UI",
+            "distinct": [
+              "Segoe UI",
+              "-apple-system"
+            ]
+          },
+          "h1Px": 58,
+          "bodyPx": 16,
+          "bodyLineHeight": "32px",
+          "backgrounds": [
+            "#ffffff",
+            "#f2f2f2",
+            "#eaeaff",
+            "#efefef"
+          ],
+          "accents": [
+            "#6a5ae0"
+          ],
+          "textColor": "#353535",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 32,
+          "images": 10,
+          "videos": 0,
+          "svgs": 30,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5444,
+          "domNodes": 418,
+          "domContentLoadedMs": 196,
+          "loadMs": 341
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 34
+        }
+      },
+      "mobileScreenshot": "shots/microsoft-clarity/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Google Analytics - Clarity",
+      "url": "https://clarity.microsoft.com/google-analytics",
+      "screenshot": "shots/microsoft-clarity/step-3.webp",
+      "textFile": "data/captures/microsoft-clarity/page-3.txt",
+      "elapsedMs": 21630,
+      "clicks": 0,
+      "via": "nav: Google Analytics",
+      "headings": [
+        "h1: Clarity + Google Analytics",
+        "h3: Watch recordings for Google Analytics segments",
+        "h3: Bring some Clarity to Google Analytics, too",
+        "h3: See your Google Analytics dashboard in Clarity",
+        "h2: Clarity offers so much more…",
+        "h3: Instant heatmaps",
+        "h3: Session recordings",
+        "h3: Powerful insights",
+        "h2: Frequently asked questions",
+        "h2: How can I integrate Google Analytics with Clarity?",
+        "h2: Can I integrate any web property with Google Analytics?",
+        "h2: Do I need to install Clarity's tracking code for Google Analytics integration?",
+        "h2: Can my team access Google Analytics integration?",
+        "h2: How many web properties can I integrate?",
+        "h2: What Clarity users say",
+        "h2: Stop guessing. Get Clarity.",
+        "h2: FOLLOW US ON",
+        "h2: PRODUCTS",
+        "h2: RESOURCES",
+        "h2: WHY CLARITY",
+        "h2: CONTACT US"
+      ],
+      "ctas": [
+        "Sign up",
+        "Sign up with Google",
+        "Sign up with another account",
+        "Learn more",
+        "Sign up for Clarity"
+      ],
+      "prices": [],
+      "description": "Clarity is a free user behavior analytics tool that helps you understand how users are interacting with your website through session replays and heatmaps.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Segoe UI",
+            "body": "Segoe UI",
+            "distinct": [
+              "Segoe UI",
+              "-apple-system"
+            ]
+          },
+          "h1Px": 58,
+          "bodyPx": 16,
+          "bodyLineHeight": "22px",
+          "backgrounds": [
+            "#ffffff",
+            "#f2f2f2",
+            "#eaeaff",
+            "#efefef"
+          ],
+          "accents": [
+            "#6a5ae0"
+          ],
+          "textColor": "#3b3a39",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 32,
+          "images": 11,
+          "videos": 0,
+          "svgs": 23,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5376,
+          "domNodes": 385,
+          "domContentLoadedMs": 135,
+          "loadMs": 247
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 32
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Integrations - Clarity",
+      "url": "https://clarity.microsoft.com/integrations",
+      "screenshot": "shots/microsoft-clarity/step-4.webp",
+      "textFile": "data/captures/microsoft-clarity/page-4.txt",
+      "elapsedMs": 27370,
+      "clicks": 0,
+      "via": "nav: Integrations",
+      "headings": [
+        "h1: Let's work together!",
+        "h2: Better together",
+        "h2: Integrations to install Clarity",
+        "h2: Wordpress",
+        "h2: Clarity offers so much more…",
+        "h3: Powerful insights",
+        "h3: Instant heatmaps",
+        "h3: Google Analytics",
+        "h2: Frequently asked questions",
+        "h2: Can I send additional data through Clarity filters?",
+        "h2: Why don't I have any interesting user segments?",
+        "h2: What details can I see about errors on my site?",
+        "h2: Can I view general insights for a specific element on all pages?",
+        "h2: Can I track a specific subset of users?",
+        "h2: What Clarity users say",
+        "h2: Stop guessing. Get Clarity.",
+        "h2: FOLLOW US ON",
+        "h2: PRODUCTS",
+        "h2: RESOURCES",
+        "h2: WHY CLARITY",
+        "h2: CONTACT US"
+      ],
+      "ctas": [
+        "Sign up",
+        "Get started",
+        "See live demo",
+        "Learn more",
+        "Sign up for Clarity"
+      ],
+      "prices": [],
+      "description": "Clarity is a free user behavior analytics tool that helps you understand how users are interacting with your website through session replays and heatmaps.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Segoe UI",
+            "body": "Segoe UI",
+            "distinct": [
+              "Segoe UI",
+              "-apple-system"
+            ]
+          },
+          "h1Px": 58,
+          "bodyPx": 12,
+          "bodyLineHeight": "32px",
+          "backgrounds": [
+            "#ffffff",
+            "#f2f2f2",
+            "#eaeaff",
+            "#efefef"
+          ],
+          "accents": [
+            "#6a5ae0"
+          ],
+          "textColor": "#353535",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 32,
+          "images": 8,
+          "videos": 0,
+          "svgs": 23,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6566,
+          "domNodes": 545,
+          "domContentLoadedMs": 121,
+          "loadMs": 316
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 64
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Heatmaps",
+      "href": "https://clarity.microsoft.com/heatmaps",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Session recordings",
+      "href": "https://clarity.microsoft.com/session-recordings",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Insights",
+      "href": "https://clarity.microsoft.com/insights",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI visibility",
+      "href": "https://clarity.microsoft.com/ai-visibility",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Google Analytics",
+      "href": "https://clarity.microsoft.com/google-analytics",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Clarity for mobile apps",
+      "href": "https://clarity.microsoft.com/mobile-apps",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://clarity.microsoft.com/integrations",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Clarity extension",
+      "href": "https://clarity.microsoft.com/live-extension",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Copilot",
+      "href": "https://clarity.microsoft.com/copilot",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Brand agents",
+      "href": "https://clarity.microsoft.com/brand-agents",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Documentation",
+      "href": "https://docs.microsoft.com/en-us/clarity",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "FAQ",
+      "href": "https://docs.microsoft.com/en-us/clarity/faq",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Website benchmarks",
+      "href": "https://clarity.microsoft.com/benchmark",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://clarity.microsoft.com/blog",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Case studies",
+      "href": "https://clarity.microsoft.com/case-studies",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://clarity.microsoft.com/pricing",
+      "area": "footer",
+      "kind": "pricing"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "scripts.clarity.ms",
+      "www.clarity.ms",
+      "claritystatic.azureedge.net",
+      "wcpstatic.microsoft.com",
+      "accounts.google.com",
+      "googleads.g.doubleclick.net"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": null,
+    "poweredBy": null
+  },
+  "sources": [
+    "https://clarity.microsoft.com"
+  ]
+}

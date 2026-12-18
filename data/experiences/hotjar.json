@@ -1,0 +1,1126 @@
+{
+  "id": "hotjar",
+  "name": "Hotjar",
+  "category": "analytics-attribution",
+  "url": "https://www.hotjar.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-17",
+  "rubricVersion": "1.1.0",
+  "status": "captured",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://app.contentsquare.com/signup?utm_source=csq_website&_gl=1*1kmw6wz*_gcl_au*MTM4NTYzMTI2MC4xNzk3NDg0ODcyLjkzMTQ3NjU1Ni4xNzk3NDg0ODczLjE3OTc0ODQ5MTE.",
+    "clicks": 2,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "mary.jackson@company.com"
+      }
+    ],
+    "alternatives": [
+      "Continue with email",
+      "Continue with Google"
+    ],
+    "submit": [
+      "Continue with email",
+      "Continue with Google"
+    ],
+    "consent": [],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Official Hotjar Site – Sign up for free",
+      "url": "https://contentsquare.com/hotjar/?utm_campaign=exp__hj_hp_redirection",
+      "screenshot": "shots/hotjar/step-1.webp",
+      "textFile": "data/captures/hotjar/page-1.txt",
+      "elapsedMs": 7879,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: You're in the right place. Hotjar is now Contentsquare.",
+        "h2: Trusted and used by 1.3+ million websites and apps",
+        "h2: Everything Hotjar offered, and a lot more. All included for free.",
+        "h2: Everything you need to understand your users",
+        "h2: Go beyond behavior insights",
+        "h2: Frequently asked questions",
+        "h2: Get insights that transform",
+        "h2: Platform",
+        "h2: For Teams",
+        "h2: For Industries",
+        "h2: Company",
+        "h2: Resources",
+        "h2: Trust Center"
+      ],
+      "ctas": [
+        "Book a demo Book a demo",
+        "Start for free Start for free",
+        "Sign up free Sign up free",
+        "Is Contentsquare free to use?",
+        "eBooks & Reports",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "Contentsquare, the global leader in experience intelligence, has joined forces with Hotjar, the leading behavior insights platform in the midsize and SMB market.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "NewEdgeRounded",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "NewEdgeRounded"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 18,
+          "bodyLineHeight": "16.8px",
+          "backgrounds": [
+            "#f7f8f6",
+            "#ffffff",
+            "#440220",
+            "#0d0d0d"
+          ],
+          "accents": [
+            "#7c0033"
+          ],
+          "textColor": "#0d0d0d",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 85,
+          "videos": 0,
+          "svgs": 118,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6527,
+          "domNodes": 2115,
+          "domContentLoadedMs": 746,
+          "loadMs": 1792
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "No credit card required"
+          ],
+          "links": 70
+        }
+      },
+      "mobileScreenshot": "shots/hotjar/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Contentsquare Pricing: Pick Your Plan and Platform",
+      "url": "https://contentsquare.com/pricing/",
+      "screenshot": "shots/hotjar/step-2.webp",
+      "textFile": "data/captures/hotjar/page-2.txt",
+      "elapsedMs": 14721,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Choose the best plan and platform for you",
+        "h3: Growth",
+        "h3: Enterprise",
+        "h2: Compare all features",
+        "h3: Experience Analytics",
+        "h3: Voice of Customer",
+        "h3: Product Analytics",
+        "h3: All-in-one Platform",
+        "h2: Most common questions",
+        "h2: Billing questions",
+        "h2: Get insights that transform",
+        "h2: Platform",
+        "h2: For Teams",
+        "h2: For Industries",
+        "h2: Company",
+        "h2: Resources",
+        "h2: Trust Center"
+      ],
+      "ctas": [
+        "Book a demo Book a demo",
+        "Start for free Start for free",
+        "Get started Get started",
+        "Book a call",
+        "eBooks & Reports",
+        "Contact Us"
+      ],
+      "prices": [
+        "ntegrations and more Pay monthly Pay yearly(Save 20%) Experience Analytics Understand how people actu",
+        "users actually do and why 200k monthly sessions $0 / forever Get started Get started Free plan includes: 1 m",
+        "ions 200k monthly sessions +240k monthly sessions $49 $39 / month Get started Get started Build a plan",
+        "200k monthly sessions +240k monthly sessions $49 $39 / month Get started Get started Build a plan Everything",
+        "our estimated price. Pay monthly Pay yearly(Save 20%) Experience analytics What's included? Experience",
+        "sessions +240k monthly sessions with 7k replays $49 $35 / month 10% off your lowest-priced product V",
+        "ions +240k monthly sessions with 7k replays $49 $35 / month 10% off your lowest-priced product Voice of Cust",
+        "nthly sessions with 7k replays $49 $35 / month 10% off your lowest-priced product Voice of Customer",
+        "ses 50k monthly responses 100k monthly responses $99 $79 / month Total estimated price 7k monthly se",
+        "50k monthly responses 100k monthly responses $99 $79 / month Total estimated price 7k monthly sessions 7k re",
+        "onthly sessions 7k replays 500 monthly responses $148 $114 / month Billed annually Get started Get st",
+        "y sessions 7k replays 500 monthly responses $148 $114 / month Billed annually Get started Get started Book a",
+        "lytics Increase engagement and conversion Free $0 / forever Get started Get started Growth From $39 / month",
+        "0 / forever Get started Get started Growth From $39 / month Get started Get started Pro* Custom Book a dem",
+        "ths 13 months 13 months Analytics collection rate 100% 100% 100% 100% Projects 1 3 Up to 6 Unlimited Pag",
+        "3 months 13 months Analytics collection rate 100% 100% 100% 100% Projects 1 3 Up to 6 Unlimited Page gro",
+        "ths 13 months Analytics collection rate 100% 100% 100% 100% Projects 1 3 Up to 6 Unlimited Page groups N",
+        "3 months Analytics collection rate 100% 100% 100% 100% Projects 1 3 Up to 6 Unlimited Page groups Not in",
+        "3 months, up to 24 Monthly session replay capture 5% sessions captured (max. 10k) 15% sessions capture",
+        "on replay capture 5% sessions captured (max. 10k) 15% sessions captured (min. 20k) Up to 100% sessions",
+        "(max. 10k) 15% sessions captured (min. 20k) Up to 100% sessions captured Up to 100% sessions captured Se",
+        "red (min. 20k) Up to 100% sessions captured Up to 100% sessions captured Session Replay Summaries Not in",
+        "ss based on feedback and usability testing Free $0 / forever Get started Get started Growth From $79 / month",
+        "0 / forever Get started Get started Growth From $79 / month Get started Get started Pro* Custom Book a dem",
+        "is set up in-app with a credit card or PayPal, a 20% discount before VAT is added to your bill. Note t"
+      ],
+      "description": "Compare Contentsquare pricing to find the best plan for your team, from Free or Growth with Experience Analytics to Pro or Enterprise, with Experience Platform.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "NewEdgeRounded",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "NewEdgeRounded"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "16.8px",
+          "backgrounds": [
+            "#f7f8f6",
+            "#ffffff",
+            "#e6e6ff",
+            "#d7e1e1"
+          ],
+          "accents": [
+            "#7c0033"
+          ],
+          "textColor": "#0d0d0d",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 78,
+          "videos": 0,
+          "svgs": 390,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9065,
+          "domNodes": 4747,
+          "domContentLoadedMs": 190,
+          "loadMs": 682
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 11,
+          "badges": [
+            "Most popular",
+            "Beta",
+            "Free",
+            "Included"
+          ],
+          "billingToggles": [
+            "Pay monthly",
+            "Pay yearly(Save 20%)",
+            "Monthly sessions",
+            "Pay monthly"
+          ],
+          "tables": 13,
+          "promos": [
+            "10% off your lowest-priced product",
+            "Do you offer yearly price plans? Or bundle discounts?",
+            "All new Growth plan accounts have a 30-day-money-back guarantee. Cancel within 30 days and you’ll receive a full refund."
+          ],
+          "links": 87
+        }
+      },
+      "mobileScreenshot": "shots/hotjar/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Product Analytics: Track Multi-Session, Cross-Device Journeys",
+      "url": "https://contentsquare.com/platform/product-analytics/",
+      "screenshot": "shots/hotjar/step-3.webp",
+      "textFile": "data/captures/hotjar/page-3.txt",
+      "elapsedMs": 23268,
+      "clicks": 0,
+      "via": "nav: Product AnalyticsMeasure feature adoption",
+      "headings": [
+        "h1: Make confident product decisions, faster than ever before",
+        "h2: Analysis without paralysis, with AI",
+        "h2: Understand your users, wherever they go",
+        "h3: Get expert-level AI analysis",
+        "h3: Capture everything, analyze anything",
+        "h3: Visualize the full user journey",
+        "h3: See what your users saw",
+        "h3: Track revenue and retention impact",
+        "h2: Build better products, faster",
+        "h2: Discover what keeps users coming back",
+        "h3: Drive adoption across devices and segments",
+        "h2: Know if a new feature is working",
+        "h2: Tailor onboarding to every audience",
+        "h2: Empower every team to act on insights",
+        "h2: How can Product Analytics help your role?",
+        "h2: Connect to all your favorite apps",
+        "h2: Discover more",
+        "h3: Increase engagement and conversion",
+        "h3: Fix errors and performance issues",
+        "h3: Ask customers anything",
+        "h2: Get a complete understanding of your users’ digital journeys over time",
+        "h2: Frequently asked questions",
+        "h2: Get insights that transform",
+        "h2: Platform",
+        "h2: For Teams",
+        "h2: For Industries",
+        "h2: Company",
+        "h2: Resources",
+        "h2: Trust Center"
+      ],
+      "ctas": [
+        "Book a demo Book a demo",
+        "Start for free Start for free",
+        "Learn more",
+        "Explore Session Replay",
+        "Explore all integrations",
+        "eBooks & Reports",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "With Product Analytics, understand multi-session journeys across your websites, apps, and other branded experiences to increase conversion and retention.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "NewEdgeRounded",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "NewEdgeRounded"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 18,
+          "bodyLineHeight": "16.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#f7f8f6",
+            "#e6e6ff",
+            "#020249"
+          ],
+          "accents": [
+            "#7c0033"
+          ],
+          "textColor": "#0d0d0d",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 86,
+          "videos": 0,
+          "svgs": 135,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 13180,
+          "domNodes": 2483,
+          "domContentLoadedMs": 685,
+          "loadMs": 999
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "Free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 93
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Contentsquare Integrations & Partner Ecosystem",
+      "url": "https://contentsquare.com/integrations-partners/",
+      "screenshot": "shots/hotjar/step-4.webp",
+      "textFile": "data/captures/hotjar/page-4.txt",
+      "elapsedMs": 28896,
+      "clicks": 0,
+      "via": "nav: IntegrationsArrow",
+      "headings": [
+        "h1: Get to market quickly and deliver personalized experiences",
+        "h2: Enhance and supercharge your marketing tech stack",
+        "h2: Accelerate time to market and growth",
+        "h2: Send Contentsquare data to your existing stack for holistic analysis",
+        "h2: Set up your next A/B test in two clicks",
+        "h2: Bring CSQ insights into your chosen AI tool",
+        "h2: Empowering the right experience for every customer, everywhere",
+        "h3: Why E.ON chose Contentsquare to amp up their digital experience analytics",
+        "h3: Leveraging data to learn exactly what customers want",
+        "h3: How RingCentral used behavioral data to streamline the customer journey",
+        "h2: Frequently asked questions",
+        "h2: Get insights that transform",
+        "h2: Platform",
+        "h2: For Teams",
+        "h2: For Industries",
+        "h2: Company",
+        "h2: Resources",
+        "h2: Trust Center"
+      ],
+      "ctas": [
+        "Book a demo Book a demo",
+        "Start for free Start for free",
+        "Explore our tech partners",
+        "Learn more",
+        "Explore our solution partners",
+        "Explore MCP",
+        "eBooks & Reports",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "Contentsquare’s Partner Ecosystem provides pre-built integrations and services delivered by our partners to complement and enhance your experience.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "NewEdgeRounded",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "NewEdgeRounded"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "16.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#440220",
+            "#002827",
+            "#f7f8f6"
+          ],
+          "accents": [
+            "#7c0033",
+            "#c00000"
+          ],
+          "textColor": "#0d0d0d",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 78,
+          "videos": 0,
+          "svgs": 126,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8230,
+          "domNodes": 2127,
+          "domContentLoadedMs": 167,
+          "loadMs": 1370
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 80
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "AI-First Experience Intelligence Platform for Enterprise",
+      "url": "https://contentsquare.com/solutions/enterprise/",
+      "screenshot": "shots/hotjar/step-5.webp",
+      "textFile": "data/captures/hotjar/page-5.txt",
+      "elapsedMs": 34658,
+      "clicks": 0,
+      "via": "nav: EnterpriseAdvanced analytics at scale",
+      "headings": [
+        "h1: Uncover a wealth of potential in your data",
+        "h2: Built for the complexity of enterprises",
+        "h2: Made to support you from start to scale",
+        "h2: Future-proof your digital experience for humans and AI agents",
+        "h2: Understand customers faster than ever before",
+        "h3: Perform deep analysis without an analyst",
+        "h3: Make every data point flow in one direction",
+        "h3: Prove the ROI of your A/B tests",
+        "h3: Fix places where users vanish",
+        "h3: Stay one step ahead of conversion blockers",
+        "h3: Find pinch points that drive away users",
+        "h2: Backed by the security your compliance team requires",
+        "h3: Audi boosts conversions by +7% through data-driven CRO with Contentsquare",
+        "h3: How Center Parcs’ data-driven approach led to a $22.5 million increase in annual revenue",
+        "h3: Why E.ON chose Contentsquare to amp up their digital experience analytics",
+        "h2: Unified intelligence across your entire tech stack",
+        "h2: For teams that need clear answers and AI-guidance on what to optimize next",
+        "h2: Insights for enterprise",
+        "h2: Yes, we help you with every step of the onboarding. Here are more FAQs.",
+        "h2: Get insights that transform",
+        "h2: Platform",
+        "h2: For Teams",
+        "h2: For Industries",
+        "h2: Company",
+        "h2: Resources",
+        "h2: Trust Center"
+      ],
+      "ctas": [
+        "Book a demo Book a demo",
+        "Start for free Start for free",
+        "Start here",
+        "Get your free demo Get your free demo",
+        "Explore Data Connect",
+        "Start with Journeys",
+        "Learn more",
+        "Explore all integrations",
+        "See all reports and ebooks",
+        "eBooks & Reports",
+        "Contact Us"
+      ],
+      "prices": [
+        "acked by SOC-2 Type 2 and ISO certifications with 99.5% uptime. Dedicated customer success Personal Su",
+        "n increase Read story Audi boosts conversions by +7% through data-driven CRO with Contentsquare Read s",
+        "y How Center Parcs’ data-driven approach led to a $22.5 million increase in annual revenue Read story Why"
+      ],
+      "description": "Unify web, app, and product analytics at enterprise scale. Leverage AI-driven insights, 100+ tech integrations, and total privacy controls with Contentsquare.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "NewEdgeRounded",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "NewEdgeRounded"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 16,
+          "bodyLineHeight": "16.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#f7f8f6",
+            "#020249",
+            "#f7f7f7"
+          ],
+          "accents": [
+            "#7c0033",
+            "#cd3246"
+          ],
+          "textColor": "#0d0d0d",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 92,
+          "videos": 0,
+          "svgs": 129,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 13019,
+          "domNodes": 2719,
+          "domContentLoadedMs": 179,
+          "loadMs": 541
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 87
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "signup",
+      "url": "https://app.contentsquare.com/signup?cs_lite=1&utm_source=csq_website&_gl=1*14ufnx5*_gcl_au*MTM4NTYzMTI2MC4xNzk3NDg0ODcyLjkzMTQ3NjU1Ni4xNzk3NDg0ODczLjE3OTc0ODQ5MDc.",
+      "screenshot": "shots/hotjar/step-6.webp",
+      "textFile": "data/captures/hotjar/page-6.txt",
+      "elapsedMs": 10337,
+      "clicks": 1,
+      "via": "click: \"Start for free Start for free\"",
+      "headings": [],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#430420",
+            "#ffffff",
+            "#5959dc",
+            "#25282a"
+          ],
+          "accents": [
+            "#5959dc"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 9,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 97,
+          "domContentLoadedMs": 811,
+          "loadMs": 813
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 3
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "mary.jackson@company.com"
+          }
+        ],
+        "alternatives": [
+          "Continue with email",
+          "Continue with Google"
+        ],
+        "submit": [
+          "Continue with email",
+          "Continue with Google"
+        ],
+        "consent": [],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    },
+    {
+      "n": 7,
+      "kind": "signup",
+      "title": "signup",
+      "url": "https://app.contentsquare.com/signup?utm_source=csq_website&_gl=1*1kmw6wz*_gcl_au*MTM4NTYzMTI2MC4xNzk3NDg0ODcyLjkzMTQ3NjU1Ni4xNzk3NDg0ODczLjE3OTc0ODQ5MTE.",
+      "screenshot": "shots/hotjar/step-7.webp",
+      "textFile": "data/captures/hotjar/page-7.txt",
+      "elapsedMs": 14693,
+      "clicks": 2,
+      "via": "click: \"Sign up free Sign up free\"",
+      "headings": [],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Inter",
+            "distinct": [
+              "Inter"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#430420",
+            "#ffffff",
+            "#5959dc",
+            "#25282a"
+          ],
+          "accents": [
+            "#5959dc"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 9,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 97,
+          "domContentLoadedMs": 417,
+          "loadMs": 417
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 3
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "mary.jackson@company.com"
+          }
+        ],
+        "alternatives": [
+          "Continue with email",
+          "Continue with Google"
+        ],
+        "submit": [
+          "Continue with email",
+          "Continue with Google"
+        ],
+        "consent": [],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Content Square - back to home page",
+      "href": "https://contentsquare.com/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Skip to content",
+      "href": "https://contentsquare.com/hotjar/?utm_campaign=exp__hj_hp_redirection",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Sense AIGet AI-powered insights across journeys",
+      "href": "https://contentsquare.com/platform/capabilities/ai/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "MCPConnect CSQ insights to your AI tools",
+      "href": "https://contentsquare.com/platform/capabilities/mcp-server/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Session ReplaySee exactly what users do",
+      "href": "https://contentsquare.com/platform/capabilities/session-replay/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "JourneysUnderstand paths to conversion",
+      "href": "https://contentsquare.com/platform/capabilities/journeys/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Attribution AnalysisSee what drives conversion",
+      "href": "https://contentsquare.com/platform/capabilities/attribution-analysis/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Mobile App AnalyticsUnderstand mobile app journeys",
+      "href": "https://contentsquare.com/platform/capabilities/mobile/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Errors & PerformanceMonitor and fix site issues",
+      "href": "https://contentsquare.com/platform/capabilities/error-analysis/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Funnels & ConversionFind where users drop off",
+      "href": "https://contentsquare.com/platform/capabilities/funnel-analysis/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "MerchandisingSpot missed revenue opportunities",
+      "href": "https://contentsquare.com/platform/capabilities/merchandising/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "ExperimentationTest and optimize experiences",
+      "href": "https://contentsquare.com/platform/capabilities/experimentation/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Product AnalyticsMeasure feature adoption",
+      "href": "https://contentsquare.com/platform/product-analytics/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Surveys Collect feedback from users",
+      "href": "https://contentsquare.com/platform/capabilities/surveys/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Smart CaptureCapture every user interaction",
+      "href": "https://contentsquare.com/platform/capabilities/smart-capture/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Data ConnectActivate insights across workflows",
+      "href": "https://contentsquare.com/platform/capabilities/data-connect/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Improve ConversionsSee exactly what users do",
+      "href": "https://contentsquare.com/solutions/use-case/improve-conversion/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Optimize JourneysFix frustration points",
+      "href": "https://contentsquare.com/solutions/use-case/optimize-journeys/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Boost AB Testing ResultsImprove feature adoption",
+      "href": "https://contentsquare.com/solutions/use-case/ab-testing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Increase Lifetime ValueIdentify at-risk customers",
+      "href": "https://contentsquare.com/solutions/use-case/increase-lifetime-value/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Find & Fix ErrorsDiscover UX issues",
+      "href": "https://contentsquare.com/solutions/use-case/find-and-fix-errors/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Act on FeedbackMake smarter decisions faster",
+      "href": "https://contentsquare.com/solutions/use-case/feedback/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "eCommerce & Retail",
+      "href": "https://contentsquare.com/solutions/industry/ecommerce-retail/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Financial Services",
+      "href": "https://contentsquare.com/solutions/industry/banking-and-financial-services/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Travel & Hospitality",
+      "href": "https://contentsquare.com/solutions/industry/travel-hospitality/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "B2B & SaaS",
+      "href": "https://contentsquare.com/solutions/industry/b2b/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Automotive",
+      "href": "https://contentsquare.com/solutions/industry/automotive/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketing",
+      "href": "https://contentsquare.com/solutions/teams/digital-marketing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Product",
+      "href": "https://contentsquare.com/solutions/teams/product/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Design & UX",
+      "href": "https://contentsquare.com/solutions/teams/design-ux/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Technical & IT",
+      "href": "https://contentsquare.com/solutions/teams/tech-and-it/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Data",
+      "href": "https://contentsquare.com/solutions/teams/data/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "EnterpriseAdvanced analytics at scale",
+      "href": "https://contentsquare.com/solutions/enterprise/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Our stance on AIOur stance on responsible AI",
+      "href": "https://contentsquare.com/company/ai-driven-analytics/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "View all customer stories",
+      "href": "https://contentsquare.com/customers/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Blog",
+      "href": "https://contentsquare.com/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Guides",
+      "href": "https://contentsquare.com/guides/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "eBooks & Reports",
+      "href": "https://contentsquare.com/ebooks-reports/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Partner Stories",
+      "href": "https://contentsquare.com/partner-stories/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Events & Webinars",
+      "href": "https://contentsquare.com/events/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "What's new",
+      "href": "https://contentsquare.com/whats-new/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Platform",
+      "href": "https://contentsquare.com/platform/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Use cases",
+      "href": "https://contentsquare.com/solutions/use-case/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Help CenterArrow",
+      "href": "https://support.contentsquare.com/hc/en-us",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Learning HubArrow",
+      "href": "https://learn.contentsquare.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://contentsquare.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Book a demoBook a demo",
+      "href": "https://contentsquare.com/request-a-demo/?utm_source=website&utm_medium=organic&utm_campaign=hotjarredirect&utm_partner=mktg&cid=701SZ0000122sfSYAQ&_gl=1*1e2396l*_gcl_au*NDQ0MTg5MzExLjE3Nzk5NTUyODg.",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Start for freeStart for free",
+      "href": "https://app.contentsquare.com/signup?cs_lite=1&utm_source=csq_website",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "IntegrationsArrow",
+      "href": "https://contentsquare.com/integrations-partners/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Technical DocumentationArrow",
+      "href": "https://docs.contentsquare.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Learn from Conversations",
+      "href": "https://contentsquare.com/solutions/use-case/learn-from-conversations/",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Data",
+      "href": "https://contentsquare.com/solutions/teams/analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "About",
+      "href": "https://contentsquare.com/company/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Services",
+      "href": "https://contentsquare.com/platform/services/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Partner Program",
+      "href": "https://contentsquare.com/partner-program/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Press & News",
+      "href": "https://contentsquare.com/press/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Media coverage",
+      "href": "https://contentsquare.com/news/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Impact",
+      "href": "https://contentsquare.com/company/impact/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Accessibility Statements Center",
+      "href": "https://contentsquare.com/accessibility-statements-center/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Hotjar",
+      "href": "https://contentsquare.com/hotjar/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI & LLM Info",
+      "href": "https://contentsquare.com/ai-info/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://support.contentsquare.com/hc/en-gb",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://contentsquare.com/contact-us/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Glossary",
+      "href": "https://contentsquare.com/glossary/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "HTML Sitemap",
+      "href": "https://contentsquare.com/sitemap/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Trust Center",
+      "href": "https://contentsquare.com/trust-center/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sitemap",
+      "href": "https://contentsquare.com/sitemap_index.xml",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "tags.srv.stackadapt.com",
+      "bzrcdn.openai.com",
+      "snap.licdn.com",
+      "connect.facebook.net",
+      "www.redditstatic.com",
+      "bat.bing.com",
+      "munchkin.marketo.net",
+      "cdn.us.heap-api.com",
+      "x.clearbitjs.com",
+      "cdn-app.pathfactory.com",
+      "static.oktopost.com",
+      "www.googletagmanager.com",
+      "invite.contentsquare.com",
+      "t.contentsquare.net"
+    ],
+    "signals": [
+      "Next.js",
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "Vercel",
+    "poweredBy": "Next.js"
+  },
+  "sources": [
+    "https://www.hotjar.com"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Plausible sells itself as the simple, EU-hosted, cookie-free alternative to Google Analytics. The pitch is that most site owners do not need what GA4 offers.",
+        "keyPoints": [
+          "Home headline: easy to use and privacy-friendly Google Analytics alternative; no cookies, no consent banners.",
+          "Separate pages for white-label (SaaS and website builders) and enterprise (SSO, managed proxy, raw data exports).",
+          "The Ecommerce solution sits in the nav beside SaaS, Agencies, Creators & publishers and Public sector."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Traffic-based plans from $9 a month, with a free trial that needs no credit card. White-label adds extra sites in blocks.",
+        "keyPoints": [
+          "Starter $9 /month for one site; Growth $14 /month for up to 3 sites; Business $19 /month for up to 10 sites.",
+          "Plans scale with monthly pageviews, with a monthly or yearly toggle.",
+          "White-label: extra sites in blocks, up to 500 sites for $50 a month.",
+          "Home page offers a trial with no credit card required."
+        ]
+      }
+    ]
+  },
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job (replace GA4, no consent banners) and splits solutions by segment.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Live demo link, public docs and public product pages are all readable logged out.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three plan prices are published on the home page; white-label extra-site price is stated; enterprise is not priced.",
+      "step": 1
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Docs cover install guides, a Stats API and white-label embedding; no API reference was opened.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 5,
+      "evidence": "One sentence says what it is and what it replaces.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Named logos and a 55.6% GA4 gap claim on the enterprise page; the data behind it was not shown.",
+      "step": 4
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "No countdowns; privacy claims are the lever, and the trial says no credit card.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Start free trial is primary and View live demo is the soft alternative on every page.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Three self-serve tiers, a white-label lane and an enterprise lane form a clear ladder.",
+      "step": 1
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A narrow, well-argued positioning: do less than Google Analytics on purpose, and make the price and the trial easy to read. The white-label page shows the company selling to platforms, not just site owners.",
+    "pros": [
+      "Three prices are on the home page, so a small business can self-qualify.",
+      "The trial asks for no credit card.",
+      "The enterprise page quantifies the cost of the incumbent (consent loss) instead of only listing features."
+    ],
+    "cons": [
+      "The 55.6% GA4 gap is one customer case, not a general rate.",
+      "Ecommerce is a nav item, but the surveyed pages show no store-specific analytics such as revenue or product reports."
+    ],
+    "howItSells": "Sells against Google Analytics: simplicity, privacy and EU hosting. Social proof from named organisations, then a cheap, no-card trial.",
+    "copy": [
+      "Name the incumbent and the specific burden you remove.",
+      "Publish plan prices on the home page.",
+      "Open a platform lane (white-label, per-customer provisioning) beside the self-serve plans."
+    ],
+    "avoid": [
+      "Presenting one customer case as a general traffic gap."
+    ],
+    "tactics": [
+      "authority",
+      "risk_reversal",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What the trial converts at.",
+      "Whether ecommerce goals and revenue tracking work without extra setup.",
+      "Signup flow; not captured."
+    ],
+    "hypothesis": {
+      "statement": "Showing the price of the plan that fits a visitor's traffic on the home page raises trial starts from price-sensitive visitors.",
+      "metric": "Trial start rate",
+      "guardrail": "Trial-to-paid rate",
+      "decisionRule": "Ship if trial starts rise without a drop in paid conversion over four weeks."
+    }
+  },
+  "claims": [
+    {
+      "text": "No cookies, just insights.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 1
+    },
+    {
+      "text": "Plausible is trusted by 23,000 paying subscribers.",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "GA4 failed to capture 55.6% of traffic compared with Plausible",
+      "verdict": "unsupported",
+      "step": 4,
+      "evidenceStep": null
+    }
+  ],
+  "signupPath": "No signup page was captured in the lite survey. The home and docs pages send visitors to a free trial; the home page says no credit card is required. What the account form asks for was not seen."
+}

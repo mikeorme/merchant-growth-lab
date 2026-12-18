@@ -1,0 +1,987 @@
+{
+  "id": "segment",
+  "name": "Segment",
+  "category": "analytics-attribution",
+  "url": "https://segment.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-18",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://login.twilio.com/u/signup?state=hKFo2SBNbDBmOHJlZ3RQRW1uQVkycW9rUUR1YkZXMW5pZFVlZqFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIDQ2TWZUUkROaFA3RDFGeC00UWczVEQyWFJMQndvemZEo2NpZNkgVjlyRXU4blVkb1FQNGhxMVNoUWpOdFAzdVNIbDhuSXg",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "text",
+        "label": "First name"
+      },
+      {
+        "type": "text",
+        "label": "Last name"
+      },
+      {
+        "type": "text",
+        "label": "Email address *"
+      },
+      {
+        "type": "password",
+        "label": "Password *"
+      }
+    ],
+    "alternatives": [
+      "Sign up with Google"
+    ],
+    "submit": [
+      "Continue",
+      "Sign up with Google"
+    ],
+    "consent": [],
+    "pageHeightPx": 1075,
+    "passwordAsked": true
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Twilio Segment Customer Data Platform | Twilio",
+      "url": "https://www.twilio.com/en-us/segment",
+      "screenshot": "shots/segment/step-1.webp",
+      "textFile": "data/captures/segment/page-1.txt",
+      "elapsedMs": 4581,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Segment ❤️ Twilio. We're finally moving in together on Twilio.com!",
+        "h2: Same CDP, new home base.",
+        "h2: Collect real-time data in unified profiles—and so much more",
+        "h2: Resources to learn, build, or troubleshoot"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Start for free",
+        "Explore Connections",
+        "Explore CDP",
+        "Explore by product",
+        "Contact center"
+      ],
+      "prices": [],
+      "description": "Collect, unify, and enrich customer data across any app or device with the Twilio Segment CDP, now available on Twilio.com.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Whitney SSm",
+            "body": "Whitney SSm",
+            "distinct": [
+              "Whitney SSm"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#000d25",
+            "#191f36",
+            "#ffffff",
+            "#f3f4f7"
+          ],
+          "accents": [
+            "#1866ee"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "50px",
+          "buttonHeightPx": 36,
+          "images": 9,
+          "videos": 0,
+          "svgs": 29,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3493,
+          "domNodes": 905,
+          "domContentLoadedMs": 86,
+          "loadMs": 1686
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 85
+        }
+      },
+      "mobileScreenshot": "shots/segment/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "Product, services, features | Twilio",
+      "url": "https://www.twilio.com/en-us/products",
+      "screenshot": "shots/segment/step-2.webp",
+      "textFile": "data/captures/segment/page-2.txt",
+      "elapsedMs": 11195,
+      "clicks": 0,
+      "via": "nav: All products An icon of a right chevron",
+      "headings": [
+        "h1: Twilio Products",
+        "h2: Conversations",
+        "h2: Communications",
+        "h2: Authentication",
+        "h2: Customer data",
+        "h2: Builder tools",
+        "h2: Support and services",
+        "h2: Let's find the right products for you",
+        "h2: See what’s in beta",
+        "h2: Build now, buy later"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Start for free",
+        "Learn more",
+        "Contact center"
+      ],
+      "prices": [],
+      "description": "Everything you need to build intelligent and engaging customer experiences. Reach customers in 180+ countries with personalized messages across SMS, voice, email, chat, WhatsApp, RCS, and more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Whitney SSm",
+            "body": "Whitney SSm",
+            "distinct": [
+              "Whitney SSm"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3f4f7"
+          ],
+          "accents": [
+            "#1866ee"
+          ],
+          "textColor": "#000d25",
+          "buttonRadius": "50px",
+          "buttonHeightPx": 36,
+          "images": 15,
+          "videos": 0,
+          "svgs": 311,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7096,
+          "domNodes": 4431,
+          "domContentLoadedMs": 641,
+          "loadMs": 1196
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Sign up and start building amazing customer experiences today. No credit card required to start and you only pay for what you use."
+          ],
+          "links": 109
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Docs: API Reference, Tutorials, and Integration | Twilio",
+      "url": "https://www.twilio.com/docs",
+      "screenshot": "shots/segment/step-3.webp",
+      "textFile": "data/captures/segment/page-3.txt",
+      "elapsedMs": 16678,
+      "clicks": 0,
+      "via": "nav: Developer resources",
+      "headings": [
+        "h1: Twilio Docs",
+        "h2: Build better and engage your customers across all channels with our API reference documentation, quickstarts, SDKs and multi-language code samples.",
+        "h2: Conversations",
+        "h2: Communications",
+        "h2: Authentication",
+        "h2: Customer Data",
+        "h2: Builder Tools",
+        "h2: Support and Services",
+        "h2: Featured content",
+        "h3: Create your first verification",
+        "h3: Format and validate phone numbers",
+        "h2: Twilio essentials",
+        "h2: Developer Toolkit",
+        "h2: Tools",
+        "h2: Resources",
+        "h2: Community",
+        "h2: Need some help?"
+      ],
+      "ctas": [
+        "Sign up",
+        "Get started with Twilio essentials"
+      ],
+      "prices": [],
+      "description": "Reference documentation for all Twilio products. Code snippets, tutorials, and sample apps for common use cases and communications solutions.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter var experimental",
+            "body": "TwilioSansText",
+            "distinct": [
+              "TwilioSansText",
+              "Arial",
+              "Inter var experimental",
+              "TwilioSansDisplay"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 14,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#121c2d",
+            "#f4f4f6",
+            "#f9f9fa"
+          ],
+          "accents": [
+            "#121c2d",
+            "#1f304c"
+          ],
+          "textColor": "#121c2d",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 3,
+          "videos": 0,
+          "svgs": 62,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6629,
+          "domNodes": 1205,
+          "domContentLoadedMs": 325,
+          "loadMs": 852
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 89
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "Twilio Conversations - The Engine for Conversational AI | Twilio",
+      "url": "https://www.twilio.com/en-us/products/conversational-ai",
+      "screenshot": "shots/segment/step-4.webp",
+      "textFile": "data/captures/segment/page-4.txt",
+      "elapsedMs": 22389,
+      "clicks": 0,
+      "via": "nav: Conversational AI",
+      "headings": [
+        "h1: Every channel. Every agent. One continuous conversation.",
+        "h2: Conversational AI that never starts from scratch",
+        "h2: Infrastructure for the agentic era of conversations",
+        "h2: Power AI-driven engagement that puts context to work in real time",
+        "h3: Conversational AI agents you control",
+        "h2: Get started with Twilio Conversations",
+        "h3: Conversation Orchestrator",
+        "h2: Build with our trusted AI ecosystem or bring your own AI",
+        "h2: Build now, buy later.",
+        "h2: Twilio Conversations FAQs",
+        "h3: What is Twilio Conversations?",
+        "h3: What makes Twilio different from other conversational AI platforms?",
+        "h3: Is Twilio Conversations right for my team?",
+        "h3: What can I build with Twilio Conversations?",
+        "h3: How do I get started with Twilio Conversations?",
+        "h3: How is Twilio Conversations priced?",
+        "h3: How does Twilio Conversations pricing compare for building AI agents with tool calling?",
+        "h3: Is Twilio Conversations the same as the Conversations API?"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Start for free",
+        "Explore docs",
+        "Contact center"
+      ],
+      "prices": [],
+      "description": "Use Twilio Conversations to turn fragmented interactions into continuous, high-context experiences for both humans and AI agents.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Whitney SSm",
+            "body": "Whitney SSm",
+            "distinct": [
+              "Whitney SSm"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3f4f7"
+          ],
+          "accents": [
+            "#1866ee"
+          ],
+          "textColor": "#000d25",
+          "buttonRadius": "50px",
+          "buttonHeightPx": 36,
+          "images": 27,
+          "videos": 0,
+          "svgs": 349,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8584,
+          "domNodes": 4708,
+          "domContentLoadedMs": 315,
+          "loadMs": 1114
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 87
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "signup",
+      "title": "Twilio | Try Twilio Free",
+      "url": "https://login.twilio.com/u/signup?state=hKFo2SBNbDBmOHJlZ3RQRW1uQVkycW9rUUR1YkZXMW5pZFVlZqFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIDQ2TWZUUkROaFA3RDFGeC00UWczVEQyWFJMQndvemZEo2NpZNkgVjlyRXU4blVkb1FQNGhxMVNoUWpOdFAzdVNIbDhuSXg",
+      "screenshot": "shots/segment/step-5.webp",
+      "textFile": "data/captures/segment/page-5.txt",
+      "elapsedMs": 6364,
+      "clicks": 1,
+      "via": "click: \"Start for free\"",
+      "headings": [
+        "h1: Sign up for free"
+      ],
+      "ctas": [
+        "Sign up with Google"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "ULP Custom",
+            "body": "ULP Custom",
+            "distinct": [
+              "ULP Custom"
+            ]
+          },
+          "h1Px": 24,
+          "bodyPx": 14,
+          "bodyLineHeight": "38.4px",
+          "backgrounds": [
+            "#02102c",
+            "#ffffff",
+            "#006dfa",
+            "#606b85"
+          ],
+          "accents": [
+            "#006dfa"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "10px",
+          "buttonHeightPx": 52,
+          "images": 8,
+          "videos": 0,
+          "svgs": 5,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1075,
+          "domNodes": 241,
+          "domContentLoadedMs": 767,
+          "loadMs": 1329
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start your free trial today to test out the Twilio platform with no strings attached:",
+            "Start your free trial and unlock all Twilio products, including Twilio SendGrid and Twilio Segment."
+          ],
+          "links": 8
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "First name"
+          },
+          {
+            "type": "text",
+            "label": "Last name"
+          },
+          {
+            "type": "text",
+            "label": "Email address *"
+          },
+          {
+            "type": "password",
+            "label": "Password *"
+          }
+        ],
+        "alternatives": [
+          "Sign up with Google"
+        ],
+        "submit": [
+          "Continue",
+          "Sign up with Google"
+        ],
+        "consent": [],
+        "pageHeightPx": 1075,
+        "passwordAsked": true
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Help Center",
+      "href": "https://help.twilio.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Support Plans",
+      "href": "https://www.twilio.com/en-us/support-plans",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Partner Solutions",
+      "href": "https://www.twilio.com/en-us/partners",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Contact sales",
+      "href": "https://www.twilio.com/en-us/help/sales",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Start for free",
+      "href": "https://app.segment.com/signup",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Twilio",
+      "href": "https://www.twilio.com/en-us",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Twilio.org",
+      "href": "https://www.twilio.org/en-us",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Press and media",
+      "href": "https://www.twilio.com/en-us/press",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Security",
+      "href": "https://www.twilio.com/en-us/security",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sitemap",
+      "href": "https://www.twilio.com/sitemap.xml",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "LLMS",
+      "href": "https://www.twilio.com/llms.txt",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "About Twilio",
+      "href": "https://www.twilio.com/en-us/company",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Customer Engagement Platform (CEP)",
+      "href": "https://www.twilio.com/en-us/customer-engagement-platform",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Communications",
+      "href": "https://www.twilio.com/en-us/cpaas",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Conversational AI",
+      "href": "https://www.twilio.com/en-us/products/conversational-ai",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "User authentication and identity",
+      "href": "https://www.twilio.com/en-us/user-authentication-identity",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Customer Data Platform (CDP)",
+      "href": "https://www.twilio.com/en-us/customer-data-platform",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "AI",
+      "href": "https://www.twilio.com/en-us/ai",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Customer stories",
+      "href": "https://customers.twilio.com/en-us",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "Product Recommender",
+      "href": "https://www.twilio.com/en-us/resource-center/product-recommendation",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Events",
+      "href": "https://www.twilio.com/en-us/events",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Why Twilio An icon of a right chevron",
+      "href": "https://www.twilio.com/en-us/why-twilio",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "SMTP",
+      "href": "https://www.twilio.com/en-us/products/email-api/smtp-service",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Branded Calling",
+      "href": "https://www.twilio.com/en-us/voice/branded-calling",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Twilio Engage",
+      "href": "https://www.twilio.com/en-us/products/engage",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Connections",
+      "href": "https://www.twilio.com/en-us/products/connections",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "SendGrid Email API",
+      "href": "https://www.twilio.com/en-us/products/email-api",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "RCS messaging",
+      "href": "https://www.twilio.com/en-us/messaging/channels/rcs",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Latest innovations",
+      "href": "https://www.twilio.com/en-us/products/beta",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Pre-built solutions",
+      "href": "https://www.twilio.com/en-us/partners/saas",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "All products An icon of a right chevron",
+      "href": "https://www.twilio.com/en-us/products",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI agent productivity",
+      "href": "https://www.twilio.com/en-us/solutions/agent-productivity",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Customer data management",
+      "href": "https://www.twilio.com/en-us/use-cases/customer-data-management-integration",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Audience segmentation",
+      "href": "https://www.twilio.com/en-us/use-cases/segmentation-audience-activation",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Contact center",
+      "href": "https://www.twilio.com/en-us/flex/use-cases/contact-center",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "SMS marketing",
+      "href": "https://www.twilio.com/en-us/solutions/text-marketing",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Customer acquisition",
+      "href": "https://www.twilio.com/en-us/use-cases/customer-acquisition-activation",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Voice response system (IVR)",
+      "href": "https://www.twilio.com/en-us/use-cases/ivr",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Fraud prevention",
+      "href": "https://www.twilio.com/en-us/use-cases/fraud-prevention",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Bulk text messaging",
+      "href": "https://www.twilio.com/en-us/use-cases/mass-texting",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Mass email sender",
+      "href": "https://www.twilio.com/en-us/resource-center/bulk-email-guide",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "All use cases An icon of a right chevron",
+      "href": "https://www.twilio.com/en-us/solutions",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Developer resources",
+      "href": "https://www.twilio.com/docs",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "SDKs",
+      "href": "https://www.twilio.com/docs/libraries",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "CDP integrations",
+      "href": "https://www.twilio.com/en-us/catalog",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Serverless",
+      "href": "https://www.twilio.com/en-us/serverless",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Conversation",
+      "href": "https://www.twilio.com/docs/conversations",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "SMTP Email API",
+      "href": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/getting-started-smtp",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "SMS API",
+      "href": "https://www.twilio.com/docs/messaging/api",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "WhatsApp API",
+      "href": "https://www.twilio.com/docs/whatsapp",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Voice API",
+      "href": "https://www.twilio.com/docs/voice",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Connections",
+      "href": "https://www.twilio.com/docs/segment/connections",
+      "area": "footer",
+      "kind": "product"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "bat.bing.com",
+      "munchkin.marketo.net",
+      "j.6sc.co",
+      "scout-cdn.salesloft.com",
+      "tags.srv.stackadapt.com",
+      "www.redditstatic.com",
+      "connect.facebook.net",
+      "snap.licdn.com",
+      "www.googletagmanager.com",
+      "cdn.jsdelivr.net",
+      "rum.hlx.page",
+      "consent.trustarc.com",
+      "assets.adobedtm.com",
+      "obseu.powerrobotflower.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer",
+      "Segment analytics"
+    ],
+    "server": "AmazonS3",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://segment.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Segment is now a product line inside Twilio. The old home page is a notice that the site has merged into Twilio.com.",
+        "keyPoints": [
+          "Home headline: Segment ❤️ Twilio. We're finally moving in together on Twilio.com!",
+          "The page says the same CDP, documentation and resources are available on Twilio.com.",
+          "Twilio frames the whole platform as a customer engagement platform joining communications, customer data and AI."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Offerings",
+        "summary": "Twilio's catalogue groups products as Conversations, Communications, Authentication, Customer data and Builder tools.",
+        "keyPoints": [
+          "Customer data is one of five groups; Segment appears under it.",
+          "Conversational AI page leads with persistent memory across channels."
+        ]
+      }
+    ]
+  },
+  "signupPath": "\"Start for free\" opens a Twilio signup form asking first name, last name, email address and password, with a terms line. The page says no credit card is required and lists email and phone verification as the next steps. Nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 3,
+      "evidence": "The Segment page has no job beyond \"go to Twilio.com\"; Twilio's product page names the platform job.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Public docs and product pages; the dashboard is behind signup.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "product_breadth": {
+      "score": 5,
+      "evidence": "Five product groups across communications, data, authentication and builder tools.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public docs with API reference, quickstarts, SDKs and code samples.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "Signup asks first name, last name, email and password, then email and phone verification.",
+      "step": 5
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "The old brand promise is replaced by a merge notice.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "\"No strings attached\" sits beside a note that trials can be limited by time, features and usage caps.",
+      "step": 5
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Start for free and View pricing are paired on the products page.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Segment is absorbed into a larger platform story.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Build now, buy later positions the free trial as the entry.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A brand consolidation case study: an acquired product's site becomes a redirect page to the parent. The useful part is how the parent still presents the acquired product (as one of five groups).",
+    "pros": [
+      "The notice states that products and docs remain supported.",
+      "Signup states trial limits in a footnote."
+    ],
+    "cons": [
+      "The Segment page itself no longer explains the product.",
+      "The trial promise (\"no strings attached\") is qualified by a footnote."
+    ],
+    "howItSells": "The parent sells breadth: one platform, five product groups, and a build-now-buy-later entry.",
+    "copy": [
+      "When merging a brand into a parent, say plainly that product and docs continue."
+    ],
+    "avoid": [
+      "Pairing \"no strings attached\" with a limits footnote."
+    ],
+    "tactics": [
+      "commitment_ladder",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "How much of the Segment product catalogue is visible on Twilio.com.",
+      "Pricing."
+    ],
+    "hypothesis": {
+      "statement": "Linking from the Segment notice directly to the customer data product page rather than Twilio home raises existing-customer task completion.",
+      "metric": "Click-through to Customer data pages",
+      "guardrail": "Support contacts",
+      "decisionRule": "Ship if click-through rises and contacts do not."
+    }
+  },
+  "claims": [
+    {
+      "text": "Same CDP, new home base.",
+      "verdict": "proven",
+      "step": 1,
+      "evidenceStep": 1
+    },
+    {
+      "text": "Start your free trial today to test out the Twilio platform with no strings attached",
+      "verdict": "plausible",
+      "step": 5,
+      "evidenceStep": 5
+    },
+    {
+      "text": "Free trials may be limited by time, features, and usage caps",
+      "verdict": "proven",
+      "step": 5,
+      "evidenceStep": 5
+    }
+  ],
+  "focus": "whole-site survey"
+}

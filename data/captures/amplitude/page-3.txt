@@ -1,0 +1,280 @@
+URL: https://amplitude.com/self-improving-products?siteLocation=nav
+TITLE: Self-Improving Products | Amplitude
+DESCRIPTION: A self-improving product gets better on its own. Amplitude reads your data, finds what’s worth building, opens the PRs, and measures the result. Run your self-improving product loop with Amplitude.
+
+___
+Build self-improving products
+
+Imagine opening your laptop to a list of ready-to-merge PRs, written by your product.
+
+Amplitude reads your product data, finds what needs fixing (or building), and opens the PRs. You review, merge, and move on. That’s a self-improving product.
+
+Start for free
+What’s a self-improving product...?
+
+A self-improving product is one that gets better on its own. Every product runs the same loop: build, ship, measure. But measure is where it stalls. Self-improving products close the loop themselves.
+
+Build
+
+Ship
+
+Measure
+
+LOOP TIME
+
+6 weeks
+
+mostly waiting on humans
+
+Build
+
+Ship
+
+Measure
+
+LOOP TIME
+
+1 day
+
+and getting shorter
+
+Self-improving
+Self-Improving
+Three ways to run the loop
+Custom agents
+
+Give a custom agent a job, and it runs on repeat. Your agent pulls context from Linear, GitHub, and Notion, then opens a PR to fix the issue. Fork one of 20+ agents we’ve already built.
+
+Best for the small jobs that keep coming back: alerting, monitoring, bug fixes.
+
+Browse the library
+Wave
+Build your own
+●
+
+I can see in query_amplitude_data that 1 in 3 users drop before setup. Let me examine the relevant session replays to understand what’s going on.
+
+●
+
+Get(amp_session_replay_info)
+
+└ Reviewed 2,556 session replays (ctrl+r to expand)
+
+●
+
+I can see in amp_session_replay_info that 847 users got stuck on the empty first screen. Let’s create a guided first-run flow to address this issue.
+
+●
+
+Add(guided first-run flow)
+
+└ Writing src/onboarding/FirstRun.tsx (ctrl+r to expand)
+
+1
+
+   export function FirstRun() {
+
+2
+
+–  return <EmptyState title=“No projects yet” />
+
+3
+
++  const { steps, complete } = useOnboarding()
+
+4
+
++  return (
+
+5
+
++    <GuidedFirstRun steps={steps} onComplete={complete} />
+
+6
+
++    )
+
+✽
+
+Writing... (27s • 425 tokens • esc to interrupt)
+
+>
+▮
+
+▶▶ auto-accept edits on (shift+tab to cycle)
+
+Your data feeds the loop
+
+Your product talks constantly. Every drop-off, rage click, error log, and agent interaction says something about what works and what doesn’t. Amplitude hears the whole conversation.
+
+Product events
+user behavior, funnels, drop offs
+Session replay
+rage clicks, dead ends, confusion
+Feedback
+reviews, support tickets, survey replies
+Errors and web vitals
+crashes, slow loads, failed requests
+Agent traces
+latency, cost, sentiment
+Experiment history
+past A/B tests, flag rollouts, holdouts
+Code and git context
+commits, PRs, code conventions
+Business data
+revenue, subscriptions, churn
+Team context
+Slack threads, Linear tickets, Notion docs
+Run the loop from your favorite surfaces
+
+You get a self-improving product! You get a self-improving product! Everyone gets a self-improving product! With Amplitude, you can run the self-improving product loop from anywhere you work.
+
+Amplitude
+Messaging Apps
+AI assistants
+Coding agents
+
+Your in-product home base. Ask any question, set up your custom agent, and review Wave’s product opportunities.
+
+What should we build next?
+
+Analyzing onboarding, replays, and feedback…
+
+1 in 3 users drop before setup.
+
+847 replays show them stuck on the empty first screen.
+
+Opened PR #68472 to add a guided first-run flow, ready for your review.
+
+Projected +18% setup completion.
+
+Up next...
+
+CSV export, requested by 41% of active accounts.
+
+Review Flow
+
+Open CSV export
+
+Ask a follow up...
+
+Auto
+
+Sign up for free
+See more surfaces
+Claude
+Claude Code
+Cursor
+GitHub Copilot
+Windsurf
+Replit
+Codex
+Gemini
+Figma Make
+Lovable
+Any MCP Tool
+View MCP setup docs
+You choose your role in the loop
+
+This isn’t the Terminator. You have full control of your self-improving product loop. Set the directions, metrics, and guardrails, then decide how much you want to babysit and how much you let it run. Low-risk changes ship on their own. Anything sensitive waits for your review.
+
+Everything is safe and secure.
+
+We don’t train our agents on your data. Read the FAQ.
+
+Full control
+
+Human in the loop
+
+You review every change before it continues, and nothing ships without your approval. Most teams start here.
+
+Periodic control
+
+Human on the loop
+
+You set the rules, supervise, and step in when you want to. Otherwise, the loop keeps running.
+
+Minimal control
+
+Human out of the loop
+
+You stay out entirely and let it run. Today, that’s mostly low-risk changes and build-your-own setups.
+
+Wave is the future of self-improving products
+
+Point Wave at your product and walk away. It finds what’s worth building, from quick fixes to new features, and hands you ready-to-merge PRs. Then it does it again. Before you know it, your tiny team is outshipping entire product orgs.
+
+Amplitude Wave is available as a paid offering for customers on our Growth and Enterprise plans. Our team will help you assess your product analytics and session replay data to get started. Bring a business goal and talk to our team about how Wave can help you investigate Opportunities, ship changes, and keep learning from the results.
+
+Request Wave Access
+We run the loops ourselves, too
+
+We ❤️ self-improving products. Our team has shipped everything from paper cut fixes to bigger product bets.
+
+Agent homepage
+
++160% card-driven sends
+
+Before
+
+5 days
+
+After
+
+15 minutes
+
+Onboarding
+
++3% onboarding completion
+
+Before
+
+~6% completion
+
+After
+
+~9% completion
+
+Blog
+
++45 signups per week
+
+Before
+
+After
+
+Search
+
++6% searches that surface results
+
+Before
+
+Searches that surface results: ~92%
+
+After
+
+Searches that surface results: ~97-98%
+
+Frequently asked questions
+What is a self-improving product?
+
+A self-improving product is a product that gets better on its own. Amplitude reads your product data, finds what’s worth fixing or building, opens a PR to make the change, and measures whether it worked. Then it does it again in a loop.
+
+Do I get real PRs out of this?
+Are the PRs any good?
+Why do I even need Amplitude?
+Custom agents, Wave, or build your own, which do I need?
+Am I still in control?
+What data does it need, and do you train on it?
+What does it cost, and how do I start?
+
+Start building self-improving products
+
+You could have ten great PRs waiting for you by your next standup. Only one way to find out…
+
+Start for free
+2026 Product Benchmark Report
+
+Learn how top products create customer loyalty in the age of AI.
+
+Get the report

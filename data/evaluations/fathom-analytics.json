@@ -1,0 +1,196 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Fathom is another privacy-first Google Analytics alternative, with an EU data-isolation angle and a \"we sell software, not data\" line. Its latest change makes team seats free on every plan.",
+        "keyPoints": [
+          "Home: the simple, privacy-first alternative to Google Analytics.",
+          "Recent changelog entry: unlimited team members on every plan, with no seat fees.",
+          "Nav has a UTM builder and a free cookie scanner as lead-in tools."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Pricing is by monthly pageviews across all sites, with every feature on every plan and a 7-day trial that needs a card.",
+        "keyPoints": [
+          "$15/month for up to 100,000 monthly pageviews, $25/month for up to 200,000, $45/month for up to 500,000.",
+          "Get 2 months free by switching to yearly.",
+          "7-day free trial; card required, with an email before billing starts.",
+          "Extra sites can be added in packs of 50 for $10/month."
+        ]
+      }
+    ]
+  },
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home says what it replaces and what you see: where visitors come from, which pages they read, what converts.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Live demo link and public changelog; the dashboard itself was not opened.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "Pageview tiers and prices, trial terms, yearly discount and extra-site price are all on one page.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Public API reference with a base URL and a stated rule that API calls count as pageviews; no SDK list read.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 5,
+      "evidence": "One sentence, one competitor named.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Trial terms are stated, including that a card is required.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Start free trial is primary and View a live demo is the alternative.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 5,
+      "evidence": "Every plan has every feature; the only variable is pageviews.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "One axis of upgrade (pageviews), a yearly discount and extra site packs.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A one-variable price list: pick your pageviews, get everything. Making seats free is a deliberate move against per-seat tools.",
+    "pros": [
+      "The pricing page removes the feature-matrix decision entirely.",
+      "Trial terms are plain, including the card requirement.",
+      "The API page states exactly how calls are billed."
+    ],
+    "cons": [
+      "A card is required for a 7-day trial, a higher barrier than rivals that ask for none.",
+      "Only three plan prices are shown before \"Show more plans\"."
+    ],
+    "howItSells": "Simplicity and independence: one price axis, no seat fees, and a stance on not selling data.",
+    "copy": [
+      "Price on one variable and say so.",
+      "Announce a pricing-model change (free seats) in the changelog and on the home page.",
+      "State how API usage is metered."
+    ],
+    "avoid": [
+      "Requiring a card on a very short trial without saying why."
+    ],
+    "tactics": [
+      "risk_reversal",
+      "anchoring"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Signup flow; not captured.",
+      "Trial-to-paid rate."
+    ],
+    "hypothesis": {
+      "statement": "Dropping the card requirement from the 7-day trial raises trial starts.",
+      "metric": "Trial start rate",
+      "guardrail": "Trial-to-paid conversion",
+      "decisionRule": "Ship if trial starts rise more than paid conversion falls, measured on revenue per visitor."
+    }
+  },
+  "claims": [
+    {
+      "text": "Every plan includes every feature, unlimited team members, and a 7-day free trial.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Fathom now has teams, with unlimited team members on every plan.",
+      "verdict": "proven",
+      "step": 5,
+      "evidenceStep": 5
+    },
+    {
+      "text": "Each request counts towards your monthly pageviews.",
+      "verdict": "proven",
+      "step": 4,
+      "evidenceStep": 4
+    }
+  ],
+  "signupPath": "No signup page was captured in the lite survey. Pricing says the 7-day trial needs a card and that Fathom will email before the plan starts billing."
+}

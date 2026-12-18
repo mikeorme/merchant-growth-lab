@@ -1,0 +1,193 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Upfluence sells creator programs on autopilot, led by an AI co-pilot named Jaice, and has been acquired by Awin.",
+        "keyPoints": [
+          "Home headline: Influencer Marketing Platform; Creator Programs on Autopilot.",
+          "Banner: Upfluence is now part of Awin.",
+          "Product pages by use: affiliate programs, e-commerce, agency, UGC, payments."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Pricing is modular and custom-quoted, with three modules and a Recommended middle tier.",
+        "keyPoints": [
+          "Modules: Find High-Impact Creators, Scale Creator Programs (recommended, zero fees on tracked sales) and Run Programs on Autopilot.",
+          "No prices are published.",
+          "A free certification course includes 1 month free access to the platform."
+        ]
+      }
+    ]
+  },
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and affiliate pages name the jobs: find creators, run programs, track and pay.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product mock-ups on the affiliate page and a public API doc; no demo.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "Pricing is custom-quoted; no figures.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Discovery, programs, tracking, payments and an AI agent.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public API docs with an MCP server and AI-friendly markdown pages.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Customer metrics are specific but self-reported.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Get Started everywhere, including on a custom-quote pricing page.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Modular quote with a recommended middle; free course gives one month of access.",
+      "step": 3
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A modular, custom-quoted offer with a Recommended middle module and a free education product that grants a month of platform access.",
+    "pros": [
+      "The API docs ship an MCP server and markdown pages for AI assistants.",
+      "The certification course is a free way in."
+    ],
+    "cons": [
+      "The pricing page has no numbers.",
+      "Get Started on a page with no price hides what comes next."
+    ],
+    "howItSells": "AI co-pilot framing and customer outcome stats, with a services-style quote.",
+    "copy": [
+      "Make docs machine-readable for AI assistants.",
+      "Use a free certification to hand out trial access."
+    ],
+    "avoid": [
+      "A \"Pricing\" page without prices."
+    ],
+    "tactics": [
+      "social_proof",
+      "reciprocity"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Actual prices.",
+      "Signup flow."
+    ],
+    "hypothesis": {
+      "statement": "Publishing a starting-from price for the middle module raises Get Started clicks from qualified visitors.",
+      "metric": "Qualified lead rate",
+      "guardrail": "Lead volume",
+      "decisionRule": "Ship if qualified rate rises with volume down less than the gain."
+    }
+  },
+  "claims": [
+    {
+      "text": "Upfluence pricing is modular and custom-quoted.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Upfluence is now part of Awin",
+      "verdict": "proven",
+      "step": 1,
+      "evidenceStep": 1
+    },
+    {
+      "text": "Turn 8 hours of work into 8 minutes with our AI-copilot Jaice",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "signupPath": "No signup page was captured in the lite survey. Every call to action is Get Started; the free course offers 1 month of platform access."
+}

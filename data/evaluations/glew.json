@@ -1,0 +1,188 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Glew sells commerce data consolidation: it pulls data from many commerce tools into one place with reports and a warehouse.",
+        "keyPoints": [
+          "Home headline: all your commerce data plus AI in one automated platform.",
+          "Solutions are split into Brands, Merchants and Agencies; analytics pages by function (marketing, financial, inventory, merchandising).",
+          "Product updates page shows recent integrations, including a TikTok Shop one."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Two plans: a published monthly price for Pro and a custom quote for Plus, which bundles a data pipeline, warehouse and Looker.",
+        "keyPoints": [
+          "Glew Pro $250 /mo, with annual prepayment required.",
+          "Glew Plus is custom-priced, labelled Popular, and sold through a demo request.",
+          "Pro includes 250+ KPIs, 30 pre-built customer segments and 40 of the top integrations."
+        ]
+      }
+    ]
+  },
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names a job (one place for all commerce data) and the pricing page ties each plan to a team need.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Features page, integration directory and product updates are public; no demo dashboard was opened.",
+      "step": 4
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Pro is priced at $250 /mo; Plus is custom.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Analytics pages by function, a data pipeline, a warehouse and an integration directory.",
+      "step": 3
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "A categorised integration directory and API mentions; no API reference opened.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "\"Commerce Data Cloud\" and \"data journey\" are abstract for a store owner.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Counts on the home page (20,000+ users, 3,250+ stores) with a named customer quote on pricing; integration counts vary by page (170+, 150+, 180+).",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Start free trial on Pro and Request a demo on Plus.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Two plans, one priced, one custom; Pro has an annual prepayment condition.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Self-serve Pro with a sales-led upper tier.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not evidenced by the lite survey pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A data-aggregation vendor with a simple two-plan ladder, where the upper tier is a services-heavy managed pipeline sold by demo.",
+    "pros": [
+      "A real price for the entry plan.",
+      "Integration directory is filterable by category.",
+      "Plan descriptions say who each is for."
+    ],
+    "cons": [
+      "The integration count differs by page (170+, 150+, 180+).",
+      "Home language (\"data journey\", \"Commerce Data Cloud\") hides what a merchant gets."
+    ],
+    "howItSells": "Breadth: a very long integration list and a function-by-function analytics menu, then a managed upgrade.",
+    "copy": [
+      "Say who each plan is for in one line.",
+      "Publish the entry price even if the top tier is custom."
+    ],
+    "avoid": [
+      "Quoting the same integration count differently on home and pricing."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Signup flow; not captured.",
+      "What the Pro trial includes."
+    ],
+    "hypothesis": {
+      "statement": "Replacing \"Commerce Data Cloud\" with a plain job statement above the fold raises demo requests.",
+      "metric": "Demo request rate",
+      "guardrail": "Qualified-lead share",
+      "decisionRule": "Ship if demo requests rise and qualified share holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "is the only end-to-end retail intelligence platform",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Requires annual prepayment.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "signupPath": "No signup page was captured in the lite survey. The pricing page offers a free trial on Pro and a demo request on Plus."
+}
