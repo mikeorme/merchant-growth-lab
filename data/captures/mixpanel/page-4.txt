@@ -1,0 +1,62 @@
+URL: https://docs.mixpanel.com/docs/what-is-mixpanel
+TITLE: What is Mixpanel? - Mixpanel
+DESCRIPTION: An introduction to Mixpanel, its features, and what you can do with them.
+
+Documentation Index
+
+Fetch the complete documentation index at: /llms.txt
+
+Use this file to discover all available pages before exploring further.
+
+Skip to main content
+Mixpanel is a product intelligence platform for understanding how people and agents use your product.
+Track their behavior, test changes, and watch sessions to find where to improve.
+How Mixpanel works
+Data flows into Mixpanel from your product and your other tools. Your team analyzes it in reports and with AI, then uses what it learns to ship and measure product changes.
+Where your data comes from
+Mixpanel takes in data from:
+Your app: events sent from your web, mobile, or server code by the Mixpanel SDKs, including clicks and page views that Autocapture collects automatically on the web.
+Your data warehouse: tables in BigQuery, Snowflake, Databricks, or Redshift, synced by Warehouse Connectors.
+Other tools: data from Segment, RudderStack, mParticle, Stripe, and other integrations.
+User sessions: recordings of what users see and do, captured by Session Replay.
+Mixpanel uses events, users, and properties to describe product activity. See How tracking works.
+How you analyze it
+You answer questions about your data without writing SQL:
+Reports: measure usage in Insights, conversion in Funnels, paths in Flows, and return visits in Retention. Collect reports on Boards to share with your team.
+Mixpanel AI: ask questions in plain language with Mixpanel Agent, or query Mixpanel from Claude, ChatGPT, or Cursor through the Mixpanel MCP Server.
+Replays and heatmaps: watch the sessions behind a metric with Session Replay and Heatmaps.
+Goals: map how your product metrics drive company goals with Metric Trees.
+Break down report results by the event or user properties available in that report, and group users into cohorts by what they did or who they are.
+What you can do with it
+Mixpanel connects what you learn to what you ship:
+Ship and test changes: roll out features gradually with Feature Flags, and measure their impact with Experiments.
+Get notified: set Alerts on the metrics you care about.
+Reach users in other tools: send cohorts to marketing and ad platforms with Cohort Sync, and export your data to your warehouse with Data Pipelines.
+Next steps
+Start by planning the first events you want to track. It takes about five minutes and shows you what you need before you install.
+Plan your tracked events
+Already know what you want to track?
+If you already know which events you want to track, skip planning. To have your AI coding agent do the install, see Install with AI.
+Install Mixpanel
+Ready to roll out Mixpanel to your team? Follow Set up Mixpanel.
+Learn more
+To go deeper on a topic:
+Events and properties: how events and their properties work, with naming conventions, super properties, and best practices for structuring them.
+Lexicon: describe your events and properties in a shared data dictionary.
+Roles and permissions: manage organization and project roles, invite users, and control what each account can access.
+Warehouse Connectors: sync data from your data warehouse into Mixpanel.
+The continuous innovation loop: how teams use Mixpanel to observe, analyze, decide, and act.
+
+Related topics
+
+What to Track
+How tracking works
+Install with AI
+Choosing the Right Method
+
+Was this page helpful?
+
+Yes
+No
+Suggest edits
+Raise issue

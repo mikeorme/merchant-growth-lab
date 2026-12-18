@@ -1,0 +1,133 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Mixpanel sells product intelligence for teams that ship: analytics, session replay, experiments and metric trees, now with AI that flags changes and builds boards from a prompt.",
+        "keyPoints": [
+          "Home line: 'Mixpanel is for teams that move. Make your move.'",
+          "The docs describe it as a platform for understanding how people and agents use your product.",
+          "Primary buttons are 'Book a Demo' and 'Get Started Free'.",
+          "Pricing page claims 'Trusted by 29,000+ companies'."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Analytics is the core, with Session Replay, Experiments, Feature Flags and Heatmaps included on every plan, plus Mixpanel AI, Agent and an MCP server.",
+        "keyPoints": [
+          "Template gallery offers Feature Launch and Marketing KPIs starting points.",
+          "Navigation lists Warehouse Connectors, Metric Trees and Mixpanel Headless.",
+          "Ecommerce is one of several industry pages; cart analysis is listed as a feature."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Free, Growth and Enterprise plans with published usage limits. Growth starts at $0 and is priced by event volume with a calculator.",
+        "keyPoints": [
+          "Free plan: unlimited seats, 1M events / month, 10K session replays / month.",
+          "Growth plan: 2M events / month, 25K session replays / month, 50 active feature flags.",
+          "Calculator example shows $75 / month on the yearly plan and $94 with monthly billing.",
+          "Startup program gives the first year free to companies founded less than 5 years ago with up to $8M in total funding."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Included"
+          ],
+          "rows": [
+            [
+              "Free",
+              "1M events / month; 10K session replays / month; 10 active feature flags"
+            ],
+            [
+              "Growth",
+              "2M events / month; 25K session replays / month; 50 active feature flags"
+            ],
+            [
+              "Enterprise",
+              "Customizable limits; contact sales"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Packaged as a free entry plan, a usage-priced Growth plan and a sales lane, with Growth marked as preferred. Merchandising tools for merchants are not the product's job.",
+        "keyPoints": [
+          "Growth carries the 'Preferred by' marker.",
+          "Group Analytics is sold as an add-on to paid plans.",
+          "A calculator makes the price of Growth concrete."
+        ]
+      }
+    ]
+  },
+  "signupPath": "Not followed in this lite survey. The home and pricing pages show 'Get Started Free', 'Sign Up' and 'Book a Demo'; no form was reached.",
+  "signupEnd": "Buttons seen: \"Get Started Free\", \"Sign Up\", \"Start for Free\". No form or email box was reached.",
+  "scores": {
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "Plan limits, a price calculator and add-on notes are on the pricing page.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public docs with an llms.txt index, MCP server and Headless mode are named.",
+      "step": 4
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Free, Growth and demo routes sit beside each other on home and pricing.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three plans with published limits and a preferred marker on Growth.",
+      "step": 2
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Customer stories were not surveyed.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A usage-priced analytics product with a rare level of published detail for a sales-assisted vendor. Evidence is limited to five pages.",
+    "pros": [
+      "Limits and a price calculator are published.",
+      "Startup terms are specific.",
+      "Docs expose an index for agents."
+    ],
+    "cons": [
+      "Home page text is mostly UI mock copy, so claims are hard to extract.",
+      "Only five pages were surveyed."
+    ],
+    "howItSells": "Sells speed to insight through AI, then moves the visitor to a free plan with a calculator for the step up.",
+    "copy": [
+      "Publish limits per plan.",
+      "Give a price calculator for the paid tier."
+    ],
+    "avoid": [],
+    "tactics": [
+      "commitment_ladder",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Signup form contents.",
+      "Customer proof.",
+      "Mobile and design coherence."
+    ]
+  },
+  "claims": [
+    {
+      "text": "Trusted by 29,000+ companies",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ]
+}

@@ -2634,7 +2634,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 202,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.audiense.com/products/audiense-online/"
@@ -2647,10 +2647,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 203,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.littledata.io/"
+      "finalUrl": "https://www.littledata.io/",
+      "blockedReason": "only 1 page captured, no signup CTA found"
     },
     {
       "id": "mixpanel",
@@ -2660,7 +2661,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 204,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://mixpanel.com/home/"

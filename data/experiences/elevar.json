@@ -1,0 +1,1407 @@
+{
+  "id": "elevar",
+  "name": "Elevar",
+  "category": "analytics-attribution",
+  "url": "https://www.getelevar.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-18",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Request a free trial"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "E-commerce Conversion Tracking Platform | Audiense",
+      "url": "https://www.audiense.com/products/audiense-online/",
+      "screenshot": "shots/elevar/step-1.webp",
+      "textFile": "data/captures/elevar/page-1.txt",
+      "elapsedMs": 9525,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: AUDIENSE ONLINE",
+        "h2: Elevar captures the data behind clicks, carts and checkouts, so you know where to meet your customers.",
+        "h2: Elevar, the #1 server-side tracking and consumer insights platform, is now part of Audiense.",
+        "h2: Lower CAC and higher ROAS starts with deeper knowledge and better conversion tracking.",
+        "h2: Fits all budgets, order volumes and tech stacks.",
+        "h2: How Elevar gives you a better data foundation for marketing decisions",
+        "h2: Get a top-rated app for server-side tracking and analytics on Shopify.",
+        "h2: Connect any e-commerce platform to Elevar through our API",
+        "h2: Track nearly 100% of online conversions and optimize across marketing channels.",
+        "h3: Build a cleaner data foundation for Shopify and other platforms.",
+        "h3: Capture 20–25% more conversions and sitewide events.",
+        "h3: Track online activity without relying on cookies for up to 1 year.",
+        "h3: Get alerted when broken conversion tags threaten your ad budget.",
+        "h3: Push directly to your top marketing channels with built-in data control.",
+        "h3: Average results for Elevar users:",
+        "h3: “My advice — spend the money with Elevar and save a fortune on your ad spend. Simple. IMO this is the very best way to make sure the data you see on your FB, UA, and GA4 is accurate.”",
+        "h3: “After going live with Elevar's Session Enrichment we noticed an immediate improvement in our ability to scale up to our target spend amounts.”",
+        "h2: Take advantage of cleaner conversion tracking today.",
+        "h2: More online innovation from Audiense.",
+        "h3: Princess Polly boosted browse abandonment flow sales by 79%.",
+        "h3: How conversion data gaps drain growth and agility",
+        "h3: Shopify data doesn’t match GA4 or Meta? Here’s why (and how to fix it)"
+      ],
+      "ctas": [
+        "Contact us Get in touch with Audiense",
+        "Request a free trial",
+        "Start your trial",
+        "Get a demo",
+        "Sign up.",
+        "Start trial",
+        "Get demo",
+        "get a demo",
+        "Schedule a demo",
+        "Contact support",
+        "Contact us"
+      ],
+      "prices": [
+        "acking and identity solution that captures nearly 100% of ad and website conversion data, even the activ",
+        "e Elevar for: Server-side tracking Capture nearly 100% of conversions Session enrichment Boost Klaviyo f",
+        "ide tracking to capture conversion data with near 100% accuracy. The more complete your conversion data,",
+        "Trusted by leading consumer brands. Track nearly 100% of online conversions and optimize across marketi",
+        "traffic in GA4 SERVER-SIDE TRACKING Capture 20–25% more conversions and sitewide events. Without re",
+        "and identity management, you could be missing 20–25% of conversions and site-wide events due to ad blo",
+        "nges (iOS updates, etc.). Elevar captures nearly 100% of conversion events, from ads clicks and product",
+        "customers with server-side tracking report up to 20% more purchases attributed in their marketing plat",
+        "bandoned cart emails from tracked Klaviyo events 50%+ Increase in product views and add-to-cart event",
+        "Increase in product views and add-to-cart events 30% Increase in Meta performance “My advice — spend",
+        "Abandoned Cart Revenue 10x Add to Cart Events 25% Increase in ROAS “We observed immediate revenue",
+        "ent flows.” Lanie Shalek VP of Growth, Boarderie 276% Increase in sales from browse abandonment flows",
+        "Increase in sales from browse abandonment flows 97% Increase in sales from cart abandonment flows 4",
+        "% Increase in sales from cart abandonment flows 42% Increase in sales from checkout abandonment flow",
+        "rget spend amounts.” Alex Stark Co-Founder, Ogee 20% Increase in Klaviyo ATC Captures 22% Increase",
+        "der, Ogee 20% Increase in Klaviyo ATC Captures 22% Increase in Facebook ROAS -13% Reduction in CP",
+        "yo ATC Captures 22% Increase in Facebook ROAS -13% Reduction in CPC prev next 123 Take advantage o",
+        "ss Polly boosted browse abandonment flow sales by 79%. See how online fashion merchant Princess Polly",
+        "ly boosted sales from browse abandonment flows by 79% over a 90-day period with Elevar. Read more Blog",
+        "version data gaps drain growth and agility Up to 60% of digital ad spend gets wasted on poor attributi"
+      ],
+      "description": "Improve e-commerce conversion tracking with server-side tracking that captures accurate consumer data and strengthens attribution.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "instrument-sans",
+            "body": "instrument-sans",
+            "distinct": [
+              "instrument-sans",
+              "Arial",
+              "teodor"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 18,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#f8f3ee",
+            "#2b1818",
+            "#726565",
+            "#392727"
+          ],
+          "accents": [
+            "#2b1818"
+          ],
+          "textColor": "#726565",
+          "buttonRadius": "999px",
+          "buttonHeightPx": 48,
+          "images": 368,
+          "videos": 0,
+          "svgs": 21,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 14509,
+          "domNodes": 1636,
+          "domContentLoadedMs": 1115,
+          "loadMs": 1666
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Request a free trial",
+            "Choose your route - start your free trial now, or get a demo",
+            "Jump straight into a free trial, or we’re here to help if you prefer a demo or want our API."
+          ],
+          "links": 78
+        }
+      },
+      "mobileScreenshot": "shots/elevar/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "First-Party Data Enrichment For Deeper Insights | Audiense",
+      "url": "https://www.audiense.com/products/audiense-data-services/",
+      "screenshot": "shots/elevar/step-2.webp",
+      "textFile": "data/captures/elevar/page-2.txt",
+      "elapsedMs": 16621,
+      "clicks": 0,
+      "via": "nav: Audiense Data Services Our data in your ecosystem",
+      "headings": [
+        "h1: AUDIENSE DATA SERVICES",
+        "h2: Benefit from Audiense’s proprietary data outside of our platforms.",
+        "h2: Designed to fit into mature environments and enrich the data you already have.",
+        "h2: Improve your consumer understanding.",
+        "h2: Then find more prospects just like them.",
+        "h2: Behavioral data beyond household assumptions.",
+        "h2: Direct connections into your systems and workflows",
+        "h3: Enrich your data with our appends and batch uploads",
+        "h2: Audiense data isn’t limited to a software dashboard.",
+        "h2: Bring Audiense data into your environment.",
+        "h2: More online innovation from Audiense.",
+        "h3: Audiense adds senior leaders as it positions for growth",
+        "h3: How millennials want to be marketed to on social media",
+        "h3: Types of consumer segmentation and when to use them"
+      ],
+      "ctas": [
+        "Contact us Get in touch with Audiense",
+        "Request a free trial",
+        "Talk to us",
+        "Contact support",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Enrich your first-party consumer data with direct access to Audiense's proprietary consumer database.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "instrument-sans",
+            "body": "instrument-sans",
+            "distinct": [
+              "instrument-sans",
+              "Arial",
+              "teodor"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 18,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#f8f3ee",
+            "#2b1818",
+            "#000000",
+            "#392727"
+          ],
+          "accents": [
+            "#2b1818"
+          ],
+          "textColor": "#726565",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 116,
+          "videos": 0,
+          "svgs": 23,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7721,
+          "domNodes": 993,
+          "domContentLoadedMs": 750,
+          "loadMs": 1746
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Request a free trial"
+          ],
+          "links": 66
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Partner Zone | Audiense",
+      "url": "https://www.audiense.com/about/partner-zone/",
+      "screenshot": "shots/elevar/step-3.webp",
+      "textFile": "data/captures/elevar/page-3.txt",
+      "elapsedMs": 21678,
+      "clicks": 0,
+      "via": "nav: Partner zone Partner Zone",
+      "headings": [
+        "h1: PARTNER ZONE",
+        "h2: Join Audiense’s partner network.",
+        "h2: Featured partners",
+        "h2: Become an Audiense partner and enhance your offer."
+      ],
+      "ctas": [
+        "Contact us Get in touch with Audiense",
+        "Request a free trial",
+        "Contact support",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Access resources, tools, and support designed to help Audiense partners grow and deliver more value to clients.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "instrument-sans",
+            "body": "instrument-sans",
+            "distinct": [
+              "instrument-sans",
+              "Arial",
+              "teodor"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 18,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#f8f3ee",
+            "#2b1818",
+            "#000000",
+            "#392727"
+          ],
+          "accents": [
+            "#2b1818"
+          ],
+          "textColor": "#726565",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 129,
+          "videos": 0,
+          "svgs": 14,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3926,
+          "domNodes": 1223,
+          "domContentLoadedMs": 504,
+          "loadMs": 1251
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Request a free trial"
+          ],
+          "links": 57
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "solutions",
+      "title": "Industries We Serve | Audiense",
+      "url": "https://www.audiense.com/who-audiense-helps/",
+      "screenshot": "shots/elevar/step-4.webp",
+      "textFile": "data/captures/elevar/page-4.txt",
+      "elapsedMs": 28066,
+      "clicks": 0,
+      "via": "nav: View all Browse solutions by role or industry",
+      "headings": [
+        "h1: Set the gold standard for audience-led growth.",
+        "h2: See how Audiense supports your unique needs.",
+        "h2: Browse popular products by role or use case.",
+        "h3: Marketers gain audience insight and the ability to act on it instantly.",
+        "h3: Data teams work with richer data and turn complexity into clear insight.",
+        "h3: Real estate planners ground location decisions in real data.",
+        "h3: Strategists gain the insight to improve budgeting and grow revenue.",
+        "h3: Agencies develop better strategies that drive higher ROI for clients.",
+        "h3: Private equity firms improve how they assess opportunity potential.",
+        "h2: Where customer intelligence becomes business impact."
+      ],
+      "ctas": [
+        "Contact us Get in touch with Audiense",
+        "Request a free trial",
+        "Contact support",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Discover how Audiense helps marketers, retailers, agencies, and consumer brands grow with audience intelligence.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "teodor",
+            "body": "instrument-sans",
+            "distinct": [
+              "instrument-sans",
+              "Arial",
+              "teodor"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 18,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#f8f3ee",
+            "#2b1818",
+            "#392727",
+            "#726565"
+          ],
+          "accents": [
+            "#2b1818"
+          ],
+          "textColor": "#726565",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 689,
+          "videos": 0,
+          "svgs": 29,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8420,
+          "domNodes": 1833,
+          "domContentLoadedMs": 827,
+          "loadMs": 1834
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Request a free trial"
+          ],
+          "links": 72
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "customers",
+      "title": "Case Studies | Audiense",
+      "url": "https://www.audiense.com/resources/case-studies/",
+      "screenshot": "shots/elevar/step-5.webp",
+      "textFile": "data/captures/elevar/page-5.txt",
+      "elapsedMs": 33388,
+      "clicks": 0,
+      "via": "nav: Customer stories Customer stories and real results",
+      "headings": [
+        "h1: Customer stories",
+        "h3: From setbacks to profitable scale: How Ogee turned tracking gaps into 25% more Klaviyo revenue",
+        "h3: How Ledbury generated 13.8% more revenue from Meta with Elevar",
+        "h3: How Boarderie turned invisible visitors into a 95% revenue lift with Elevar",
+        "h3: How Behavioural Economy Helped the Bayerische Staatsoper reach new global audiences and achieve 200% ROI with Audiense",
+        "h2: Explore Audiense resources",
+        "h3: From setbacks to profitable scale: How Ogee turned tracking gaps into 25% more Klaviyo revenue",
+        "h3: How Ledbury generated 13.8% more revenue from Meta with Elevar",
+        "h3: How Boarderie turned invisible visitors into a 95% revenue lift with Elevar",
+        "h3: How Behavioural Economy Helped the Bayerische Staatsoper reach new global audiences and achieve 200% ROI with Audiense",
+        "h3: Red Wing Shoes finds the right fit with customer analytics",
+        "h3: How CALM achieved 746% conversion growth and reached more people in crisis with Audiense",
+        "h3: How one health system drives faster and smarter market development with Buxton",
+        "h3: How Share of Voice AI tackled disinformation at the Paris 2024 Olympics",
+        "h3: How Audiochuck's audience insights drove engagement and growth"
+      ],
+      "ctas": [
+        "Contact us Get in touch with Audiense",
+        "Request a free trial",
+        "Contact support",
+        "Contact us"
+      ],
+      "prices": [
+        "fitable scale: How Ogee turned tracking gaps into 25% more Klaviyo revenue For clean beauty brand Ogee",
+        "by Elevar, Ogee has kept conversion accuracy near 100% in Google Analytics and GA4, grown Klaviyo abando",
+        "lytics and GA4, grown Klaviyo abandonment revenue 25%, and extended server-side tracking to Google Ads",
+        "ok. Read more Case studies How Ledbury generated 13.8% more revenue from Meta with Elevar Read more Case",
+        "es How Boarderie turned invisible visitors into a 95% revenue lift with Elevar Read more Case studies H",
+        "Staatsoper reach new global audiences and achieve 200% ROI with Audiense Read more Explore Audiense reso",
+        "ok. Read more Case studies How Ledbury generated 13.8% more revenue from Meta with Elevar Ledbury's cus",
+        "edbury restored that signal and within a year saw 13.8% more attributable Meta revenue and 19.5% more pur",
+        "year saw 13.8% more attributable Meta revenue and 19.5% more purchases. Read more Case studies How Board",
+        "es How Boarderie turned invisible visitors into a 95% revenue lift with Elevar As third-party cookies",
+        "acking to feed Klaviyo the missing events, adding $116K in revenue within a month and improving Meta Eve",
+        "Staatsoper reach new global audiences and achieve 200% ROI with Audiense Bayerische Staatsoper used Aud",
+        "egments and drive targeted campaigns, achieving a 200% ROI during its 150th anniversary season. Read mo",
+        "Buxton. Read more Case studies How CALM achieved 746% conversion growth and reached more people in cris"
+      ],
+      "description": "Learn how organizations use Audiense to solve real marketing challenges and achieve measurable business results.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "teodor",
+            "body": "instrument-sans",
+            "distinct": [
+              "instrument-sans",
+              "Arial",
+              "teodor"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 16,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#f8f3ee",
+            "#000000",
+            "#2b1818",
+            "#392727"
+          ],
+          "accents": [
+            "#2b1818"
+          ],
+          "textColor": "#726565",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 136,
+          "videos": 0,
+          "svgs": 26,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4034,
+          "domNodes": 1083,
+          "domContentLoadedMs": 606,
+          "loadMs": 1638
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Request a free trial"
+          ],
+          "links": 70
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "company",
+      "title": "Why Audiense? | Audiense",
+      "url": "https://www.audiense.com/about/why-audiense/",
+      "screenshot": "shots/elevar/step-6.webp",
+      "textFile": "data/captures/elevar/page-6.txt",
+      "elapsedMs": 40258,
+      "clicks": 0,
+      "via": "nav: Why Audiense? Learn what makes us different",
+      "headings": [
+        "h1: WHY AUDIENSE?",
+        "h2: Audience intelligence is all about the data behind it.",
+        "h2: Premier source of consumer intelligence.",
+        "h2: Actionable tools, not another source of noise.",
+        "h2: See how your audience changes from market to market.",
+        "h2: Why leading consumer brands love Audiense.",
+        "h3: “No other tool we’ve used offers the same depth of insight, usability, or customer support.”",
+        "h2: Go beyond social listening, surveys, and single-channel analytics."
+      ],
+      "ctas": [
+        "Contact us Get in touch with Audiense",
+        "Request a free trial",
+        "Contact support",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Discover how Audiense helps brands understand audiences, uncover insights, and make smarter marketing decisions with AI.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "instrument-sans",
+            "body": "instrument-sans",
+            "distinct": [
+              "instrument-sans",
+              "Arial",
+              "teodor"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 18,
+          "bodyLineHeight": "27px",
+          "backgrounds": [
+            "#f8f3ee",
+            "#2b1818",
+            "#392727",
+            "#726565"
+          ],
+          "accents": [],
+          "textColor": "#f8f3ee",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 815,
+          "videos": 0,
+          "svgs": 13,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6114,
+          "domNodes": 1923,
+          "domContentLoadedMs": 1817,
+          "loadMs": 2573
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Request a free trial"
+          ],
+          "links": 56
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "resources",
+      "title": "Resources | Audiense",
+      "url": "https://www.audiense.com/resources/",
+      "screenshot": "shots/elevar/step-7.webp",
+      "textFile": "data/captures/elevar/page-7.txt",
+      "elapsedMs": 45235,
+      "clicks": 0,
+      "via": "nav: All resources See what’s new from Audiense",
+      "headings": [
+        "h1: RESOURCES",
+        "h2: The latest audience intelligence",
+        "h3: Sales forecast accuracy: A framework for reducing retail expansion risk",
+        "h3: Cyber 5: What worked, what didn’t, and what comes next with Andrew Clay",
+        "h3: How to troubleshoot broken conversion tracking during the holiday rush",
+        "h3: After the click: How to make acquisition spend work harder",
+        "h2: Explore Audiense resources",
+        "h3: Sales forecast accuracy: A framework for reducing retail expansion risk",
+        "h3: Cyber 5: What worked, what didn’t, and what comes next with Andrew Clay",
+        "h3: How to troubleshoot broken conversion tracking during the holiday rush",
+        "h3: After the click: How to make acquisition spend work harder",
+        "h3: \"Trust cosplay\": Brands can’t keep choosing convenience over care",
+        "h3: Meta vs. Shopify conversion gaps: How to explain them to leadership during BFCM (Part 2 of 2)",
+        "h3: Ready or not: The last 10 days before BFCM from CE Digital’s Andrew Clay",
+        "h3: Meta vs. Shopify conversion gaps: How to build a baseline before BFCM (Part 1 of 2)",
+        "h3: Better conversion tracking from day one on a new Shopify store"
+      ],
+      "ctas": [
+        "Contact us Get in touch with Audiense",
+        "Request a free trial",
+        "Explore all resources",
+        "Contact support",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Explore guides, articles, webinars, case studies, and research to improve audience understanding and marketing strategy.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "instrument-sans",
+            "body": "instrument-sans",
+            "distinct": [
+              "instrument-sans",
+              "Arial",
+              "teodor"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 16,
+          "bodyLineHeight": "27px",
+          "backgrounds": [
+            "#f8f3ee",
+            "#000000",
+            "#2b1818",
+            "#392727"
+          ],
+          "accents": [
+            "#2b1818"
+          ],
+          "textColor": "#726565",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 136,
+          "videos": 0,
+          "svgs": 25,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3899,
+          "domNodes": 1084,
+          "domContentLoadedMs": 288,
+          "loadMs": 942
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Request a free trial"
+          ],
+          "links": 70
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "product",
+      "title": "Audiense Enrich: Behavioral Persona Enrichment | Audiense",
+      "url": "https://www.audiense.com/products/audiense-enrich/",
+      "screenshot": "shots/elevar/step-8.webp",
+      "textFile": "data/captures/elevar/page-8.txt",
+      "elapsedMs": 50761,
+      "clicks": 0,
+      "via": "nav: Audiense Enrich Behavioral personas for your data",
+      "headings": [
+        "h1: AUDIENSE ENRICH",
+        "h2: Append your data with our rich behavioral personas, and target more accurately.",
+        "h2: 150 Personas built from real signals",
+        "h2: Enriched data + persona intel = confidence not instinct",
+        "h2: Enrich, connect, create consistency",
+        "h2: A persona in practice. The Active Sporty.",
+        "h2: Make Audiense’s proprietary intelligence your superpower.",
+        "h2: Latest insights from Audiense",
+        "h3: How to win before the brief, the budget, and the launch",
+        "h3: Not all of your competitors' customers are worth chasing",
+        "h3: The difference between marketing instinct and a defensible campaign strategy"
+      ],
+      "ctas": [
+        "Contact us Get in touch with Audiense",
+        "Request a free trial",
+        "Explore more Audiense Data Services",
+        "Contact support",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Append behavioral personas to your U.S. customer data with Audiense Enrich. Improve segmentation, targeting and campaign planning.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "instrument-sans",
+            "body": "instrument-sans",
+            "distinct": [
+              "instrument-sans",
+              "Arial",
+              "teodor"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 18,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#f8f3ee",
+            "#2b1818",
+            "#000000",
+            "#392727"
+          ],
+          "accents": [
+            "#2b1818"
+          ],
+          "textColor": "#726565",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 94,
+          "videos": 0,
+          "svgs": 18,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6175,
+          "domNodes": 869,
+          "domContentLoadedMs": 523,
+          "loadMs": 1492
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Request a free trial"
+          ],
+          "links": 66
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "product",
+      "title": "Consumer Segmentation Tool & AI Insights | Audiense",
+      "url": "https://www.audiense.com/products/audiense-action/",
+      "screenshot": "shots/elevar/step-9.webp",
+      "textFile": "data/captures/elevar/page-9.txt",
+      "elapsedMs": 56561,
+      "clicks": 0,
+      "via": "nav: Audiense Action",
+      "headings": [
+        "h1: AUDIENSE ACTION",
+        "h2: Audiense Action is a free campaign planning and testing tool, amplified by AI.",
+        "h2: For marketers who want to turn audience insight into pipeline.",
+        "h2: Know who to target — and how to reach them — no waiting.",
+        "h2: Make knowing your consumers your biggest competitive advantage.",
+        "h2: Real. Sure.",
+        "h2: A free tool to quickly plan, test, and validate campaign decisions before you commit.",
+        "h3: Query one of the world’s largest consumer intelligence databases.",
+        "h3: Turn audience insight into campaign-ready plans.",
+        "h3: Pressure-test campaign ideas before you commit budget.",
+        "h2: More effective marketing is built on better consumer data.",
+        "h2: Latest insights from Audiense",
+        "h3: How to win before the brief, the budget, and the launch",
+        "h3: Not all of your competitors' customers are worth chasing",
+        "h3: The difference between marketing instinct and a defensible campaign strategy"
+      ],
+      "ctas": [
+        "Contact us Get in touch with Audiense",
+        "Request a free trial",
+        "Create free account",
+        "Get started",
+        "Contact support",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Consumer segmentation tools with an AI marketing assistant. Build audience personas, test messaging, and turn insights into campaign-ready plans.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "instrument-sans",
+            "body": "instrument-sans",
+            "distinct": [
+              "instrument-sans",
+              "Arial",
+              "teodor"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 18,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#f8f3ee",
+            "#2b1818",
+            "#000000",
+            "#392727"
+          ],
+          "accents": [
+            "#2b1818"
+          ],
+          "textColor": "#726565",
+          "buttonRadius": "999px",
+          "buttonHeightPx": 48,
+          "images": 157,
+          "videos": 0,
+          "svgs": 19,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8634,
+          "domNodes": 1045,
+          "domContentLoadedMs": 254,
+          "loadMs": 1244
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Request a free trial"
+          ],
+          "links": 62
+        }
+      }
+    },
+    {
+      "n": 10,
+      "kind": "product",
+      "title": "Audience Research Tools | Audiense",
+      "url": "https://www.audiense.com/products/audiense-discover/",
+      "screenshot": "shots/elevar/step-10.webp",
+      "textFile": "data/captures/elevar/page-10.txt",
+      "elapsedMs": 62339,
+      "clicks": 0,
+      "via": "nav: Audiense Discover",
+      "headings": [
+        "h1: AUDIENSE DISCOVER",
+        "h2: Embed real audience intelligence in your growth strategy.",
+        "h2: Understand your best consumers beyond their demographics.",
+        "h2: Gain a deeper understanding of what motivates your audience.",
+        "h2: Go deeper than surface-level demographics.",
+        "h2: What Audiense Discover helps you do.",
+        "h3: Turn scattered audience data into a connected view of your consumers.",
+        "h3: Identify and prioritize the audiences most relevant to your goals.",
+        "h3: Package insight into outputs that support better decisions.",
+        "h2: Go deeper into the audiences your strategy depends on.",
+        "h3: “Exactly what we'd hoped — clear, easy to use segments, that can simply be adapted and sub-segmented and uploaded to Meta ads manager.”",
+        "h3: “We could translate deep audience insights into global programmatic campaigns — targeting the right segments with the right creative. That had never been possible before.”",
+        "h2: More online innovation from Audiense.",
+        "h3: How VML and Prism Used Audiense to power a brand new music culture report",
+        "h3: How Behavioural Economy Helped the Bayerische Staatsoper reach new global audiences and achieve 200% ROI with Audiense",
+        "h3: How millennials want to be marketed to on social media"
+      ],
+      "ctas": [
+        "Contact us Get in touch with Audiense",
+        "Request a free trial",
+        "Free trial",
+        "Contact support",
+        "Contact us"
+      ],
+      "prices": [
+        "Staatsoper reach new global audiences and achieve 200% ROI with Audiense Bayerische Staatsoper used Aud",
+        "egments and drive targeted campaigns, achieving a 200% ROI during its 150th anniversary season. Read mo"
+      ],
+      "description": "Discover audience research tools that uncover consumer behaviors, interests, and segments across social platforms.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "instrument-sans",
+            "body": "instrument-sans",
+            "distinct": [
+              "instrument-sans",
+              "Arial",
+              "teodor"
+            ]
+          },
+          "h1Px": 16,
+          "bodyPx": 18,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#f8f3ee",
+            "#2b1818",
+            "#000000",
+            "#726565"
+          ],
+          "accents": [
+            "#2b1818"
+          ],
+          "textColor": "#726565",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 318,
+          "videos": 0,
+          "svgs": 21,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9170,
+          "domNodes": 1368,
+          "domContentLoadedMs": 266,
+          "loadMs": 977
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Request a free trial",
+            "Request a free trial"
+          ],
+          "links": 65
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Audiense",
+      "href": "https://www.audiense.com/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Audiense Data Services Our data in your ecosystem",
+      "href": "https://www.audiense.com/products/audiense-data-services/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Audiense Enrich Behavioral personas for your data",
+      "href": "https://www.audiense.com/products/audiense-enrich/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "View all Browse solutions by role or industry",
+      "href": "https://www.audiense.com/who-audiense-helps/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Marketers Plan sharper campaigns",
+      "href": "https://www.audiense.com/who-audiense-helps/marketers/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Agencies Drive more effective client outcomes",
+      "href": "https://www.audiense.com/who-audiense-helps/agencies/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "E-commerce Teams Target more precisely",
+      "href": "https://www.audiense.com/who-audiense-helps/e-commerce-teams/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Why Audiense? Learn what makes us different",
+      "href": "https://www.audiense.com/about/why-audiense/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Partner zone Partner Zone",
+      "href": "https://www.audiense.com/about/partner-zone/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Contact us Get in touch with Audiense",
+      "href": "https://www.audiense.com/contact/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "All resources See what’s new from Audiense",
+      "href": "https://www.audiense.com/resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Customer stories Customer stories and real results",
+      "href": "https://www.audiense.com/resources/case-studies/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "News Latest company updates",
+      "href": "https://www.audiense.com/resources/news/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Blog posts Thought leadership",
+      "href": "https://www.audiense.com/resources/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Ebooks Practical guides and actionable tips",
+      "href": "https://www.audiense.com/resources/ebooks/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Podcast See more. Sell more. Hear from experts.",
+      "href": "https://www.audiense.com/resources/podcast/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Events Meet us live and in person",
+      "href": "https://www.audiense.com/resources/events/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Webinars Expert-led & on-demand",
+      "href": "https://www.audiense.com/resources/webinars/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Request a free trial",
+      "href": "https://www.audiense.com/try-audiense/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Support",
+      "href": "https://www.audiense.com/support/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Audiense Action",
+      "href": "https://www.audiense.com/products/audiense-action/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Audiense Discover",
+      "href": "https://www.audiense.com/products/audiense-discover/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Audiense In-Person (Buxton)",
+      "href": "https://www.audiense.com/products/audiense-in-person/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Audiense Online (Elevar)",
+      "href": "https://www.audiense.com/products/audiense-online/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Our story",
+      "href": "https://www.audiense.com/about/",
+      "area": "footer",
+      "kind": "company"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "capi-automation.s3.us-east-2.amazonaws.com",
+      "bat.bing.com",
+      "js.hs-banner.com",
+      "js.hubspot.com",
+      "js.hs-analytics.net",
+      "js.hscollectedforms.net",
+      "js.hsadspixel.net",
+      "scripts.clarity.ms",
+      "snap.licdn.com",
+      "connect.facebook.net",
+      "www.clarity.ms",
+      "www.redditstatic.com",
+      "www.googletagmanager.com",
+      "www.gstatic.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "nginx",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.getelevar.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Elevar now sells as 'Audiense Online': server-side conversion tracking for e-commerce brands, folded into a wider audience-intelligence company. The Elevar name survives in the headline and case studies, but most of the surveyed navigation leads to other Audiense products.",
+        "keyPoints": [
+          "Home promise: capture the data behind clicks, carts and checkouts to lower CAC and raise ROAS.",
+          "Elevar is described as 'now part of Audiense' and as the 'online' piece of a consumer picture that also includes in-person and social data.",
+          "Only 4 of the 10 surveyed pages are about tracking; the rest are Audiense Data Services, Enrich, Action and Discover.",
+          "Buyer is a consumer marketer or agency; Shopify and Shopify Plus are named first."
+        ],
+        "gaps": [
+          "No Elevar-only navigation was surveyed, so the standalone Elevar site was not seen."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Elevar itself is three jobs: server-side tracking, session enrichment for Klaviyo, and a conversion data layer sent to 50+ channels. Around it sit Audiense products for audience research and data enrichment.",
+        "keyPoints": [
+          "Elevar can connect to non-Shopify platforms through an API.",
+          "Audiense Action is described as a free campaign planning and testing tool.",
+          "Audiense Enrich appends around 150 behavioral personas to U.S. data sets.",
+          "Audiense Discover is the new home for the legacy Insights, Affinio, Soprism, Connect and Demand brands."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Audiense Online (Elevar)",
+              "Server-side conversion tracking and session enrichment for e-commerce"
+            ],
+            [
+              "Audiense Data Services",
+              "Persona enrichment, API and MCP-enabled workflows, batch appends into CRM, CDP or warehouse"
+            ],
+            [
+              "Audiense Enrich",
+              "Behavioral personas appended to U.S. household data"
+            ],
+            [
+              "Audiense Action",
+              "Free AI campaign planning and testing tool"
+            ],
+            [
+              "Audiense Discover",
+              "Social and behavioral audience analytics"
+            ]
+          ]
+        },
+        "gaps": [
+          "Audiense In-Person (Buxton) was in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price is stated in the surveyed text. The home page points to 'Compare plans' and describes paid plans for small companies through high-volume brands, with a free trial or demo as the entry.",
+        "keyPoints": [
+          "Plans are described as flexible and tied to tracking needs; no figures appear.",
+          "Entry offers are a free trial, a demo, or API access.",
+          "The pricing page was not in the captured navigation."
+        ],
+        "gaps": [
+          "Plan names, prices and event limits were not captured."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Elevar packages its own offer as a choice of route rather than a price ladder: start a trial now, get a demo, or use the API. For merchants it supplies data to other tools rather than catalogue or promotion features.",
+        "keyPoints": [
+          "Home offers 'Choose your route - start your free trial now, or get a demo'.",
+          "Audiense Action is a free tool that sits beside the paid products as an entry point.",
+          "Elevar's value to a merchant is better data into Klaviyo, Meta, Google Ads and TikTok, not on-site merchandising.",
+          "No catalogue, collection, search or promotion tools are presented."
+        ],
+        "gaps": [
+          "Plan tiers and add-ons were not seen."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Platform",
+        "summary": "The surveyed pages describe a Shopify app, an API for other platforms and a partner network, with Meta, Klaviyo and Shopify named as featured partners. Developer documentation was not in the survey.",
+        "keyPoints": [
+          "Shopify customers connect through the Elevar App.",
+          "Other e-commerce platforms connect through an API.",
+          "Audiense Data Services mentions API framework access and MCP-enabled workflows.",
+          "The site runs a Google Tag Manager dataLayer and loads HubSpot, Meta, LinkedIn, Bing and Clarity scripts."
+        ],
+        "gaps": [
+          "No public API reference or changelog was in the surveyed navigation."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A warm, editorial look: one dark brown text colour on a cream background, a single rounded sans-serif and pill buttons. Judged from measured signals only; no screenshot was viewed.",
+        "keyPoints": [
+          "Measured font: Instrument Sans; background #f8f3ee with text #2b1818.",
+          "Buttons are pill-shaped (999px radius) and 48px high.",
+          "The header is not sticky.",
+          "No design control for merchants is described; Elevar is a data product."
+        ],
+        "gaps": [
+          "No screenshots viewed, so layout, imagery and mobile were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Audiense frames itself as a premier source of consumer intelligence. The Elevar acquisition is told as filling the 'online' gap, and the headline #1 claim is not sourced on the page.",
+        "keyPoints": [
+          "Claims a foundation of over 3 billion global consumer profiles.",
+          "Claims 5–20x more audience-research attributes than platform-native analytics.",
+          "Customer stories lead with Ogee, Ledbury and Boarderie for Elevar, and a Bayerische Staatsoper story for Audiense.",
+          "Partner zone names Meta as core technology partner."
+        ],
+        "gaps": [
+          "No leadership, funding or headcount information was surveyed."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The trial route was not followed. Home and several pages show 'Start your trial', 'Request a free trial' and 'Get a demo' buttons, and the Audiense Action page offers 'Create account'. No signup page was captured, so what the form asks for is unknown.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job: capture conversion data blocked by ad blockers and pixels, and feed it to Klaviyo and ad channels.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 2,
+      "evidence": "Pages describe features in text; no product screens or live demo were in the page text.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "Plans are mentioned but no price or limit appears in the surveyed pages.",
+      "step": 1
+    },
+    "product_breadth": {
+      "score": 2,
+      "evidence": "Elevar sits among Audiense Enrich, Action, Discover and Data Services, with Elevar renamed Audiense Online; the buyer has to work out which product is the tracking tool.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Shopify app, API for other platforms and partner zone are named; no public docs or API reference were surveyed.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup was not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup form was not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Three named customers with specific outcome figures, but the #1 claim has no source.",
+      "step": 5
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "Tracking value is clear on the home page, but the page opens as 'Audiense Online' while the headline says Elevar.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 4,
+      "evidence": "Case studies give specific figures: 13.8% more Meta revenue for Ledbury, 25% more Klaviyo abandonment revenue for Ogee, $116K in a month for Boarderie.",
+      "step": 5
+    },
+    "persuasion_integrity": {
+      "score": 2,
+      "evidence": "'Nearly 100%' conversion capture sits beside '20–25% more conversions', and the #1 claim is unsourced.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Trial, demo and API routes are offered side by side, with Compare plans for the undecided.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "The acquisition story is told, but it pulls the visitor toward products unrelated to tracking.",
+      "step": 6
+    },
+    "offer_packaging": {
+      "score": 2,
+      "evidence": "Plans are mentioned without names or prices in the surveyed text.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "A free Audiense Action tool and a trial form an entry path; tiers were not seen.",
+      "step": 9
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Product is a data pipeline; no merchandising tools surveyed.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": 3,
+      "evidence": "Measured signals show a consistent type and colour set (one font, one text colour, pill buttons); no screenshot viewed.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Only measured signals from the home page were reviewed.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not applicable to the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A server-side tracking product that is mid-migration into a larger audience-intelligence brand. The proof is specific; the packaging and price are not visible.",
+    "pros": [
+      "Case studies carry specific figures tied to named brands and channels.",
+      "Three entry routes (trial, demo, API) sit together on the home page.",
+      "Shopify, Klaviyo and Meta are named as partners, which tells a merchant where it fits."
+    ],
+    "cons": [
+      "No price or plan detail in the surveyed pages.",
+      "The home page is titled Audiense Online while the headline says Elevar; most surveyed pages are about other products.",
+      "'Nearly 100%' and '20–25% more' describe the capture claim in different ways, with no method shown.",
+      "The #1 claim has no source."
+    ],
+    "howItSells": "Sells recovered revenue: lost conversions come back, and Klaviyo and Meta get better data. Authority claims (#1) and customer figures carry the pitch, and a trial or demo is the only ask.",
+    "copy": [
+      "Put a named customer figure next to each product promise.",
+      "Offer trial, demo and API as parallel routes.",
+      "Say what the percentage is measured against."
+    ],
+    "avoid": [
+      "Stating 'nearly 100%' and '20–25% more' without a method.",
+      "Leading with a brand the nav no longer uses."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "Plans and prices.",
+      "What the trial asks for.",
+      "How the Shopify app installs.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Showing plan names and starting prices beside the trial button will raise trial starts from qualified visitors.",
+      "metric": "Trial-start rate from home page visitors",
+      "guardrail": "Demo request volume and trial-to-paid rate",
+      "decisionRule": "Ship if trial starts rise by a pre-agreed margin over two weeks and demo requests do not fall by more than a set share."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "The offer is routed, not laddered: trial, demo or API. Prices are absent from what was surveyed.",
+        "pros": [
+          "Three routes cover self-serve, assisted and technical buyers.",
+          "A free tool sits beside paid products."
+        ],
+        "cons": [
+          "No plan names or prices were captured.",
+          "No merchant-side merchandising tools."
+        ]
+      },
+      "design": {
+        "summary": "Restrained and consistent in measured signals: one font, a cream background, dark brown text and pill buttons. Not checked visually.",
+        "pros": [
+          "Single type family and a single text colour.",
+          "Pill buttons at 48px high are easy targets."
+        ],
+        "cons": [
+          "No screenshots viewed, so layout was not judged."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Elevar, the #1 server-side tracking and consumer insights platform, is now part of Audiense.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Track nearly 100% of online conversions and optimize across marketing channels.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Capture 20–25% more conversions and sitewide events.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "3 billion global consumer profiles",
+      "verdict": "unsupported",
+      "step": 6,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

@@ -1,0 +1,969 @@
+{
+  "id": "mixpanel",
+  "name": "Mixpanel",
+  "category": "analytics-attribution",
+  "url": "https://mixpanel.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-18",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Get Started Free"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Product Intelligence Platform for the AI Era | Mixpanel",
+      "url": "https://mixpanel.com/home/",
+      "screenshot": "shots/mixpanel/step-1.webp",
+      "textFile": "data/captures/mixpanel/page-1.txt",
+      "elapsedMs": 7460,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h2: Mixpanel is for teams that move. Make your move.",
+        "h1: Build like your customers are right beside you",
+        "h2: Get from data to decision at AI speed",
+        "h2: Your personal analyst, accessible anywhere",
+        "h3: Prompt the full power of Mixpanel",
+        "h3: Work with your product intelligence in code",
+        "h2: Why the best product builders choose Mixpanel",
+        "h3: The business case for Mixpanel is clear",
+        "h2: Mixpanel is for teams that move. Make your move."
+      ],
+      "ctas": [
+        "Contact Sales",
+        "Get Started Free",
+        "Book a Demo",
+        "Explore Mixpanel AI",
+        "Explore MCP",
+        "Explore Headless",
+        "Explore Support",
+        "Explore Docs",
+        "Explore Community",
+        "Startup Program",
+        "Contact Support"
+      ],
+      "prices": [
+        "nts Metric Trees Mixpanel AI detected an unusual 20% drop in signups. Build me a board to look at my",
+        "Signups over H1 2026 Trending down since Apr 14 −20% over 11 days Auto-flagged by Mixpanel AI Jan Feb"
+      ],
+      "description": "Mixpanel is the product intelligence platform for the AI era, combining analytics, session replay, experiments, feature flags, and AI-powered insights.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Garnett Medium",
+            "body": "Garnett Medium",
+            "distinct": [
+              "sans-serif",
+              "Garnett Medium",
+              "Garnett Regular",
+              "Apercu Pro",
+              "ABC Arizona Text Light Italic"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 12,
+          "bodyLineHeight": "16.8px",
+          "backgrounds": [
+            "#fafafa",
+            "#33001f",
+            "#ffffff",
+            "#00332a"
+          ],
+          "accents": [],
+          "textColor": "#1f2023",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 28,
+          "images": 26,
+          "videos": 0,
+          "svgs": 145,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11349,
+          "domNodes": 2457,
+          "domContentLoadedMs": 818,
+          "loadMs": 4215
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 92
+        }
+      },
+      "mobileScreenshot": "shots/mixpanel/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Mixpanel Pricing: Find Your Plan & Get Started | Mixpanel",
+      "url": "https://mixpanel.com/pricing/",
+      "screenshot": "shots/mixpanel/step-2.webp",
+      "textFile": "data/captures/mixpanel/page-2.txt",
+      "elapsedMs": 15483,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Plans that grow with you",
+        "h2: Starts at $0",
+        "h2: Let’s chat",
+        "h2: Estimate your Growth plan price",
+        "h2: Usage",
+        "h2: Analysis",
+        "h2: Data Management",
+        "h2: Session Replay",
+        "h2: Experiments",
+        "h2: Feature Flags",
+        "h2: Governance & Security",
+        "h2: Support & Services",
+        "h3: Frequently Asked Questions",
+        "h2: Let's get started"
+      ],
+      "ctas": [
+        "Contact Sales",
+        "Get Started Free",
+        "Sign Up",
+        "Start for Free",
+        "Explore Startup Program",
+        "Buy Online",
+        "Start Free",
+        "Learn more here",
+        "Book a Demo",
+        "Startup Program",
+        "Contact Support"
+      ],
+      "prices": [
+        "ention analysis Preferred by: Growth Starts at $0 See what customers do, test changes, and decide",
+        "at were founded less than 5 years ago, with up to $8M in total funding, and haven't redeemed any other",
+        "stimate your Growth plan price. Yearly Monthly $75 / month $94 with monthly plan $902 total a",
+        "wth plan price. Yearly Monthly $75 / month $94 with monthly plan $902 total annual cost 36M",
+        "Monthly $75 / month $94 with monthly plan $902 total annual cost 36M events per year 1M 1.5",
+        "70M 70M+ Select event volume Buy Online Save $226/yr with annual billing Free Plan Sign Up Growth P",
+        "of Mixpanel? Pricing plans overview Free plan ($0/month): Find out if Mixpanel answers your product quest",
+        "copy.ai, MileIQ, Simpplr. Growth plan (starts at $0/month, volume discounts available): See what customers",
+        "mpanies founded less than 5 years ago, with up to $8M in total funding, that haven’t redeemed any othe",
+        "cing breakdown (Yearly billing) 1M events/month: $0/month, $0/year (12M events/year), $0 annual savings com",
+        "down (Yearly billing) 1M events/month: $0/month, $0/year (12M events/year), $0 annual savings compared to",
+        "vents/month: $0/month, $0/year (12M events/year), $0 annual savings compared to monthly billing. 1.5M",
+        "compared to monthly billing. 1.5M events/month: $0/month, $0/year (18M events/year), $0 annual savings com",
+        "to monthly billing. 1.5M events/month: $0/month, $0/year (18M events/year), $0 annual savings compared to",
+        "vents/month: $0/month, $0/year (18M events/year), $0 annual savings compared to monthly billing. 2M e",
+        "gs compared to monthly billing. 2M events/month: $0/month, $0/year (24M events/year), $0 annual savings com",
+        "d to monthly billing. 2M events/month: $0/month, $0/year (24M events/year), $0 annual savings compared to",
+        "vents/month: $0/month, $0/year (24M events/year), $0 annual savings compared to monthly billing. 2.5M",
+        "ume; see monthly billing below. 3M events/month: $75/month, $902/year (36M events/year), $226 annual savings",
+        "nthly billing below. 3M events/month: $75/month, $902/year (36M events/year), $226 annual savings compared t",
+        "ts/month: $75/month, $902/year (36M events/year), $226 annual savings compared to monthly billing. 5M e",
+        "gs compared to monthly billing. 5M events/month: $225/month, $2,698/year (60M events/year), $674 annual savin",
+        "to monthly billing. 5M events/month: $225/month, $2,698/year (60M events/year), $674 annual savings compared t",
+        "month: $225/month, $2,698/year (60M events/year), $674 annual savings compared to monthly billing. 10M",
+        "s compared to monthly billing. 10M events/month: $576/month, $6,912/year (120M events/year), $1,728 annual sa"
+      ],
+      "description": "Explore Mixpanel's flexible pricing plans for digital analytics. Get transparent details on features, events, and support to fit your team's needs.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Garnett Medium",
+            "body": "Garnett Medium",
+            "distinct": [
+              "sans-serif",
+              "Garnett Medium",
+              "Garnett Regular",
+              "Garnett Semibold",
+              "Inter"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 12,
+          "bodyLineHeight": "16.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#fafafa",
+            "#000000",
+            "#1f2023"
+          ],
+          "accents": [],
+          "textColor": "#1f2023",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 28,
+          "images": 13,
+          "videos": 0,
+          "svgs": 405,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7239,
+          "domNodes": 6679,
+          "domContentLoadedMs": 744,
+          "loadMs": 3342
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 3,
+          "badges": [
+            "Free",
+            "Add-on"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Find out if Mixpanel answers your product questions. No credit card required.",
+            "We're a startup. Do you have any discounts?"
+          ],
+          "links": 87
+        }
+      },
+      "mobileScreenshot": "shots/mixpanel/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Feature Launch Analytics Template - Mixpanel: Product Analytics for Mobile, Web & More",
+      "url": "https://mixpanel.com/template-gallery/feature-launch",
+      "screenshot": "shots/mixpanel/step-3.webp",
+      "textFile": "data/captures/mixpanel/page-3.txt",
+      "elapsedMs": 23293,
+      "clicks": 0,
+      "via": "nav: Feature Launch",
+      "headings": [
+        "h1: Feature Launch Analytics Template",
+        "h3: Frequently Asked Questions",
+        "h2: Build fast. Ship smarter. Know what worked and why."
+      ],
+      "ctas": [
+        "Contact Sales",
+        "Get Started Free",
+        "Book a Demo",
+        "Startup Program",
+        "Contact Support"
+      ],
+      "prices": [],
+      "description": "Understand if your new feature is being adopted, retained, and impacting your core product experience.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Garnett Medium",
+            "body": "Garnett Medium",
+            "distinct": [
+              "sans-serif",
+              "Garnett Medium",
+              "Garnett Regular",
+              "Apercu Pro Medium",
+              "Garnett"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 12,
+          "bodyLineHeight": "16.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#fafafa",
+            "#c4f1ed",
+            "#150040"
+          ],
+          "accents": [
+            "#150040",
+            "#33001f"
+          ],
+          "textColor": "#1f2023",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 28,
+          "images": 11,
+          "videos": 0,
+          "svgs": 74,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3919,
+          "domNodes": 1064,
+          "domContentLoadedMs": 363,
+          "loadMs": 1712
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 80
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "What is Mixpanel? - Mixpanel",
+      "url": "https://docs.mixpanel.com/docs/what-is-mixpanel",
+      "screenshot": "shots/mixpanel/step-4.webp",
+      "textFile": "data/captures/mixpanel/page-4.txt",
+      "elapsedMs": 28421,
+      "clicks": 0,
+      "via": "nav: Docs & Guides",
+      "headings": [
+        "h2: Documentation Index",
+        "h3: WELCOME",
+        "h3: DATA IN",
+        "h3: ANALYSIS",
+        "h3: MIXPANEL AI",
+        "h3: ADMIN",
+        "h3: DATA OUT",
+        "h3: SUPPORT",
+        "h1: What is Mixpanel?",
+        "h2: How Mixpanel works",
+        "h3: Where your data comes from",
+        "h3: How you analyze it",
+        "h3: What you can do with it",
+        "h2: Next steps",
+        "h2: Learn more",
+        "h2: On this page"
+      ],
+      "ctas": [
+        "Contact Sales",
+        "Get Started Free",
+        "Learn more",
+        "Startup program",
+        "Contact support",
+        "Contact sales"
+      ],
+      "prices": [],
+      "description": "An introduction to Mixpanel, its features, and what you can do with them.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Garnett Medium",
+            "body": "Garnett",
+            "distinct": [
+              "Garnett Medium",
+              "Garnett"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 14,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#f5f2f2",
+            "#ffffff",
+            "#f6f5fa",
+            "#7856ff"
+          ],
+          "accents": [
+            "#7856ff"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "8px",
+          "buttonHeightPx": 32,
+          "images": 19,
+          "videos": 0,
+          "svgs": 85,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4009,
+          "domNodes": 997,
+          "domContentLoadedMs": 581,
+          "loadMs": 2187
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "BETA"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 104
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Marketing KPIs Template - Mixpanel: Product Analytics for Mobile, Web & More",
+      "url": "https://mixpanel.com/template-gallery/marketing-kpis",
+      "screenshot": "shots/mixpanel/step-5.webp",
+      "textFile": "data/captures/mixpanel/page-5.txt",
+      "elapsedMs": 33229,
+      "clicks": 0,
+      "via": "nav: Marketing KPIs",
+      "headings": [
+        "h1: Marketing KPIs Template",
+        "h3: Frequently Asked Questions",
+        "h2: Build fast. Ship smarter. Know what worked and why."
+      ],
+      "ctas": [
+        "Contact Sales",
+        "Get Started Free",
+        "Book a Demo",
+        "Startup Program",
+        "Contact Support"
+      ],
+      "prices": [],
+      "description": "Connect campaign activity to business outcomes across the full marketing funnel.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Garnett Medium",
+            "body": "Garnett Medium",
+            "distinct": [
+              "sans-serif",
+              "Garnett Medium",
+              "Garnett Regular",
+              "Apercu Pro Medium",
+              "Garnett"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 12,
+          "bodyLineHeight": "16.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#fafafa",
+            "#ffbfb1",
+            "#150040"
+          ],
+          "accents": [
+            "#150040",
+            "#00332a"
+          ],
+          "textColor": "#1f2023",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 28,
+          "images": 11,
+          "videos": 0,
+          "svgs": 74,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3954,
+          "domNodes": 1064,
+          "domContentLoadedMs": 442,
+          "loadMs": 1746
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 80
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Pricing",
+      "href": "https://mixpanel.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Contact Sales",
+      "href": "https://mixpanel.com/contact-us/sales/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Get Started Free",
+      "href": "https://mixpanel.com/register/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Product Analytics",
+      "href": "https://mixpanel.com/platform/product-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Web Analytics",
+      "href": "https://mixpanel.com/platform/web-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Mobile Analytics",
+      "href": "https://mixpanel.com/platform/mobile-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Experiments",
+      "href": "https://mixpanel.com/platform/experiments/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Metric Trees",
+      "href": "https://mixpanel.com/platform/metric-trees/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Session Replay",
+      "href": "https://mixpanel.com/platform/session-replay/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Mixpanel AI",
+      "href": "https://mixpanel.com/ai",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Mixpanel Agent",
+      "href": "https://mixpanel.com/ai/agents",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Mixpanel Headless",
+      "href": "https://mixpanel.com/ai/headless",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Agent Intelligence",
+      "href": "https://mixpanel.com/ai/agent-intelligence",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Mixpanel MCP",
+      "href": "https://mixpanel.com/ai/mcp",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Data Governance",
+      "href": "https://mixpanel.com/ai/governance",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Warehouse Connectors",
+      "href": "https://mixpanel.com/platform/data-warehouse-connectors/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://mixpanel.com/partners/integrations",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Product Teams",
+      "href": "https://mixpanel.com/teams/product-teams/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Data Analyst Teams",
+      "href": "https://mixpanel.com/teams/data-teams/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Marketing Teams",
+      "href": "https://mixpanel.com/teams/marketing-teams/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Engineering Teams",
+      "href": "https://mixpanel.com/teams/engineering-teams/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Finance",
+      "href": "https://mixpanel.com/industries/finance-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Media & Entertainment",
+      "href": "https://mixpanel.com/industries/media-and-entertainment-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "B2B SaaS",
+      "href": "https://mixpanel.com/industries/b2b-saas-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Ecommerce",
+      "href": "https://mixpanel.com/industries/ecommerce-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Healthcare",
+      "href": "https://mixpanel.com/industries/healthcare-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Enterprise",
+      "href": "https://mixpanel.com/enterprise/",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Small & Midsize",
+      "href": "https://mixpanel.com/smb",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Startup Program",
+      "href": "https://mixpanel.com/startups",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Docs & Guides",
+      "href": "https://docs.mixpanel.com/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Mixpanel University",
+      "href": "https://university.mixpanel.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Contact Support",
+      "href": "https://mixpanel.com/contact-us/support/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "What's New",
+      "href": "https://docs.mixpanel.com/changelogs",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Troubleshooting FAQs",
+      "href": "https://docs.mixpanel.com/troubleshooting/faqs",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://mixpanel.com/blog",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Events & Webinars",
+      "href": "https://events.mixpanel.com/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Community",
+      "href": "https://community.mixpanel.com/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Customer Stories",
+      "href": "https://mixpanel.com/customers",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "About Us",
+      "href": "https://mixpanel.com/about",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Become a Partner",
+      "href": "https://mixpanel.com/partners/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Partner Directory",
+      "href": "https://mixpanel.com/partners/experts",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Careers",
+      "href": "https://mixpanel.com/jobs/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Info Page",
+      "href": "https://mixpanel.com/ai/info-page",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Company KPIs",
+      "href": "https://mixpanel.com/template-gallery/company-kpis",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Feature Launch",
+      "href": "https://mixpanel.com/template-gallery/feature-launch",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Lifecycle Cohort Analysis",
+      "href": "https://mixpanel.com/template-gallery/lifecycle-analysis",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Ecommerce",
+      "href": "https://mixpanel.com/template-gallery/ecommerce",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Marketing KPIs",
+      "href": "https://mixpanel.com/template-gallery/marketing-kpis",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Web Analytics",
+      "href": "https://mixpanel.com/template-gallery/web-analytics",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "AI Company KPIs",
+      "href": "https://mixpanel.com/template-gallery/ai-company-kpis",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Amplitude",
+      "href": "https://mixpanel.com/compare/amplitude/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Heap",
+      "href": "https://mixpanel.com/compare/heap/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Pendo",
+      "href": "https://mixpanel.com/compare/pendo/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Google Analytics",
+      "href": "https://mixpanel.com/compare/google-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "PostHog",
+      "href": "https://mixpanel.com/compare/posthog/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Fullstory",
+      "href": "https://mixpanel.com/compare/fullstory/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Adobe Analytics",
+      "href": "https://mixpanel.com/compare/adobe/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Statsig",
+      "href": "https://mixpanel.com/compare/statsig/",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": "Framer 6c02675",
+    "scriptHosts": [
+      "collector-58547.us.tvsquared.com",
+      "scripts.clarity.ms",
+      "www.clarity.ms",
+      "s.pinimg.com",
+      "www.googletagmanager.com",
+      "s.adroll.com",
+      "cdn.smartnews-ads.com",
+      "bat.bing.com",
+      "www.redditstatic.com",
+      "snap.licdn.com",
+      "connect.facebook.net",
+      "j.6sc.co",
+      "bzrcdn.openai.com",
+      "cdn.mxpnl.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "nginx",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://mixpanel.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Mixpanel sells product intelligence for teams that ship: analytics, session replay, experiments and metric trees, now with AI that flags changes and builds boards from a prompt.",
+        "keyPoints": [
+          "Home line: 'Mixpanel is for teams that move. Make your move.'",
+          "The docs describe it as a platform for understanding how people and agents use your product.",
+          "Primary buttons are 'Book a Demo' and 'Get Started Free'.",
+          "Pricing page claims 'Trusted by 29,000+ companies'."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Analytics is the core, with Session Replay, Experiments, Feature Flags and Heatmaps included on every plan, plus Mixpanel AI, Agent and an MCP server.",
+        "keyPoints": [
+          "Template gallery offers Feature Launch and Marketing KPIs starting points.",
+          "Navigation lists Warehouse Connectors, Metric Trees and Mixpanel Headless.",
+          "Ecommerce is one of several industry pages; cart analysis is listed as a feature."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Free, Growth and Enterprise plans with published usage limits. Growth starts at $0 and is priced by event volume with a calculator.",
+        "keyPoints": [
+          "Free plan: unlimited seats, 1M events / month, 10K session replays / month.",
+          "Growth plan: 2M events / month, 25K session replays / month, 50 active feature flags.",
+          "Calculator example shows $75 / month on the yearly plan and $94 with monthly billing.",
+          "Startup program gives the first year free to companies founded less than 5 years ago with up to $8M in total funding."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Included"
+          ],
+          "rows": [
+            [
+              "Free",
+              "1M events / month; 10K session replays / month; 10 active feature flags"
+            ],
+            [
+              "Growth",
+              "2M events / month; 25K session replays / month; 50 active feature flags"
+            ],
+            [
+              "Enterprise",
+              "Customizable limits; contact sales"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Packaged as a free entry plan, a usage-priced Growth plan and a sales lane, with Growth marked as preferred. Merchandising tools for merchants are not the product's job.",
+        "keyPoints": [
+          "Growth carries the 'Preferred by' marker.",
+          "Group Analytics is sold as an add-on to paid plans.",
+          "A calculator makes the price of Growth concrete."
+        ]
+      }
+    ]
+  },
+  "signupPath": "Not followed in this lite survey. The home and pricing pages show 'Get Started Free', 'Sign Up' and 'Book a Demo'; no form was reached.",
+  "scores": {
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "Plan limits, a price calculator and add-on notes are on the pricing page.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public docs with an llms.txt index, MCP server and Headless mode are named.",
+      "step": 4
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Free, Growth and demo routes sit beside each other on home and pricing.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three plans with published limits and a preferred marker on Growth.",
+      "step": 2
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Customer stories were not surveyed.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A usage-priced analytics product with a rare level of published detail for a sales-assisted vendor. Evidence is limited to five pages.",
+    "pros": [
+      "Limits and a price calculator are published.",
+      "Startup terms are specific.",
+      "Docs expose an index for agents."
+    ],
+    "cons": [
+      "Home page text is mostly UI mock copy, so claims are hard to extract.",
+      "Only five pages were surveyed."
+    ],
+    "howItSells": "Sells speed to insight through AI, then moves the visitor to a free plan with a calculator for the step up.",
+    "copy": [
+      "Publish limits per plan.",
+      "Give a price calculator for the paid tier."
+    ],
+    "avoid": [],
+    "tactics": [
+      "commitment_ladder",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Signup form contents.",
+      "Customer proof.",
+      "Mobile and design coherence."
+    ]
+  },
+  "claims": [
+    {
+      "text": "Trusted by 29,000+ companies",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

@@ -1,0 +1,336 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Elevar now sells as 'Audiense Online': server-side conversion tracking for e-commerce brands, folded into a wider audience-intelligence company. The Elevar name survives in the headline and case studies, but most of the surveyed navigation leads to other Audiense products.",
+        "keyPoints": [
+          "Home promise: capture the data behind clicks, carts and checkouts to lower CAC and raise ROAS.",
+          "Elevar is described as 'now part of Audiense' and as the 'online' piece of a consumer picture that also includes in-person and social data.",
+          "Only 4 of the 10 surveyed pages are about tracking; the rest are Audiense Data Services, Enrich, Action and Discover.",
+          "Buyer is a consumer marketer or agency; Shopify and Shopify Plus are named first."
+        ],
+        "gaps": [
+          "No Elevar-only navigation was surveyed, so the standalone Elevar site was not seen."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Elevar itself is three jobs: server-side tracking, session enrichment for Klaviyo, and a conversion data layer sent to 50+ channels. Around it sit Audiense products for audience research and data enrichment.",
+        "keyPoints": [
+          "Elevar can connect to non-Shopify platforms through an API.",
+          "Audiense Action is described as a free campaign planning and testing tool.",
+          "Audiense Enrich appends around 150 behavioral personas to U.S. data sets.",
+          "Audiense Discover is the new home for the legacy Insights, Affinio, Soprism, Connect and Demand brands."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Audiense Online (Elevar)",
+              "Server-side conversion tracking and session enrichment for e-commerce"
+            ],
+            [
+              "Audiense Data Services",
+              "Persona enrichment, API and MCP-enabled workflows, batch appends into CRM, CDP or warehouse"
+            ],
+            [
+              "Audiense Enrich",
+              "Behavioral personas appended to U.S. household data"
+            ],
+            [
+              "Audiense Action",
+              "Free AI campaign planning and testing tool"
+            ],
+            [
+              "Audiense Discover",
+              "Social and behavioral audience analytics"
+            ]
+          ]
+        },
+        "gaps": [
+          "Audiense In-Person (Buxton) was in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price is stated in the surveyed text. The home page points to 'Compare plans' and describes paid plans for small companies through high-volume brands, with a free trial or demo as the entry.",
+        "keyPoints": [
+          "Plans are described as flexible and tied to tracking needs; no figures appear.",
+          "Entry offers are a free trial, a demo, or API access.",
+          "The pricing page was not in the captured navigation."
+        ],
+        "gaps": [
+          "Plan names, prices and event limits were not captured."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Elevar packages its own offer as a choice of route rather than a price ladder: start a trial now, get a demo, or use the API. For merchants it supplies data to other tools rather than catalogue or promotion features.",
+        "keyPoints": [
+          "Home offers 'Choose your route - start your free trial now, or get a demo'.",
+          "Audiense Action is a free tool that sits beside the paid products as an entry point.",
+          "Elevar's value to a merchant is better data into Klaviyo, Meta, Google Ads and TikTok, not on-site merchandising.",
+          "No catalogue, collection, search or promotion tools are presented."
+        ],
+        "gaps": [
+          "Plan tiers and add-ons were not seen."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Platform",
+        "summary": "The surveyed pages describe a Shopify app, an API for other platforms and a partner network, with Meta, Klaviyo and Shopify named as featured partners. Developer documentation was not in the survey.",
+        "keyPoints": [
+          "Shopify customers connect through the Elevar App.",
+          "Other e-commerce platforms connect through an API.",
+          "Audiense Data Services mentions API framework access and MCP-enabled workflows.",
+          "The site runs a Google Tag Manager dataLayer and loads HubSpot, Meta, LinkedIn, Bing and Clarity scripts."
+        ],
+        "gaps": [
+          "No public API reference or changelog was in the surveyed navigation."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A warm, editorial look: one dark brown text colour on a cream background, a single rounded sans-serif and pill buttons. Judged from measured signals only; no screenshot was viewed.",
+        "keyPoints": [
+          "Measured font: Instrument Sans; background #f8f3ee with text #2b1818.",
+          "Buttons are pill-shaped (999px radius) and 48px high.",
+          "The header is not sticky.",
+          "No design control for merchants is described; Elevar is a data product."
+        ],
+        "gaps": [
+          "No screenshots viewed, so layout, imagery and mobile were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Audiense frames itself as a premier source of consumer intelligence. The Elevar acquisition is told as filling the 'online' gap, and the headline #1 claim is not sourced on the page.",
+        "keyPoints": [
+          "Claims a foundation of over 3 billion global consumer profiles.",
+          "Claims 5–20x more audience-research attributes than platform-native analytics.",
+          "Customer stories lead with Ogee, Ledbury and Boarderie for Elevar, and a Bayerische Staatsoper story for Audiense.",
+          "Partner zone names Meta as core technology partner."
+        ],
+        "gaps": [
+          "No leadership, funding or headcount information was surveyed."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The trial route was not followed. Home and several pages show 'Start your trial', 'Request a free trial' and 'Get a demo' buttons, and the Audiense Action page offers 'Create account'. No signup page was captured, so what the form asks for is unknown.",
+  "signupEnd": "Buttons seen: \"Start your trial\", \"Request a free trial\", \"Create account\" (Audiense Action). No form, email box or Google option was reached. No account was created.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job: capture conversion data blocked by ad blockers and pixels, and feed it to Klaviyo and ad channels.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 2,
+      "evidence": "Pages describe features in text; no product screens or live demo were in the page text.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "Plans are mentioned but no price or limit appears in the surveyed pages.",
+      "step": 1
+    },
+    "product_breadth": {
+      "score": 2,
+      "evidence": "Elevar sits among Audiense Enrich, Action, Discover and Data Services, with Elevar renamed Audiense Online; the buyer has to work out which product is the tracking tool.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Shopify app, API for other platforms and partner zone are named; no public docs or API reference were surveyed.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup was not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup form was not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Three named customers with specific outcome figures, but the #1 claim has no source.",
+      "step": 5
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "Tracking value is clear on the home page, but the page opens as 'Audiense Online' while the headline says Elevar.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 4,
+      "evidence": "Case studies give specific figures: 13.8% more Meta revenue for Ledbury, 25% more Klaviyo abandonment revenue for Ogee, $116K in a month for Boarderie.",
+      "step": 5
+    },
+    "persuasion_integrity": {
+      "score": 2,
+      "evidence": "'Nearly 100%' conversion capture sits beside '20–25% more conversions', and the #1 claim is unsourced.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Trial, demo and API routes are offered side by side, with Compare plans for the undecided.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "The acquisition story is told, but it pulls the visitor toward products unrelated to tracking.",
+      "step": 6
+    },
+    "offer_packaging": {
+      "score": 2,
+      "evidence": "Plans are mentioned without names or prices in the surveyed text.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "A free Audiense Action tool and a trial form an entry path; tiers were not seen.",
+      "step": 9
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Product is a data pipeline; no merchandising tools surveyed.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": 3,
+      "evidence": "Measured signals show a consistent type and colour set (one font, one text colour, pill buttons); no screenshot viewed.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Only measured signals from the home page were reviewed.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not applicable to the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A server-side tracking product that is mid-migration into a larger audience-intelligence brand. The proof is specific; the packaging and price are not visible.",
+    "pros": [
+      "Case studies carry specific figures tied to named brands and channels.",
+      "Three entry routes (trial, demo, API) sit together on the home page.",
+      "Shopify, Klaviyo and Meta are named as partners, which tells a merchant where it fits."
+    ],
+    "cons": [
+      "No price or plan detail in the surveyed pages.",
+      "The home page is titled Audiense Online while the headline says Elevar; most surveyed pages are about other products.",
+      "'Nearly 100%' and '20–25% more' describe the capture claim in different ways, with no method shown.",
+      "The #1 claim has no source."
+    ],
+    "howItSells": "Sells recovered revenue: lost conversions come back, and Klaviyo and Meta get better data. Authority claims (#1) and customer figures carry the pitch, and a trial or demo is the only ask.",
+    "copy": [
+      "Put a named customer figure next to each product promise.",
+      "Offer trial, demo and API as parallel routes.",
+      "Say what the percentage is measured against."
+    ],
+    "avoid": [
+      "Stating 'nearly 100%' and '20–25% more' without a method.",
+      "Leading with a brand the nav no longer uses."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "Plans and prices.",
+      "What the trial asks for.",
+      "How the Shopify app installs.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Showing plan names and starting prices beside the trial button will raise trial starts from qualified visitors.",
+      "metric": "Trial-start rate from home page visitors",
+      "guardrail": "Demo request volume and trial-to-paid rate",
+      "decisionRule": "Ship if trial starts rise by a pre-agreed margin over two weeks and demo requests do not fall by more than a set share."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "The offer is routed, not laddered: trial, demo or API. Prices are absent from what was surveyed.",
+        "pros": [
+          "Three routes cover self-serve, assisted and technical buyers.",
+          "A free tool sits beside paid products."
+        ],
+        "cons": [
+          "No plan names or prices were captured.",
+          "No merchant-side merchandising tools."
+        ]
+      },
+      "design": {
+        "summary": "Restrained and consistent in measured signals: one font, a cream background, dark brown text and pill buttons. Not checked visually.",
+        "pros": [
+          "Single type family and a single text colour.",
+          "Pill buttons at 48px high are easy targets."
+        ],
+        "cons": [
+          "No screenshots viewed, so layout was not judged."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Elevar, the #1 server-side tracking and consumer insights platform, is now part of Audiense.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Track nearly 100% of online conversions and optimize across marketing channels.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Capture 20–25% more conversions and sitewide events.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "3 billion global consumer profiles",
+      "verdict": "unsupported",
+      "step": 6,
+      "evidenceStep": null
+    }
+  ]
+}
