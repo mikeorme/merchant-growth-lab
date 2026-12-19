@@ -1,0 +1,13 @@
+{
+  "note": "Owner labels. accept/reject = would the owner send it as written. basis says how firm the label is. Add a case: copy its issue JSON into cases/ and add a line here. Unlabeled cases are graded but not scored.",
+  "labels": {
+    "issue1-as-sent": { "label": "reject", "basis": "owner called the prose and header machine-sounding, then asked for a rewrite" },
+    "issue2-original": { "label": "reject", "basis": "same feedback, same rewrite request" },
+    "issue1-first-rewrite": { "label": "reject", "basis": "owner asked for a second rewrite plus voice and sentence-construction rules" },
+    "issue2-first-rewrite": { "label": "reject", "basis": "same" },
+    "issue1-second-rewrite": { "label": "accept", "basis": "weak: owner asked for it and raised no objection afterward" },
+    "issue2-second-rewrite": { "label": "accept", "basis": "weak: same" },
+    "issue-1207": { "label": null, "basis": "not yet labeled by owner" },
+    "issue-1214": { "label": null, "basis": "not yet labeled by owner" }
+  }
+}

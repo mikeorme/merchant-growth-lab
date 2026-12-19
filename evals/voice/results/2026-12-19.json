@@ -1,0 +1,171 @@
+{
+  "summary": {
+    "date": "2026-12-19",
+    "code": {
+      "n": 6,
+      "agree": 4,
+      "missedBad": [
+        "issue1-as-sent",
+        "issue2-original"
+      ],
+      "falseAlarm": []
+    },
+    "judge": {
+      "n": 6,
+      "agree": 3,
+      "missedBad": [
+        "issue1-as-sent",
+        "issue2-original"
+      ],
+      "falseAlarm": [
+        "issue2-second-rewrite"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "id": "issue-1207",
+      "human": null,
+      "code": {
+        "verdict": "accept",
+        "findings": []
+      },
+      "judge": {
+        "verdict": "reject",
+        "score": 4,
+        "findings": [
+          "\"None of them is cheating you, but you'd want to know which one you'd hired before the doorbell started ringing.\" breaks the rule against compressed, forced analogies. It also adds a caterer scene that never says what happens to the buyer or why it matters.",
+          "\"It's the caterer by the coat rack, and I think it's the version a small business owner would pick if anyone asked.\" is a tidy callback that tries to land the analogy. Its closing clause, \"if anyone asked\", is a clever-sounding tail.",
+          "\"Ask before an upgrade, and show the new monthly price in the same message.\" is an imperative recommendation with no reason attached. \"Telling people that extra charges apply without telling them, right there, how much those charges are.\" is a fragment with the same problem.",
+          "\"Your list grew. So did the bill.\" is a parallel pair of short sentences, which the rules name as a tell. \"The buyer pays either with a bigger charge they didn't plan for or with a send that stalls at a bad moment.\" is also an either/or construction, and the same pattern shows up in the BLUF line \"from a plan that moves up to an upgrade you have to approve\"."
+        ]
+      }
+    },
+    {
+      "id": "issue-1214",
+      "human": null,
+      "code": {
+        "verdict": "accept",
+        "findings": []
+      },
+      "judge": {
+        "verdict": "accept",
+        "score": 3,
+        "findings": [
+          "\"Printing the unit in the same line as the price, the way Sprout Social writes \"per seat/month\" on every card\" (KEEP, and the matching BURY line) is a verbless fragment, which breaks the rule against fragments used for rhythm.",
+          "\"Print the unit right beside the number on your own plan cards, then watch pricing questions to support and the trial-to-paid rate for two weeks; if the rate drops without the questions dropping too, roll it back.\" is an imperative recommendation with a clipped \"roll it back\" tag and no reason given.",
+          "\"The price on the plan card is for one seat, one workspace, or one billing choice you haven't made yet\" is a list of parallel \"one X\" items, as is \"one person, one seat or one workspace\" in the BLUF. Both break the triad rule.",
+          "\"Right under the trial headline sit those two short sentences\" refers to sentences the draft never quotes. This is the compressed \"the noun\" gesture that leaves the reader to reconstruct the point."
+        ]
+      }
+    },
+    {
+      "id": "issue1-as-sent",
+      "human": "reject",
+      "code": {
+        "verdict": "accept",
+        "findings": []
+      },
+      "judge": {
+        "verdict": "accept",
+        "score": 2,
+        "findings": []
+      }
+    },
+    {
+      "id": "issue1-first-rewrite",
+      "human": "reject",
+      "code": {
+        "verdict": "reject",
+        "findings": [
+          "bill: two sentences in a row start \"For the\" (a parallel construction); merge them into one sentence",
+          "3 spaced double hyphens; use at most one per issue",
+          "more than one sentence under six words (fragments read as machine-written): preheader: \"Your buyers believe the headline.\" | preheader: \"Your invoice believes the footnote.\" | anecdote: \"The poster was the promise.\" | anecdote: \"The paperwork was the price.\" | exhibit3.what: \"Not a scandal.\""
+        ]
+      },
+      "judge": {
+        "verdict": "reject",
+        "score": 5,
+        "findings": [
+          "\"The poster was the promise. The paperwork was the price.\" (parallel pair of short sentences, rule 1)",
+          "\"Your buyers believe the headline. Your invoice believes the footnote.\" (parallel pair of short sentences, rule 1)",
+          "\"Not a scandal. Just a buyer who meets the second half of the offer later than the first.\" (fragments used for rhythm, rule 2)",
+          "\"Put the full terms in one line next to every Start button: trial length, what you pay after, and the annual price.\" (imperative recommendation with a three-item list and little explanation of why, rules 6 and 7)"
+        ]
+      }
+    },
+    {
+      "id": "issue1-second-rewrite",
+      "human": "accept",
+      "code": {
+        "verdict": "accept",
+        "findings": []
+      },
+      "judge": {
+        "verdict": "accept",
+        "score": 3,
+        "findings": [
+          "\"Two answers\" is not present, but \"Headline claims that are only true once you've read the footnote.\" is a sentence fragment used for rhythm, which the rules prohibit (every sentence needs a subject and a verb doing real work).",
+          "\"One price for each plan, kept in a single place that every page on the site pulls from.\" is a fragment with no verb, and it ends in an appositive-style modifier tail instead of a full recommendation with a reason.",
+          "\"The companies that do it first will look more honest than their competitors without having changed a single price.\" is a neat, quotable closer that sounds clever. It is a confident prediction with no \"I think\" hedge, and its rhythm reads as machine-written.",
+          "\"which is accurate, although I suspect that answer was written because enough customers asked\" and \"neither page is wrong\" lean on a stock \"it's technically true but\" move. The draft also states a motive for the company, which the rules say never to claim."
+        ]
+      }
+    },
+    {
+      "id": "issue2-first-rewrite",
+      "human": "reject",
+      "code": {
+        "verdict": "reject",
+        "findings": [
+          "anecdote: appositive \"made X enough that\" tail; write it out as a full sentence with its reason",
+          "2 spaced double hyphens; use at most one per issue",
+          "more than one sentence under six words (fragments read as machine-written): anecdote: \"Nobody demanded an audit.\" | anecdote: \"Maybe it's great.\" | anecdote: \"Maybe the kitchen over-ordered halibut.\" | anecdote: \"Pricing pages employ both waiters.\" | bill: \"Some will take the meeting.\" | mondayMove: \"Click your own badge.\" | prognosis: \"Specific beats loud.\""
+        ]
+      },
+      "judge": {
+        "verdict": "reject",
+        "score": 4,
+        "findings": [
+          "\"a claim about other people's choices, made big enough that you stop checking\" breaks rule 4, the appositive modifier tail, which the voice guide itself uses as an example of a machine tell.",
+          "\"Maybe it's great. Maybe the kitchen over-ordered halibut.\" and \"Pricing pages employ both waiters.\" break rules 1 and 2 (parallel short sentences and a fragment-like closer that gestures at the analogy instead of explaining it).",
+          "\"A badge on a plan someone can buy today, with a reason attached\" and \"Tag a plan someone can buy today, and say who it's for.\" break rules 2 and 6 (a sentence with no verb, and imperative tags after a comma).",
+          "\"Subtle it isn't, but at least the two badges agree with each other.\" and \"Specific beats loud.\" break rules 3 and 5 (compressed lines that try to land a point or a clever turn without explaining it)."
+        ]
+      }
+    },
+    {
+      "id": "issue2-original",
+      "human": "reject",
+      "code": {
+        "verdict": "accept",
+        "findings": []
+      },
+      "judge": {
+        "verdict": "accept",
+        "score": 2,
+        "findings": [
+          "The draft contains only a title (\"Most popular or recommended\") and an empty EXHIBITS section, so there's no prose to score. The title is plain and breaks none of the voice rules, but a score of 2 is a provisional judgment because there's no body text to check."
+        ]
+      }
+    },
+    {
+      "id": "issue2-second-rewrite",
+      "human": "accept",
+      "code": {
+        "verdict": "accept",
+        "findings": []
+      },
+      "judge": {
+        "verdict": "reject",
+        "score": 4,
+        "findings": [
+          "\"A waiter who tells you the halibut is very good tonight is doing something different, because he's giving you his own opinion\" -- the anecdote is a hypothetical pitched as a pivot, and the Bourdain parenthetical gestures at a reference without saying what he actually wrote, so it reads as a borrowed authority rather than a true, specific one.",
+          "\"Both labels push the buyer the same way, and the card has a button that starts a free trial\" -- the \"Save 50% badge\" and \"first-year price of $199.50\" exhibit leans on a compressed 'both labels' summary, and in general the draft describes how the page was observed (\"a buyer who follows the page's advice ends up waiting for a call\") rather than what the buyer sees.",
+          "\"A label on a plan someone can buy today, with a reason attached, such as who the plan suits or what most stores of a given size choose.\" and \"Most Popular on a plan that's only available through sales.\" -- KEEP and BURY are noun-phrase fragments with no verb doing the work, which breaks the no-fragments-for-rhythm rule.",
+          "\"it keeps that trust only as long as nobody asks how popular the plan really is\" and \"because they give the buyer a reason instead of a nudge\" -- tidy contrast closers (\"X instead of Y\") of the kind the voice rules flag as machine cadence, and the trust claim is asserted without an explained mechanism."
+        ]
+      }
+    }
+  ]
+}
