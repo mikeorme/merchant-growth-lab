@@ -1,0 +1,325 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Social Snowball sells one idea, word-of-mouth marketing, run from one control center for DTC brands. Referral, affiliate and influencer programs are framed as one channel rather than three tools.",
+        "keyPoints": [
+          "H1: 'Scale your affiliate revenue with creators & ambassadors'.",
+          "Social proof leads: over 3,500 brands and a 4.9/5 rating at the top of the page.",
+          "Audience is ecommerce and DTC brands, named on the home page and in the case studies.",
+          "The only primary CTA on the surveyed pages is Get a Demo."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Six capabilities sit under one platform, all around paying and tracking people who sell for a brand.",
+        "keyPoints": [
+          "Safelinks is the distinctive piece and is repeated on the home and product pages.",
+          "TikTok Shop affiliate management is positioned as a way to unify with DTC programs."
+        ],
+        "table": {
+          "columns": [
+            "Capability",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Referral programs",
+              "Turn customers into affiliates with incentives beyond a flat discount"
+            ],
+            [
+              "Influencer and creator management",
+              "Attribution, product seeding, branded sign-up pages, email and SMS, payouts"
+            ],
+            [
+              "Creator search",
+              "AI-powered discovery, recruiting and outreach"
+            ],
+            [
+              "TikTok Shop affiliate management",
+              "Unify DTC and TikTok Shop affiliate programs"
+            ],
+            [
+              "Safelinks",
+              "Unique, single-use discount codes per click to stop code leaks"
+            ],
+            [
+              "Social listening",
+              "Save, analyze and download tagged posts and mentions"
+            ]
+          ]
+        },
+        "gaps": [
+          "Creator Search, Customer Referrals and TikTok Shop pages were in the nav but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price appeared in the surveyed pages. The nav lists a Pricing page, but it was not captured.",
+        "keyPoints": [
+          "Primary CTA is Get a Demo, which suggests a sales-led motion."
+        ],
+        "gaps": [
+          "Pricing page was not captured; plans, fees and any free tier are unknown."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "For its own offer, the pages show no packaging. For merchants it supplies reward and program structure rather than catalogue tools.",
+        "keyPoints": [
+          "Merchants can segment affiliates into programs and tiers by targeting criteria.",
+          "Gifts are chosen from the brand's Shopify catalogue and an order is created in Shopify automatically.",
+          "Affiliates choose payout rewards from over 700 options.",
+          "Safelinks lets a brand share discounts at scale without code leaks."
+        ],
+        "gaps": [
+          "No plan or tier structure for the company's own offer was visible."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Platform",
+        "summary": "Integrations are central to the pitch; the captured pages show no developer docs.",
+        "keyPoints": [
+          "Home promises deep integrations with the marketing stack, including email flows and post-purchase surveys.",
+          "Shopify is the named commerce integration for gifting.",
+          "Page scripts include Intercom, HubSpot, Google Tag Manager and Clarity; the site is served via Cloudflare."
+        ],
+        "gaps": [
+          "No API, docs or developer pages were captured."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A dark, high-contrast marketing site with a large headline. Only measured signals were read; no screenshot was viewed.",
+        "keyPoints": [
+          "Measured home h1 is 78px with 16px body text.",
+          "Font reported is SF Pro Display.",
+          "Dark backgrounds #000000, #0b0b0b and #080808 with a #fafafd light section."
+        ],
+        "gaps": [
+          "No screenshot viewed, so layout and visual hierarchy are not assessed.",
+          "Merchant design control is limited to branding the payout redemption experience and sign-up pages."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Presented through customer results rather than company story; the case-study page is the main proof.",
+        "keyPoints": [
+          "Home claims over 3,500 brands and a $1.5m+ incremental revenue example with $10 CPA and 22.86x ROI.",
+          "Case-study headlines use different bases: 81% of ecommerce revenue (Electro), 10% of total revenue (Gymreapers), $7 CPA (Seeq).",
+          "Resources are playbooks tied to BFCM, TikTok Shop and fraud prevention."
+        ],
+        "gaps": [
+          "No about, team or funding page was captured."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The signup path was not captured: the script reported the signup CTA as not clickable. The only CTA on the surveyed pages is Get a Demo, so no account form or email box was seen and nothing was entered.",
+  "signupEnd": "Get a Demo was the only call to action; it was not clicked, so the destination and fields it asks for were not seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and product page name the jobs: affiliate and referral programs, creator management, payouts and product seeding for DTC brands.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Features are described in text with feature lists; no logged-out product screens or demo were in the captured text.",
+      "step": 2
+    },
+    "pricing_transparency": {
+      "score": null,
+      "evidence": "The nav lists Pricing but the pricing page was not captured; the pages surveyed show no price.",
+      "step": null
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Six named capabilities on the home page (referral programs, creator management, creator search, TikTok Shop, Safelinks, social listening), each with its own Learn More.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "No docs or API page was in the captured nav; only an integrations blurb.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup path was not reached; the only CTA is Get a Demo.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup form not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Named case studies with figures (Electro, Gymreapers, Seeq, Buoy) plus a 4.9/5 rating and named quotes. The rating source is not shown in the text.",
+      "step": 3
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "H1 'Scale your affiliate revenue with creators & ambassadors' says who and what in one line.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Case-study headlines carry specific figures, but the headline figures sit on different bases (share of revenue, GMV, dollars, CPA) and cannot be compared.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Persuades with outcomes and a named pain (coupon-site leaks); no countdowns or pressure in the captured text.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Every primary CTA is Get a Demo; clear but there is no self-serve route in the surveyed pages.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 4,
+      "evidence": "Home, product page and case studies all tell the same word-of-mouth story, with Safelinks repeated on each.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": null,
+      "evidence": "Pricing page not captured, so plans and tiers could not be seen.",
+      "step": null
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Pricing page not captured; no entry offer or add-on path visible.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Merchants get program and tier segmentation, single-use discount codes via Safelinks and gifting from the Shopify catalogue; no storefront merchandising.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshot viewed; only measured signals.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Only the home page's design signals were read.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": 3,
+      "evidence": "Brands can add their branding to the payout redemption experience and build branded sign-up pages.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A sales-led affiliate and referral platform whose proof is a wall of customer figures. The pitch is clear; what it costs and how to start without a call are not visible in the surveyed pages.",
+    "pros": [
+      "One-line value prop that names the buyer and the outcome.",
+      "Safelinks addresses a specific, named problem: discount codes leaking to coupon sites.",
+      "Case studies carry figures and named brands."
+    ],
+    "cons": [
+      "Pricing page was not captured, so cost is unknown from these pages.",
+      "Case-study figures use different bases and cannot be compared.",
+      "Only one CTA, Get a Demo."
+    ],
+    "howItSells": "Leads with scale (over 3,500 brands, 4.9/5), then a named pain (coupon leaks) and specific outcome headlines, closing every page on a demo request.",
+    "copy": [
+      "Name one concrete pain and build a feature around it, as Safelinks does.",
+      "Lead case studies with a metric and the brand name."
+    ],
+    "avoid": [
+      "Case-study headlines on unlike bases with no definition.",
+      "A rating with no source on the page."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Pricing and plans.",
+      "Signup path and time to first value.",
+      "Docs and API."
+    ],
+    "hypothesis": {
+      "statement": "Adding a self-serve start path beside Get a Demo will raise started trials among smaller DTC brands.",
+      "metric": "Share of visitors who begin setup",
+      "guardrail": "Demo request volume and lead quality",
+      "decisionRule": "Ship if setup starts rise by a pre-agreed margin over two weeks and demo requests do not fall by more than the same margin."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "For merchants, tiers, gifting and single-use codes are strong; for its own offer there was nothing to judge.",
+        "pros": [
+          "Program and tier segmentation by targeting criteria.",
+          "Gifts from the Shopify catalogue create orders automatically."
+        ],
+        "cons": [
+          "No visible plans or entry offer."
+        ]
+      },
+      "design": {
+        "summary": "Measured signals only: a large headline on a dark page. No screenshot was viewed.",
+        "pros": [
+          "Large h1 at 78px gives the page one focus."
+        ],
+        "cons": [
+          "Not assessed beyond measured signals."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Powering affiliate & referral programs for over 3,500 brands",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 3
+    },
+    {
+      "text": "5X referrals by turning customers and fans into affiliates automatically",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Select which rewards affiliates get to choose from (over 700 options)",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "How Electro Turned Affiliate Partnerships Into 81% of Ecommerce Revenue With Social Snowball and CreatorCommerce",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ]
+}

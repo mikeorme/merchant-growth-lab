@@ -1,0 +1,832 @@
+{
+  "id": "social-snowball",
+  "name": "Social Snowball",
+  "category": "influencer-affiliate-ugc",
+  "url": "https://socialsnowball.io",
+  "flow": "site survey",
+  "capturedAt": "2026-12-19",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-signup-path"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Social Snowball | Influencer, Affiliate, & Referral Platform for DTC",
+      "url": "https://www.socialsnowball.io/",
+      "screenshot": "shots/social-snowball/step-1.webp",
+      "textFile": "data/captures/social-snowball/page-1.txt",
+      "elapsedMs": 6214,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Scale your affiliate revenue with creators & ambassadors",
+        "h2: Powering affiliate & referral programs for over 3,500 brands",
+        "h2: Your control center for everything word-of-mouth",
+        "h2: Referral programs customers actually use",
+        "h2: Simplified influencer & creator management",
+        "h2: Find your next top creator",
+        "h2: TikTok Shop affiliate management",
+        "h2: Eliminate affiliate code leaks and coupon abuse with Safelinks",
+        "h2: Over 3,500 innovative DTC brands scale their word-of-mouth partnerships with Social Snowball",
+        "h2: Affiliate marketing redesigned to empower modern creators and consumers",
+        "h3: 5X referrals by turning customers and fans into affiliates automatically",
+        "h3: Attribution and ROI data for your influencer & creator partnerships",
+        "h3: Painless cash and gift card payouts",
+        "h3: Eliminate affiliate code leaks & coupon abuse",
+        "h3: Automate product seeding and influencer gifting",
+        "h3: Creator discovery and outreach",
+        "h3: Bespoke program & tier structures made simple",
+        "h3: TikTok Shop affiliate management",
+        "h3: Social listening",
+        "h2: Deep integrations with your marketing stack",
+        "h2: We love our customers and they love us",
+        "h2: Ready to automate your word-of-mouth programs?",
+        "h2: Level up with free resources",
+        "h2: Social Snowball Academy",
+        "h2: Playbooks & Guides",
+        "h2: Learn from our Blog",
+        "h2: Subscribe to our Newsletter"
+      ],
+      "ctas": [
+        "Get a Demo",
+        "Learn More",
+        "Playbooks & Guides",
+        "Schedule Demo",
+        "Playbooks and Guides"
+      ],
+      "prices": [
+        "uth Referral programs customers actually use Give $10 off, get $10 off? Not anymore. Create engaging re",
+        "programs customers actually use Give $10 off, get $10 off? Not anymore. Create engaging referral progra",
+        "word-of-mouth partnerships with Social Snowball $1.5m + Incremental revenue $10 CPA 22.86x ROI Andrew",
+        "with Social Snowball $1.5m + Incremental revenue $10 CPA 22.86x ROI Andrew Jeter, Director of Growth"
+      ],
+      "description": "Social Snowball is the #1 influencer, affiliate, and referral marketing platform for ecommerce brands. Manage your creator partnerships and turn customers into affiliates all in one place.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Sf pro display",
+            "body": "Sf pro display",
+            "distinct": [
+              "Sf pro display"
+            ]
+          },
+          "h1Px": 78,
+          "bodyPx": 16,
+          "bodyLineHeight": "27.12px",
+          "backgrounds": [
+            "#000000",
+            "#0b0b0b",
+            "#080808",
+            "#fafafd"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 120,
+          "videos": 2,
+          "svgs": 10,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8707,
+          "domNodes": 866,
+          "domContentLoadedMs": 1261,
+          "loadMs": 3131
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 1,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Allow affiliates to share discounts at scale without the risk of a code leaking to a coupon site."
+          ],
+          "links": 52
+        }
+      },
+      "mobileScreenshot": "shots/social-snowball/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "Simplified Influencer & Creator Management",
+      "url": "https://www.socialsnowball.io/influencer-marketing",
+      "screenshot": "shots/social-snowball/step-2.webp",
+      "textFile": "data/captures/social-snowball/page-2.txt",
+      "elapsedMs": 18940,
+      "clicks": 0,
+      "via": "nav: Influencer Marketing",
+      "headings": [
+        "h1: Influencer & creator management without the headache",
+        "h2: Ditch the tedious spreadsheets and manual payments",
+        "h2: Meet the new way to scale word of mouth",
+        "h2: Accurate influencer campaign attribution & ROI",
+        "h2: Send payouts with two clicks",
+        "h2: Eliminate affiliate code leaks and coupon abuse",
+        "h2: Automate product seeding and gifts",
+        "h2: Social listening and UGC",
+        "h2: We love our customers and they love us",
+        "h2: Ready to automate your word-of-mouth programs?"
+      ],
+      "ctas": [
+        "Get a Demo",
+        "Explore Safelinks",
+        "Schedule Demo",
+        "Playbooks and Guides"
+      ],
+      "prices": [],
+      "description": "Manage and automate all of your influencer partnerships in one place. Take control of the experience you give influencers from product seeding to payouts.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Sf pro display",
+            "body": "Sf pro display",
+            "distinct": [
+              "Sf pro display"
+            ]
+          },
+          "h1Px": 68,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#080808",
+            "#0b0b0b",
+            "#000000",
+            "#ffffff"
+          ],
+          "accents": [],
+          "textColor": "#5f5f5f",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 130,
+          "videos": 0,
+          "svgs": 5,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7303,
+          "domNodes": 765,
+          "domContentLoadedMs": 343,
+          "loadMs": 876
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Autogenerate UTM links + discount codes for new sign ups",
+            "Meet Safelinks: An affiliate link that generates unique, single-use discount codes for every customer that clicks on it.",
+            "Secure profits otherwise lost to fraudulent commissions & discounts"
+          ],
+          "links": 43
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "customers",
+      "title": "Case Studies",
+      "url": "https://www.socialsnowball.io/case-studies",
+      "screenshot": "shots/social-snowball/step-3.webp",
+      "textFile": "data/captures/social-snowball/page-3.txt",
+      "elapsedMs": 23902,
+      "clicks": 0,
+      "via": "nav: Case Studies",
+      "headings": [
+        "h1: Case Studies",
+        "h2: How Electro Turned Affiliate Partnerships Into 81% of Ecommerce Revenue With Social Snowball and CreatorCommerce",
+        "h2: How Gymreapers Scaled Affiliate Revenue to 10% of Total Revenue with a Multi-Program Creator Strategy",
+        "h2: How Crowned Skin Doubled Affiliate Revenue and Generated $135K+ Through Creator Partnerships with Social Snowball",
+        "h2: How Bones Coffee Scaled Affiliate Revenue by $150K+ with Social Snowball",
+        "h2: How Seeq Drove $135K+ in Affiliate Revenue with a $7 CPA Using Social Snowball",
+        "h2: How Buoy Generated $400K of Affiliate Revenue in 12 Months",
+        "h2: How Wildbird Drove $196K in Affiliate Revenue in Under Two Months with Social Snowball",
+        "h2: How Voile Chic scaled affiliates to 10% of GMV with Social Snowball",
+        "h2: How Cowboy Colostrum Generates Over $130k Per Month In Affiliate Revenue With Social Snowball",
+        "h2: How Triquetra Health Scaled TikTok Shop Affiliate Sales to over $350k Per Month with Social Snowball",
+        "h2: How Sleepme drives 10% of GMV at a 50% lower CAC than paid ads with Social Snowball",
+        "h2: How Divi Drives 4x Their Affiliate Revenue at a 66.7% Lower CAC with Social Snowball",
+        "h2: How Iron Neck generates 14% of GMV at a 60% lower CAC than meta ads with Social Snowball",
+        "h2: How Obvi acquires new customers at a 357% lower CAC than paid ads with Social Snowball",
+        "h2: How Tumble stopped code leaks and generated $684,000 in new incremental revenue during their first 5 months on Social Snowball",
+        "h2: How DadGang’s affiliate community generates $190,000 of incremental revenue at 10x ROI",
+        "h2: How Gains in Bulk increased affiliate revenue by 566% with Social Snowball",
+        "h2: How RV SnapPad generates 10% of their total revenue at a 19.5x ROI from customer affiliates",
+        "h2: How The Pod Company generates $150,000 per month at a 12x ROI from customer referrals",
+        "h2: How Sweet Dreams uses creators to generate 25% of their total revenue at a 40% lower CPA than paid ads",
+        "h2: How Tabs Chocolate increased influencer marketing revenue by 17% with Social Snowball",
+        "h2: How Goorin Bros saw a 902% ROI from its community of 30K affiliates",
+        "h2: How Sok-It grew influencer revenue by 477% at a 76% lower cost to acquire than paid ads",
+        "h2: How Fanjoy generated $100K in new incremental revenue in 4 months with Social Snowball",
+        "h2: How Latico Leathers increased referral revenue by over $18,000 at a 17.3x ROI after switching from Referral Candy",
+        "h2: How Tailored Athlete increased referral revenue by over 440% after switching from Stamped.io",
+        "h2: How Outway Socks generates over 9% of their total revenue at a 5x ROI with Social Snowball."
+      ],
+      "ctas": [
+        "Get a Demo",
+        "Schedule Demo",
+        "Playbooks and Guides"
+      ],
+      "prices": [
+        "ng How Electro Turned Affiliate Partnerships Into 81% of Ecommerce Revenue With Social Snowball and Cre",
+        "mmerce How Gymreapers Scaled Affiliate Revenue to 10% of Total Revenue with a Multi-Program Creator Str",
+        "wned Skin Doubled Affiliate Revenue and Generated $135K+ Through Creator Partnerships with Social Snowba",
+        "ball How Bones Coffee Scaled Affiliate Revenue by $150K+ with Social Snowball How Seeq Drove $135K+ in A",
+        "nue by $150K+ with Social Snowball How Seeq Drove $135K+ in Affiliate Revenue with a $7 CPA Using Social",
+        "How Seeq Drove $135K+ in Affiliate Revenue with a $7 CPA Using Social Snowball How Buoy Generated $400",
+        "a $7 CPA Using Social Snowball How Buoy Generated $400K of Affiliate Revenue in 12 Months How Wildbird D",
+        "Affiliate Revenue in 12 Months How Wildbird Drove $196K in Affiliate Revenue in Under Two Months with So",
+        "cial Snowball How Voile Chic scaled affiliates to 10% of GMV with Social Snowball How Cowboy Colostrum",
+        "cial Snowball How Cowboy Colostrum Generates Over $130k Per Month In Affiliate Revenue With Social Snowb",
+        "Health Scaled TikTok Shop Affiliate Sales to over $350k Per Month with Social Snowball How Sleepme drive",
+        "Per Month with Social Snowball How Sleepme drives 10% of GMV at a 50% lower CAC than paid ads with Soci",
+        "ocial Snowball How Sleepme drives 10% of GMV at a 50% lower CAC than paid ads with Social Snowball How",
+        "l How Divi Drives 4x Their Affiliate Revenue at a 66.7% Lower CAC with Social Snowball How Iron Neck gene",
+        "CAC with Social Snowball How Iron Neck generates 14% of GMV at a 60% lower CAC than meta ads with Soci",
+        "Snowball How Iron Neck generates 14% of GMV at a 60% lower CAC than meta ads with Social Snowball How",
+        "ial Snowball How Obvi acquires new customers at a 357% lower CAC than paid ads with Social Snowball How",
+        "wball How Tumble stopped code leaks and generated $684,000 in new incremental revenue during their first 5 m",
+        "wball How DadGang’s affiliate community generates $190,000 of incremental revenue at 10x ROI How Gains in Bu",
+        "How Gains in Bulk increased affiliate revenue by 566% with Social Snowball How RV SnapPad generates 10%",
+        "66% with Social Snowball How RV SnapPad generates 10% of their total revenue at a 19.5x ROI from custom",
+        "customer affiliates How The Pod Company generates $150,000 per month at a 12x ROI from customer referrals How Sweet Dr",
+        "errals How Sweet Dreams uses creators to generate 25% of their total revenue at a 40% lower CPA than pa",
+        "ators to generate 25% of their total revenue at a 40% lower CPA than paid ads How Tabs Chocolate increa",
+        "ocolate increased influencer marketing revenue by 17% with Social Snowball How Goorin Bros saw a 902% R"
+      ],
+      "description": "Learn strategy from the innovative DTC brands crushing with affiliate marketing",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Sf pro display",
+            "body": "Sf pro display",
+            "distinct": [
+              "Sf pro display"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#080808",
+            "#000000",
+            "#3860fb"
+          ],
+          "accents": [],
+          "textColor": "#7c8fac",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 62,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3903,
+          "domNodes": 462,
+          "domContentLoadedMs": 580,
+          "loadMs": 1134
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 67
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "resources",
+      "title": "Playbooks & Guides",
+      "url": "https://www.socialsnowball.io/playbooks-and-guides",
+      "screenshot": "shots/social-snowball/step-4.webp",
+      "textFile": "data/captures/social-snowball/page-4.txt",
+      "elapsedMs": 34272,
+      "clicks": 0,
+      "via": "nav: Playbooks & Guides",
+      "headings": [
+        "h1: Playbooks & Guides",
+        "h2: How to Launch & Optimize Your Affiliate Programs for BFCM Success",
+        "h1: Other Playbooks & Guides",
+        "h2: How to Launch & Optimize Your Affiliate Programs for BFCM Success",
+        "h2: The 7-Figure Affiliate Playbook",
+        "h2: Your 10-Day Launch Plan for BFCM 2025",
+        "h2: How to Launch a High-Converting Affiliate Program Before BFCM [2025 Edition]",
+        "h2: How To Prevent Affiliate Fraud",
+        "h2: The Tariff Survival Guide: How Brands Can Take Control of Their Margins",
+        "h2: The Ultimate TikTok Shop Playbook For Ecommerce Stores",
+        "h2: How To Repurpose Affiliate Content To Maximize Revenue",
+        "h2: The Ultimate Guide To Product Seeding",
+        "h2: Unified Social Commerce: Unifying Your DTC & TikTok Shop Affiliate Programs For Greater Reach",
+        "h2: The Modern Influencer Marketing Playbook",
+        "h2: A Step-by-Step Guide to Integrating Affiliate & Referral Marketing Into Your BFCM Strategy",
+        "h2: How to Run Influencer Marketing Campaigns That Win",
+        "h2: The Virality Blueprint: Leveraging TikTok Creators as Affiliates for Explosive DTC Growth",
+        "h2: A Step-by-Step Guide to Influencer Outre ach",
+        "h2: The Ultimate Email Flows for Affiliate Activation",
+        "h2: Unlocking Affiliate Revenue: How To Gamify Your Affiliate Programs",
+        "h2: Beyond Ads Playbook",
+        "h2: Dominate 2024: A Guide to Creating Viral UGC Ads"
+      ],
+      "ctas": [
+        "Get a Demo",
+        "View Playbook",
+        "PLAYBOOK Beyond Ads Playbook",
+        "Schedule Demo",
+        "Playbooks and Guides"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Sf pro display",
+            "body": "Sf pro display",
+            "distinct": [
+              "Sf pro display"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#080808",
+            "#000000",
+            "#6282ff"
+          ],
+          "accents": [],
+          "textColor": "#7c8fac",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 28,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3803,
+          "domNodes": 387,
+          "domContentLoadedMs": 386,
+          "loadMs": 1083
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "NEW"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 60
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Customer Referrals",
+      "href": "https://www.socialsnowball.io/customer-referrals",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Influencer Marketing",
+      "href": "https://www.socialsnowball.io/influencer-marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Safelinks",
+      "href": "https://www.socialsnowball.io/safelinks",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "TikTok Shop Affiliate",
+      "href": "https://www.socialsnowball.io/tiktok-shop-affiliate-management",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Creator Search",
+      "href": "https://www.socialsnowball.io/creator-search",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.socialsnowball.io/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://www.socialsnowball.io/case-studies",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Playbooks & Guides",
+      "href": "https://www.socialsnowball.io/playbooks-and-guides",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.socialsnowball.io/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Newsletter",
+      "href": "https://www.socialsnowball.io/newsletter",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Academy",
+      "href": "https://academy.socialsnowball.io/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Affiliate Commission Calculator",
+      "href": "https://calc.socialsnowball.io/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Get a Demo",
+      "href": "https://www.socialsnowball.io/book-demo",
+      "area": "header",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "widget.intercom.io",
+      "js.hubspot.com",
+      "js.hscollectedforms.net",
+      "js.hs-banner.com",
+      "js.hs-analytics.net",
+      "js.hsadspixel.net",
+      "ddwl4m2hdecbv.cloudfront.net",
+      "snap.licdn.com",
+      "connect.facebook.net",
+      "www.googletagmanager.com",
+      "scripts.clarity.ms",
+      "s.opensend.com",
+      "www.clarity.ms",
+      "r.wdfl.co"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://socialsnowball.io"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Social Snowball sells one idea, word-of-mouth marketing, run from one control center for DTC brands. Referral, affiliate and influencer programs are framed as one channel rather than three tools.",
+        "keyPoints": [
+          "H1: 'Scale your affiliate revenue with creators & ambassadors'.",
+          "Social proof leads: over 3,500 brands and a 4.9/5 rating at the top of the page.",
+          "Audience is ecommerce and DTC brands, named on the home page and in the case studies.",
+          "The only primary CTA on the surveyed pages is Get a Demo."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Six capabilities sit under one platform, all around paying and tracking people who sell for a brand.",
+        "keyPoints": [
+          "Safelinks is the distinctive piece and is repeated on the home and product pages.",
+          "TikTok Shop affiliate management is positioned as a way to unify with DTC programs."
+        ],
+        "table": {
+          "columns": [
+            "Capability",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Referral programs",
+              "Turn customers into affiliates with incentives beyond a flat discount"
+            ],
+            [
+              "Influencer and creator management",
+              "Attribution, product seeding, branded sign-up pages, email and SMS, payouts"
+            ],
+            [
+              "Creator search",
+              "AI-powered discovery, recruiting and outreach"
+            ],
+            [
+              "TikTok Shop affiliate management",
+              "Unify DTC and TikTok Shop affiliate programs"
+            ],
+            [
+              "Safelinks",
+              "Unique, single-use discount codes per click to stop code leaks"
+            ],
+            [
+              "Social listening",
+              "Save, analyze and download tagged posts and mentions"
+            ]
+          ]
+        },
+        "gaps": [
+          "Creator Search, Customer Referrals and TikTok Shop pages were in the nav but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price appeared in the surveyed pages. The nav lists a Pricing page, but it was not captured.",
+        "keyPoints": [
+          "Primary CTA is Get a Demo, which suggests a sales-led motion."
+        ],
+        "gaps": [
+          "Pricing page was not captured; plans, fees and any free tier are unknown."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "For its own offer, the pages show no packaging. For merchants it supplies reward and program structure rather than catalogue tools.",
+        "keyPoints": [
+          "Merchants can segment affiliates into programs and tiers by targeting criteria.",
+          "Gifts are chosen from the brand's Shopify catalogue and an order is created in Shopify automatically.",
+          "Affiliates choose payout rewards from over 700 options.",
+          "Safelinks lets a brand share discounts at scale without code leaks."
+        ],
+        "gaps": [
+          "No plan or tier structure for the company's own offer was visible."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Platform",
+        "summary": "Integrations are central to the pitch; the captured pages show no developer docs.",
+        "keyPoints": [
+          "Home promises deep integrations with the marketing stack, including email flows and post-purchase surveys.",
+          "Shopify is the named commerce integration for gifting.",
+          "Page scripts include Intercom, HubSpot, Google Tag Manager and Clarity; the site is served via Cloudflare."
+        ],
+        "gaps": [
+          "No API, docs or developer pages were captured."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A dark, high-contrast marketing site with a large headline. Only measured signals were read; no screenshot was viewed.",
+        "keyPoints": [
+          "Measured home h1 is 78px with 16px body text.",
+          "Font reported is SF Pro Display.",
+          "Dark backgrounds #000000, #0b0b0b and #080808 with a #fafafd light section."
+        ],
+        "gaps": [
+          "No screenshot viewed, so layout and visual hierarchy are not assessed.",
+          "Merchant design control is limited to branding the payout redemption experience and sign-up pages."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Presented through customer results rather than company story; the case-study page is the main proof.",
+        "keyPoints": [
+          "Home claims over 3,500 brands and a $1.5m+ incremental revenue example with $10 CPA and 22.86x ROI.",
+          "Case-study headlines use different bases: 81% of ecommerce revenue (Electro), 10% of total revenue (Gymreapers), $7 CPA (Seeq).",
+          "Resources are playbooks tied to BFCM, TikTok Shop and fraud prevention."
+        ],
+        "gaps": [
+          "No about, team or funding page was captured."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The signup path was not captured: the script reported the signup CTA as not clickable. The only CTA on the surveyed pages is Get a Demo, so no account form or email box was seen and nothing was entered.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and product page name the jobs: affiliate and referral programs, creator management, payouts and product seeding for DTC brands.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Features are described in text with feature lists; no logged-out product screens or demo were in the captured text.",
+      "step": 2
+    },
+    "pricing_transparency": {
+      "score": null,
+      "evidence": "The nav lists Pricing but the pricing page was not captured; the pages surveyed show no price.",
+      "step": null
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Six named capabilities on the home page (referral programs, creator management, creator search, TikTok Shop, Safelinks, social listening), each with its own Learn More.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "No docs or API page was in the captured nav; only an integrations blurb.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup path was not reached; the only CTA is Get a Demo.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup form not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Named case studies with figures (Electro, Gymreapers, Seeq, Buoy) plus a 4.9/5 rating and named quotes. The rating source is not shown in the text.",
+      "step": 3
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "H1 'Scale your affiliate revenue with creators & ambassadors' says who and what in one line.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Case-study headlines carry specific figures, but the headline figures sit on different bases (share of revenue, GMV, dollars, CPA) and cannot be compared.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Persuades with outcomes and a named pain (coupon-site leaks); no countdowns or pressure in the captured text.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Every primary CTA is Get a Demo; clear but there is no self-serve route in the surveyed pages.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 4,
+      "evidence": "Home, product page and case studies all tell the same word-of-mouth story, with Safelinks repeated on each.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": null,
+      "evidence": "Pricing page not captured, so plans and tiers could not be seen.",
+      "step": null
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Pricing page not captured; no entry offer or add-on path visible.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Merchants get program and tier segmentation, single-use discount codes via Safelinks and gifting from the Shopify catalogue; no storefront merchandising.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshot viewed; only measured signals.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Only the home page's design signals were read.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": 3,
+      "evidence": "Brands can add their branding to the payout redemption experience and build branded sign-up pages.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A sales-led affiliate and referral platform whose proof is a wall of customer figures. The pitch is clear; what it costs and how to start without a call are not visible in the surveyed pages.",
+    "pros": [
+      "One-line value prop that names the buyer and the outcome.",
+      "Safelinks addresses a specific, named problem: discount codes leaking to coupon sites.",
+      "Case studies carry figures and named brands."
+    ],
+    "cons": [
+      "Pricing page was not captured, so cost is unknown from these pages.",
+      "Case-study figures use different bases and cannot be compared.",
+      "Only one CTA, Get a Demo."
+    ],
+    "howItSells": "Leads with scale (over 3,500 brands, 4.9/5), then a named pain (coupon leaks) and specific outcome headlines, closing every page on a demo request.",
+    "copy": [
+      "Name one concrete pain and build a feature around it, as Safelinks does.",
+      "Lead case studies with a metric and the brand name."
+    ],
+    "avoid": [
+      "Case-study headlines on unlike bases with no definition.",
+      "A rating with no source on the page."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Pricing and plans.",
+      "Signup path and time to first value.",
+      "Docs and API."
+    ],
+    "hypothesis": {
+      "statement": "Adding a self-serve start path beside Get a Demo will raise started trials among smaller DTC brands.",
+      "metric": "Share of visitors who begin setup",
+      "guardrail": "Demo request volume and lead quality",
+      "decisionRule": "Ship if setup starts rise by a pre-agreed margin over two weeks and demo requests do not fall by more than the same margin."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "For merchants, tiers, gifting and single-use codes are strong; for its own offer there was nothing to judge.",
+        "pros": [
+          "Program and tier segmentation by targeting criteria.",
+          "Gifts from the Shopify catalogue create orders automatically."
+        ],
+        "cons": [
+          "No visible plans or entry offer."
+        ]
+      },
+      "design": {
+        "summary": "Measured signals only: a large headline on a dark page. No screenshot was viewed.",
+        "pros": [
+          "Large h1 at 78px gives the page one focus."
+        ],
+        "cons": [
+          "Not assessed beyond measured signals."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Powering affiliate & referral programs for over 3,500 brands",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 3
+    },
+    {
+      "text": "5X referrals by turning customers and fans into affiliates automatically",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Select which rewards affiliates get to choose from (over 700 options)",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "How Electro Turned Affiliate Partnerships Into 81% of Ecommerce Revenue With Social Snowball and CreatorCommerce",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}
