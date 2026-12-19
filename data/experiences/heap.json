@@ -4,13 +4,13 @@
   "category": "analytics-attribution",
   "url": "https://www.heap.io",
   "flow": "site survey",
-  "capturedAt": "2026-12-17",
-  "rubricVersion": "1.1.0",
-  "status": "captured",
+  "capturedAt": "2026-12-19",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
   "surveyMode": "lite",
   "signupEnd": {
     "state": "account-form",
-    "url": "https://heapanalytics.com/signup?utm_placement=main_nav&_gl=1*1v1xjn6*_gcl_au*MTM5MzY5NTU2NS4xNzk3NDg0ODI4LjkzODcxOTQ2MC4xNzk3NDg0ODI5LjE3OTc0ODQ4NjE.&_ga=2.15090742.1620133039.1797484829-1543355669.1797484829",
+    "url": "https://heapanalytics.com/signup?utm_placement=main_nav&_gl=1*1mu5ff5*_gcl_au*MzExMjMyNDU2LjE3OTc2NTQyMTguMTU0NjU1OTA2NC4xNzk3NjU0MjE5LjE3OTc2NTQyNTA.&_ga=2.254545675.2088642444.1797654218-542519957.1797654218",
     "clicks": 1,
     "from": "home",
     "fields": [
@@ -67,7 +67,7 @@
       "url": "https://www.heap.io/",
       "screenshot": "shots/heap/step-1.webp",
       "textFile": "data/captures/heap/page-1.txt",
-      "elapsedMs": 7829,
+      "elapsedMs": 7667,
       "clicks": 0,
       "via": "entry",
       "headings": [
@@ -146,8 +146,8 @@
           "colorSchemeMeta": null,
           "pageHeightPx": 9662,
           "domNodes": 1607,
-          "domContentLoadedMs": 442,
-          "loadMs": 1466
+          "domContentLoadedMs": 493,
+          "loadMs": 1561
         },
         "merch": {
           "planCards": 2,
@@ -168,7 +168,7 @@
       "url": "https://www.heap.io/pricing",
       "screenshot": "shots/heap/step-2.webp",
       "textFile": "data/captures/heap/page-2.txt",
-      "elapsedMs": 13998,
+      "elapsedMs": 13817,
       "clicks": 0,
       "via": "nav: Pricing",
       "headings": [
@@ -232,8 +232,8 @@
           "colorSchemeMeta": null,
           "pageHeightPx": 6923,
           "domNodes": 3847,
-          "domContentLoadedMs": 179,
-          "loadMs": 1563
+          "domContentLoadedMs": 133,
+          "loadMs": 1317
         },
         "merch": {
           "planCards": 1,
@@ -257,7 +257,7 @@
       "url": "https://www.heap.io/request-product-analytics-demo?utm_placement=main_nav",
       "screenshot": "shots/heap/step-3.webp",
       "textFile": "data/captures/heap/page-3.txt",
-      "elapsedMs": 20549,
+      "elapsedMs": 20522,
       "clicks": 0,
       "via": "nav: Request Demo",
       "headings": [
@@ -306,9 +306,9 @@
           "stickyHeader": true,
           "colorSchemeMeta": null,
           "pageHeightPx": 2860,
-          "domNodes": 1259,
-          "domContentLoadedMs": 292,
-          "loadMs": 601
+          "domNodes": 1258,
+          "domContentLoadedMs": 152,
+          "loadMs": 344
         },
         "merch": {
           "planCards": 0,
@@ -328,7 +328,7 @@
       "url": "https://www.heap.io/platform/developer",
       "screenshot": "shots/heap/step-4.webp",
       "textFile": "data/captures/heap/page-4.txt",
-      "elapsedMs": 25665,
+      "elapsedMs": 25754,
       "clicks": 0,
       "via": "nav: Developers",
       "headings": [
@@ -380,8 +380,8 @@
           "colorSchemeMeta": null,
           "pageHeightPx": 4442,
           "domNodes": 1000,
-          "domContentLoadedMs": 193,
-          "loadMs": 450
+          "domContentLoadedMs": 220,
+          "loadMs": 521
         },
         "merch": {
           "planCards": 0,
@@ -401,7 +401,7 @@
       "url": "https://www.heap.io/why-heap/why-product-analytics",
       "screenshot": "shots/heap/step-5.webp",
       "textFile": "data/captures/heap/page-5.txt",
-      "elapsedMs": 31534,
+      "elapsedMs": 31345,
       "clicks": 0,
       "via": "nav: Why Product Analytics And what can it do for you?",
       "headings": [
@@ -455,8 +455,8 @@
           "colorSchemeMeta": null,
           "pageHeightPx": 6309,
           "domNodes": 1235,
-          "domContentLoadedMs": 346,
-          "loadMs": 1788
+          "domContentLoadedMs": 189,
+          "loadMs": 1705
         },
         "merch": {
           "planCards": 0,
@@ -475,10 +475,10 @@
       "n": 6,
       "kind": "signup",
       "title": "Sign Up - Heap | Mobile and Web Analytics",
-      "url": "https://heapanalytics.com/signup?utm_placement=main_nav&_gl=1*1v1xjn6*_gcl_au*MTM5MzY5NTU2NS4xNzk3NDg0ODI4LjkzODcxOTQ2MC4xNzk3NDg0ODI5LjE3OTc0ODQ4NjE.&_ga=2.15090742.1620133039.1797484829-1543355669.1797484829",
+      "url": "https://heapanalytics.com/signup?utm_placement=main_nav&_gl=1*1mu5ff5*_gcl_au*MzExMjMyNDU2LjE3OTc2NTQyMTguMTU0NjU1OTA2NC4xNzk3NjU0MjE5LjE3OTc2NTQyNTA.&_ga=2.254545675.2088642444.1797654218-542519957.1797654218",
       "screenshot": "shots/heap/step-6.webp",
       "textFile": "data/captures/heap/page-6.txt",
-      "elapsedMs": 4939,
+      "elapsedMs": 4881,
       "clicks": 1,
       "via": "click: \"Free Trial\"",
       "headings": [
@@ -526,8 +526,8 @@
           "colorSchemeMeta": null,
           "pageHeightPx": 4300,
           "domNodes": 283,
-          "domContentLoadedMs": 427,
-          "loadMs": 1040
+          "domContentLoadedMs": 407,
+          "loadMs": 1037
         },
         "merch": {
           "planCards": 0,
@@ -915,5 +915,216 @@
   },
   "sources": [
     "https://www.heap.io"
-  ]
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Heap sells automatic event capture for product teams and now describes itself as joined with Contentsquare. The pitch is complete data without manual tagging.",
+        "keyPoints": [
+          "Home headline: \"Better Insights. Faster.\"",
+          "A banner says Heap \"has joined forces with Contentsquare\".",
+          "Sense, an AI chat assistant, is positioned for people with no analytics experience.",
+          "Retail and eComm is one of several listed solution areas."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three plans: a free plan up to 10k monthly sessions, a Growth plan priced by an estimate after you install the snippet, and a Premier plan with custom session pricing.",
+        "keyPoints": [
+          "Free plan: core analytics charts, unlimited enrichment sources, 6 months of data history, up to 10k monthly sessions.",
+          "Growth adds the Sense AI assistant, unlimited users and reports, CSV exports and 12 months of data history.",
+          "Premier adds account analytics, report alerts and Session Replay as an add-on; price is \"Custom Session Pricing\" via Contact Us."
+        ],
+        "gaps": [
+          "No Growth price is stated; it is revealed only after installing the snippet."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Platform",
+        "summary": "A developer page invites partners to build integrations on webhooks that ingest Heap segment data and list them in the Heap directory.",
+        "keyPoints": [
+          "Partners can \"build, test, and list\" an integration in days.",
+          "Co-marketing, co-selling and specialised training are offered to partners."
+        ],
+        "gaps": [
+          "The docs themselves were not opened."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The \"Free Trial\" button leads to a real account form headed \"Sign up for free\". It asks for first and last name, work email, password, optional phone, company name, company size and a storage region (US or Europe), then a \"Start Free Trial\" button. A consent line says data is used by the Contentsquare Group. No Google option appeared.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 3,
+      "evidence": "Job is clear (see what users do without tagging), but the buyer is a product team in general.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Free limit is stated; Growth price is hidden behind snippet install and Premier is custom.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Navigation lists many features, plus Contentsquare products on the same site.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Partner webhooks and a directory are described; docs were not opened.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "friction": {
+      "score": 2,
+      "evidence": "Seven required fields including company size and storage region before any product.",
+      "step": 6
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Customer percentages sit on the page, and the Contentsquare tie-in is disclosed at signup.",
+      "step": 6
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Two customer counts differ between pages (over 10,000 and over 8,000).",
+      "step": 3
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Free Trial and Contact Sales sit side by side, but trial needs a heavy form.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Three plans, named by job (find product-market fit, scale, supercharge).",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Free to Growth to Premier, with named add-ons such as Experience Analytics and Heap Connect.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A mature product analytics tool folded into a bigger group. The free plan is real, the paid price is hidden, and the trial form asks for more than most free tools.",
+    "pros": [
+      "Plan names say what stage the buyer is at.",
+      "Partner programme is concrete: build, list, co-sell."
+    ],
+    "cons": [
+      "Growth has no price until you install the snippet.",
+      "Free trial form has 7 required fields.",
+      "Customer counts differ between pages (over 10,000 and over 8,000)."
+    ],
+    "howItSells": "Sells less manual work: capture everything, ask questions in plain English. The Contentsquare tie-in is used as a reason to trust it.",
+    "copy": [
+      "Name plans by the buyer's stage.",
+      "Offer partners a listing in your directory."
+    ],
+    "avoid": [
+      "Hiding the mid plan price behind an install.",
+      "Asking for company size and region before showing the product."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Growth price.",
+      "Docs depth.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Cutting the trial form to email and password, and asking company details after first value, will raise trial starts.",
+      "metric": "Completed signups per visitor to the form",
+      "guardrail": "Share of signups that install the snippet",
+      "decisionRule": "Ship if signups rise and snippet installs per signup stay within a set margin."
+    }
+  },
+  "claims": [
+    {
+      "text": "Sign up and install the free snippet to get an estimate!",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Heap is used by over 10,000 companies",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Heap is part of the Contentsquare group.",
+      "verdict": "proven",
+      "step": 6,
+      "evidenceStep": 6
+    }
+  ],
+  "focus": "whole-site survey"
 }

@@ -2674,7 +2674,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 205,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://amplitude.com/"
@@ -2687,7 +2687,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 206,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.heap.io/"
@@ -2700,7 +2700,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 207,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://contentsquare.com/hotjar/?utm_campaign=exp__hj_hp_redirection"
@@ -2713,7 +2713,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 208,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://clarity.microsoft.com/"
@@ -2726,7 +2726,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 209,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.luckyorange.com/"
@@ -2739,10 +2739,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 210,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.fullstory.com/"
+      "finalUrl": "https://www.fullstory.com/",
+      "blockedReason": "capture timed out after retry; only home page captured"
     },
     {
       "id": "plausible",
@@ -2884,7 +2885,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 221,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://billo.app/"
@@ -2897,7 +2898,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 222,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://insense.pro/"
@@ -2910,10 +2911,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 223,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://hashtagpaid.com/"
+      "finalUrl": "https://hashtagpaid.com/",
+      "blockedReason": "only 3 pages captured, no signup CTA found"
     },
     {
       "id": "archive",
@@ -2923,7 +2925,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 224,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://archive.com/"

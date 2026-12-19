@@ -1,0 +1,223 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Amplitude has moved from product analytics to an AI-agent pitch: a platform for \"self-improving products\" where analytics reads your data, finds what to fix and opens the fixes for review.",
+        "keyPoints": [
+          "Home headline is \"A new era for product teams\"; the promise is that every customer signal becomes a product decision.",
+          "The platform page imagines \"a list of ready-to-merge PRs, written by your product\".",
+          "A second front, Agent Analytics, sells measurement for teams that ship their own AI agents.",
+          "Buyer is a product, growth or engineering team; ecommerce is one of several listed solutions, not the focus."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Product analytics, session replay, experimentation, guides and surveys, and activation, now wrapped in AI agents and an MCP connection.",
+        "keyPoints": [
+          "All plans are said to include Amplitude AI, Analytics, Session Replay, Experimentation, Guides and Surveys, and Activation.",
+          "Agent Analytics turns traces from a customer's own AI agent into events tied to conversion and retention."
+        ],
+        "gaps": [
+          "Marketing Analytics, Feature Management and Web Experimentation pages were in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A free plan and a \"Plus\" plan that both start at $0 with the first 2M events each month free; the pricing page also carries a cost calculator and a startup programme.",
+        "keyPoints": [
+          "Free: 2M events per month, no credit card required.",
+          "Plus starts at $0 with the first 2M events free each month but requires a credit card.",
+          "Startups under $10M raised with fewer than 20 employees get a free year of a higher plan.",
+          "The page includes a chart comparing cost with PostHog."
+        ],
+        "gaps": [
+          "Growth and Enterprise prices were not stated in the surveyed text."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Platform",
+        "summary": "Developer docs lead with \"Send your first event in under five minutes\" and offer a copy-paste prompt for a coding agent to do the install.",
+        "keyPoints": [
+          "Docs publish an llms.txt index and serve markdown on request, so AI tools can read them.",
+          "Install snippet, autocapture and session replay are shown on the docs home page, with US and EU data regions."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup page was reached. \"Start for free\" and \"Get started\" buttons appear on the platform and pricing pages, and the Free plan says no credit card is required. What the signup form asks for is unknown.",
+  "signupEnd": "Buttons seen: \"Start for free\", \"Get started\", \"Get Started\" and \"Watch Demo\". No form was opened and no account was created.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and pricing say who it is for (product teams) and what it does (find patterns, explain them, recommend what to do next).",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "Home shows a worked agent exchange with figures, and the docs page shows the install snippet.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Free and Plus entry terms are stated with the 2M event allowance; higher plans were not captured.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Many products are listed, and the buyer must work out which are bundled and which are separate.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Docs home, an llms.txt index, markdown pages and an install prompt for coding agents.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "The agent framing is clear, but \"self-improving products\" takes a full page to explain.",
+      "step": 3
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Free start with no card is the main route, with a demo as a second option.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Free and Plus share the same 2M free events, so the line between them is the card and the limits.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free forever, a $0-start Plus plan and a startup year form a clear ladder.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": 3,
+      "evidence": "Measured signals show pill buttons at 40px and a navy and white palette; no screenshot viewed.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "An established analytics vendor repositioning around AI agents. The free tier and the five-minute install are specific; the \"self-improving\" pitch is bigger than the evidence on the page.",
+    "pros": [
+      "Free tier is large and states its limit as 2M events a month.",
+      "Docs are written for coding agents as well as humans.",
+      "A startup programme is spelled out with funding and headcount limits."
+    ],
+    "cons": [
+      "The platform page leans on before and after loop times without saying how they were measured.",
+      "Free and Plus start at the same free allowance, which blurs what upgrading buys."
+    ],
+    "howItSells": "Sells speed: set up in minutes, then let agents find and fix. A free tier with no card removes the first objection, and worked examples carry the proof.",
+    "copy": [
+      "Spell out the free allowance as one number.",
+      "Publish docs that an AI coding agent can read and act on.",
+      "State the startup programme limits plainly."
+    ],
+    "avoid": [
+      "Using one invented loop time (6 weeks against 1 day) as proof without a method."
+    ],
+    "tactics": [
+      "commitment_ladder",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Higher plan prices.",
+      "What the signup form asks for.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Showing what Plus adds over Free next to the shared 2M event allowance will lift upgrades from free accounts.",
+      "metric": "Free to Plus upgrade rate within 30 days",
+      "guardrail": "Free signups and support tickets about limits",
+      "decisionRule": "Ship if upgrades rise over two weeks without a fall in free signups."
+    }
+  },
+  "claims": [
+    {
+      "text": "Amplitude finds the patterns worth acting on, tells you why they matter, and recommends what to do next.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Send your first event in under five minutes.",
+      "verdict": "plausible",
+      "step": 4,
+      "evidenceStep": 4
+    },
+    {
+      "text": "Imagine opening your laptop to a list of ready-to-merge PRs, written by your product.",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ]
+}

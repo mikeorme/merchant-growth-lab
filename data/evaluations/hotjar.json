@@ -1,0 +1,204 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "The Hotjar address now opens on Contentsquare: \"Hotjar is now Contentsquare\". The page is a migration pitch that offers a larger free plan than the old one.",
+        "keyPoints": [
+          "Headline: \"You're in the right place. Hotjar is now Contentsquare.\"",
+          "A comparison table sets Hotjar Free against Contentsquare Free: 35 sessions a day against 200k a month, and 20 survey responses a month against 100.",
+          "The page says it is used by 1.3+ million websites and apps.",
+          "Home and signup stress \"No credit card required\"."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A Free plan ($0 forever, 200k monthly sessions), a Growth plan priced by sessions with a yearly discount, and a custom Enterprise plan.",
+        "keyPoints": [
+          "Free: 200k monthly sessions, 1 month data access, 1 project, replays, heatmaps and funnels.",
+          "Growth is marked \"Most popular\"; yearly billing saves 20%, for example $49 a month against $39.",
+          "Growth accounts have a 30-day money-back guarantee.",
+          "Bundles take 10% off the lowest-priced product."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Platform",
+        "summary": "More than 100 integrations and open APIs, with Shopify named, plus an MCP connection to AI tools.",
+        "keyPoints": [
+          "Integrations are pitched as extending insight into feedback, APM, web analytics and A/B testing tools."
+        ]
+      }
+    ]
+  },
+  "signupPath": "Both \"Start for free\" and \"Sign up free\" lead to a real account form: \"Create your account\" with an email box, \"Continue with email\" and \"Continue with Google\". A line says continuing creates an Order form with the applicable pricing plan, and there is an opt-out checkbox for product updates.",
+  "signupEnd": "Buttons: \"Sign up free\" and \"Start for free\". Led to an account form asking for email, with a Google alternative and consent lines. Nothing was submitted.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Heatmaps, recordings and surveys for people who want to see what visitors do.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Features are listed and compared; no live demo in the page text.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Prices, session tiers, yearly discount and refund terms appear on the page.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Integrations and open APIs described; docs not opened.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": 4,
+      "evidence": "Free plan and email or Google signup with no card.",
+      "step": 6
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One email box or Google, with consent lines.",
+      "step": 6
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "G2 and Gartner ratings and a site count; the ratings are not linked.",
+      "step": 1
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Sign up free and Book a demo sit together for self-serve and sales-led buyers.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Free, Growth with a \"Most popular\" badge and Enterprise, with a sessions slider.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Large free plan, monthly-to-yearly toggle, bundle discount and refund guarantee.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": 3,
+      "evidence": "Measured: NewEdgeRounded and Inter fonts, sticky header; no screenshot viewed.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A rebrand handled as a sales page: the old product name stays on the URL while a table shows what the new free plan adds. Pricing is fully visible.",
+    "pros": [
+      "The Hotjar-versus-Contentsquare table turns a forced move into an upgrade.",
+      "Pricing page shows monthly and yearly figures plus a refund promise.",
+      "Signup is one email box or Google."
+    ],
+    "cons": [
+      "The plan list is split by product (Experience Analytics, Voice of Customer, Product Analytics), so a buyer must pick a product first."
+    ],
+    "howItSells": "Sells more for free: 190x more sessions captured, then a clear paid ladder. The refund promise and \"No credit card required\" lower risk.",
+    "copy": [
+      "When you rebrand, show old and new limits in one table.",
+      "Put the refund window next to the paid plan."
+    ],
+    "avoid": [
+      "Splitting pricing by product before the buyer knows which they need."
+    ],
+    "tactics": [
+      "commitment_ladder",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "How existing Hotjar accounts migrate.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Showing the old-versus-new limits table on the signup page will raise completed signups from Hotjar visitors.",
+      "metric": "Signup completion rate for the Hotjar redirect",
+      "guardrail": "Paid conversion after 30 days",
+      "decisionRule": "Ship if completion rises without a fall in paid conversion."
+    }
+  },
+  "claims": [
+    {
+      "text": "Everything Hotjar offered, and a lot more.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 1
+    },
+    {
+      "text": "Capture up to 200k sessions per month",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Trusted and used by 1.3+ million websites and apps",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

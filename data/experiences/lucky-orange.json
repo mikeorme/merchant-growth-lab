@@ -4,13 +4,13 @@
   "category": "analytics-attribution",
   "url": "https://www.luckyorange.com",
   "flow": "site survey",
-  "capturedAt": "2026-12-17",
-  "rubricVersion": "1.1.0",
-  "status": "captured",
+  "capturedAt": "2026-12-19",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
   "surveyMode": "lite",
   "signupEnd": {
     "state": "email-capture",
-    "url": "https://app.luckyorange.com/create-account?_gl=1%2awqxfm0%2a_gcl_au%2aMTkxNDg4OTU0OS4xNzk3NDg0OTY3%2a_ga%2aMTYzNTc3MzMxMy4xNzk3NDg0OTY3%2a_ga_DDH9DZ2BGF%2aczE3OTc0ODQ5NjckbzEkZzEkdDE3OTc0ODQ5OTAkajM3JGwwJGg4Njg0NzE4MDE.",
+    "url": "https://app.luckyorange.com/create-account?_gl=1%2a1buvsf1%2a_gcl_au%2aMTczNzQ0NTQxMC4xNzk3NjU0MzU1%2a_ga%2aMTQzNDU4MDE0OS4xNzk3NjU0MzU1%2a_ga_DDH9DZ2BGF%2aczE3OTc2NTQzNTUkbzEkZzEkdDE3OTc2NTQzNzgkajM3JGwwJGg1NzI3NTUzMTM.",
     "clicks": 1,
     "from": "home",
     "fields": [
@@ -35,7 +35,7 @@
       "url": "https://www.luckyorange.com/",
       "screenshot": "shots/lucky-orange/step-1.webp",
       "textFile": "data/captures/lucky-orange/page-1.txt",
-      "elapsedMs": 5719,
+      "elapsedMs": 5809,
       "clicks": 0,
       "via": "entry",
       "headings": [
@@ -91,8 +91,8 @@
           "colorSchemeMeta": null,
           "pageHeightPx": 7684,
           "domNodes": 895,
-          "domContentLoadedMs": 522,
-          "loadMs": 1183
+          "domContentLoadedMs": 476,
+          "loadMs": 1088
         },
         "merch": {
           "planCards": 0,
@@ -116,7 +116,7 @@
       "url": "https://www.luckyorange.com/pricing",
       "screenshot": "shots/lucky-orange/step-2.webp",
       "textFile": "data/captures/lucky-orange/page-2.txt",
-      "elapsedMs": 11214,
+      "elapsedMs": 11092,
       "clicks": 0,
       "via": "nav: Pricing",
       "headings": [
@@ -174,8 +174,8 @@
           "colorSchemeMeta": null,
           "pageHeightPx": 5903,
           "domNodes": 836,
-          "domContentLoadedMs": 96,
-          "loadMs": 302
+          "domContentLoadedMs": 80,
+          "loadMs": 277
         },
         "merch": {
           "planCards": 4,
@@ -203,7 +203,7 @@
       "url": "https://www.luckyorange.com/analytics",
       "screenshot": "shots/lucky-orange/step-3.webp",
       "textFile": "data/captures/lucky-orange/page-3.txt",
-      "elapsedMs": 17865,
+      "elapsedMs": 17688,
       "clicks": 0,
       "via": "nav: Analytics",
       "headings": [
@@ -253,9 +253,9 @@
           "stickyHeader": false,
           "colorSchemeMeta": null,
           "pageHeightPx": 5278,
-          "domNodes": 603,
-          "domContentLoadedMs": 70,
-          "loadMs": 275
+          "domNodes": 602,
+          "domContentLoadedMs": 73,
+          "loadMs": 304
         },
         "merch": {
           "planCards": 0,
@@ -278,7 +278,7 @@
       "url": "https://www.luckyorange.com/integrations",
       "screenshot": "shots/lucky-orange/step-4.webp",
       "textFile": "data/captures/lucky-orange/page-4.txt",
-      "elapsedMs": 22227,
+      "elapsedMs": 21994,
       "clicks": 0,
       "via": "nav: Integrations",
       "headings": [
@@ -324,9 +324,9 @@
           "stickyHeader": false,
           "colorSchemeMeta": null,
           "pageHeightPx": 3099,
-          "domNodes": 584,
-          "domContentLoadedMs": 61,
-          "loadMs": 304
+          "domNodes": 583,
+          "domContentLoadedMs": 67,
+          "loadMs": 298
         },
         "merch": {
           "planCards": 0,
@@ -345,10 +345,10 @@
       "n": 5,
       "kind": "signup",
       "title": "Create Account - Lucky Orange",
-      "url": "https://app.luckyorange.com/create-account?_gl=1%2awqxfm0%2a_gcl_au%2aMTkxNDg4OTU0OS4xNzk3NDg0OTY3%2a_ga%2aMTYzNTc3MzMxMy4xNzk3NDg0OTY3%2a_ga_DDH9DZ2BGF%2aczE3OTc0ODQ5NjckbzEkZzEkdDE3OTc0ODQ5OTAkajM3JGwwJGg4Njg0NzE4MDE.",
+      "url": "https://app.luckyorange.com/create-account?_gl=1%2a1buvsf1%2a_gcl_au%2aMTczNzQ0NTQxMC4xNzk3NjU0MzU1%2a_ga%2aMTQzNDU4MDE0OS4xNzk3NjU0MzU1%2a_ga_DDH9DZ2BGF%2aczE3OTc2NTQzNTUkbzEkZzEkdDE3OTc2NTQzNzgkajM3JGwwJGg1NzI3NTUzMTM.",
       "screenshot": "shots/lucky-orange/step-5.webp",
       "textFile": "data/captures/lucky-orange/page-5.txt",
-      "elapsedMs": 3811,
+      "elapsedMs": 4048,
       "clicks": 1,
       "via": "click: \"Start My Free Trial\"",
       "headings": [
@@ -387,9 +387,9 @@
           "stickyHeader": true,
           "colorSchemeMeta": null,
           "pageHeightPx": 900,
-          "domNodes": 253,
-          "domContentLoadedMs": 588,
-          "loadMs": 997
+          "domNodes": 254,
+          "domContentLoadedMs": 770,
+          "loadMs": 1193
         },
         "merch": {
           "planCards": 0,
@@ -508,16 +508,221 @@
       "framerusercontent.com",
       "tools.luckyorange.com",
       "www.dwin1.com",
-      "cdn.mida.so",
-      "lantern.roeyecdn.com"
+      "lantern.roeyecdn.com",
+      "cdn.mida.so"
     ],
     "signals": [
       "Google Tag Manager dataLayer"
     ],
-    "server": "Framer/4ef7f18",
+    "server": "Framer/e134670",
     "poweredBy": null
   },
   "sources": [
     "https://www.luckyorange.com"
-  ]
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Lucky Orange sells website behaviour analytics as a path from question to evidence: ask an AI, check a heatmap, watch a recording, then confirm with live visitors.",
+        "keyPoints": [
+          "Home headline: \"You don't need more website data. You need answers.\"",
+          "A four-step story: Discovery AI, heatmaps, session recordings, live chat.",
+          "Says it is trusted by over 500,000 websites.",
+          "Integrations page leads with store platforms: BigCommerce, Shopify and Magento."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three plans priced by tracked sessions, with every feature on every plan and a 7-day free trial.",
+        "keyPoints": [
+          "Build $39 a month for 3,500 sessions; Expand $249 a month from 50,000 sessions; Scale $1,049 a month from 300,000 sessions.",
+          "Extra websites cost $5 per site.",
+          "Discovery AI is an add-on on all three plans.",
+          "A 15-minute demo is offered before signing up."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Platform",
+        "summary": "Integrations are grouped by store platform, marketing and CRM, page builders and tag management.",
+        "keyPoints": [
+          "Shopify gets its own sign-in route at signup (\"Get Started with Shopify\")."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The \"Start My Free Trial\" button leads to a page headed \"Start your free trial\" with an email box and a \"Get Started Today\" button, plus a separate \"Get Started with Shopify\" button. It describes a 7-day trial; the page shows no card or password field.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Aimed at site and store owners who want to know why visitors leave.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "A demo can be booked; product screens are not in the page text.",
+      "step": 2
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three prices and session limits are stated; AI costs extra.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Integrations list is wide; no developer docs surveyed.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": 4,
+      "evidence": "Email box starts a 7-day trial.",
+      "step": 5
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One email box and a Shopify shortcut.",
+      "step": 5
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Headline names the problem (data, not answers) and the four-step path.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": 2,
+      "evidence": "\"All features available on all plan levels\" sits above a table where Discovery AI is an add-on.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Free trial and book a demo, with a Shopify route.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three plans differ by sessions only, which is easy to understand.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Trial, then session tiers, then add-ons for storage, sites and AI.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": 3,
+      "evidence": "Framer-built site, 12px-radius buttons, one display font; no screenshot viewed.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A small-business analytics tool with clear session-based pricing and a Shopify-first trial. The \"all features on all plans\" line overstates, because AI is sold separately.",
+    "pros": [
+      "Pricing is by one variable (sessions), so the table is easy to read.",
+      "The trial signup has a Shopify shortcut for store owners.",
+      "The home page walks a four-step workflow."
+    ],
+    "cons": [
+      "\"All features on all plan levels\" conflicts with Discovery AI being an add-on.",
+      "The most-promoted feature, Discovery AI, has no price in the surveyed text."
+    ],
+    "howItSells": "Sells answers over data: ask the AI, see the evidence, confirm it. Low entry price and a 7-day trial reduce the first commitment.",
+    "copy": [
+      "Price on a single variable.",
+      "Offer a store-platform shortcut at signup.",
+      "Show a numbered workflow instead of a feature list."
+    ],
+    "avoid": [
+      "Saying everything is included while charging for the headline feature."
+    ],
+    "tactics": [
+      "commitment_ladder",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Discovery AI price.",
+      "What happens after the trial.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Showing the Discovery AI add-on price in the plan table will raise trial-to-paid among trialists who used the AI.",
+      "metric": "Trial-to-paid rate",
+      "guardrail": "Trial starts and refund requests",
+      "decisionRule": "Ship if paid conversion rises and trial starts hold."
+    }
+  },
+  "claims": [
+    {
+      "text": "We like to keep it simple with all features available on all plan levels, but you can add extra storage, websites and more.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Most website heat map tools lose clicks when they happen inside dropdown menus or pop-ups.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Trusted by over 500,000 websites worldwide",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
 }

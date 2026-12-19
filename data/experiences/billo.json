@@ -1,0 +1,797 @@
+{
+  "id": "billo",
+  "name": "Billo",
+  "category": "influencer-affiliate-ugc",
+  "url": "https://billo.app",
+  "flow": "site survey",
+  "capturedAt": "2026-12-19",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Sign up for free"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Billo.app - #1 Creator Marketing Platform for UGC",
+      "url": "https://billo.app/",
+      "screenshot": "shots/billo/step-1.webp",
+      "textFile": "data/captures/billo/page-1.txt",
+      "elapsedMs": 5802,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Turn creator marketing into your most profitable growth channel",
+        "h2: Billo ads just do better, from the hook to the sale",
+        "h3: HOOK RATE",
+        "h2: Launch with creators. Win using data.",
+        "h2: Partnerships Hub",
+        "h2: Creator marketing and partnerships",
+        "h2: CreativeOps",
+        "h2: The anti-guesswork data engine",
+        "h2: Why smart brands choose Billo?",
+        "h2: Creator marketing starts with proven talent",
+        "h2: Data-led creator marketing for every business",
+        "h2: For brands",
+        "h2: Physical and digital products",
+        "h2: For agencies",
+        "h2: Performance marketing teams",
+        "h2: The new standard for creator marketing",
+        "h2: Brand success, powered by Billo",
+        "h2: Want to see Billo in action? Get a quick demo."
+      ],
+      "ctas": [
+        "Sign up for free",
+        "Book a demo",
+        "Learn more",
+        "Explore creators - it’s free!",
+        "Try Billo now",
+        "Book a call"
+      ],
+      "prices": [
+        "Skip to content End of year deal: +$1,250 bonus for your UGC ads. Claim your bonus! Login",
+        "ust do better, from the hook to the sale Across $1.24B of brands’ own ad spend, Billo ads bring more cu",
+        ", Billo ads bring more customers per dollar. CPA 11% lower $82 $92 non-Billo Cheaper acquisition in",
+        "bring more customers per dollar. CPA 11% lower $82 $92 non-Billo Cheaper acquisition in 17 of the",
+        "g more customers per dollar. CPA 11% lower $82 $92 non-Billo Cheaper acquisition in 17 of the last",
+        "er acquisition in 17 of the last 20 months. CTR +25% 2.0% 1.6% non-Billo Ahead in 18 of 20 months,",
+        "quisition in 17 of the last 20 months. CTR +25% 2.0% 1.6% non-Billo Ahead in 18 of 20 months, and th",
+        "ion in 17 of the last 20 months. CTR +25% 2.0% 1.6% non-Billo Ahead in 18 of 20 months, and the gap",
+        "s, and the gap keeps widening. HOOK RATE +6 pts 30% 24% non-Billo 30% vs 24%, averaged across our t",
+        "d the gap keeps widening. HOOK RATE +6 pts 30% 24% non-Billo 30% vs 24%, averaged across our top 5",
+        "widening. HOOK RATE +6 pts 30% 24% non-Billo 30% vs 24%, averaged across our top 5 categories. Bi",
+        "ng. HOOK RATE +6 pts 30% 24% non-Billo 30% vs 24%, averaged across our top 5 categories. Billo ads",
+        "the same Meta accounts, based on 1.41M Meta ads, $1.24B in spend and $2.5B in purchase value. Launch wi",
+        "nts, based on 1.41M Meta ads, $1.24B in spend and $2.5B in purchase value. Launch with creators. Win us",
+        "stem for data-led growth, built on 1.41M ads with $2.5B in purchase value. Turn data insights into prove",
+        "decision is backed by insights from 1.41M ads and $2.5B in purchase value. Start organic, scale winners",
+        ". We were able to scale larger because of that.” 200% boost in net profit increase in total sales in",
+        "ofit increase in total sales in just two months 120% Jorens Kvele-Kvals CEO Read full case study Wa"
+      ],
+      "description": "200,000+ videos created. 37,000+ brands worldwide. You too can match with our talented creators and get authentic videos optimized for social ads performance.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "InterRegular",
+            "body": "InterMedium",
+            "distinct": [
+              "GT Walsheim Pro Regular",
+              "InterMedium",
+              "InterRegular",
+              "InterSemiBold"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.2px",
+          "backgrounds": [
+            "#ffffff",
+            "#dfdfdf",
+            "#b4f656",
+            "#f7f7f7"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": "999px",
+          "buttonHeightPx": 48,
+          "images": 162,
+          "videos": 1,
+          "svgs": 184,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8786,
+          "domNodes": 3480,
+          "domContentLoadedMs": 632,
+          "loadMs": 1686
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 52
+        }
+      },
+      "mobileScreenshot": "shots/billo/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "On-Demand UGC Videos for E-Commerce Brands - Billo.app",
+      "url": "https://billo.app/for-brands/",
+      "screenshot": "shots/billo/step-2.webp",
+      "textFile": "data/captures/billo/page-2.txt",
+      "elapsedMs": 11818,
+      "clicks": 0,
+      "via": "nav: For Brands Physical and digital products.",
+      "headings": [
+        "h1: Creator marketing for brands that want predictable performance",
+        "h2: On-demand creator ads, built for your brand",
+        "h2: Single and multi brand",
+        "h2: eCommerce",
+        "h2: Apps, services, tools",
+        "h2: Digital products",
+        "h2: SaaS, managed services, marketplace",
+        "h2: Creator marketing starts with proven talent",
+        "h2: Why smart brands choose Billo?",
+        "h2: Unlock exclusive offers for brands",
+        "h2: Launch with creators. Win using data.",
+        "h2: Partnerships Hub",
+        "h2: Creator marketing and partnerships",
+        "h2: CreativeOps",
+        "h2: The anti-guesswork data engine",
+        "h2: Brand success, powered by Billo",
+        "h2: Frequently asked questions",
+        "h2: What makes Billo different from a typical UGC marketplace?",
+        "h2: What happens after the videos are delivered?",
+        "h2: Are these real people or AI avatars?",
+        "h2: What is Partnerships Hub?",
+        "h2: What is CreativeOps?",
+        "h2: Do I need CreativeOps?",
+        "h2: What are the usage rights for the videos created on Billo?",
+        "h2: Can I request revisions to the video?",
+        "h2: How long does it take to receive my video?"
+      ],
+      "ctas": [
+        "Explore creators for free",
+        "Book a call"
+      ],
+      "prices": [
+        "Skip to content End of year deal: +$1,250 bonus for your UGC ads. Claim your bonus! Login",
+        "n is backed by insights from 1.41M+ video ads and $2.5B in purchase value generated. Start organic, sca",
+        "ly social media ad spend Please select an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you",
+        "l media ad spend Please select an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you fin",
+        "ia ad spend Please select an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you find us?",
+        "spend Please select an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you find us? Plea",
+        "d Please select an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you find us? Please se",
+        "ase select an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you find us? Please select",
+        "elect an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you find us? Please select an opt",
+        "an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you find us? Please select an option Se",
+        "stem for data-led growth, built on 1.41M ads with $2.5B in purchase value. Turn data insights into prove",
+        "lped us bring UGC in-house and cut CAC from above $220 to consistently under $75. Inviting, reviewing, a",
+        "and cut CAC from above $220 to consistently under $75. Inviting, reviewing, and selecting multiple crea",
+        "and we’re so excited to continue leveraging it.” 66% drop in customer acquisition cost CAC on a top-",
+        "cost CAC on a top-performing testimonial video $22 Colin Barnard Director of Content Strategy Are"
+      ],
+      "description": "Fuel your growth with authentic, engaging UGC videos that stand out on TikTok and Meta. From product demos to lifestyle videos, Billo has the creators and tools you need to make your brand unforgettable.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "InterRegular",
+            "body": "InterMedium",
+            "distinct": [
+              "GT Walsheim Pro Regular",
+              "InterMedium",
+              "InterRegular",
+              "InterSemiBold"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.2px",
+          "backgrounds": [
+            "#ffffff",
+            "#dfdfdf",
+            "#f3f3f3",
+            "#f7f7f7"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 152,
+          "videos": 2,
+          "svgs": 178,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7725,
+          "domNodes": 3361,
+          "domContentLoadedMs": 355,
+          "loadMs": 447
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 44
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Creator partnerships hub that turn content into results",
+      "url": "https://billo.app/partnerships-hub/",
+      "screenshot": "shots/billo/step-3.webp",
+      "textFile": "data/captures/billo/page-3.txt",
+      "elapsedMs": 17319,
+      "clicks": 0,
+      "via": "nav: Partnerships hub",
+      "headings": [
+        "h1: Creator partnerships that turn content into results",
+        "h2: Creator marketing starts with real people",
+        "h2: Partnerships Hub",
+        "h2: Build creator partnerships at scale",
+        "h2: The faces behind your next winning ad",
+        "h2: The creator marketplace, made better",
+        "h3: Win trust on real creator profiles",
+        "h3: Organic posting",
+        "h3: Run your ads from creator handles",
+        "h3: Paid partnership ads",
+        "h3: Turn footage into ready to launch ads",
+        "h3: Expert post-production",
+        "h2: All you need to launch campaigns faster",
+        "h2: Brand success, powered by Billo",
+        "h2: Want to see Billo in action? Get a quick demo.",
+        "h2: Lasting creator partnerships for every business",
+        "h2: For brands",
+        "h2: Physical and digital products",
+        "h2: For agencies",
+        "h2: Performance marketing teams",
+        "h2: Frequently asked questions",
+        "h2: What is Partnerships Hub?",
+        "h2: How does it work?",
+        "h2: What add-ons are available?",
+        "h2: Are these real people or AI avatars?",
+        "h2: What is CreativeOps?",
+        "h2: Do I need CreativeOps?",
+        "h2: How do Billo packs and balance work?",
+        "h2: What are the usage rights for the videos created on Billo?"
+      ],
+      "ctas": [
+        "Explore creators - it’s free!",
+        "Learn more",
+        "Book a call"
+      ],
+      "prices": [
+        "Skip to content End of year deal: +$1,250 bonus for your UGC ads. Claim your bonus! Login",
+        "Meta data, running partnership ads results in: +13% Higher CTRs -19% Lower CPAs +71% Higher bran",
+        "partnership ads results in: +13% Higher CTRs -19% Lower CPAs +71% Higher brand lift Turn footag",
+        "esults in: +13% Higher CTRs -19% Lower CPAs +71% Higher brand lift Turn footage into ready to la",
+        ". We were able to scale larger because of that.” 200% boost in net profit increase in total sales in",
+        "ofit increase in total sales in just two months 120% Jorens Kvele-Kvals CEO Read full case study Wa"
+      ],
+      "description": "Access thousands of vetted creators to form partnerships that last. Billo creator partnerships hub.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "InterRegular",
+            "body": "InterMedium",
+            "distinct": [
+              "GT Walsheim Pro Regular",
+              "InterMedium",
+              "InterRegular",
+              "InterSemiBold"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.2px",
+          "backgrounds": [
+            "#ffffff",
+            "#dfdfdf",
+            "#b4f656",
+            "#f7f7f7"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 170,
+          "videos": 3,
+          "svgs": 167,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9435,
+          "domNodes": 3552,
+          "domContentLoadedMs": 203,
+          "loadMs": 522
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 52
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "On-Demand UGC Videos For Agencies - Billo.app",
+      "url": "https://billo.app/for-agencies/",
+      "screenshot": "shots/billo/step-4.webp",
+      "textFile": "data/captures/billo/page-4.txt",
+      "elapsedMs": 22241,
+      "clicks": 0,
+      "via": "nav: For Agencies Performance marketing teams.",
+      "headings": [
+        "h1: Proof-backed creator ads for agencies that chase ROAS",
+        "h2: Why smart agencies choose Billo?",
+        "h2: Turn creator ads into a high-margin service",
+        "h2: Keep launches moving when clients move slow",
+        "h2: Streamline and scale your entire creator workflow",
+        "h2: Access exclusive offers for agencies",
+        "h2: Brand success, powered by Billo",
+        "h2: Launch with creators. Win using data.",
+        "h2: Partnerships Hub",
+        "h2: Creator marketing and partnerships",
+        "h2: CreativeOps",
+        "h2: The anti-guesswork data engine"
+      ],
+      "ctas": [
+        "Book a call"
+      ],
+      "prices": [
+        "Skip to content End of year deal: +$1,250 bonus for your UGC ads. Claim your bonus! Login",
+        "edia ad spend per client Please select an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you",
+        "spend per client Please select an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you fin",
+        "per client Please select an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you find us?",
+        "client Please select an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you find us? Plea",
+        "t Please select an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you find us? Please se",
+        "ase select an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you find us? Please select",
+        "elect an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you find us? Please select an opt",
+        "an option <$15,000 $15K–$30K $30K–$75K $75K–$300K $300K+ How did you find us? Please select an option Se",
+        ". We were able to scale larger because of that.” 200% boost in net profit increase in total sales in",
+        "ofit increase in total sales in just two months 120% Jorens Kvele-Kvals CEO Launch with creators. W",
+        "stem for data-led growth, built on 1.41M ads with $2.5B in purchase value. Turn data insights into prove"
+      ],
+      "description": "Access 5,000+ talented creators and manage multiple projects seamlessly with our easy-to-use platform. Simplify your video production and deliver exceptional results to your clients — on time and on budget.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "InterRegular",
+            "body": "InterMedium",
+            "distinct": [
+              "GT Walsheim Pro Regular",
+              "InterMedium",
+              "InterRegular",
+              "InterSemiBold"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "19.2px",
+          "backgrounds": [
+            "#ffffff",
+            "#a7d7ff",
+            "#f7f7f7",
+            "#b4f656"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 39,
+          "videos": 2,
+          "svgs": 46,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4911,
+          "domNodes": 1242,
+          "domContentLoadedMs": 174,
+          "loadMs": 396
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 43
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "UGC ads",
+      "href": "https://billo.app/partnerships-hub/ugc-ads/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Organic posting",
+      "href": "https://billo.app/partnerships-hub/organic-posting/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Partnership ads",
+      "href": "https://billo.app/partnerships-hub/partnership-ads/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Managed service Let the Billo team do it for you.",
+      "href": "https://billo.app/managed-service/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "For Brands Physical and digital products.",
+      "href": "https://billo.app/for-brands/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "For Agencies Performance marketing teams.",
+      "href": "https://billo.app/for-agencies/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Learn more",
+      "href": "https://billo.app/lp-deal-of-the-year/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Creators",
+      "href": "https://billo.app/find-ugc-creators/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Success stories",
+      "href": "https://billo.app/billo-case-studies/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Creative insider",
+      "href": "https://billo.app/creative-insider/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Partnerships hub",
+      "href": "https://billo.app/partnerships-hub/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "CreativeOps",
+      "href": "https://billo.app/creativeops/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Help center",
+      "href": "https://help.billo.app/en/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Ad performance",
+      "href": "https://billo.app/category/ad-performance/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Billo news",
+      "href": "https://billo.app/category/billo-news/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Creator resources",
+      "href": "https://billo.app/category/creator-resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "eCommerce marketing",
+      "href": "https://billo.app/category/ecommerce/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Influencer marketing",
+      "href": "https://billo.app/category/influencer-marketing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Paid social news",
+      "href": "https://billo.app/category/paid-social-news/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Social media marketing",
+      "href": "https://billo.app/category/social-media-marketing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "User-generated content",
+      "href": "https://billo.app/category/user-generated-content/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "About us",
+      "href": "https://billo.app/about-us/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Book a call",
+      "href": "https://billo.app/book-a-call/",
+      "area": "header",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "cdn.mxpnl.com",
+      "scripts.clarity.ms",
+      "analytics.tiktok.com",
+      "www.googletagmanager.com",
+      "www.clarity.ms",
+      "ddwl4m2hdecbv.cloudfront.net",
+      "connect.facebook.net",
+      "bzrcdn.openai.com",
+      "snap.licdn.com",
+      "bat.bing.com",
+      "widget.intercom.io",
+      "static.hotjar.com",
+      "gtm.billo.app",
+      "www.redditstatic.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://billo.app"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Billo sells creator-made video ads and partnerships for ecommerce and app brands, and pitches itself as a data-fed system rather than a marketplace.",
+        "keyPoints": [
+          "Home headline: \"Turn creator marketing into your most profitable growth channel\".",
+          "Leads with a performance comparison of Billo ads against non-Billo ads in the same Meta accounts.",
+          "Says it is trusted by 37,000+ brands; separate pages target brands and agencies.",
+          "Stresses \"Human creators, not AI avatars\"."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "UGC ads, organic posting, partnership ads and a Partnerships Hub of creators, with a managed service for teams who do not want to run it.",
+        "keyPoints": [
+          "Agencies are told to resell creator ads as a retainer or performance plan.",
+          "Brands start by exploring creators for free."
+        ],
+        "gaps": [
+          "No pricing page was in the surveyed navigation."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No price was captured. The visible offers are free signup, free creator browsing and a seasonal bonus.",
+        "keyPoints": [
+          "A banner offers a \"+$1,250 bonus for your UGC ads\" as an end of year deal.",
+          "Forms ask for monthly ad spend bands, from under $15,000 to $300K+."
+        ],
+        "gaps": [
+          "Creator fees, platform fees and plans were not seen."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The signup page was not captured. \"Sign up for free\" and \"Explore creators for free\" appear on every page, and the brand and agency pages carry a form that asks for monthly ad spend. What a new account asks for is unknown.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Clear job: a steady supply of creator ads that beat ad fatigue.",
+      "step": 2
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Creators can be browsed free before signup, per the buttons; screens were not in the text.",
+      "step": 2
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "No price appears in the surveyed pages.",
+      "step": 1
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Many services under one brand; the buyer chooses between ads, posting and partnerships.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "37,000+ brands and named case studies.",
+      "step": 1
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Headline and the three-metric comparison make the promise concrete.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 4,
+      "evidence": "The comparison shows both numbers (CPA $82 against $92) and the data base ($1.24B spend, 1.41M ads).",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Months-won counts are given (17 of 20), but non-Billo ads are not defined beyond \"the same Meta accounts\".",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Free signup and demo on every page, with an audience-specific offer for agencies.",
+      "step": 4
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Free browsing, then a seasonal bonus; ladder to paid is not shown.",
+      "step": 1
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not a store product.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A creator-ad platform that leads with a side-by-side metric table and its data size. The proof is strong; the price is missing.",
+    "pros": [
+      "The proof block shows both sides of each metric and how many months the lead held.",
+      "A named customer cut CAC from above $220 to consistently under $75.",
+      "Separate agency page turns the product into a resale service."
+    ],
+    "cons": [
+      "No price or fee in the surveyed pages.",
+      "The comparison group is not defined beyond \"non-Billo\"."
+    ],
+    "howItSells": "Sells predictable performance: more customers per dollar than other ads, proved with a data set. Free browsing and a bonus pull people in.",
+    "copy": [
+      "Show both numbers in a comparison, with the sample size.",
+      "Give agencies a page that frames the product as their revenue line."
+    ],
+    "avoid": [
+      "Leaving out what a first campaign costs."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Creator and platform fees.",
+      "Signup form fields.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Showing a starting cost for a first creator ad beside the comparison table will raise qualified signups.",
+      "metric": "Signup-to-first-order rate",
+      "guardrail": "Signup volume",
+      "decisionRule": "Ship if first orders per signup rise and signups hold within a set margin."
+    }
+  },
+  "claims": [
+    {
+      "text": "Across $1.24B of brands’ own ad spend, Billo ads bring more customers per dollar.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Billo is a unified, data-fed system for producing, testing, and scaling creator ads that drive revenue, from creative collaboration to precision performance.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Human creators, not AI avatars",
+      "verdict": "plausible",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

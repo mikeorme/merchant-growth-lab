@@ -1,0 +1,209 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Archive sells AI social listening for creator programmes: it captures every mention of a brand, finds creators, tracks performance and reports results.",
+        "keyPoints": [
+          "Home headline: \"AI that scales creator programs infinitely\".",
+          "Positions itself against manual work (screenshots of Stories, spreadsheets, DMs).",
+          "Archie, a creator search agent, is promoted with a waitlist and 50 free creators.",
+          "Says it is trusted by over 1K+ brands, and elsewhere used at 1,000+ companies."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three plans, Startup, Growth and Enterprise, with no prices in the surveyed text and a book-a-demo path for the cheapest plan.",
+        "keyPoints": [
+          "Startup is \"for SMBs and small teams\" and is described as ready the same day you sign up.",
+          "Growth adds volume and workflow depth for mid-market teams.",
+          "Plan buttons: Startup \"Get Started\", Growth \"Book a Demo\"."
+        ],
+        "gaps": [
+          "No price, limit or enterprise terms were stated."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Platform",
+        "summary": "A reports product covers content count, engagement, impressions and posts by date for Instagram and TikTok.",
+        "keyPoints": [
+          "Archive claims 40% more UGC captured than other methods and compares itself to spreadsheets and named competitors."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The Startup \"Get Started\" button does not start an account. It leads to a \"Book a demo\" page headed \"See Archive's AI platform for social listening and creator programs\", which asks for a work email and offers a 30-minute demo.",
+  "signupEnd": "Button: \"Get Started\" on the Startup plan. Led to a demo-booking page with a work email box, not an account form. Nothing was submitted.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Replaces screenshots and spreadsheets for tracking creator content.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Report metrics are described and a comparison table is shown; no live demo.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "Plans are named but no price or limit appears.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Social listening, creator search and reports; Archie is new and waitlisted.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": 2,
+      "evidence": "The cheapest plan routes to a 30-minute demo.",
+      "step": 4
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "Work email only, but a call is the next step.",
+      "step": 4
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "Headline is abstract (\"infinitely\"); the manual-versus-Archive table is clearer.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "A 40% more UGC claim with a comparison table; competitor quote about missing ~30%.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": 2,
+      "evidence": "Brand count is stated two ways (\"over 1K+\" and \"1,000+\") and \"40% more\" has no method shown.",
+      "step": 3
+    },
+    "cta_logic": {
+      "score": 2,
+      "evidence": "A plan marked for small teams leads to a sales call.",
+      "step": 4
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Three named plans with tier descriptions, no numbers.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": 3,
+      "evidence": "Perfectly Nineties display font with Geist body and 8px-radius buttons; no screenshot viewed.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A creator-programme tool whose starter plan is described as same-day setup but sends buyers to a demo call. The manual-versus-AI table is the strongest part of the pitch.",
+    "pros": [
+      "The \"Manual / With Archive\" table makes the old pain concrete.",
+      "The demo page says exactly what the 30 minutes will cover.",
+      "Free first 50 creators gives the new agent an entry offer."
+    ],
+    "cons": [
+      "No price anywhere in the surveyed pages.",
+      "The Startup plan says \"same day\" yet requires a demo.",
+      "\"Over 1K+\" is an awkward way to state a count."
+    ],
+    "howItSells": "Sells time saved and proof for leadership: capture everything, report instantly. A demo is the only way in.",
+    "copy": [
+      "List what the demo will cover, item by item.",
+      "Contrast manual work and your product row by row."
+    ],
+    "avoid": [
+      "Marking a plan \"ready the same day\" while its button leads to a call."
+    ],
+    "tactics": [
+      "commitment_ladder",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Plan prices.",
+      "Whether a self-serve start exists.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Letting small teams start the Startup plan with an email and card will raise starts from SMB visitors.",
+      "metric": "Paid starts per Startup-plan click",
+      "guardrail": "Growth-plan demo requests",
+      "decisionRule": "Ship if paid starts rise and Growth demo requests hold."
+    }
+  },
+  "claims": [
+    {
+      "text": "Archive captures every mention, discovers the right creators, tracks performance, and lets you prove ROI.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Our industry-leading tech captures 40% more UGC",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "Startup gives you Archive’s core platform sized for a lean team and ready the same day you sign up.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 4
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Clarity is a free behaviour-analytics tool from Microsoft: session recordings, heatmaps and AI summaries, with a new push into AI visibility and \"brand agents\".",
+        "keyPoints": [
+          "Home headline: \"From clicks to clarity— with AI\".",
+          "Every page repeats three trust lines: Free forever, 2M+ sites and apps globally, GDPR & CCPA ready.",
+          "A banner announces Clarity brand agents.",
+          "Customer quotes show +63% page views, +80% form submissions and +10% RSVP conversions."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "There is no paid plan. The pricing page is a single promise and an explanation of why it is free.",
+        "keyPoints": [
+          "Headline: \"It's free, forever\", with no traffic limits.",
+          "The page admits the motive: Microsoft uses anonymous behaviour data to improve its machine learning models."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Platform",
+        "summary": "Integrations link Clarity to Microsoft Ads, Google Ads, Google Analytics, AB Tasty and WordPress, so recordings can be filtered by campaign or segment.",
+        "keyPoints": [
+          "The Google Analytics page lets you watch recordings for GA segments and see a GA dashboard inside Clarity."
+        ],
+        "gaps": [
+          "Developer docs were in the navigation but not opened."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup page was captured. The Google Analytics page offers \"Sign up with Google\" and \"Sign up with another account\"; other pages show \"Get started\" and \"See live demo\". The form itself was not reached.",
+  "signupEnd": "Buttons seen: \"Get started\", \"See live demo\", \"Sign up with Google\", \"Sign up with another account\". No form reached; no account created.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Watch real users, see heatmaps, get AI summaries; clear for site owners.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 4,
+      "evidence": "A \"See live demo\" button sits next to the main call to action.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 5,
+      "evidence": "Free forever with no traffic limits, and a reason why.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "A short, clear list: recordings, heatmaps, insights, AI features.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Integrations page and documentation link; docs not opened.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Microsoft brand, 2M+ site count and three testimonials with figures.",
+      "step": 1
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Free, recordings and heatmaps in the first screen.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Named people with +63%, +80% and +10% results, with no baseline.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Get started and See live demo on every page.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 4,
+      "evidence": "The pricing page explains openly why it is free.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "One free offer; nothing to package.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": 3,
+      "evidence": "Segoe UI, 4px-radius buttons, sticky header; no screenshot viewed.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A free product that explains its own motive. The honesty about why it is free is the most copyable move.",
+    "pros": [
+      "Answers \"why is it free?\" directly on the pricing page.",
+      "Same three trust lines on every page.",
+      "A live demo is one click from the first screen."
+    ],
+    "cons": [
+      "No path to paid features or support is shown.",
+      "Testimonial gains have no baseline or period."
+    ],
+    "howItSells": "Sells zero risk: free forever, no limits, backed by Microsoft. AI features are the novelty on top.",
+    "copy": [
+      "Say plainly how a free product pays for itself.",
+      "Repeat the same short trust lines on every page."
+    ],
+    "avoid": [
+      "Quoting percentage gains without a baseline."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What the signup form asks for.",
+      "Docs depth.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Adding a one-line \"why it is free\" to the home page will raise installs among visitors who leave at the pricing page.",
+      "metric": "Install rate from home page visitors",
+      "guardrail": "Bounce rate",
+      "decisionRule": "Ship if installs rise over two weeks and bounce rate does not."
+    }
+  },
+  "claims": [
+    {
+      "text": "Enjoy all the features of Clarity at absolutely zero cost.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "You'll never run into traffic limits or be forced to upgrade to a paid version.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Act confidently with AI-driven insights into how users experience your site and apps.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}
