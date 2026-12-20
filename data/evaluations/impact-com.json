@@ -1,0 +1,259 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "impact.com presents itself as a partnership management platform covering affiliates, creators and advocates, aimed at brands that have outgrown a single affiliate program.",
+        "keyPoints": [
+          "Home headline: 'Find partners that match your ambition'.",
+          "Three audiences on the home page: brands, creators and influencers, and affiliate publishers.",
+          "Platform page says the platform is what ambitious brands 'move to' once they have a program."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Affiliate, influencer and creator, and referral marketing on one data layer, sold to brands, with free sign-up for creators and publishers.",
+        "keyPoints": [
+          "Platform page claims transaction-level attribution on every sale.",
+          "Influencer page promotes a campaign manager, social listening and sentiment analysis.",
+          "Retail media and a partner marketplace sit in the navigation."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Affiliate marketing",
+              "Partner discovery, tracking, fraud controls and reporting"
+            ],
+            [
+              "Influencer and creator marketing",
+              "Discovery, contracts, attribution and payouts"
+            ],
+            [
+              "Referral marketing",
+              "Customer advocate programs"
+            ],
+            [
+              "Partner Marketplace",
+              "Vetted partners available to brands"
+            ]
+          ]
+        },
+        "gaps": [
+          "Referral, retail media and creator pages were in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Four published tiers sized by ecommerce revenue, from a self-serve entry plan to custom enterprise. Mid tiers bundle partner payouts into the monthly fee.",
+        "keyPoints": [
+          "Starter is only available for named store platforms such as Shopify, WooCommerce and BigCommerce.",
+          "Essentials and Pro include a set amount of monthly partner payouts.",
+          "The FAQ asks 'Why do you require a 12-month contract?' and 'Why does pricing jump so much between tiers?', but the answers were not captured."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Aimed at"
+          ],
+          "rows": [
+            [
+              "Starter",
+              "$30/mo, 2.5% of revenue",
+              "Brands starting out or spending $300k a year on marketing"
+            ],
+            [
+              "Essentials",
+              "$500/mo, includes up to $2,500/mo in partner payouts",
+              "Up to $2m a year in ecommerce revenue"
+            ],
+            [
+              "Pro",
+              "$2,500/mo, includes up to $14,300/mo in partner payouts",
+              "$2m to $15m a year"
+            ],
+            [
+              "Enterprise",
+              "Custom",
+              "$15m+ a year or multi-channel"
+            ]
+          ]
+        },
+        "gaps": [
+          "The FAQ answers on contract length and tier jumps were not in the captured text."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The 'Sign up as a partner' button led to a Cloudflare page titled 'Performing security verification'. No form was shown, and nothing was worked around. What the partner signup asks for was not reached.",
+  "signupEnd": "Clicked 'Sign up as a partner'; landed on a bot-verification page at app.impact.com. No account form, fields or consent line seen.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home splits by audience and names the job for each: find partners, get discovered, turn content into revenue.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Four tiers priced, with payout allowances stated; enterprise is custom.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "friction": {
+      "score": 2,
+      "evidence": "The partner signup button ended at a bot-verification page.",
+      "step": 6
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Case results are specific (982% ROAS, 400% more partner sign-ups) but the $100B+ figure is described as cumulative on one page and annual on another.",
+      "step": 4
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Tiers are tied to the brand's ecommerce revenue band.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A revenue-banded price ladder that is public down to payout allowances, with proof numbers that are specific but not always worded the same way.",
+    "pros": [
+      "All four tiers are priced against a revenue band.",
+      "Payout allowances are stated for Essentials and Pro.",
+      "Case numbers are specific."
+    ],
+    "cons": [
+      "Starter is limited to named store platforms.",
+      "The $100B+ figure reads as total volume on one page and annual volume on another.",
+      "Signup ended at a bot check."
+    ],
+    "howItSells": "Sells scale and attribution to brands that already run affiliate, offering one platform for every partner type and tying price to revenue bands.",
+    "copy": [
+      "Tie plan price to the buyer's revenue band so the buyer self-selects."
+    ],
+    "avoid": [
+      "Quoting a volume figure as total on one page and annual on another."
+    ],
+    "tactics": [
+      "social_proof",
+      "anchoring"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What signup asks for.",
+      "Contract terms behind the 12-month question.",
+      "Visual design and mobile."
+    ],
+    "hypothesis": {
+      "statement": "Placing the answers to 'Why do you require a 12-month contract?' next to the tier table will reduce abandonment at the plan stage.",
+      "metric": "Pricing page to demo-request rate",
+      "guardrail": "Demo quality and sales cycle length",
+      "decisionRule": "Ship if the demo-request rate rises over two weeks without hurting qualification."
+    }
+  },
+  "claims": [
+    {
+      "text": "backed by $100B+ in gross transaction volume across more than a million active partnerships",
+      "verdict": "plausible",
+      "step": 3,
+      "evidenceStep": 4
+    },
+    {
+      "text": "Join 6,500+ brands driving efficiency, deeper insights, and sustained growth with impact.com",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ]
+}
