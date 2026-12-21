@@ -1,0 +1,96 @@
+URL: https://aff-api.uppromote.com/docs/v2
+TITLE: API Overview - UpPromote Public API
+DESCRIPTION: API Overview - UpPromote Public API
+
+UpPromote Public API
+Ctrl+K
+API Overview
+API Changelog
+Program
+Get programs
+GET
+Get a program by ID
+GET
+Get excluded products/collections of a program
+GET
+Affiliate
+Get affiliates
+GET
+Get affiliate by ID
+GET
+Download affiliate W-9 form
+GET
+Create an affiliate
+POST
+Approve/Deny affiliate
+POST
+Set upline for an affiliate
+POST
+Move an affiliate to a program
+POST
+Get connected customer list
+GET
+Connect a customer to an affiliate
+POST
+Delete a customer connection
+DELETE
+Coupon
+Get coupons
+GET
+Assign a coupon to an affiliate
+POST
+Payment
+Get unpaid payments
+GET
+Get paid payments (History)
+GET
+Count total paid payments
+GET
+Get a payment by ID
+GET
+Mark as paid a manual payment
+POST
+Referral
+Get list referrals
+GET
+Get a referral by ID
+GET
+Approve/Deny referral
+POST
+Create a referral
+POST
+Add referral adjustment
+POST
+Analytic
+Webhook
+Webhook Event Payload
+API Overview
+Copy Page
+UpPromote Public API v2 uses API keys. Every request must include your key in the headers. Requests without a valid key are rejected.
+Header: Authorization: <YOUR_API_KEY>
+Content type: JSON only
+TLS: HTTPS is required
+Your API key is an opaque string. Treat it like a password—store securely and rotate regularly.
+1. How to get API Key?
+Open UpPromote app > Select Settings > Integrations > Scroll down & find API Key
+Select Get API Key and copy the API Key
+2. Base URLs
+https://aff-api.uppromote.com/api/v2
+3. Required Headers
+Header	Example	Description
+Authorization	Authorization: xxxxxxxxxxxxxx	Your API key
+Accept	application/json	Ask for JSON responses.
+Content-Type	application/json	Send JSON when there’s a request body.
+4. API Rate limit
+Each store can make 120 requests per minute across all v2 endpoints.
+Scope: per-store (not per key, user, or IP)
+Window: fixed 60-second windows
+What counts: every successful or failed API call (HTTP 2xx–5xx). Webhook deliveries don’t count toward this limit.
+Modified at 4 months ago
+Next
+API Changelog
+On this page
+1. How to get API Key?
+2. Base URLs
+3. Required Headers
+4. API Rate limit

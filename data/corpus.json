@@ -2990,7 +2990,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 229,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://uppromote.com/"
@@ -3003,7 +3003,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 230,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://goaffpro.com/"
@@ -3016,10 +3016,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 231,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.superfiliate.com/"
+      "finalUrl": "https://www.superfiliate.com/",
+      "blockedReason": "only 2 pages reachable after retry; demo-only signup"
     },
     {
       "id": "semrush",

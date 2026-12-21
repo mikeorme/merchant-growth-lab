@@ -1,0 +1,227 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Goaffpro sells an affiliate app that installs on many store platforms, and runs a separate affiliate-facing side with its own sign-up. It frames itself as the complete affiliate marketing solution for ecommerce.",
+        "keyPoints": [
+          "Home claims 50,000+ merchants.",
+          "Two audiences on one page: merchants install the app, affiliates sign up and join programs.",
+          "A page of unrelated apps (Screen Limiter, Hide It Pro) is in the main navigation."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "An affiliate tracking and payout app with branded portal, analytics and multi-level marketing, installed per platform.",
+        "keyPoints": [
+          "Features listed: tracking, link generator, PayPal payouts, branded portal on your own domain, analytics, multi-level chains.",
+          "Install pages exist for Shopify, BigCommerce, WooCommerce, PrestaShop, Wix, Webflow, Ecwid, Squarespace, Magento, Weebly, Square and Shoplazza."
+        ],
+        "gaps": [
+          "Use cases, case studies and documentation were in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A free Hobby plan, a $49 Premium plan and Business from $99 a month, with an Enterprise tier by contact. Plans are sized by daily order volume.",
+        "keyPoints": [
+          "Hobby is free for merchants with fewer than 100 daily orders.",
+          "Premium is $49/mo and recommended above 100 daily orders.",
+          "Business starts at $99/mo and adds automations, custom compensation plans and fraud management tools.",
+          "All three self-serve plans state unlimited affiliates, sales and revenue."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Notable inclusions"
+          ],
+          "rows": [
+            [
+              "Hobby",
+              "Free",
+              "Basic affiliate portal"
+            ],
+            [
+              "Premium",
+              "$49/mo",
+              "Branded portal, targets and bonuses, multi level marketing"
+            ],
+            [
+              "Business",
+              "Starts at $99/mo",
+              "Automations, custom compensation plans, fraud management tools"
+            ],
+            [
+              "Enterprise",
+              "Contact us",
+              "Dedicated account manager, custom mobile apps"
+            ]
+          ]
+        },
+        "gaps": [
+          "Full pricing matrix link was not followed."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The survey ended on the Webflow install page, which shows an 'Install app' button and a list of other supported platforms. It is an install step, not an account form, and nothing was asked for in the text captured.",
+  "signupEnd": "The path ended on an install page with an Install app button; no account form was reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "capability_visible": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three prices and the order-volume guidance are published; Business is a starting price.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "A public Swagger-style admin API reference is open; the rest of the platform was not read.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Tiers sized by daily orders with feature lists; no badge or toggle.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "Goaffpro sizes its plans by a merchant's daily orders and lists the same unlimited affiliates and sales on every plan.",
+    "pros": [
+      "Plan prices and volume guidance are public.",
+      "The admin API is documented openly."
+    ],
+    "cons": [
+      "Business has only a starting price.",
+      "An unrelated apps page sits in the main navigation."
+    ],
+    "howItSells": "Sells breadth of platform support and a large merchant count (50,000+), with a free plan as the way in.",
+    "copy": [
+      "Tie plan recommendations to a number the merchant already knows, such as daily orders."
+    ],
+    "avoid": [
+      "Mixing unrelated products into a product's main navigation."
+    ],
+    "tactics": [
+      "social_proof",
+      "risk_reversal"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Signup flow.",
+      "Design and mobile.",
+      "Customer proof."
+    ],
+    "hypothesis": {
+      "statement": "Showing a cost example at 50 and 150 daily orders will move merchants from Hobby to Premium with less hesitation.",
+      "metric": "Share of Hobby merchants upgrading within 60 days",
+      "guardrail": "Hobby installs",
+      "decisionRule": "Ship if upgrades rise over six weeks without lowering installs."
+    }
+  },
+  "claims": [
+    {
+      "text": "Start for FREE, then upgrade if you require extra features",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ]
+}

@@ -1,0 +1,812 @@
+{
+  "id": "goaffpro",
+  "name": "GoAffPro",
+  "category": "influencer-affiliate-ugc",
+  "url": "https://goaffpro.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-21",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Sign up"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Goaffpro: The complete affiliate marketing solution for your ecommerce store",
+      "url": "https://goaffpro.com/",
+      "screenshot": "shots/goaffpro/step-1.webp",
+      "textFile": "data/captures/goaffpro/page-1.txt",
+      "elapsedMs": 5381,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Affiliate marketing app for your ecommerce store",
+        "h2: Step 1",
+        "h2: Step 2",
+        "h2: Step 3",
+        "h2: Step 1",
+        "h2: Step 2",
+        "h2: Step 3",
+        "h3: Features",
+        "h3: Affiliate tracking",
+        "h3: Customization",
+        "h3: Analytics",
+        "h3: Multi Level marketing",
+        "h3: Why us ?",
+        "h3: 50,000+",
+        "h3: 2,800,000+",
+        "h3: $250,000,000+",
+        "h3: 2,400,000+",
+        "h3: $35,000,000+",
+        "h3: 99.99%",
+        "h3: 4.9/5",
+        "h3: 1000+",
+        "h3: get help",
+        "h3: resources",
+        "h3: for merchants",
+        "h3: links"
+      ],
+      "ctas": [
+        "Contact",
+        "Demo",
+        "Sign up",
+        "Facebook",
+        "Live interactive demo"
+      ],
+      "prices": [
+        "it more than 2,800,000 affiliates which generated $250 million in sales revenue over 2.4 million orders",
+        "in sales revenue over 2.4 million orders earning $35 million in commissions. 50,000+ stores 2,800,000",
+        "commissions. 50,000+ stores 2,800,000+ affiliate $250,000,000+ revenue generated 2,400,000+ orders $35,000,000+",
+        "$250,000,000+ revenue generated 2,400,000+ orders $35,000,000+ commissions distributed 99.99% uptime guaranteed",
+        ",000+ orders $35,000,000+ commissions distributed 99.99% uptime guaranteed 4.9/5 Avg rating 1000+ 5 star r",
+        "See for yourself. Goaffpro has a market share of 14.5% in the affiliate marketing space. Check it out."
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#f9fafb",
+            "#f3f4f6",
+            "#ffffff",
+            "#e0e7ff"
+          ],
+          "accents": [],
+          "textColor": "#374151",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 29,
+          "videos": 0,
+          "svgs": 24,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5137,
+          "domNodes": 427,
+          "domContentLoadedMs": 1065,
+          "loadMs": 1506
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 50
+        }
+      },
+      "mobileScreenshot": "shots/goaffpro/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing: Goaffpro Affiliate marketing",
+      "url": "https://goaffpro.com/pricing",
+      "screenshot": "shots/goaffpro/step-2.webp",
+      "textFile": "data/captures/goaffpro/page-2.txt",
+      "elapsedMs": 10723,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Pricing",
+        "h2: Hobby",
+        "h2: Premium",
+        "h2: Business",
+        "h2: Enterprise",
+        "h3: get help",
+        "h3: resources",
+        "h3: for merchants",
+        "h3: links"
+      ],
+      "ctas": [
+        "Contact",
+        "Demo",
+        "Contact us",
+        "Facebook",
+        "Live interactive demo"
+      ],
+      "prices": [
+        "cked admin panel, with a number of extra features $49/mo Recommended for merchants with > 100 daily orders",
+        "d functionalities for programs at scale Starts at $99/mo. See full pricing matrix Recommended for merchant"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#f3f4f6",
+            "#eef2ff",
+            "#f9fafb",
+            "#bbf7d0"
+          ],
+          "accents": [],
+          "textColor": "#374151",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 6,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2026,
+          "domNodes": 258,
+          "domContentLoadedMs": 287,
+          "loadMs": 674
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 2,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 40
+        }
+      },
+      "mobileScreenshot": "shots/goaffpro/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Other products by Goaffpro",
+      "url": "https://goaffpro.com/other-products",
+      "screenshot": "shots/goaffpro/step-3.webp",
+      "textFile": "data/captures/goaffpro/page-3.txt",
+      "elapsedMs": 17473,
+      "clicks": 0,
+      "via": "nav: Other Products",
+      "headings": [
+        "h1: Other products we build",
+        "h2: Screen Limiter",
+        "h2: Hide It Pro",
+        "h2: ClickSDK",
+        "h2: Linky Thing",
+        "h2: Boring Work Stuff",
+        "h2: Looking for the affiliate app?",
+        "h3: get help",
+        "h3: resources",
+        "h3: for merchants",
+        "h3: links"
+      ],
+      "ctas": [
+        "Contact",
+        "Demo",
+        "Facebook",
+        "Live interactive demo"
+      ],
+      "prices": [
+        ". Edge redirects resolved in under 100ms, with a 99.99% uptime SLA Smart routing by country, device, lang",
+        "tom domains Free up to 2.5k clicks/mo · Pro from $29/mo Visit clicksdk.com Linky Thing Link in bio page"
+      ],
+      "description": "Screen Limiter, Hide It Pro, ClickSDK, Linky Thing and Boring Work Stuff — the other products built by the Goaffpro team.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 14,
+          "bodyLineHeight": "32px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3f4f6",
+            "#f9fafb",
+            "#eef2ff"
+          ],
+          "accents": [],
+          "textColor": "#374151",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 37,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3532,
+          "domNodes": 390,
+          "domContentLoadedMs": 346,
+          "loadMs": 788
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Free forever · no credit card · all features included"
+          ],
+          "links": 45
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Swagger UI",
+      "url": "https://api.goaffpro.com/docs/admin/",
+      "screenshot": "shots/goaffpro/step-4.webp",
+      "textFile": "data/captures/goaffpro/page-4.txt",
+      "elapsedMs": 24340,
+      "clicks": 0,
+      "via": "nav: API Documentation",
+      "headings": [
+        "h2: GOAFFPRO API 1.0.0 OAS3",
+        "h3: affiliate Admin access to affiliates on your program Find out more",
+        "h3: orders Admin access to referral orders of the affiliate",
+        "h3: rewards Admin access to rewards given to the affiliates (eg. Signup bonus, Target bonus, MLM Commission etc.)",
+        "h3: payments Admin access to payments made to the affiliates Find out more",
+        "h3: user API Endpoints for affiliates to use",
+        "h3: commissions Access to commission rate setup on products and collections",
+        "h3: multi-level Access to the multi-level marketing Find out more",
+        "h3: connections Connections between affiliate and customers for giving perpetual commission to the affiliate for the customer's orders Find out more",
+        "h3: creatives [DEPRECATED] Access to media assets uploaded in the admin panel. Use the /admin/assets endpoints instead.",
+        "h3: assets Access to the file asset library (folders, files, metadata) used in the affiliate dashboard",
+        "h3: files Access to files uploaded by the affiliates in their dashboard",
+        "h3: traffic Access to affiliate traffic data",
+        "h3: config Access to store configuration",
+        "h3: sdk Access to public endpoints in the system (requires x-goaffpro-public-token in the header)",
+        "h3: public Access to public data set of the merchants enrolled in the marketplace program",
+        "h3: webhooks Webhooks to receive events from the system",
+        "h3: transactions Access to transaction log entries",
+        "h3: coupons",
+        "h3: notifications"
+      ],
+      "ctas": [
+        "Contact the developer"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "sans-serif",
+            "distinct": [
+              "sans-serif",
+              "monospace"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "normal",
+          "backgrounds": [
+            "#fafafa",
+            "#61affe",
+            "#49cc90",
+            "#f93e3e"
+          ],
+          "accents": [],
+          "textColor": "#3b4151",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 360,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8616,
+          "domNodes": 2690,
+          "domContentLoadedMs": 1604,
+          "loadMs": 1636
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 142
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Install Goaffpro Affiliate Marketing on Webflow: Goaffpro affiliate platform",
+      "url": "https://goaffpro.com/install/webflow",
+      "screenshot": "shots/goaffpro/step-5.webp",
+      "textFile": "data/captures/goaffpro/page-5.txt",
+      "elapsedMs": 28591,
+      "clicks": 0,
+      "via": "nav: Webflow App",
+      "headings": [
+        "h1: Install on Webflow store",
+        "h3: Not on Webflow ?",
+        "h3: get help",
+        "h3: resources",
+        "h3: for merchants",
+        "h3: links"
+      ],
+      "ctas": [
+        "Contact",
+        "Demo",
+        "Facebook",
+        "Live interactive demo"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#f3f4f6",
+            "#f9fafb"
+          ],
+          "accents": [],
+          "textColor": null,
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 3,
+          "videos": 0,
+          "svgs": 6,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1448,
+          "domNodes": 218,
+          "domContentLoadedMs": 274,
+          "loadMs": 572
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 41
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Pricing",
+      "href": "https://goaffpro.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Resources",
+      "href": "https://goaffpro.com/resources",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Other Products",
+      "href": "https://goaffpro.com/other-products",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Contact",
+      "href": "https://goaffpro.com/contact",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Demo",
+      "href": "https://goaffpro.com/demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Use Cases",
+      "href": "https://goaffpro.com/use-case",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Documentation",
+      "href": "https://docs.goaffpro.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://blog.goaffpro.com/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "API Documentation",
+      "href": "https://api.goaffpro.com/docs/admin",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://goaffpro.com/case-study",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "Compare with GOAFFPRO",
+      "href": "https://goaffpro.com/compare",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Download Resources",
+      "href": "https://goaffpro.com/download-resources",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Shopify App",
+      "href": "https://goaffpro.com/install/shopify",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Woocommerce Plugin",
+      "href": "https://goaffpro.com/install/woocommerce",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Prestashop Module",
+      "href": "https://goaffpro.com/install/prestashop",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Wix App",
+      "href": "https://goaffpro.com/install/wix",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Webflow App",
+      "href": "https://goaffpro.com/install/webflow",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Ecwid App",
+      "href": "https://goaffpro.com/install/ecwid",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Squarespace App",
+      "href": "https://goaffpro.com/install/squarespace",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Magento App",
+      "href": "https://goaffpro.com/install/magento",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Weebly App",
+      "href": "https://goaffpro.com/install/weebly",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Square App",
+      "href": "https://goaffpro.com/install/square",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Shoplazza App",
+      "href": "https://goaffpro.com/install/shoplazza",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "DSAR Policy",
+      "href": "https://goaffpro.com/policies/dsar",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "GDPR Compliance Information",
+      "href": "https://goaffpro.com/policies/compliance",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "api.goaffpro.com",
+      "www.googletagmanager.com",
+      "goaffpro.com",
+      "widgets.goaffpro.app",
+      "googleads.g.doubleclick.net"
+    ],
+    "signals": [
+      "Next.js",
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://goaffpro.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Goaffpro sells an affiliate app that installs on many store platforms, and runs a separate affiliate-facing side with its own sign-up. It frames itself as the complete affiliate marketing solution for ecommerce.",
+        "keyPoints": [
+          "Home claims 50,000+ merchants.",
+          "Two audiences on one page: merchants install the app, affiliates sign up and join programs.",
+          "A page of unrelated apps (Screen Limiter, Hide It Pro) is in the main navigation."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "An affiliate tracking and payout app with branded portal, analytics and multi-level marketing, installed per platform.",
+        "keyPoints": [
+          "Features listed: tracking, link generator, PayPal payouts, branded portal on your own domain, analytics, multi-level chains.",
+          "Install pages exist for Shopify, BigCommerce, WooCommerce, PrestaShop, Wix, Webflow, Ecwid, Squarespace, Magento, Weebly, Square and Shoplazza."
+        ],
+        "gaps": [
+          "Use cases, case studies and documentation were in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A free Hobby plan, a $49 Premium plan and Business from $99 a month, with an Enterprise tier by contact. Plans are sized by daily order volume.",
+        "keyPoints": [
+          "Hobby is free for merchants with fewer than 100 daily orders.",
+          "Premium is $49/mo and recommended above 100 daily orders.",
+          "Business starts at $99/mo and adds automations, custom compensation plans and fraud management tools.",
+          "All three self-serve plans state unlimited affiliates, sales and revenue."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Notable inclusions"
+          ],
+          "rows": [
+            [
+              "Hobby",
+              "Free",
+              "Basic affiliate portal"
+            ],
+            [
+              "Premium",
+              "$49/mo",
+              "Branded portal, targets and bonuses, multi level marketing"
+            ],
+            [
+              "Business",
+              "Starts at $99/mo",
+              "Automations, custom compensation plans, fraud management tools"
+            ],
+            [
+              "Enterprise",
+              "Contact us",
+              "Dedicated account manager, custom mobile apps"
+            ]
+          ]
+        },
+        "gaps": [
+          "Full pricing matrix link was not followed."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The survey ended on the Webflow install page, which shows an 'Install app' button and a list of other supported platforms. It is an install step, not an account form, and nothing was asked for in the text captured.",
+  "scores": {
+    "jtbd_fit": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "capability_visible": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three prices and the order-volume guidance are published; Business is a starting price.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "A public Swagger-style admin API reference is open; the rest of the platform was not read.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Tiers sized by daily orders with feature lists; no badge or toggle.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "Goaffpro sizes its plans by a merchant's daily orders and lists the same unlimited affiliates and sales on every plan.",
+    "pros": [
+      "Plan prices and volume guidance are public.",
+      "The admin API is documented openly."
+    ],
+    "cons": [
+      "Business has only a starting price.",
+      "An unrelated apps page sits in the main navigation."
+    ],
+    "howItSells": "Sells breadth of platform support and a large merchant count (50,000+), with a free plan as the way in.",
+    "copy": [
+      "Tie plan recommendations to a number the merchant already knows, such as daily orders."
+    ],
+    "avoid": [
+      "Mixing unrelated products into a product's main navigation."
+    ],
+    "tactics": [
+      "social_proof",
+      "risk_reversal"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Signup flow.",
+      "Design and mobile.",
+      "Customer proof."
+    ],
+    "hypothesis": {
+      "statement": "Showing a cost example at 50 and 150 daily orders will move merchants from Hobby to Premium with less hesitation.",
+      "metric": "Share of Hobby merchants upgrading within 60 days",
+      "guardrail": "Hobby installs",
+      "decisionRule": "Ship if upgrades rise over six weeks without lowering installs."
+    }
+  },
+  "claims": [
+    {
+      "text": "Start for FREE, then upgrade if you require extra features",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}

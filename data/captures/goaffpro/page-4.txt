@@ -1,0 +1,406 @@
+URL: https://api.goaffpro.com/docs/admin/
+TITLE: Swagger UI
+DESCRIPTION: 
+
+GOAFFPRO API
+ 1.0.0
+OAS3
+/docs/swagger.json
+
+API to interact with goaffpro app
+
+Terms of service
+Contact the developer
+Apache 2.0
+Servers
+https://api.goaffpro.com/v1/
+Authorize
+affiliate
+
+Admin access to affiliates on your program
+
+Find out more
+GET
+/admin/affiliates
+POST
+/admin/affiliates
+GET
+/admin/affiliates/search
+DELETE
+/admin/affiliates/{id}
+PATCH
+/admin/affiliates/{id}
+GET
+/admin/affiliates/{id}/commissions
+GET
+/admin/affiliates/{id}/coupons
+POST
+/admin/affiliates/{id}/coupons
+DELETE
+/admin/affiliates/{id}/coupons/{coupon_code}
+GET
+/admin/affiliates/{id}/referral_codes
+PUT
+/admin/affiliates/{id}/referral_codes
+POST
+/admin/affiliates/{id}/referral_codes
+GET
+/admin/affiliates/{id}/tags
+PUT
+/admin/affiliates/{id}/tags
+orders
+
+Admin access to referral orders of the affiliate
+
+GET
+/admin/orders
+POST
+/admin/orders
+PATCH
+/admin/orders/{id}
+Update an order
+DELETE
+/admin/orders/{id}
+Deletes an order and it's commission from the affiliate's account
+POST
+/admin/orders/recalculate/{id}
+Recalculates commission for the provided order ID
+GET
+/admin/orders/system
+Retrieves list of order IDs from the system for later processing via the POST endpoint. The number of entries returned varies depending on which platform your store is using
+POST
+/admin/orders/system
+Queues orders for processing. You can optionally specify affiliate id force assign the order to the affiliate, otherwise the system will try and determine the correct affiliate on its own and the order is only assigned if an affiliate is found. If there are > 5 entries, the orders are queued otherwise the orders are processed immediately
+rewards
+
+Admin access to rewards given to the affiliates (eg. Signup bonus, Target bonus, MLM Commission etc.)
+
+GET
+/admin/rewards
+List rewards give to the affiliates
+POST
+/admin/rewards
+Give rewards to the affiliates
+DELETE
+/admin/rewards/{id}
+Delete a given reward
+PATCH
+/admin/rewards/{id}
+Updates a given reward
+payments
+
+Admin access to payments made to the affiliates
+
+Find out more
+GET
+/admin/payments
+List payment history
+POST
+/admin/payments
+Mark affiliates as paid in bulk
+DELETE
+/admin/payments/{id}
+Deletes a payment entry
+PATCH
+/admin/payments/{id}
+Updates a payment entry
+GET
+/admin/payments/requests
+Lists payment requests made by the affiliate from their dashboard
+POST
+/admin/payments/requests
+Create a new payment request
+PATCH
+/admin/payments/requests/{id}
+Updates the status of the payment request
+GET
+/admin/payments/pending
+Lists amount due to the affiliates
+POST
+/admin/payments/sessions
+Create a payout session
+GET
+/admin/payments/sessions
+List payout sessions
+POST
+/admin/payments/sessions/end/{session_id}
+End a payout session
+GET
+/admin/payments/transactions/unpaid
+List unpaid transactions
+POST
+/admin/payments/transactions/pay
+Pay a set of transactions
+user
+
+API Endpoints for affiliates to use
+
+POST
+/user/login
+Log in to get the access token
+GET
+/user/sites
+List of stores the user is enrolled in
+GET
+/user
+Get information about logged in user profile
+POST
+/user
+Update your profile
+GET
+/user/stats/aggregate
+Aggregates of user stats
+GET
+/user/feed/orders
+Feed of user orders
+GET
+/user/feed/payouts
+Feed of user payouts
+GET
+/user/feed/products
+Feed of products available for promotion. It can take upto 24 hours for the feed of newly enrolled stores to become available to the affiliate
+GET
+/user/feed/rewards
+Feed of user rewards
+GET
+/user/feed/traffic
+Feed of user traffic
+GET
+/user/commissions
+Get commission structure
+commissions
+
+Access to commission rate setup on products and collections
+
+GET
+/admin/commissions
+Returns a list of all the special commission rates
+POST
+/admin/commissions
+Adds a special commission rate to the commission plan
+DELETE
+/admin/commissions/{id}
+Deletes the special commission rates from the commission plan
+GET
+/admin/commissions/collections
+Retrieves a list of collections present in the store
+GET
+/admin/commissions/products
+Retrieves a list of products present in the store (upto 250 results)
+multi-level
+
+Access to the multi-level marketing
+
+Find out more
+GET
+/admin/mlm/tree
+Lists the multi level network
+GET
+/admin/mlm/parents/{affiliate_id}
+Lists the parent affiliate IDs for this affiliate
+POST
+/admin/mlm/move/{id}
+Moves an affiliate from one place in the tree to another.
+connections
+
+Connections between affiliate and customers for giving perpetual commission to the affiliate for the customer's orders
+
+Find out more
+GET
+/admin/connections
+POST
+/admin/connections
+DELETE
+/admin/connections/{id}
+creatives
+
+[DEPRECATED] Access to media assets uploaded in the admin panel. Use the /admin/assets endpoints instead.
+
+GET
+/admin/creatives
+Lists media assets uploaded in the Creatives section of the admin panel
+POST
+/admin/creatives/preSignedUrl
+Returns a pre-signed URL to upload media asset
+assets
+
+Access to the file asset library (folders, files, metadata) used in the affiliate dashboard
+
+GET
+/admin/assets/folders
+List all folders and storage stats
+GET
+/admin/assets/item/{itemId}
+Get a single asset by ID
+GET
+/admin/assets/contents
+List assets in the root folder
+GET
+/admin/assets/contents/{folderId}
+List assets inside a specific folder
+POST
+/admin/assets
+Create or update an asset record
+POST
+/admin/assets/download
+Generate a download URL for one or more assets (zipped)
+POST
+/admin/assets/delete
+Delete one or more assets
+POST
+/admin/assets/move
+Move assets to a different folder
+files
+
+Access to files uploaded by the affiliates in their dashboard
+
+GET
+/admin/files
+DELETE
+/admin/files/:id
+groups
+
+Create groups which share common configuration. An affiliate can be put into a group. An affiliate inside a group follows the configuration defined in the group instead of standard app configuration
+
+GET
+/admin/groups
+Lists created groups
+POST
+/admin/groups
+Create new group
+PUT
+/admin/groups/{id}
+Updates a group
+DELETE
+/admin/groups/{id}
+Deletes a group
+GET
+/admin/groups/{id}/members
+Retrieves a list of affiliate ids who are part of this group
+POST
+/admin/groups/{id}/members
+Add a member to this group
+PUT
+/admin/groups/{id}/members
+Set affiliates who are in this group
+DELETE
+/admin/groups/{id}/members/{affiliate_id}
+Removes the affiliate from the group.
+traffic
+
+Access to affiliate traffic data
+
+GET
+/admin/traffic
+config
+
+Access to store configuration
+
+GET
+/admin/store/config
+PATCH
+/admin/store/config
+GET
+/admin/store/upgrade
+To upgrade the app to a subscription plan.
+sdk
+
+Access to public endpoints in the system (requires x-goaffpro-public-token in the header)
+
+POST
+/sdk/track/visit
+POST
+/sdk/track/conversion
+POST
+/sdk/track/lead
+POST
+/sdk/user/login
+Log in to the affiliate account for the access token
+POST
+/sdk/user/register
+Sign up for a new user account in the program
+POST
+/sdk/user/forgot-password
+Sends a password reset email to the affiliate account
+POST
+/sdk/user/send-verification-email
+Sends verification link to the affiliate for verification of their email address
+POST
+/sdk/user/reset-password
+Resets the password of the affiliate based on the supplied token
+POST
+/sdk/user/update-password
+Resets the password of the affiliate based on the supplied old password
+GET
+/sdk/user
+Get information about logged in affiliate's profile
+POST
+/sdk/user
+Update the affiliate's profile
+GET
+/sdk/user/stats/aggregate
+Aggregates of user stats
+GET
+/sdk/user/feed/orders
+Feed of user orders
+GET
+/sdk/user/feed/payouts
+Feed of user payouts
+GET
+/sdk/user/feed/products
+Feed of products available for promotion. It can take upto 24 hours for the feed of newly enrolled stores to become available to the affiliate
+GET
+/sdk/user/feed/rewards
+Feed of user rewards
+GET
+/sdk/user/feed/traffic
+Feed of user traffic
+GET
+/sdk/user/feed/transactions
+Feed of user transactions
+GET
+/sdk/user/payouts/pending
+Get pending payout amount (and its breakdown)
+GET
+/sdk/user/creatives
+Get creatives uploaded by the admin
+GET
+/sdk/user/commissions
+Get user's commission structure
+public
+
+Access to public data set of the merchants enrolled in the marketplace program
+
+GET
+/public/sites
+GET
+/public/products
+webhooks
+
+Webhooks to receive events from the system
+
+GET
+/admin/webhooks
+POST
+/admin/webhooks
+DELETE
+/admin/webhooks/:id
+transactions
+
+Access to transaction log entries
+
+GET
+/admin/transactions
+coupons
+GET
+/admin/coupons
+notifications
+POST
+/admin/notifications/send/{template_name}
+Schemas
+Affiliate
+Connections
+PaymentRequest
+Order
+Rewards
+OrderInput

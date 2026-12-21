@@ -1,0 +1,2158 @@
+{
+  "id": "uppromote",
+  "name": "UpPromote",
+  "category": "influencer-affiliate-ugc",
+  "url": "https://uppromote.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-21",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://apps.shopify.com/affliate-by-secomapp/?utm_source=homepage&utm_medium=top-cta&utm_campaign=website&utm_term=homepage&utm_content=top-cta",
+    "clicks": 2,
+    "from": "home",
+    "fields": [
+      {
+        "type": "select",
+        "label": "Change your language"
+      }
+    ],
+    "alternatives": [],
+    "submit": [],
+    "consent": [
+      "Resources Privacy policy FAQ",
+      "Privacy policy FAQ",
+      "This app needs access to the following data to work on your store. Learn why in the developer's privacy policy ."
+    ],
+    "pageHeightPx": 5117,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "UpPromote: Data-backed Shopify affiliate & influencer marketing platform",
+      "url": "https://uppromote.com/",
+      "screenshot": "shots/uppromote/step-1.webp",
+      "textFile": "data/captures/uppromote/page-1.txt",
+      "elapsedMs": 9602,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Power trusted partnerships Fuel measurable growth",
+        "h2: Start new affiliate channel",
+        "h3: Ask AI",
+        "h3: Create program",
+        "h3: Recruit partners",
+        "h3: Get support",
+        "h2: Drive affiliates to bring sales",
+        "h3: Motivate your partners to promote",
+        "h3: Turn top performers into advocates",
+        "h2: Every order, every dollar counts",
+        "h3: See how sales actually happen",
+        "h3: Attribute to the right partners",
+        "h3: Partners see what you see",
+        "h2: Automate the end-to-end process",
+        "h3: Onboard new affiliates",
+        "h3: Confirm referred sales",
+        "h3: Pay affiliates - on time",
+        "h2: Enterprise-grade infrastructure",
+        "h2: Switch to UpPromote",
+        "h2: Ready to scale from partnership marketing?",
+        "h3: USE CASES",
+        "h3: SOLUTION",
+        "h3: PRODUCT",
+        "h3: COMPARE US",
+        "h3: RESOURCES",
+        "h3: COMPANY"
+      ],
+      "ctas": [
+        "Free Influencer Search Tool",
+        "BOOK A DEMO",
+        "START FOR FREE",
+        "START FOR FREE ON SHOPIFY",
+        "Free product",
+        "EXPLORE OUR MIGRATION SERVICE",
+        "Getting Started",
+        "Contact Us"
+      ],
+      "prices": [
+        "START FOR FREE ON SHOPIFY BOOK A DEMO COMMISSIONS $14,680 87% NEW CUSTOMERS +1,223 AFFILIATE REVENUE $1.4M",
+        "R FREE ON SHOPIFY BOOK A DEMO COMMISSIONS $14,680 87% NEW CUSTOMERS +1,223 AFFILIATE REVENUE $1.4M +15%",
+        "14,680 87% NEW CUSTOMERS +1,223 AFFILIATE REVENUE $1.4M +15% CLICKS +5,659 Native in Shopify Data-backed",
+        "87% NEW CUSTOMERS +1,223 AFFILIATE REVENUE $1.4M +15% CLICKS +5,659 Native in Shopify Data-backed Solut",
+        "LTH & BEAUTY 2800+ ACTIVE AFFILIATES HOME & TOOLS $800K+ REVENUE WITHIN 6 MONTHS FASHION APPAREL $1.4M A",
+        "LS $800K+ REVENUE WITHIN 6 MONTHS FASHION APPAREL $1.4M AFFILIATE-GENERATED REVENUE SPORTS 87% INCREASE",
+        "APPAREL $1.4M AFFILIATE-GENERATED REVENUE SPORTS 87% INCREASE IN REFERRAL ORDERS HEALTH & BEAUTY 2800+",
+        "APPAREL $1.4M AFFILIATE-GENERATED REVENUE SPORTS 87% INCREASE IN REFERRAL ORDERS Trusted partnerships",
+        "0.00B+ PARTNER GMV TRACKED 0+ SHOPIFY PLUS STORES 0.0% UPTIME FOR SERVICES $0M COMMISSIONS PAID Built fo",
+        "D 0+ SHOPIFY PLUS STORES 0.0% UPTIME FOR SERVICES $0M COMMISSIONS PAID Built for scale, no compromise"
+      ],
+      "description": "UpPromote helps eCommerce brands turn affiliate partnerships into a trusted, data-driven growth engine — empowering merchants to grow confidently, scale sustainably, and achieve measurable results through partnerships that last.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "DM Sans",
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans",
+              "Inter"
+            ]
+          },
+          "h1Px": 58,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#f6f5f4",
+            "#ff4e41",
+            "#ffffff",
+            "#050505"
+          ],
+          "accents": [
+            "#1863dc"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 40,
+          "images": 170,
+          "videos": 0,
+          "svgs": 25,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 14879,
+          "domNodes": 3310,
+          "domContentLoadedMs": 2097,
+          "loadMs": 3250
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Anti-leak Discount"
+          ],
+          "links": 74
+        }
+      },
+      "mobileScreenshot": "shots/uppromote/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing",
+      "url": "https://uppromote.com/pricing/",
+      "screenshot": "shots/uppromote/step-2.webp",
+      "textFile": "data/captures/uppromote/page-2.txt",
+      "elapsedMs": 18297,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h2: Plans that grow with your business",
+        "h2: Exclusive services",
+        "h3: Talk to success manager",
+        "h3: Planning to migrate?",
+        "h2: Creator Discovery",
+        "h2: View plan features",
+        "h2: Pricing FAQs",
+        "h2: Get started with UpPromote today!",
+        "h3: USE CASES",
+        "h3: SOLUTION",
+        "h3: PRODUCT",
+        "h3: COMPARE US",
+        "h3: RESOURCES",
+        "h3: COMPANY"
+      ],
+      "ctas": [
+        "Free Influencer Search Tool",
+        "BOOK A DEMO",
+        "START FOR FREE",
+        "Learn more",
+        "START 14-DAY FREE TRIAL",
+        "BOOK MIGRATION CALL",
+        "EXPLORE OUR SERVICE",
+        "TRY CREATOR DISCOVERY",
+        "EXPLORE CREATOR DISCOVERY",
+        "START FREE TRIAL",
+        "Are there any free trials available?",
+        "Getting Started",
+        "Contact Us"
+      ],
+      "prices": [
+        "Pay monthly Pay yearly (save 17%) Estimate Total Fee FREE Discover with essentia",
+        "to install Creator Discovery (optional add-on $39 or $79/mo). START FOR FREE GET STARTED WITH 1",
+        "all Creator Discovery (optional add-on $39 or $79/mo). START FOR FREE GET STARTED WITH 1 affiliate",
+        "FEATURES GROWTH Expand your affiliate network $29.99 Billed as $299.90/year Total fee breakdown Recu",
+        "Expand your affiliate network $29.99 Billed as $299.90/year Total fee breakdown Recurring fee $29.99 billed",
+        "s $299.90/year Total fee breakdown Recurring fee $29.99 billed monthly Performance fee 2% successful refe",
+        "curring fee $29.99 billed monthly Performance fee 2% successful referral sales $0 billed monthly +2% s",
+        "thly Performance fee 2% successful referral sales $0 billed monthly +2% successful referral sales This",
+        "e 2% successful referral sales $0 billed monthly +2% successful referral sales This fee is charged mon",
+        "p. Learn more Creator Discovery (optional add-on $39 or $79/mo). START 14-DAY FREE TRIAL EVERYTHING",
+        "n more Creator Discovery (optional add-on $39 or $79/mo). START 14-DAY FREE TRIAL EVERYTHING IN FREE PL",
+        "AR PROFESSIONAL Manage and optimize like a pro $89.99 Billed as $899.90/year Total fee breakdown Recu",
+        "Manage and optimize like a pro $89.99 Billed as $899.90/year Total fee breakdown Recurring fee $89.99 billed",
+        "s $899.90/year Total fee breakdown Recurring fee $89.99 billed monthly Performance fee 1.5% successful re",
+        "curring fee $89.99 billed monthly Performance fee 1.5% successful referral sales $0 billed monthly +1.5%",
+        "ly Performance fee 1.5% successful referral sales $0 billed monthly +1.5% successful referral sales Th",
+        "1.5% successful referral sales $0 billed monthly +1.5% successful referral sales This fee is charged mon",
+        "n more Creator Discovery (optional add-on $39 or $79/mo). START 14-DAY FREE TRIAL EVERYTHING IN GROWTH",
+        "FEATURES ENTERPRISE Scale fast without limits $199.99 Billed as $1999.90/year Total fee breakdown Rec",
+        "SE Scale fast without limits $199.99 Billed as $1999.90/year Total fee breakdown Recurring fee $199.99 billed",
+        "$1999.90/year Total fee breakdown Recurring fee $199.99 billed monthly Performance fee 1% successful refe",
+        "urring fee $199.99 billed monthly Performance fee 1% successful referral sales $0 billed monthly +1% s",
+        "thly Performance fee 1% successful referral sales $0 billed monthly +1% successful referral sales This",
+        "e 1% successful referral sales $0 billed monthly +1% successful referral sales This fee is charged mon",
+        "n more Creator Discovery (optional add-on $39 or $79/mo). START 14-DAY FREE TRIAL EVERYTHING IN PROFESS"
+      ],
+      "description": "Discover the cost of UpPromote affiliate management software and find the perfect pricing plan for your business. Compare features, benefits, and value to maximize your affiliate marketing success.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6f5f4",
+            "#050505",
+            "#ff4e41"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 40,
+          "images": 106,
+          "videos": 0,
+          "svgs": 555,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7107,
+          "domNodes": 4729,
+          "domContentLoadedMs": 1446,
+          "loadMs": 1447
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 13,
+          "badges": [
+            "FREE",
+            "MOST POPULAR",
+            "NEW",
+            "Free"
+          ],
+          "billingToggles": [
+            "Pay monthly",
+            "Pay yearly (save 17%)",
+            "Pay yearly (save 17%)"
+          ],
+          "tables": 0,
+          "promos": [
+            "Anti-leak Discount",
+            "START 14-DAY FREE TRIAL",
+            "START 14-DAY FREE TRIAL",
+            "Anti-leak discount",
+            "START 14-DAY FREE TRIAL",
+            "14-day free trial on all paid plans."
+          ],
+          "links": 87
+        }
+      },
+      "mobileScreenshot": "shots/uppromote/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Tracking and Analytics - UpPromote",
+      "url": "https://uppromote.com/use-cases/tracking-and-analytics/",
+      "screenshot": "shots/uppromote/step-3.webp",
+      "textFile": "data/captures/uppromote/page-3.txt",
+      "elapsedMs": 27440,
+      "clicks": 0,
+      "via": "nav: Tracking & Analytics",
+      "headings": [
+        "h1: Track every sale. Trust every number.",
+        "h2: Decide with data, not guesswork",
+        "h3: Measure ROI, not just revenue",
+        "h3: Know who drives revenue",
+        "h3: Show affiliates what's selling",
+        "h2: Credit to the right partner. However it happens.",
+        "h3: Tracking by link",
+        "h3: Tracking by coupon",
+        "h3: Tracking by connected product",
+        "h3: Tracking by connected customers",
+        "h2: The tracking system you can trust",
+        "h3: No double paying",
+        "h3: Detect Google Ads",
+        "h3: Track beyond Shopify",
+        "h3: Report in your team way",
+        "h2: Clarity that shows up in results",
+        "h2: Ready to grow revenue from affiliates?",
+        "h3: USE CASES",
+        "h3: SOLUTION",
+        "h3: PRODUCT",
+        "h3: COMPARE US",
+        "h3: RESOURCES",
+        "h3: COMPANY"
+      ],
+      "ctas": [
+        "Free Influencer Search Tool",
+        "BOOK A DEMO",
+        "START FOR FREE",
+        "START FOR FREE ON SHOPIFY",
+        "START TRACKING AFFILIATE-DRIVEN SALES",
+        "Getting Started",
+        "Contact Us",
+        "DOWNLOAD FREE RESOURCE"
+      ],
+      "prices": [
+        "TE-DRIVEN SALES The tracking system you can trust $2.05B+ Partner GMV tracked 19M+ Referral orders proces",
+        "artner GMV tracked 19M+ Referral orders processed 99.9% Platform uptime No double paying Affiliates shar"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "DM Sans",
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans"
+            ]
+          },
+          "h1Px": 58,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6f5f4",
+            "#000000",
+            "#050505"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 40,
+          "images": 71,
+          "videos": 0,
+          "svgs": 20,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7410,
+          "domNodes": 1084,
+          "domContentLoadedMs": 1013,
+          "loadMs": 1351
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Anti-leak Discount"
+          ],
+          "links": 69
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "About UpPromote: Affiliate & Referral Marketing | UpPromote: Affiliate marketing",
+      "url": "https://docs.uppromote.com/",
+      "screenshot": "shots/uppromote/step-4.webp",
+      "textFile": "data/captures/uppromote/page-4.txt",
+      "elapsedMs": 33262,
+      "clicks": 0,
+      "via": "nav: Docs",
+      "headings": [
+        "h1: About UpPromote: Affiliate & Referral Marketing",
+        "h3: UpPromote: Affiliate & Referral Marketing",
+        "h3: Plans at a glance",
+        "h3: How UpPromote works",
+        "h2: Frequently asked questions",
+        "h3: New to UpPromote? Start here",
+        "h3: Related articles"
+      ],
+      "ctas": [
+        "Powered by GitBook",
+        "Is UpPromote free?",
+        "Is there a free trial?",
+        "New to UpPromote? Start here"
+      ],
+      "prices": [
+        "y. A free plan is available. Paid plans start at $29.99/month. Plans at a glance Free Growth Professional",
+        "Growth Professional Enterprise Monthly price $0 $29.99 $89.99 $199.99 Performance fee None",
+        "wth Professional Enterprise Monthly price $0 $29.99 $89.99 $199.99 Performance fee None 2% of re",
+        "fessional Enterprise Monthly price $0 $29.99 $89.99 $199.99 Performance fee None 2% of referral s",
+        "l Enterprise Monthly price $0 $29.99 $89.99 $199.99 Performance fee None 2% of referral sales 1.5",
+        "$29.99 $89.99 $199.99 Performance fee None 2% of referral sales 1.5% of referral sales 1% of",
+        ".99 Performance fee None 2% of referral sales 1.5% of referral sales 1% of referral sales Affiliat",
+        "ne 2% of referral sales 1.5% of referral sales 1% of referral sales Affiliates Unlimited Unlimit",
+        "e a performance fee on referral sales. The fee is 2% on Growth, 1.5% on Professional, and 1% on Enterp",
+        "e fee on referral sales. The fee is 2% on Growth, 1.5% on Professional, and 1% on Enterprise. This is on",
+        "he fee is 2% on Growth, 1.5% on Professional, and 1% on Enterprise. This is on top of your monthly cos",
+        "e program, and core tracking. Paid plans start at $29.99/month. They add multiple programs, PayPal auto-payout,"
+      ],
+      "description": "Power trusted partnerships. Fuel measurable growth.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#eefcf0",
+            "#ff4642",
+            "#faf6f6"
+          ],
+          "accents": [
+            "#ff4642"
+          ],
+          "textColor": "#6d605e",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 4,
+          "videos": 0,
+          "svgs": 85,
+          "stickyHeader": true,
+          "colorSchemeMeta": "light dark",
+          "pageHeightPx": 5157,
+          "domNodes": 1309,
+          "domContentLoadedMs": 796,
+          "loadMs": 2551
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 4,
+          "badges": [
+            "Free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Is there a free trial?",
+            "Auto-apply discount links",
+            "Is there a free trial?",
+            "Yes. Every paid plan comes with a 14-day free trial."
+          ],
+          "links": 112
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "solutions",
+      "title": "Enterprise - UpPromote",
+      "url": "https://uppromote.com/enterprise/",
+      "screenshot": "shots/uppromote/step-5.webp",
+      "textFile": "data/captures/uppromote/page-5.txt",
+      "elapsedMs": 39432,
+      "clicks": 0,
+      "via": "nav: Shopify Plus",
+      "headings": [
+        "h1: The Partnership Infrastructure Trusted By 3,500+ Shopify Plus Brands",
+        "h2: Proven reliability at scale",
+        "h2: Enterprise capabilities. Without the enterprise overhead.",
+        "h3: Give the data every team keeps asking for",
+        "h3: Plug into the stack you already run",
+        "h3: Custom development beyond the standard",
+        "h2: World-class security solutions",
+        "h3: Shopify-grade security",
+        "h3: Audit-ready, paperwork-free",
+        "h2: Advanced admin control",
+        "h3: Set once, run it on every store",
+        "h3: Control staff permissions",
+        "h3: Log activity for accountability",
+        "h2: Expert support for lasting success",
+        "h2: Efficient Affiliate Management for Enterprises",
+        "h3: USE CASES",
+        "h3: SOLUTION",
+        "h3: PRODUCT",
+        "h3: COMPARE US",
+        "h3: RESOURCES",
+        "h3: COMPANY"
+      ],
+      "ctas": [
+        "Free Influencer Search Tool",
+        "BOOK A DEMO",
+        "START FOR FREE",
+        "SCHEDULE A DEMO",
+        "Getting Started",
+        "Contact Us",
+        "Search for free ›"
+      ],
+      "prices": [
+        "A DEMO START FOR FREE Proven reliability at scale $2.05B+ Partner GMV tracked 19M+ Referral orders proces",
+        "l orders processed 120/60s Number of API requests 99.9% Platform uptime Enterprise capabilities. Without",
+        "omote because it offers better value for budget. $1.4M IN AFFILIATE MARKETING REVENUE Ronan Dallender",
+        "for our influencers. And that’s very important. 30% INCREASE IN TOTAL REVENUE Urik Bacani MARKETIN"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "DM Sans",
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans",
+              "Konstant Grotesk",
+              "Arial"
+            ]
+          },
+          "h1Px": 58,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#050505",
+            "#1a1a1a",
+            "#ffffff",
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 40,
+          "images": 85,
+          "videos": 1,
+          "svgs": 24,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7707,
+          "domNodes": 1126,
+          "domContentLoadedMs": 1158,
+          "loadMs": 1637
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Anti-leak Discount"
+          ],
+          "links": 73
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "company",
+      "title": "Commission benchmark tool - UpPromote",
+      "url": "https://uppromote.com/tools/commission-benchmark/?utm_source=header&utm_medium=resource&utm_campaign=commission-benchmark-tool",
+      "screenshot": "shots/uppromote/step-6.webp",
+      "textFile": "data/captures/uppromote/page-6.txt",
+      "elapsedMs": 45351,
+      "clicks": 0,
+      "via": "nav: Commission Benchmark Tool ✪",
+      "headings": [
+        "h1: See what your industry actually pays affiliates and more",
+        "h2: Inside the benchmark engine",
+        "h2: How it works",
+        "h2: Frequently asked questions",
+        "h2: Built for Shopify brands ready to grow with partners",
+        "h3: USE CASES",
+        "h3: SOLUTION",
+        "h3: PRODUCT",
+        "h3: COMPARE US",
+        "h3: RESOURCES",
+        "h3: COMPANY"
+      ],
+      "ctas": [
+        "Free Influencer Search Tool",
+        "BOOK A DEMO",
+        "START FOR FREE",
+        "Getting Started",
+        "Contact Us"
+      ],
+      "prices": [
+        "LTH & BEAUTY 2800+ ACTIVE AFFILIATES HOME & TOOLS $800K+ REVENUE WITHIN 6 MONTHS FASHION APPAREL $1.4M A",
+        "LS $800K+ REVENUE WITHIN 6 MONTHS FASHION APPAREL $1.4M AFFILIATE-GENERATED REVENUE SPORTS 87% INCREASE",
+        "APPAREL $1.4M AFFILIATE-GENERATED REVENUE SPORTS 87% INCREASE IN REFERRAL ORDERS HEALTH & BEAUTY 2800+",
+        "APPAREL $1.4M AFFILIATE-GENERATED REVENUE SPORTS 87% INCREASE IN REFERRAL ORDERS Download your full r"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "DM Sans",
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans"
+            ]
+          },
+          "h1Px": 50,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#f8f9ff",
+            "#ffffff",
+            "#f6f5f4",
+            "#ff4e41"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 40,
+          "images": 97,
+          "videos": 0,
+          "svgs": 34,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4443,
+          "domNodes": 1425,
+          "domContentLoadedMs": 1074,
+          "loadMs": 1465
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Anti-leak Discount"
+          ],
+          "links": 67
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "resources",
+      "title": "Blogs - UpPromote",
+      "url": "https://uppromote.com/blog/",
+      "screenshot": "shots/uppromote/step-7.webp",
+      "textFile": "data/captures/uppromote/page-7.txt",
+      "elapsedMs": 50541,
+      "clicks": 0,
+      "via": "nav: Blogs",
+      "headings": [
+        "h3: How Abundance + Health Turned Affiliates Into 28.7% of Sales on Its New Store",
+        "h3: How Stally Built an Affiliate Channel Driving 10% of Sales in Seven Months",
+        "h3: How Resonance Energy Wear Drove 11% of Sales Through 131 Hand-Picked Affiliates in Its Launch Year",
+        "h3: How to Turn Customers Into Creators (and See What Their Posts Sell)",
+        "h3: What Is Influencer Whitelisting? (And Which Creators Deserve Your Ad Budget)",
+        "h3: How to Scale Influencer Marketing: Test in Batches, Back the Sellers",
+        "h3: Influencer Discount Codes: How to Set Them Up (With Data From Thousands of Shopify Stores)",
+        "h2: Ready to grow revenue from affiliates?",
+        "h3: USE CASES",
+        "h3: SOLUTION",
+        "h3: PRODUCT",
+        "h3: COMPARE US",
+        "h3: RESOURCES",
+        "h3: COMPANY"
+      ],
+      "ctas": [
+        "Free Influencer Search Tool",
+        "BOOK A DEMO",
+        "START FOR FREE",
+        "Getting Started",
+        "Contact Us"
+      ],
+      "prices": [
+        "How Abundance + Health Turned Affiliates Into 28.7% of Sales on Its New Store How Abundance + Health",
+        "vite-only recruitment, link-only attribution, and 28.7% of Neutrient.com sales from affiliates. Blog / S",
+        "026 How Stally Built an Affiliate Channel Driving 10% of Sales in Seven Months December 16, 2026 How Re",
+        "December 16, 2026 How Resonance Energy Wear Drove 11% of Sales Through 131 Hand-Picked Affiliates in It",
+        "es How Abundance + Health Turned Affiliates Into 28.7% of Sales on Its New Store December 18, 2026 Rob",
+        "December 18, 2026 Robin Tran How Sonatura Earned $101,000 From Affiliates in 11 Months With No Ads Decemb",
+        "an How Stally Built an Affiliate Channel Driving 10% of Sales in Seven Months December 16, 2026 Robi",
+        "2026 Robin Tran How Resonance Energy Wear Drove 11% of Sales Through 131 Hand-Picked Affiliates in It"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 18,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#f6f5f4",
+            "#ffffff",
+            "#f6f6f7",
+            "#fafafa"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 40,
+          "images": 58,
+          "videos": 0,
+          "svgs": 12,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3165,
+          "domNodes": 896,
+          "domContentLoadedMs": 814,
+          "loadMs": 931
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Anti-leak Discount",
+            "Influencer Discount Codes: How to Set Them Up (With Data From Thousands of Shopify Stores)"
+          ],
+          "links": 94
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "product",
+      "title": "Creator Payments - UpPromote",
+      "url": "https://uppromote.com/use-cases/partner-payments/",
+      "screenshot": "shots/uppromote/step-8.webp",
+      "textFile": "data/captures/uppromote/page-8.txt",
+      "elapsedMs": 56769,
+      "clicks": 0,
+      "via": "nav: Partner Payments",
+      "headings": [
+        "h1: Fast & reliable payouts that keep partners selling",
+        "h2: Set up once. Run for years.",
+        "h2: Send commission anywhere, in the way your partners want",
+        "h3: PayPal",
+        "h3: Store credit",
+        "h3: Manual — or anything else",
+        "h2: Loved by any team, any department",
+        "h3: Put transfer on autopilot",
+        "h3: Only pay for sales that are final",
+        "h3: Tax paperwork, all done alongside",
+        "h2: Spend time growing, not sending",
+        "h2: Ready to grow revenue from affiliates?",
+        "h3: USE CASES",
+        "h3: SOLUTION",
+        "h3: PRODUCT",
+        "h3: COMPARE US",
+        "h3: RESOURCES",
+        "h3: COMPANY"
+      ],
+      "ctas": [
+        "Free Influencer Search Tool",
+        "BOOK A DEMO",
+        "START FOR FREE",
+        "START FOR FREE ON SHOPIFY",
+        "Getting Started",
+        "Contact Us",
+        "DOWNLOAD FREE RESOURCE"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "DM Sans",
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans"
+            ]
+          },
+          "h1Px": 58,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6f5f4",
+            "#000000",
+            "#050505"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 40,
+          "images": 69,
+          "videos": 0,
+          "svgs": 30,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9168,
+          "domNodes": 1051,
+          "domContentLoadedMs": 1043,
+          "loadMs": 1067
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Anti-leak Discount"
+          ],
+          "links": 68
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "platform",
+      "title": "API Overview - UpPromote Public API",
+      "url": "https://aff-api.uppromote.com/docs/v2",
+      "screenshot": "shots/uppromote/step-9.webp",
+      "textFile": "data/captures/uppromote/page-9.txt",
+      "elapsedMs": 61582,
+      "clicks": 0,
+      "via": "nav: API Doc",
+      "headings": [
+        "h1: API Overview",
+        "h3: 1. How to get API Key?",
+        "h3: 2. Base URLs",
+        "h3: 3. Required Headers",
+        "h3: 4. API Rate limit"
+      ],
+      "ctas": [],
+      "prices": [],
+      "description": "API Overview - UpPromote Public API",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "inter",
+            "body": "inter",
+            "distinct": [
+              "inter"
+            ]
+          },
+          "h1Px": 32,
+          "bodyPx": 14,
+          "bodyLineHeight": "16.1px",
+          "backgrounds": [
+            "#ffffff",
+            "#565758",
+            "#f3eefe",
+            "#e3f6ed"
+          ],
+          "accents": [],
+          "textColor": "#344054",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 3,
+          "videos": 0,
+          "svgs": 20,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 593,
+          "domContentLoadedMs": 563,
+          "loadMs": 1712
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [],
+          "links": 39
+        }
+      }
+    },
+    {
+      "n": 10,
+      "kind": "solutions",
+      "title": "Program Launch - UpPromote",
+      "url": "https://uppromote.com/use-cases/program-launch/",
+      "screenshot": "shots/uppromote/step-10.webp",
+      "textFile": "data/captures/uppromote/page-10.txt",
+      "elapsedMs": 68302,
+      "clicks": 0,
+      "via": "nav: Program Launch",
+      "headings": [
+        "h1: Build program partners want to join",
+        "h2: Skip the guesswork with AI",
+        "h3: Learn from what works",
+        "h3: Quit overthinking your offer",
+        "h3: Grow smarter over time",
+        "h2: Take full program control when needed.",
+        "h3: Pay fixed or percentage",
+        "h3: Lifetime rewards",
+        "h3: Incentivize bigger orders",
+        "h3: Auto tier commission",
+        "h3: Custom product commission",
+        "h3: Subscription payouts",
+        "h2: Control how new partners join your program",
+        "h3: Filter qualified applicants with sign-up form",
+        "h3: Switch on auto-approval",
+        "h2: ..with brand in every touchpoint",
+        "h3: Style affiliate portal",
+        "h3: Custom domain",
+        "h3: White-label email",
+        "h2: Effortless launching, real results",
+        "h2: Ready to grow revenue from affiliates?",
+        "h3: USE CASES",
+        "h3: SOLUTION",
+        "h3: PRODUCT",
+        "h3: COMPARE US",
+        "h3: RESOURCES",
+        "h3: COMPANY"
+      ],
+      "ctas": [
+        "Free Influencer Search Tool",
+        "BOOK A DEMO",
+        "START FOR FREE",
+        "START FOR FREE ON SHOPIFY",
+        "LAUNCH YOUR PROGRAM - IT’S FREE!",
+        "Getting Started",
+        "Contact Us",
+        "DOWNLOAD FREE RESOURCE"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "DM Sans",
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans"
+            ]
+          },
+          "h1Px": 58,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#050505",
+            "#ddedfc",
+            "#d3d3d3"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 40,
+          "images": 67,
+          "videos": 0,
+          "svgs": 21,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8420,
+          "domNodes": 2234,
+          "domContentLoadedMs": 901,
+          "loadMs": 943
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Anti-leak Discount"
+          ],
+          "links": 69
+        }
+      }
+    },
+    {
+      "n": 11,
+      "kind": "product",
+      "title": "Automation - UpPromote",
+      "url": "https://uppromote.com/use-cases/automation/",
+      "screenshot": "shots/uppromote/step-11.webp",
+      "textFile": "data/captures/uppromote/page-11.txt",
+      "elapsedMs": 74551,
+      "clicks": 0,
+      "via": "nav: Automation",
+      "headings": [
+        "h1: Run your affiliate program on autopilot",
+        "h2: End-to-end automation in the cycle",
+        "h3: Onboard affiliates without hand holding",
+        "h3: Track & confirm sales without spreadsheet",
+        "h3: Send payment without lifting a finger",
+        "h2: They join, they sell. Zero waiting",
+        "h3: Instant Approvals",
+        "h3: Ready-to-Share Coupons",
+        "h3: Custom Links on Day One",
+        "h2: Every sales credited and calculated",
+        "h3: Real-time tracking",
+        "h3: Accurate commission",
+        "h3: Smart fraud protection",
+        "h2: Your team will love us",
+        "h3: Bulk payouts",
+        "h3: Automate gifts & rewards",
+        "h3: Upgrade top earners",
+        "h2: Spend time growing, not sending",
+        "h2: Ready to grow revenue from affiliates?",
+        "h3: USE CASES",
+        "h3: SOLUTION",
+        "h3: PRODUCT",
+        "h3: COMPARE US",
+        "h3: RESOURCES",
+        "h3: COMPANY"
+      ],
+      "ctas": [
+        "Free Influencer Search Tool",
+        "BOOK A DEMO",
+        "START FOR FREE",
+        "START FOR FREE ON SHOPIFY",
+        "Getting Started",
+        "Contact Us",
+        "DOWNLOAD FREE RESOURCE"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "DM Sans",
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans",
+              "Konstant Grotesk"
+            ]
+          },
+          "h1Px": 58,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6f5f4",
+            "#000000",
+            "#050505"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 40,
+          "images": 69,
+          "videos": 0,
+          "svgs": 20,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9559,
+          "domNodes": 1059,
+          "domContentLoadedMs": 1008,
+          "loadMs": 1199
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Anti-leak Discount",
+            "Create one template, and every new affiliate gets a unique, active discount code the second they join."
+          ],
+          "links": 68
+        }
+      }
+    },
+    {
+      "n": 12,
+      "kind": "product",
+      "title": "Affiliate Marketing Solution - UpPromote",
+      "url": "https://uppromote.com/solution/affiliate-marketing/",
+      "screenshot": "shots/uppromote/step-12.webp",
+      "textFile": "data/captures/uppromote/page-12.txt",
+      "elapsedMs": 81334,
+      "clicks": 0,
+      "via": "nav: Affiliate Marketing",
+      "headings": [
+        "h2: All-in-one affiliate marketing platform tackles customer journey",
+        "h2: See how brands use UpPromote in their stores",
+        "h2: Benefits of using UpPromote as an affiliate marketing platform",
+        "h3: Start affiliate marketing at $0",
+        "h3: Simplify affiliate marketing for all",
+        "h3: Impact all stops of the sales funnel",
+        "h3: Adapt growth with customization",
+        "h2: UpPromote’s core affiliate marketing feature tour",
+        "h3: Dynamic commission settings",
+        "h3: Multi-faceted affiliate recruitment",
+        "h3: Diverse management methods",
+        "h3: Fraud-free and goal-oriented tracking",
+        "h2: Get the perfect UpPromote’s plan for your store",
+        "h2: Our excellence, in our customers’ words",
+        "h2: Frequently asked questions",
+        "h2: Get started with UpPromote today!",
+        "h3: USE CASES",
+        "h3: SOLUTION",
+        "h3: PRODUCT",
+        "h3: COMPARE US",
+        "h3: RESOURCES",
+        "h3: COMPANY"
+      ],
+      "ctas": [
+        "Free Influencer Search Tool",
+        "BOOK A DEMO",
+        "START FOR FREE",
+        "START FOR FREE ON SHOPIFY",
+        "Getting Started",
+        "Contact Us",
+        "Search for free ›"
+      ],
+      "prices": [
+        "ehensive yet simple marketing solution to address 99% of your selling problems. START FOR FREE ON SHOP",
+        "s & keep the money in store. STATS, ACHIEVEMENTS $1.8M OVER A YEAR STATS, ACHIEVEMENTS $120,000+ IN 3 M",
+        "CHIEVEMENTS $1.8M OVER A YEAR STATS, ACHIEVEMENTS $120,000+ IN 3 MONTHS STATS, ACHIEVEMENTS 10-15x ROAS STAT",
+        "marketing platform Start affiliate marketing at $0 UpPromote offers a free plan for all, easing you",
+        "eal for beginners and small business owners, it's $0 for more benefits. Simplify affiliate marketing",
+        "e to install Creator Discovery (optional add-on $39 or $79/mo). Free Everything for the first campa",
+        "stall Creator Discovery (optional add-on $39 or $79/mo). Free Everything for the first campaign View",
+        "ree Everything for the first campaign View plan $29.99 /month + 2% successful referral sales Creator Discovery",
+        "for the first campaign View plan $29.99 /month + 2% successful referral sales Creator Discovery (opti",
+        "referral sales Creator Discovery (optional add-on $39 or $79/mo). Growth Expand your affiliate networ",
+        "l sales Creator Discovery (optional add-on $39 or $79/mo). Growth Expand your affiliate network View pl",
+        "our affiliate network View plan MOST RECOMMENDED $89.99 /month + 1.5% successful referral sales Creator Discover",
+        "twork View plan MOST RECOMMENDED $89.99 /month + 1.5% successful referral sales Creator Discovery (opti",
+        "referral sales Creator Discovery (optional add-on $39 or $79/mo). Professional Manage your affiliates",
+        "l sales Creator Discovery (optional add-on $39 or $79/mo). Professional Manage your affiliates like a pr",
+        "al Manage your affiliates like a pro. View plan $199.99 /month + 1% successful referral sales Creator Discovery",
+        "ffiliates like a pro. View plan $199.99 /month + 1% successful referral sales Creator Discovery (opti",
+        "referral sales Creator Discovery (optional add-on $39 or $79/mo). Enterprise Scale fast without limit",
+        "l sales Creator Discovery (optional add-on $39 or $79/mo). Enterprise Scale fast without limits View pl"
+      ],
+      "description": "Boost your sales with UpPromote's powerful affiliate marketing solution. Automate, track, and grow your business effortlessly. Get started today!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans",
+              "Arial"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 14,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f9f9ff",
+            "#eff5fe",
+            "#f6f5f4"
+          ],
+          "accents": [
+            "#ff4e41",
+            "#0b1b2b"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 40,
+          "images": 95,
+          "videos": 0,
+          "svgs": 13,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8924,
+          "domNodes": 1271,
+          "domContentLoadedMs": 1411,
+          "loadMs": 1503
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 3,
+          "badges": [
+            "Free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Anti-leak Discount",
+            "Combining discounts with powerful referrals will do wonders for your conversion rate."
+          ],
+          "links": 79
+        }
+      }
+    },
+    {
+      "n": 13,
+      "kind": "customers",
+      "title": "Customer Success - UpPromote",
+      "url": "https://uppromote.com/customers",
+      "screenshot": "shots/uppromote/step-13.webp",
+      "textFile": "data/captures/uppromote/page-13.txt",
+      "elapsedMs": 86911,
+      "clicks": 0,
+      "via": "nav: probe /customers",
+      "headings": [
+        "h1: Success stories from brands like yours",
+        "h2: How cfab Grew $1.4M in Affiliate Revenue for an Intimate Apparel Brand with UpPromote",
+        "h2: The Affiliate Marketing Strategy That Drives 40% of Sales & 8,000 Referrals for a Startup",
+        "h2: Passionate Affiliates, Carefully Selected: The Key to 80% of Blushield USA’s Revenue",
+        "h2: How Window Cleaning Resource Hit 80% of Its $1M Affiliate Goal in 6 Months",
+        "h2: How SNOCKS Built a Self-Running Affiliate Program and Earned 3,000 Sales",
+        "h2: Browse more stories",
+        "h3: How Abundance + Health Turned Affiliates Into 28.7% of Sales on Its New Store",
+        "h3: How Sonatura Earned $101,000 From Affiliates in 11 Months With No Ads",
+        "h3: How Stally Built an Affiliate Channel Driving 10% of Sales in Seven Months",
+        "h3: How Resonance Energy Wear Drove 11% of Sales Through 131 Hand-Picked Affiliates in Its Launch Year",
+        "h3: How MiYé Grew Its Affiliate Program to Around 6% of Sales in a Few Months",
+        "h3: How Subcold Left a £1,000-a-Month Platform and Brought Affiliates In-House",
+        "h3: How Sonsor Drives 10% of Sales with a Small, Hand-Picked Affiliate Team",
+        "h3: Why The Schumann Came Back to UpPromote",
+        "h3: How Supplementa Replaced Manual Affiliate Payouts with a Win-Win-Win Program",
+        "h2: Get started with UpPromote today!",
+        "h3: USE CASES",
+        "h3: SOLUTION",
+        "h3: PRODUCT",
+        "h3: COMPARE US",
+        "h3: RESOURCES",
+        "h3: COMPANY"
+      ],
+      "ctas": [
+        "Free Influencer Search Tool",
+        "BOOK A DEMO",
+        "START FOR FREE",
+        "START FOR FREE ON SHOPIFY",
+        "INDUSTRY",
+        "Getting Started",
+        "Contact Us"
+      ],
+      "prices": [
+        "How cfab Grew $1.4M in Affiliate Revenue for an Intimate Apparel Bra",
+        "nue for an Intimate Apparel Brand with UpPromote $1.4M AFFILIATE REVENUE I've also looked into platfo",
+        "EAD The Affiliate Marketing Strategy That Drives 40% of Sales & 8,000 Referrals for a Startup 8,000+",
+        "ionate Affiliates, Carefully Selected: The Key to 80% of Blushield USA’s Revenue 80% REVENUE CONTRIBU",
+        "ected: The Key to 80% of Blushield USA’s Revenue 80% REVENUE CONTRIBUTION When we were using WordPre",
+        "RKETING MANAGER How Window Cleaning Resource Hit 80% of Its $1M Affiliate Goal in 6 Months $800,000",
+        "AGER How Window Cleaning Resource Hit 80% of Its $1M Affiliate Goal in 6 Months $800,000 AFFILIATE",
+        "ce Hit 80% of Its $1M Affiliate Goal in 6 Months $800,000 AFFILIATE REVENUE We don’t require any number o",
+        "ESS How Abundance + Health Turned Affiliates Into 28.7% of Sales on Its New Store UNITED STATES LIFESTYLE",
+        "Store UNITED STATES LIFESTYLE How Sonatura Earned $101,000 From Affiliates in 11 Months With No Ads UNITED S",
+        "ION How Stally Built an Affiliate Channel Driving 10% of Sales in Seven Months UNITED KINGDOM FITNESS H",
+        "D KINGDOM FITNESS How Resonance Energy Wear Drove 11% of Sales Through 131 Hand-Picked Affiliates in It",
+        "ESS How MiYé Grew Its Affiliate Program to Around 6% of Sales in a Few Months UNITED KINGDOM KITCHEN A",
+        "TED KINGDOM KITCHEN APPLIANCES How Subcold Left a £1,000-a-Month Platform and Brought Affiliates In-House",
+        "ouse GERMANY ELECTRICS PRODUCTS How Sonsor Drives 10% of Sales with a Small, Hand-Picked Affiliate Team"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "DM Sans",
+            "body": "DM Sans",
+            "distinct": [
+              "DM Sans",
+              "Konstant Grotesk"
+            ]
+          },
+          "h1Px": 58,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6f5f4",
+            "#050505",
+            "#d3d3d3"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": "100px",
+          "buttonHeightPx": 40,
+          "images": 89,
+          "videos": 0,
+          "svgs": 32,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4357,
+          "domNodes": 1347,
+          "domContentLoadedMs": 1002,
+          "loadMs": 1146
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Anti-leak Discount"
+          ],
+          "links": 90
+        }
+      }
+    },
+    {
+      "n": 14,
+      "kind": "signup",
+      "title": "UpPromote Affiliate Marketing - Drive referral sales loops with influencer & affiliate program | Shopify App S",
+      "url": "https://apps.shopify.com/affliate-by-secomapp?utm_source=homepage&utm_medium=start-for-free-navi&utm_campaign=website&utm_term=homepage&utm_content=start-for-free-navi",
+      "screenshot": "shots/uppromote/step-14.webp",
+      "textFile": "data/captures/uppromote/page-14.txt",
+      "elapsedMs": 11465,
+      "clicks": 1,
+      "via": "click: \"START FOR FREE\"",
+      "headings": [
+        "h1: UpPromote Affiliate Marketing",
+        "h2: Featured images gallery",
+        "h2: Affiliate & influencer marketing solution built for scale, trusted by top brands & experts",
+        "h2: Pricing",
+        "h3: Free to install",
+        "h3: $29.99 / month",
+        "h3: $89.99 / month",
+        "h3: $199.99 / month",
+        "h2: Reviews (3,993)",
+        "h2: Support",
+        "h3: Resources",
+        "h3: Developer",
+        "h3: Data access",
+        "h2: Featured in",
+        "h3: Apps to help you find more customers.",
+        "h3: Scheduling, invoicing, and other apps you need if you’re selling a service.",
+        "h3: Establish a name for yourself with apps",
+        "h2: More apps like this",
+        "h2: Want to add an app?"
+      ],
+      "ctas": [
+        "Start for free",
+        "View demo store",
+        "Free shipping",
+        "Free products",
+        "Try Shopify free for 3 days"
+      ],
+      "prices": [
+        "ee to install Creator Discovery (optional add-on $39 or $79/mo) Features Review 200 referrals/month",
+        "nstall Creator Discovery (optional add-on $39 or $79/mo) Features Review 200 referrals/month Tracking b",
+        "ted Live chat support 24/7 for all plans Growth $29.99 / month or $299.90/year and save 17% + 2% successful re",
+        "rt 24/7 for all plans Growth $29.99 / month or $299.90/year and save 17% + 2% successful referral sales. Cre",
+        "Growth $29.99 / month or $299.90/year and save 17% + 2% successful referral sales. Creator Discover",
+        "$29.99 / month or $299.90/year and save 17% + 2% successful referral sales. Creator Discovery (opt",
+        "eferral sales. Creator Discovery (optional add-on $39 or $79/mo) Features Review 300 referrals/month",
+        "sales. Creator Discovery (optional add-on $39 or $79/mo) Features Review 300 referrals/month Creator Di",
+        "ate in-app chat 14-day free trial Professional $89.99 / month or $899.90/year and save 17% + 1.5% successful",
+        "-day free trial Professional $89.99 / month or $899.90/year and save 17% + 1.5% successful referral sales. C",
+        "ssional $89.99 / month or $899.90/year and save 17% + 1.5% successful referral sales. Creator Discov",
+        "$89.99 / month or $899.90/year and save 17% + 1.5% successful referral sales. Creator Discovery (opt",
+        "eferral sales. Creator Discovery (optional add-on $39 or $79/mo) Features Review 600 referrals/month",
+        "sales. Creator Discovery (optional add-on $39 or $79/mo) Features Review 600 referrals/month Anti-leak",
+        "neration API, MCP 14-day free trial Enterprise $199.99 / month or $1,999.90/year and save 17% + 1% successful",
+        "4-day free trial Enterprise $199.99 / month or $1,999.90/year and save 17% + 1% successful referral sales. Cre",
+        "rise $199.99 / month or $1,999.90/year and save 17% + 1% successful referral sales. Creator Discover",
+        "199.99 / month or $1,999.90/year and save 17% + 1% successful referral sales. Creator Discovery (opt",
+        "ssful referral sales. Creator Discovery (optional $39 or $79/mo). For Shopify Plus, click “See all pric",
+        "eferral sales. Creator Discovery (optional $39 or $79/mo). For Shopify Plus, click “See all pricing”. Fea",
+        "disabled my VPN. They also confirmed the correct 10% commission and explained how to exclude the test"
+      ],
+      "description": "Build. Manage. Succeed with Affiliate Marketing - Referral Programs",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter var",
+            "body": "Inter var",
+            "distinct": [
+              "Inter var"
+            ]
+          },
+          "h1Px": 18,
+          "bodyPx": 16,
+          "bodyLineHeight": "20.3px",
+          "backgrounds": [
+            "#fafaf9",
+            "#ffffff",
+            "#000000",
+            "#f5f5f4"
+          ],
+          "accents": [
+            "#4ade80"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 49,
+          "images": 59,
+          "videos": 0,
+          "svgs": 84,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5117,
+          "domNodes": 1526,
+          "domContentLoadedMs": 1328,
+          "loadMs": 3333
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 3,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Free to install. Free trial available.",
+            "Protect profits with anti-leak discount links, fraud detection & block lists",
+            "Automate tracking, approvals, discounts & PayPal payouts to save hours",
+            "Custom links and discounts",
+            "14-day free trial",
+            "14-day free trial"
+          ],
+          "links": 112
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "select",
+            "label": "Change your language"
+          }
+        ],
+        "alternatives": [],
+        "submit": [],
+        "consent": [
+          "Resources Privacy policy FAQ",
+          "Privacy policy FAQ",
+          "This app needs access to the following data to work on your store. Learn why in the developer's privacy policy ."
+        ],
+        "pageHeightPx": 5117,
+        "passwordAsked": false
+      }
+    },
+    {
+      "n": 15,
+      "kind": "signup",
+      "title": "UpPromote Affiliate Marketing - Drive referral sales loops with influencer & affiliate program | Shopify App S",
+      "url": "https://apps.shopify.com/affliate-by-secomapp/?utm_source=homepage&utm_medium=top-cta&utm_campaign=website&utm_term=homepage&utm_content=top-cta",
+      "screenshot": "shots/uppromote/step-15.webp",
+      "textFile": "data/captures/uppromote/page-15.txt",
+      "elapsedMs": 17097,
+      "clicks": 2,
+      "via": "click: \"START FOR FREE ON SHOPIFY\"",
+      "headings": [
+        "h1: UpPromote Affiliate Marketing",
+        "h2: Featured images gallery",
+        "h2: Affiliate & influencer marketing solution built for scale, trusted by top brands & experts",
+        "h2: Pricing",
+        "h3: Free to install",
+        "h3: $29.99 / month",
+        "h3: $89.99 / month",
+        "h3: $199.99 / month",
+        "h2: Reviews (3,993)",
+        "h2: Support",
+        "h3: Resources",
+        "h3: Developer",
+        "h3: Data access",
+        "h2: Featured in",
+        "h3: Sell custom products with apps that help you stand out.",
+        "h3: Apps to help you find more customers.",
+        "h3: Establish a name for yourself with apps",
+        "h2: More apps like this",
+        "h2: Want to add an app?"
+      ],
+      "ctas": [
+        "Start for free",
+        "View demo store",
+        "Free shipping",
+        "Free products",
+        "Try Shopify free for 3 days"
+      ],
+      "prices": [
+        "ee to install Creator Discovery (optional add-on $39 or $79/mo) Features Review 200 referrals/month",
+        "nstall Creator Discovery (optional add-on $39 or $79/mo) Features Review 200 referrals/month Tracking b",
+        "ted Live chat support 24/7 for all plans Growth $29.99 / month or $299.90/year and save 17% + 2% successful re",
+        "rt 24/7 for all plans Growth $29.99 / month or $299.90/year and save 17% + 2% successful referral sales. Cre",
+        "Growth $29.99 / month or $299.90/year and save 17% + 2% successful referral sales. Creator Discover",
+        "$29.99 / month or $299.90/year and save 17% + 2% successful referral sales. Creator Discovery (opt",
+        "eferral sales. Creator Discovery (optional add-on $39 or $79/mo) Features Review 300 referrals/month",
+        "sales. Creator Discovery (optional add-on $39 or $79/mo) Features Review 300 referrals/month Creator Di",
+        "ate in-app chat 14-day free trial Professional $89.99 / month or $899.90/year and save 17% + 1.5% successful",
+        "-day free trial Professional $89.99 / month or $899.90/year and save 17% + 1.5% successful referral sales. C",
+        "ssional $89.99 / month or $899.90/year and save 17% + 1.5% successful referral sales. Creator Discov",
+        "$89.99 / month or $899.90/year and save 17% + 1.5% successful referral sales. Creator Discovery (opt",
+        "eferral sales. Creator Discovery (optional add-on $39 or $79/mo) Features Review 600 referrals/month",
+        "sales. Creator Discovery (optional add-on $39 or $79/mo) Features Review 600 referrals/month Anti-leak",
+        "neration API, MCP 14-day free trial Enterprise $199.99 / month or $1,999.90/year and save 17% + 1% successful",
+        "4-day free trial Enterprise $199.99 / month or $1,999.90/year and save 17% + 1% successful referral sales. Cre",
+        "rise $199.99 / month or $1,999.90/year and save 17% + 1% successful referral sales. Creator Discover",
+        "199.99 / month or $1,999.90/year and save 17% + 1% successful referral sales. Creator Discovery (opt",
+        "ssful referral sales. Creator Discovery (optional $39 or $79/mo). For Shopify Plus, click “See all pric",
+        "eferral sales. Creator Discovery (optional $39 or $79/mo). For Shopify Plus, click “See all pricing”. Fea",
+        "disabled my VPN. They also confirmed the correct 10% commission and explained how to exclude the test"
+      ],
+      "description": "Build. Manage. Succeed with Affiliate Marketing - Referral Programs",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter var",
+            "body": "Inter var",
+            "distinct": [
+              "Inter var"
+            ]
+          },
+          "h1Px": 18,
+          "bodyPx": 16,
+          "bodyLineHeight": "20.3px",
+          "backgrounds": [
+            "#fafaf9",
+            "#ffffff",
+            "#000000",
+            "#f5f5f4"
+          ],
+          "accents": [
+            "#4ade80"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 49,
+          "images": 59,
+          "videos": 0,
+          "svgs": 84,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5117,
+          "domNodes": 1526,
+          "domContentLoadedMs": 944,
+          "loadMs": 2280
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 3,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Free to install. Free trial available.",
+            "Protect profits with anti-leak discount links, fraud detection & block lists",
+            "Automate tracking, approvals, discounts & PayPal payouts to save hours",
+            "Custom links and discounts",
+            "14-day free trial",
+            "14-day free trial"
+          ],
+          "links": 112
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "select",
+            "label": "Change your language"
+          }
+        ],
+        "alternatives": [],
+        "submit": [],
+        "consent": [
+          "Resources Privacy policy FAQ",
+          "Privacy policy FAQ",
+          "This app needs access to the following data to work on your store. Learn why in the developer's privacy policy ."
+        ],
+        "pageHeightPx": 5117,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Program Launch",
+      "href": "https://uppromote.com/use-cases/program-launch/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Partner Recruitment",
+      "href": "https://uppromote.com/use-cases/partner-recruitment/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Tracking & Analytics",
+      "href": "https://uppromote.com/use-cases/tracking-and-analytics/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Partner Motivation",
+      "href": "https://uppromote.com/use-cases/partner-motivation/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Partner Payments",
+      "href": "https://uppromote.com/use-cases/partner-payments/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Automation",
+      "href": "https://uppromote.com/use-cases/automation/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Affiliate Marketing",
+      "href": "https://uppromote.com/solution/affiliate-marketing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Influencer Marketing",
+      "href": "https://uppromote.com/solution/influencer-marketing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Referral Marketing",
+      "href": "https://uppromote.com/solution/referral-marketing/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Fraud Protection",
+      "href": "https://uppromote.com/features/fraud-protection/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Customer Referral",
+      "href": "https://uppromote.com/features/customer-referral/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Anti-leak Discount",
+      "href": "https://uppromote.com/features/anti-leak-discount/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Customization",
+      "href": "https://uppromote.com/features/customization/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Marketplace",
+      "href": "https://uppromote.com/features/marketplace/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Creator Discovery",
+      "href": "https://uppromote.com/features/creator-discovery/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Shopify Plus",
+      "href": "https://uppromote.com/enterprise/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://uppromote.com/pricing/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Switch to UpPromote",
+      "href": "https://uppromote.com/switch-to-uppromote/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Customer Success",
+      "href": "https://uppromote.com/customers/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Platform Overview",
+      "href": "https://uppromote.com/why-uppromote/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Docs",
+      "href": "https://docs.uppromote.com/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Blogs",
+      "href": "https://uppromote.com/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Find Perfect Partners ✪",
+      "href": "https://uppromote.com/tools/find-perfect-partners/?utm_source=header&utm_medium=resource&utm_campaign=find-perfect-partners-tool",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Proven BFCM Creator Recipe 🌱",
+      "href": "https://uppromote.com/resources/proven-bfcm-creator-recipe/?utm_source=header&utm_medium=resource&utm_campaign=proven-bfcm-creator-recipe",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Commission Benchmark Tool ✪",
+      "href": "https://uppromote.com/tools/commission-benchmark/?utm_source=header&utm_medium=resource&utm_campaign=commission-benchmark-tool",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Boost AI Presence ✪",
+      "href": "https://uppromote.com/resources/boost-ai-presence-with-affiliate-marketing/?utm_source=header&utm_medium=resource&utm_campaign=ai-presence",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Proven Partnership Ad Strategies ✪",
+      "href": "https://uppromote.com/resources/partnership-ads-strategies/?utm_source=header&utm_medium=resource&utm_campaign=partnership-ads-strategies",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Affiliate Recruitment",
+      "href": "https://uppromote.com/blog/how-to-find-affiliates/?utm_source=navigation&utm_campaign=website",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Affiliate Management",
+      "href": "https://uppromote.com/blog/what-is-affiliate-management/?utm_source=navigation&utm_campaign=website",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Free Influencer Search Tool",
+      "href": "https://influencers.uppromote.com/?utm_source=website&utm_medium=nav-bar&utm_campaign=credi-nav",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Integrations",
+      "href": "https://uppromote.com/integrations/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "API Doc",
+      "href": "https://aff-api.uppromote.com/docs/index.html",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Changelog",
+      "href": "https://docs.uppromote.com/uppromote-changelog",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "24/7 Support",
+      "href": "https://uppromote.com/contact/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "vs. Goaffpro",
+      "href": "https://uppromote.com/alternatives/goaffpro/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "vs. Refersion",
+      "href": "https://uppromote.com/alternatives/refersion/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "vs. Social Snowball",
+      "href": "https://uppromote.com/alternatives/social-snowball/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "vs. Impact.com",
+      "href": "https://uppromote.com/alternatives/impact/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Getting Started",
+      "href": "https://uppromote.com/tour/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Program Directory",
+      "href": "https://uppromote.com/affiliate-program-directory/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Partners",
+      "href": "https://uppromote.com/partners/",
+      "area": "footer",
+      "kind": "platform"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "scripts.clarity.ms",
+      "cdp.customer.io",
+      "snap.licdn.com",
+      "www.clarity.ms",
+      "www.googletagmanager.com",
+      "cdn-cookieyes.com",
+      "connect.facebook.net",
+      "uppromote.com",
+      "a.omappapi.com",
+      "static.uppromote.com",
+      "cdnjs.cloudflare.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://uppromote.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "UpPromote sells a Shopify-native affiliate and influencer program manager, pitched as measurable, repeatable growth rather than a one-off promotion. Everything routes back to Shopify: the home page, the pricing page and the install path.",
+        "keyPoints": [
+          "Home headline: 'Power trusted partnerships Fuel measurable growth'.",
+          "Describes itself as a data-backed Shopify affiliate marketing solution.",
+          "Leans on Shopify credentials: 'Built for Shopify', 4.9/5 (3300+ reviews) and 3,500+ Shopify Plus brands.",
+          "Two entry points on every page: start free on Shopify, or book a demo."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One app with use-case pages for tracking, payouts, automation and program launch, plus affiliate, influencer, referral and customer-referral modes and an optional creator search add-on.",
+        "keyPoints": [
+          "Navigation lists 13 product pages, including Fraud Protection, Anti-leak Discount, Marketplace and Creator Discovery.",
+          "Tracking works by link, coupon, connected product or connected customer.",
+          "Payouts go out through PayPal, Wise or store credit.",
+          "A free Commission Benchmark tool asks for a Shopify store URL and returns industry commission settings."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Tracking & Analytics",
+              "Credits sales to the right partner by link, coupon, product or customer; live dashboard filtered by program, affiliate or timeframe"
+            ],
+            [
+              "Partner Payments",
+              "Automatic commission math and payouts via PayPal, Wise or store credit"
+            ],
+            [
+              "Creator Discovery (add-on)",
+              "Search for creators on Instagram, TikTok and YouTube with 20+ filters"
+            ],
+            [
+              "Anti-leak Discount",
+              "Blocks coupon leaks and discount abuse"
+            ],
+            [
+              "Marketplace",
+              "Listing where creators can find programs; included from the Growth plan"
+            ]
+          ]
+        },
+        "gaps": [
+          "Referral Marketing, Fraud Protection, Customization and Creator Discovery product pages were in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A free plan, then three paid plans where the monthly fee rises as the percentage taken on affiliate sales falls. Every paid plan has a 14-day free trial and an optional creator-search add-on.",
+        "keyPoints": [
+          "Performance fee is charged only on sales from approved referrals tracked in the app.",
+          "Yearly billing saves 17%.",
+          "Shopify Plus merchants are routed to a success manager for custom pricing, and migration from another platform is free.",
+          "Creator Discovery adds $39 or $79 a month to any plan."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Monthly fee",
+            "Performance fee",
+            "Notable inclusions"
+          ],
+          "rows": [
+            [
+              "Free",
+              "$0",
+              "None",
+              "1 affiliate program, 200 referral review per month"
+            ],
+            [
+              "Growth",
+              "$29.99",
+              "2% of successful referral sales",
+              "Unlimited programs, marketplace listing, store credit payment"
+            ],
+            [
+              "Professional",
+              "$89.99",
+              "1.5% of successful referral sales",
+              "Unlimited coupons per affiliate, anti-leak discount, auto-pay with PayPal, multi-level marketing"
+            ],
+            [
+              "Enterprise",
+              "$199.99",
+              "1% of successful referral sales",
+              "Unlimited staff accounts, multi-store sync, custom development"
+            ]
+          ]
+        },
+        "gaps": [
+          "Shopify Plus pricing is by call only.",
+          "No total-cost example at a stated sales volume."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "UpPromote packages its own offer as a ladder where growing stores trade a higher flat fee for a lower take rate, with Professional badged MOST POPULAR. For merchants it supplies commission, coupon and bonus controls for the affiliate channel, not storefront tools.",
+        "keyPoints": [
+          "Four plan cards with a monthly/yearly toggle and a 'save 17%' prompt.",
+          "MOST POPULAR sits on Professional; NEW badges mark anti-leak discount and auto-pay with PayPal.",
+          "Upsell path: the entry plan caps at 1 program and 200 referral review per month; Growth removes the program cap.",
+          "Merchant tools: tiered commission rates by order value, special product commissions, auto tier commission, gifts and bonuses, customer referral.",
+          "Not shown: catalogue, collections or on-site search; the product sells a channel, not a storefront."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A Shopify app with a public docs site, a public REST API reference and a published changelog, all readable logged out.",
+        "keyPoints": [
+          "Docs site offers an llms.txt index and Markdown versions of pages by appending .md.",
+          "Public API covers programs, affiliates, coupons and payments, including create-affiliate and approve/deny endpoints.",
+          "Enterprise page states 120/60s API requests and 99.9% platform uptime.",
+          "Shopify listing shows 16 languages and 3,993 reviews."
+        ],
+        "gaps": [
+          "Authentication scheme and webhook support were not read."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A warm off-white page with a coral and blue palette, pill buttons and a single typeface. Measurements are from page markup; no screenshots were viewed.",
+        "keyPoints": [
+          "One family, DM Sans, on the home and pricing pages.",
+          "Home h1 is 58px on 16px body text.",
+          "Buttons are pill-shaped (radius 100px, height 40) on both pages.",
+          "Home background #f6f5f4 with coral #ff4e41 and accent #1863dc; the pricing page uses the same #f6f5f4 and #ff4e41.",
+          "Merchant design control: a premium registration form, custom affiliate link and customization product page; the extent of branding control was not read."
+        ],
+        "gaps": [
+          "No screenshots viewed, so layout, imagery and mobile behaviour are not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Presented through customer outcomes and counts rather than a company story; no about page was reached.",
+        "keyPoints": [
+          "Customer page leads with named brands and outcomes: $1.4M affiliate revenue, 8,000+ monthly referrals, 80% revenue contribution.",
+          "A Shopify-adjacent proof set: $2.05B+ partner GMV tracked and 19M+ referral orders.",
+          "The blog is a stream of customer stories dated December 2026."
+        ],
+        "gaps": [
+          "No about, team or funding page was in the surveyed navigation."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Start for free on Shopify' on the home page leads to the Shopify App Store listing for UpPromote, not an UpPromote account form. The listing shows Install, a View demo store link, 3,993 reviews and the free-to-install note. Install itself sits behind a Shopify login and was not clicked.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and use-case pages name the job: recruit, motivate, track and pay affiliates on Shopify.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Docs, API reference and a demo store link are public; the app itself is behind Shopify install.",
+      "step": 4
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Four plans with monthly fee, performance percentage and add-on price published; Shopify Plus is by call.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "13 named product pages grouped by job, each with a start-free next step.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public API reference, docs with llms.txt, changelog and stated API rate figure.",
+      "step": 9
+    },
+    "time_to_value": {
+      "score": 3,
+      "evidence": "Free install then program setup; the path after install was not seen.",
+      "step": 14
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "Install via Shopify listing is short, but form fields after install were not seen.",
+      "step": 14
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Named customers with outcome figures and a review count that reconciles only partly across pages.",
+      "step": 13
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Home headline plus subhead says what it is: a Shopify affiliate marketing solution.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Named customers with figures, but the 3300+ review count differs from the 3,993 on the Shopify listing.",
+      "step": 14
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Start free on Shopify paired with a demo booking, repeated on each page.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Consistent Shopify-first story; review counts differ between site and listing.",
+      "step": 14
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Four tiers, MOST POPULAR badge, yearly toggle and a trial on every paid plan.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Flat fee up and take rate down by tier gives growing stores a reason to move up.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Commission tiers, coupons, bonuses and gifts for affiliates; no catalogue tools.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": 3,
+      "evidence": "Single typeface, consistent pill buttons and palette measured on home and pricing.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": 4,
+      "evidence": "Home and pricing share font, background and button geometry.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "UpPromote trades a rising flat fee for a falling take rate, so a merchant's affiliate sales decide which plan is cheapest.",
+    "pros": [
+      "Pricing page publishes fee, percentage and add-on cost for each plan.",
+      "Public API, docs and changelog back the platform claim.",
+      "Customer stories carry specific outcome numbers."
+    ],
+    "cons": [
+      "Review count is 3300+ on the site and 3,993 on the Shopify listing.",
+      "Shopify Plus pricing needs a call.",
+      "No cost example at a given sales level."
+    ],
+    "howItSells": "Sells Shopify nativeness and proof: a 4.9 rating, 3,500+ Plus brands, named customer revenue, and a free entry that moves up through a trial.",
+    "copy": [
+      "Show the break-even sales level between plans on the pricing page.",
+      "Pair a free install with a named-outcome customer story."
+    ],
+    "avoid": [
+      "Quoting a review count on the site that differs from the app store listing."
+    ],
+    "tactics": [
+      "social_proof",
+      "anchoring",
+      "risk_reversal"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What the install flow asks for after Shopify login.",
+      "Mobile quality and error states.",
+      "How much branding control merchants get over the affiliate portal."
+    ],
+    "hypothesis": {
+      "statement": "Showing the monthly sales level at which Professional becomes cheaper than Growth will move qualified stores to Professional sooner.",
+      "metric": "Share of new paid installs choosing Professional",
+      "guardrail": "14-day trial conversion and refund requests",
+      "decisionRule": "Ship if the Professional share rises over four weeks without lowering trial-to-paid conversion."
+    }
+  },
+  "claims": [
+    {
+      "text": "4.9/5 (3300+ reviews)",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 14
+    },
+    {
+      "text": "Trusted By 3,500+ Shopify Plus Brands",
+      "verdict": "unsupported",
+      "step": 5,
+      "evidenceStep": null
+    },
+    {
+      "text": "14-day free trial on all paid plans.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Migrate to UpPromote now for free, zero downtime.",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

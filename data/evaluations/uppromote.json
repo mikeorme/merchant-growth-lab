@@ -1,0 +1,340 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "UpPromote sells a Shopify-native affiliate and influencer program manager, pitched as measurable, repeatable growth rather than a one-off promotion. Everything routes back to Shopify: the home page, the pricing page and the install path.",
+        "keyPoints": [
+          "Home headline: 'Power trusted partnerships Fuel measurable growth'.",
+          "Describes itself as a data-backed Shopify affiliate marketing solution.",
+          "Leans on Shopify credentials: 'Built for Shopify', 4.9/5 (3300+ reviews) and 3,500+ Shopify Plus brands.",
+          "Two entry points on every page: start free on Shopify, or book a demo."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One app with use-case pages for tracking, payouts, automation and program launch, plus affiliate, influencer, referral and customer-referral modes and an optional creator search add-on.",
+        "keyPoints": [
+          "Navigation lists 13 product pages, including Fraud Protection, Anti-leak Discount, Marketplace and Creator Discovery.",
+          "Tracking works by link, coupon, connected product or connected customer.",
+          "Payouts go out through PayPal, Wise or store credit.",
+          "A free Commission Benchmark tool asks for a Shopify store URL and returns industry commission settings."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Tracking & Analytics",
+              "Credits sales to the right partner by link, coupon, product or customer; live dashboard filtered by program, affiliate or timeframe"
+            ],
+            [
+              "Partner Payments",
+              "Automatic commission math and payouts via PayPal, Wise or store credit"
+            ],
+            [
+              "Creator Discovery (add-on)",
+              "Search for creators on Instagram, TikTok and YouTube with 20+ filters"
+            ],
+            [
+              "Anti-leak Discount",
+              "Blocks coupon leaks and discount abuse"
+            ],
+            [
+              "Marketplace",
+              "Listing where creators can find programs; included from the Growth plan"
+            ]
+          ]
+        },
+        "gaps": [
+          "Referral Marketing, Fraud Protection, Customization and Creator Discovery product pages were in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "A free plan, then three paid plans where the monthly fee rises as the percentage taken on affiliate sales falls. Every paid plan has a 14-day free trial and an optional creator-search add-on.",
+        "keyPoints": [
+          "Performance fee is charged only on sales from approved referrals tracked in the app.",
+          "Yearly billing saves 17%.",
+          "Shopify Plus merchants are routed to a success manager for custom pricing, and migration from another platform is free.",
+          "Creator Discovery adds $39 or $79 a month to any plan."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Monthly fee",
+            "Performance fee",
+            "Notable inclusions"
+          ],
+          "rows": [
+            [
+              "Free",
+              "$0",
+              "None",
+              "1 affiliate program, 200 referral review per month"
+            ],
+            [
+              "Growth",
+              "$29.99",
+              "2% of successful referral sales",
+              "Unlimited programs, marketplace listing, store credit payment"
+            ],
+            [
+              "Professional",
+              "$89.99",
+              "1.5% of successful referral sales",
+              "Unlimited coupons per affiliate, anti-leak discount, auto-pay with PayPal, multi-level marketing"
+            ],
+            [
+              "Enterprise",
+              "$199.99",
+              "1% of successful referral sales",
+              "Unlimited staff accounts, multi-store sync, custom development"
+            ]
+          ]
+        },
+        "gaps": [
+          "Shopify Plus pricing is by call only.",
+          "No total-cost example at a stated sales volume."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "UpPromote packages its own offer as a ladder where growing stores trade a higher flat fee for a lower take rate, with Professional badged MOST POPULAR. For merchants it supplies commission, coupon and bonus controls for the affiliate channel, not storefront tools.",
+        "keyPoints": [
+          "Four plan cards with a monthly/yearly toggle and a 'save 17%' prompt.",
+          "MOST POPULAR sits on Professional; NEW badges mark anti-leak discount and auto-pay with PayPal.",
+          "Upsell path: the entry plan caps at 1 program and 200 referral review per month; Growth removes the program cap.",
+          "Merchant tools: tiered commission rates by order value, special product commissions, auto tier commission, gifts and bonuses, customer referral.",
+          "Not shown: catalogue, collections or on-site search; the product sells a channel, not a storefront."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A Shopify app with a public docs site, a public REST API reference and a published changelog, all readable logged out.",
+        "keyPoints": [
+          "Docs site offers an llms.txt index and Markdown versions of pages by appending .md.",
+          "Public API covers programs, affiliates, coupons and payments, including create-affiliate and approve/deny endpoints.",
+          "Enterprise page states 120/60s API requests and 99.9% platform uptime.",
+          "Shopify listing shows 16 languages and 3,993 reviews."
+        ],
+        "gaps": [
+          "Authentication scheme and webhook support were not read."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A warm off-white page with a coral and blue palette, pill buttons and a single typeface. Measurements are from page markup; no screenshots were viewed.",
+        "keyPoints": [
+          "One family, DM Sans, on the home and pricing pages.",
+          "Home h1 is 58px on 16px body text.",
+          "Buttons are pill-shaped (radius 100px, height 40) on both pages.",
+          "Home background #f6f5f4 with coral #ff4e41 and accent #1863dc; the pricing page uses the same #f6f5f4 and #ff4e41.",
+          "Merchant design control: a premium registration form, custom affiliate link and customization product page; the extent of branding control was not read."
+        ],
+        "gaps": [
+          "No screenshots viewed, so layout, imagery and mobile behaviour are not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company",
+        "summary": "Presented through customer outcomes and counts rather than a company story; no about page was reached.",
+        "keyPoints": [
+          "Customer page leads with named brands and outcomes: $1.4M affiliate revenue, 8,000+ monthly referrals, 80% revenue contribution.",
+          "A Shopify-adjacent proof set: $2.05B+ partner GMV tracked and 19M+ referral orders.",
+          "The blog is a stream of customer stories dated December 2026."
+        ],
+        "gaps": [
+          "No about, team or funding page was in the surveyed navigation."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Start for free on Shopify' on the home page leads to the Shopify App Store listing for UpPromote, not an UpPromote account form. The listing shows Install, a View demo store link, 3,993 reviews and the free-to-install note. Install itself sits behind a Shopify login and was not clicked.",
+  "signupEnd": "The button was 'START FOR FREE'. It led to the Shopify App Store listing, a landing page with an Install button. Nothing was asked for in the pages seen; consent, alternatives to Shopify login, and what happens after install were not reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and use-case pages name the job: recruit, motivate, track and pay affiliates on Shopify.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Docs, API reference and a demo store link are public; the app itself is behind Shopify install.",
+      "step": 4
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Four plans with monthly fee, performance percentage and add-on price published; Shopify Plus is by call.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "13 named product pages grouped by job, each with a start-free next step.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public API reference, docs with llms.txt, changelog and stated API rate figure.",
+      "step": 9
+    },
+    "time_to_value": {
+      "score": 3,
+      "evidence": "Free install then program setup; the path after install was not seen.",
+      "step": 14
+    },
+    "friction": {
+      "score": 3,
+      "evidence": "Install via Shopify listing is short, but form fields after install were not seen.",
+      "step": 14
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Named customers with outcome figures and a review count that reconciles only partly across pages.",
+      "step": 13
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "Home headline plus subhead says what it is: a Shopify affiliate marketing solution.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Named customers with figures, but the 3300+ review count differs from the 3,993 on the Shopify listing.",
+      "step": 14
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Start free on Shopify paired with a demo booking, repeated on each page.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Consistent Shopify-first story; review counts differ between site and listing.",
+      "step": 14
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Four tiers, MOST POPULAR badge, yearly toggle and a trial on every paid plan.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Flat fee up and take rate down by tier gives growing stores a reason to move up.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Commission tiers, coupons, bonuses and gifts for affiliates; no catalogue tools.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": 3,
+      "evidence": "Single typeface, consistent pill buttons and palette measured on home and pricing.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": 4,
+      "evidence": "Home and pricing share font, background and button geometry.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed from the surveyed page text.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "UpPromote trades a rising flat fee for a falling take rate, so a merchant's affiliate sales decide which plan is cheapest.",
+    "pros": [
+      "Pricing page publishes fee, percentage and add-on cost for each plan.",
+      "Public API, docs and changelog back the platform claim.",
+      "Customer stories carry specific outcome numbers."
+    ],
+    "cons": [
+      "Review count is 3300+ on the site and 3,993 on the Shopify listing.",
+      "Shopify Plus pricing needs a call.",
+      "No cost example at a given sales level."
+    ],
+    "howItSells": "Sells Shopify nativeness and proof: a 4.9 rating, 3,500+ Plus brands, named customer revenue, and a free entry that moves up through a trial.",
+    "copy": [
+      "Show the break-even sales level between plans on the pricing page.",
+      "Pair a free install with a named-outcome customer story."
+    ],
+    "avoid": [
+      "Quoting a review count on the site that differs from the app store listing."
+    ],
+    "tactics": [
+      "social_proof",
+      "anchoring",
+      "risk_reversal"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What the install flow asks for after Shopify login.",
+      "Mobile quality and error states.",
+      "How much branding control merchants get over the affiliate portal."
+    ],
+    "hypothesis": {
+      "statement": "Showing the monthly sales level at which Professional becomes cheaper than Growth will move qualified stores to Professional sooner.",
+      "metric": "Share of new paid installs choosing Professional",
+      "guardrail": "14-day trial conversion and refund requests",
+      "decisionRule": "Ship if the Professional share rises over four weeks without lowering trial-to-paid conversion."
+    }
+  },
+  "claims": [
+    {
+      "text": "4.9/5 (3300+ reviews)",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 14
+    },
+    {
+      "text": "Trusted By 3,500+ Shopify Plus Brands",
+      "verdict": "unsupported",
+      "step": 5,
+      "evidenceStep": null
+    },
+    {
+      "text": "14-day free trial on all paid plans.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Migrate to UpPromote now for free, zero downtime.",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    }
+  ]
+}
