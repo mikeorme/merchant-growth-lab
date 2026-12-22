@@ -1,0 +1,421 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Semrush has moved its pitch from an SEO toolkit to 'brand visibility' across search results and AI answers. The same frame runs from the home page through Enterprise and About.",
+        "keyPoints": [
+          "Home headline: 'Be found and chosen everywhere search happens'; the sub-line says the platform grows and measures brand visibility 'from search results to AI answers'.",
+          "Three audiences are served by separate pages: self-serve marketers (pricing), enterprises (a dedicated enterprise site) and data buyers (Data Products).",
+          "The About page frames the company's history as an evolution from a single SEO tool to a unified platform, and states the mission as 'To be the marketer's unfair advantage.'",
+          "Enterprise promotes Adobe Brand Visibility, a joint offer that combines Semrush search intelligence with Adobe's agentic optimization."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A feature-led catalogue of research and AI-visibility tools, a separate catalogue of 34 data products for enterprise buyers, and an App Center of paid third-party apps.",
+        "keyPoints": [
+          "The features index runs from keyword research and competitor analysis to AI visibility, brand sentiment and backlink analysis.",
+          "AI visibility is tracked across ChatGPT, Perplexity, Gemini, Claude and AI Overviews.",
+          "Data Products can be filtered by use case, industry, role, delivery method and data type; delivery includes REST API, batch API, CSV, JSON and MCP.",
+          "The App Center sells add-on apps, each with its own free trial and monthly price."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Keyword research",
+              "Finds keywords customers search for, with difficulty and traffic potential"
+            ],
+            [
+              "Competitor analysis",
+              "Shows how competitors get traffic, rank, get cited by AI and run ads"
+            ],
+            [
+              "AI visibility",
+              "Tracks how often a brand appears in AI answers"
+            ],
+            [
+              "Local search visibility",
+              "Local rankings, listings, reviews and Google Business Profile performance"
+            ],
+            [
+              "AI brand sentiment",
+              "How LLMs describe a brand, products and competitors"
+            ],
+            [
+              "Data Products",
+              "34 data feeds for enterprise decisions, with free samples on some"
+            ],
+            [
+              "App Center",
+              "Third-party apps, each with a free trial and a monthly price"
+            ]
+          ]
+        },
+        "gaps": [
+          "Individual feature pages and the logged-in product were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Subscription pricing with a monthly and annual toggle, a crossed-out monthly list price beside each annual rate, a free plan with no credit card, and a custom enterprise lane.",
+        "keyPoints": [
+          "Four paid plans are priced on websites monitored, keywords tracked daily and AI prompts tracked daily.",
+          "The toggle reads 'save up to 17%'; each card shows the annual rate with the monthly price 'instead of' it.",
+          "The free plan allows 1 demo project and 10 reports per day.",
+          "Add-ons are priced separately; Enterprise is 'Custom pricing available' behind a sales conversation.",
+          "Advanced swaps the main button to 'Subscribe' and offers a custom plan, not a free trial."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Annual rate per month",
+            "Monthly price",
+            "Websites / keywords"
+          ],
+          "rows": [
+            [
+              "SEO",
+              "$117.33",
+              "$139",
+              "5 / 500"
+            ],
+            [
+              "Starter (SEO + AI Search)",
+              "$165.17",
+              "$199",
+              "5 / 500"
+            ],
+            [
+              "Pro+ (SEO + AI Search)",
+              "$248.17",
+              "$299",
+              "15 / 1,500"
+            ],
+            [
+              "Advanced (SEO + AI Search)",
+              "$455.67",
+              "$549",
+              "40 / 5,000"
+            ],
+            [
+              "Free",
+              "$0",
+              "$0",
+              "1 demo project"
+            ],
+            [
+              "Additional users",
+              "Starting at $45/mo",
+              "",
+              ""
+            ],
+            [
+              "Base Report",
+              "$10/mo",
+              "",
+              ""
+            ],
+            [
+              "Pro Report",
+              "$20/mo",
+              "",
+              ""
+            ],
+            [
+              "Lead Generation",
+              "$90/mo",
+              "",
+              ""
+            ]
+          ]
+        },
+        "gaps": [
+          "The trial length is not stated on the pricing page; the features page says 'Try free for 7 days'.",
+          "Enterprise and data product prices are not published."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Semrush merchandises its own offer as a ladder: free plan, four paid tiers on usage limits, add-ons, a marketplace of paid apps and a custom enterprise tier. It does not sell merchandising tools to store merchants.",
+        "keyPoints": [
+          "The entry offer is the free plan, 'No credit card required'.",
+          "Anchor: every paid card shows the crossed-out monthly price next to the annual rate.",
+          "Upsell levers are usage limits (websites, keywords, prompts) and gated features such as share of voice and API data integration, which only Advanced includes.",
+          "Add-ons and the App Center extend the basket: apps range in the surveyed list from $49/mo to $349/mo.",
+          "Not shown: catalogue, collections, product search or promotion tooling for merchants. The product is for marketers, though the App Center has an Ecommerce category."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A public developer site for API v4 with an MCP server, a paid unit-based API and a third-party app marketplace.",
+        "keyPoints": [
+          "API v4 sections: SEO API, Projects API (Position Tracking, Site Audit) and Traffic & Market API.",
+          "The developer landing page highlights an AI tool setup for Semrush MCP and a guide to migrate to Version 4.",
+          "API access is tied to subscription and an 'API unit balance'.",
+          "The home page promotes connecting Semrush MCP so users can ask AI tools questions backed by Semrush data.",
+          "The About timeline dates the App Center launch to the year Semrush listed on NYSE; it lists apps in categories such as SEO, Social Media, Ecommerce and AI Apps."
+        ],
+        "gaps": [
+          "Rate limits, SDKs and SLAs were not read."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "Large, high-contrast type on a dark green-black and white palette with a lilac accent. The home page and pricing page differ in typeface fallback and button shape.",
+        "keyPoints": [
+          "Measured palette on the home page: #ffffff, #181e15, #000000 and #dceeeb, with accent colours #181e15 and #c190ff.",
+          "The home page h1 is 84px with 16px body text; the pricing page h1 is 36px with 14px body text.",
+          "Home buttons have 0px corners; pricing buttons have 100px corners.",
+          "Home uses Lazzer for text and headings; pricing uses Lazzer with Inter.",
+          "Navigation is sticky on both home and pricing."
+        ],
+        "gaps": [
+          "No screenshots were viewed, so layout and imagery were not assessed.",
+          "Merchant design control (themes, brand kits) does not apply to this product."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "A founder-to-public-company timeline, large data totals and named customer results. The data totals do not match between the home page and the API page.",
+        "keyPoints": [
+          "About traces the company from a single tool built for private use to a NYSE listing.",
+          "About milestone: 100,000 paying customers and 1,000,000 free registered active users.",
+          "Home lists 29B keywords; the API page lists a lower keyword total.",
+          "Customer stories lead with outcomes: BetterVet reports a 2,000% increase in organic traffic; Pastreez reports 55% of sales from non-brand organic traffic.",
+          "Enterprise results include a 400% boost to search project ROI and a 260% growth in share of voice."
+        ],
+        "gaps": [
+          "No leadership, investor or financial information in the surveyed pages."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The survey did not include a signup page, so the account flow was not seen. The pricing page's main buttons read 'Try for free' with 'or subscribe' beneath, and the free plan says 'No credit card required'. What those buttons lead to and what they ask for were not reached.",
+  "signupEnd": "The pricing buttons were 'Try for free' and 'or subscribe', and the free plan says 'No credit card required'. The destination page, form fields, alternatives and consent line were not reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job (get found and chosen in search and AI answers); Enterprise, Data Products and pricing each map to a segment.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "The features index describes each tool in a line; the product itself sits behind the free trial and was not seen.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "All four paid plans, the free plan and four add-ons have published prices; Enterprise and data products do not.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Features index, 34 data products and an App Center of paid apps.",
+      "step": 3
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public API v4 documentation with sections, an MCP server and an app marketplace; SDKs and limits not read.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "The product was not entered, so time to first insight was not observed.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "No signup page was captured.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named customers with specific results, but the data totals conflict between pages and results are unsourced.",
+      "step": 6
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "No error or empty states reached.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not tested.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "'Brand visibility' is broader and less concrete than the SEO job buyers search for; the sub-line helps.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "29B keywords on home against a lower keyword total on the API page, and result percentages (2,000%, 400%) are not sourced.",
+      "step": 4
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "The crossed-out monthly price is a real list price, but the 'save up to 17%' toggle overstates the saving on the SEO card ($117.33 against $139).",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "'Try for free' leads and 'or subscribe' follows on three cards; Advanced flips to 'Subscribe' with a custom plan. Trial length is stated on the features page but not pricing.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 4,
+      "evidence": "The SEO-to-brand-visibility story runs consistently through home, Enterprise and About.",
+      "step": 7
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Plan names are mixed (SEO, Starter, Pro+, Advanced) with 'SEO + AI Search' repeated, and the SEO and Starter cards share 5 websites and 500 keywords.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free plan, four tiers, add-ons, apps and enterprise form a clear ladder with feature gating (share of voice only on Advanced).",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Semrush sells marketing intelligence, not store merchandising tools.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshots were viewed; measured signals alone do not support a score.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": 3,
+      "evidence": "Home buttons have 0px corners and pricing buttons 100px; pricing adds Inter beside Lazzer.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not applicable to this product.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A free-to-enterprise ladder priced on usage limits, with a clear anchor on every card. The brand-visibility repositioning is less clear than the SEO job it replaces, and the site's own data totals do not agree.",
+    "pros": [
+      "Every paid plan, the free plan and four add-ons have published prices.",
+      "The free plan needs no credit card.",
+      "Feature gating gives a reason to move up (share of voice only on Advanced).",
+      "The company story is consistent across home, enterprise and About."
+    ],
+    "cons": [
+      "Home says 29B keywords; the API page gives a lower total.",
+      "The trial length is on the features page ('Try free for 7 days') but not on the pricing page.",
+      "The SEO and Starter cards share the same website and keyword limits, so the step between them is about AI features.",
+      "Result percentages are unsourced."
+    ],
+    "howItSells": "Sells on scale and data: very large totals, named customer outcomes, and a free entry that leads to a tiered ladder, with a sales route for large buyers.",
+    "copy": [
+      "Show the crossed-out monthly price beside the annual rate.",
+      "Gate a headline feature to the top tier.",
+      "Offer a free plan with 'No credit card required'."
+    ],
+    "avoid": [
+      "Two different totals for the same data set on different pages.",
+      "'Save up to' toggles where the lowest card saves less than the headline."
+    ],
+    "tactics": [
+      "anchoring",
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What happens after 'Try for free' and what it asks for.",
+      "Trial length on the pricing page.",
+      "Enterprise and data product prices.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Stating the trial length on each pricing card will raise trial starts from the pricing page.",
+      "metric": "Trial-start rate from pricing page visitors",
+      "guardrail": "Trial-to-paid conversion and support contacts about billing",
+      "decisionRule": "Roll out if trial starts rise by a pre-agreed margin over two weeks and trial-to-paid does not fall."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A deliberate ladder with a free entry, an annual-versus-monthly anchor and feature gating. The card names and identical limits on SEO and Starter blur the first step.",
+        "pros": [
+          "Free entry with no card.",
+          "Anchor price on every card.",
+          "Share of voice gated to the top tier."
+        ],
+        "cons": [
+          "SEO and Starter share the same limits.",
+          "Trial length missing on the pricing page.",
+          "The 17% headline overstates the lowest card's saving."
+        ]
+      },
+      "design": {
+        "summary": "Bold, high-contrast type with a consistent palette. Button shape and font fallback shift between home and pricing.",
+        "pros": [
+          "Large 84px home headline.",
+          "Limited palette.",
+          "Sticky navigation."
+        ],
+        "cons": [
+          "0px versus 100px button corners.",
+          "Inter appears only on pricing."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "The leading platform to grow and measure brand visibility",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Try the platform for free. No credit card required.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "100,000 paying customers and 1,000,000 free registered active users",
+      "verdict": "plausible",
+      "step": 7,
+      "evidenceStep": 7
+    },
+    {
+      "text": "a 2,000% increase in organic traffic",
+      "verdict": "unsupported",
+      "step": 6,
+      "evidenceStep": null
+    },
+    {
+      "text": "400% boost to search project ROI",
+      "verdict": "unsupported",
+      "step": 5,
+      "evidenceStep": null
+    }
+  ]
+}
