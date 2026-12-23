@@ -1,0 +1,2269 @@
+{
+  "id": "ahrefs",
+  "name": "Ahrefs",
+  "category": "seo-local",
+  "url": "https://ahrefs.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-23",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://signin.letaido.com/sign-up?utm_source=ahrefs_website&utm_content=header-letaido-stats-banner",
+    "clicks": 3,
+    "from": "home",
+    "fields": [],
+    "alternatives": [],
+    "submit": [],
+    "consent": [
+      "Ray ID: a6e73b9b1b9eae0d Performance and Security by Cloudflare Privacy",
+      "Ray ID: a6e73b9b1b9eae0d Performance and Security by Cloudflare Privacy",
+      "Ray ID: a6e73b9b1b9eae0d Performance and Security by Cloudflare Privacy"
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Ahrefs—AI Marketing Platform Powered by Big Data",
+      "url": "https://ahrefs.com/",
+      "screenshot": "shots/ahrefs/step-1.webp",
+      "textFile": "data/captures/ahrefs/page-1.txt",
+      "elapsedMs": 9452,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Make your business discoverable—in search, AI, and beyond",
+        "h2: Your marketing intelligence platform for search and AI",
+        "h3: Brand & AI Search"
+      ],
+      "ctas": [
+        "Get Started",
+        "Sign up",
+        "Sign up for Ahrefs",
+        "Start for Free",
+        "Watch demos"
+      ],
+      "prices": [
+        "refs in the last 7 days Watch demos Marketers at 44% of the Fortune 500 use Ahrefs to stay ahead in se"
+      ],
+      "description": "We help marketers drive visibility across AI search, SEO, content, and social – with the largest AI and search databases online.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Ahrefs",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Ahrefs"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 20,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#000000",
+            "#3a57fc",
+            "#ffffff",
+            "#484848"
+          ],
+          "accents": [
+            "#ff8d00",
+            "#c9c47a"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "3px",
+          "buttonHeightPx": 32,
+          "images": 82,
+          "videos": 1,
+          "svgs": 108,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 13518,
+          "domNodes": 3029,
+          "domContentLoadedMs": 2974,
+          "loadMs": 3763
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 156
+        }
+      },
+      "mobileScreenshot": "shots/ahrefs/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Plans & Pricing - Ahrefs",
+      "url": "https://ahrefs.com/pricing",
+      "screenshot": "shots/ahrefs/step-2.webp",
+      "textFile": "data/captures/ahrefs/page-2.txt",
+      "elapsedMs": 19560,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Plans & pricing",
+        "h3: Standard",
+        "h3: Advanced",
+        "h3: Enterprise",
+        "h3: Starter",
+        "h3: Ahrefs Free",
+        "h3: Brand Radar AI",
+        "h3: Custom prompt packages",
+        "h3: Traffic Explorer",
+        "h2: Optional add-ons",
+        "h3: Content Kit",
+        "h3: Report Builder",
+        "h3: Project Boost",
+        "h2: Compare plans & features",
+        "h2: Questions? We have answers"
+      ],
+      "ctas": [
+        "Get Started",
+        "Sign up",
+        "Get started",
+        "Talk to sales",
+        "Learn more ↗",
+        "Get started from $199/mo",
+        "Get Traffic Explorer $99/mo",
+        "Ahrefs Free",
+        "contact us"
+      ],
+      "prices": [
+        "ears of web-scale data. Pay annually, save up to 17% The prices shown are exclusive of tax. Consumpti",
+        "a for lean in-house marketing teams. Why upgrade? $ 129 /mo $ 249 /mo $ 449 /mo Get started Get started Get s",
+        "in-house marketing teams. Why upgrade? $ 129 /mo $ 249 /mo $ 449 /mo Get started Get started Get started 5 n",
+        "marketing teams. Why upgrade? $ 129 /mo $ 249 /mo $ 449 /mo Get started Get started Get started 5 non-verifie",
+        "dits per user 1 user included Add 2 more users at $40/mo each 20 non-verified, unlimited verified projects",
+        "dits per user 1 user included Add 5 more users at $60/mo each 50 non-verified, unlimited verified projects",
+        "its per user 1 user included Add 10 more users at $80/mo each What's included Dashboard Site Explorer Keyw",
+        "ople search and spy on competitors. Learn more ↗ $ 29 /mo Get started Ahrefs Free Get Ahrefs data on your",
+        "n AI prompts. Demo Learn more ↗ Get started from $199/mo Custom prompt packages Need to track your own pr",
+        "nth. Basic E.g. 80 prompts daily on 1 platform $50/mo +2,500 checks/mo Overage $0.020/check billed mon",
+        "y on 1 platform $50/mo +2,500 checks/mo Overage $0.020/check billed monthly Get started Growth E.g. 100 prom",
+        "d Growth E.g. 100 prompts daily on 2 platforms $100/mo +7,000 checks/mo Overage $0.015/check billed mon",
+        "on 2 platforms $100/mo +7,000 checks/mo Overage $0.015/check billed monthly Get started Scale High volume, l",
+        "arted Scale High volume, lowest per-check rate $250/mo +25,000 checks/mo Overage $0.010/check billed mo",
+        "er-check rate $250/mo +25,000 checks/mo Overage $0.010/check billed monthly Get started Traffic Explorer Chec",
+        "orical data since March 2025 Get Traffic Explorer $99/mo Traffic & Market reports Soon Everything in Traf",
+        "-level traffic trends API access to traffic data $299/mo Optional add-ons Designed to take your plan fur",
+        "AI Content Grader AI Content Inventory Soon From $99/mo Report Builder Bring all your data together to",
+        "r work. 50 reports 500 total widgets Scheduling $99/mo Learn more ↗ Project Boost Upgrade projects wit",
+        "AI detection in Site Audit, 1,000 URLs per crawl $20/mo per project Project Boost Max Take your project",
+        "s/min AI detection in Site Audit, unlimited URLs $200/mo per project Compare plans & features Key feature",
+        "mpare plans & features Key features & limits Lite $129 /mo Standard $249 /mo Advanced $449 /mo Enterprise Ta",
+        "ures Key features & limits Lite $129 /mo Standard $249 /mo Advanced $449 /mo Enterprise Talk to sales Users",
+        "& limits Lite $129 /mo Standard $249 /mo Advanced $449 /mo Enterprise Talk to sales Users and usage Included",
+        "to 5 Up to 10 Unlimited Cost for additional users $40/mo per user $60/mo per user $80/mo per user Credits"
+      ],
+      "description": "Ahrefs offers subscription packages for any budget. Pick pricing plan which fits for your needs best. Don't forget to save 20% on annual billing.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Ahrefs",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Ahrefs"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 16,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#3a57fc",
+            "#ffffff",
+            "#000000",
+            "#ff8d00"
+          ],
+          "accents": [
+            "#ff8d00",
+            "#c9c47a"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "3px",
+          "buttonHeightPx": 32,
+          "images": 25,
+          "videos": 0,
+          "svgs": 257,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9184,
+          "domNodes": 4127,
+          "domContentLoadedMs": 1757,
+          "loadMs": 1864
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 6,
+          "badges": [
+            "Beta",
+            "Free"
+          ],
+          "billingToggles": [
+            "Pay annually, save up to 17%"
+          ],
+          "tables": 0,
+          "promos": [
+            "save up to 17%"
+          ],
+          "links": 132
+        }
+      },
+      "mobileScreenshot": "shots/ahrefs/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Content marketing",
+      "url": "https://ahrefs.com/content-marketing",
+      "screenshot": "shots/ahrefs/step-3.webp",
+      "textFile": "data/captures/ahrefs/page-3.txt",
+      "elapsedMs": 28123,
+      "clicks": 0,
+      "via": "nav: Content marketing",
+      "headings": [
+        "h1: Content marketing"
+      ],
+      "ctas": [
+        "Get Started",
+        "Sign up",
+        "Sign up for Ahrefs",
+        "Ahrefs Free",
+        "Site Explorer",
+        "Keywords Explorer",
+        "Content Explorer",
+        "Traffic Explorer",
+        "FREE SEO TOOLS →",
+        "Contact us"
+      ],
+      "prices": [],
+      "description": "Create, research, and optimize high-performing content with Ahrefs tools built to drive traffic and grow your audience.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Ahrefs",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Ahrefs"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#3a57fc",
+            "#000000",
+            "#ffffff",
+            "#ff8d00"
+          ],
+          "accents": [
+            "#ff8d00",
+            "#c9c47a"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "3px",
+          "buttonHeightPx": 32,
+          "images": 6,
+          "videos": 0,
+          "svgs": 18,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2771,
+          "domNodes": 1213,
+          "domContentLoadedMs": 766,
+          "loadMs": 941
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 118
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Introduction | Ahrefs for Developers",
+      "url": "https://docs.ahrefs.com/en/api/docs/introduction",
+      "screenshot": "shots/ahrefs/step-4.webp",
+      "textFile": "data/captures/ahrefs/page-4.txt",
+      "elapsedMs": 33025,
+      "clicks": 0,
+      "via": "nav: API",
+      "headings": [
+        "h1: Introduction",
+        "h2: Eligibility",
+        "h2: Plan limits",
+        "h2: Brand Radar access",
+        "h2: API keys",
+        "h2: Basic usage",
+        "h2: Errors",
+        "h2: Rate limiting",
+        "h2: Links"
+      ],
+      "ctas": [
+        "Free test queries",
+        "Site Explorer",
+        "Keywords Explorer",
+        "limited set of free test queries",
+        "free test queries"
+      ],
+      "prices": [],
+      "description": "Access Ahrefs marketing and search data through our APIs and developer tools to build custom integrations and workflows.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Ahrefs",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Ahrefs"
+            ]
+          },
+          "h1Px": 44,
+          "bodyPx": 15,
+          "bodyLineHeight": "27px",
+          "backgrounds": [
+            "#ffffff",
+            "#f7f8fa",
+            "#f0f2ff",
+            "#1e1e1e"
+          ],
+          "accents": [],
+          "textColor": "#0f1729",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 2,
+          "videos": 0,
+          "svgs": 38,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4269,
+          "domNodes": 519,
+          "domContentLoadedMs": 359,
+          "loadMs": 1019
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 67
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "solutions",
+      "title": "AI marketing platform for every marketer | Ahrefs",
+      "url": "https://ahrefs.com/use-cases",
+      "screenshot": "shots/ahrefs/step-5.webp",
+      "textFile": "data/captures/ahrefs/page-5.txt",
+      "elapsedMs": 38545,
+      "clicks": 0,
+      "via": "nav: Use Cases",
+      "headings": [
+        "h1: AI Marketing platform for every marketer",
+        "h2: Every marketer wins with Ahrefs",
+        "h3: Content Marketer",
+        "h3: PPC Specialist",
+        "h3: SEO/Link Builder",
+        "h3: AEO Specialist",
+        "h3: Product Marketer",
+        "h3: Brand Specialist",
+        "h3: Investor"
+      ],
+      "ctas": [
+        "Get Started",
+        "Sign up",
+        "Sign up for Ahrefs",
+        "Start for Free",
+        "Learn more →"
+      ],
+      "prices": [],
+      "description": "Discover Ahrefs' use cases for every marketer. From SEO and PPC specialists, to content marketers and PR managers.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Ahrefs",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Ahrefs"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 32,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#3a57fc",
+            "#000000",
+            "#e8e5df"
+          ],
+          "accents": [
+            "#ff8d00",
+            "#c9c47a"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "3px",
+          "buttonHeightPx": 32,
+          "images": 6,
+          "videos": 0,
+          "svgs": 40,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5462,
+          "domNodes": 1404,
+          "domContentLoadedMs": 656,
+          "loadMs": 815
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 121
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "customers",
+      "title": "Ahrefs Customer Reviews",
+      "url": "https://ahrefs.com/reviews",
+      "screenshot": "shots/ahrefs/step-6.webp",
+      "textFile": "data/captures/ahrefs/page-6.txt",
+      "elapsedMs": 44779,
+      "clicks": 0,
+      "via": "nav: Testimonials",
+      "headings": [
+        "h1: Testimonials",
+        "h2: Loved by users, Invaluable for results",
+        "h2: Real, Measurable Traffic Growth",
+        "h2: An investment that pays back many times over",
+        "h2: Powerful data you can rely on",
+        "h2: Achieving more, in less time",
+        "h2: Intuitive UI that is quick to adopt",
+        "h2: Over 50,000 companies choose Ahrefs to drive their marketing decisions",
+        "h2: See what many more have to say"
+      ],
+      "ctas": [
+        "Get Started",
+        "Sign up",
+        "Industry"
+      ],
+      "prices": [
+        "s United States One of our clients experienced a 50% surge in organic traffic within five months, than",
+        "data analysis was often responsible for improving 50% or more YoY highly relevant traffic. Steven Kang",
+        "ar we increased organic traffic to our website by 250% (don't know what year though) Evaldas Mockus, S",
+        "tactics. We use Ahrefs in almost all SEO tasks. 115% increase in non-branded traffic Read Case Study →"
+      ],
+      "description": "Why do Marketers around the world swear by Ahrefs? Read what users love most about our tools",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Ahrefs",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Ahrefs"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 16,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#000000",
+            "#3a57fc",
+            "#1e1e1e",
+            "#272727"
+          ],
+          "accents": [
+            "#c9c47a",
+            "#ff8d00"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "3px",
+          "buttonHeightPx": 32,
+          "images": 65,
+          "videos": 0,
+          "svgs": 42,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11008,
+          "domNodes": 2488,
+          "domContentLoadedMs": 764,
+          "loadMs": 2159
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 148
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "company",
+      "title": "About Ahrefs – Our Mission, Team & Story",
+      "url": "https://ahrefs.com/about",
+      "screenshot": "shots/ahrefs/step-7.webp",
+      "textFile": "data/captures/ahrefs/page-7.txt",
+      "elapsedMs": 51015,
+      "clicks": 0,
+      "via": "nav: About",
+      "headings": [
+        "h1: We think big, start smart, and move fast.",
+        "h2: Ahrefs is the marketing intelligence platform for search, AI, and web visibility.",
+        "h3: For media",
+        "h2: Search didn’t go away. It just stopped being only Google.",
+        "h3: Everything SEO still needs",
+        "h3: Everything AI search added",
+        "h2: We’re powered by seriously big data",
+        "h2: One crawler. Three products.",
+        "h3: Make your brand discoverable",
+        "h3: Let AI do the work",
+        "h3: Web search for your AI agents",
+        "h2: Check out our offices in four cities",
+        "h3: Singapore",
+        "h3: Palo Alto",
+        "h3: Cambridge MA",
+        "h3: Tokyo",
+        "h2: We bring our community together, around the globe",
+        "h3: Singapore",
+        "h3: London",
+        "h3: Austin",
+        "h2: Don’t take our word for it. Hear from Ahrefs customers."
+      ],
+      "ctas": [
+        "Get Started",
+        "Sign up",
+        "Site Explorer",
+        "Traffic Explorer",
+        "Keywords Explorer",
+        "Explore Ahrefs →",
+        "Explore Letaido ↗",
+        "Explore Yep ↗",
+        "Sign up for Ahrefs",
+        "Start for Free"
+      ],
+      "prices": [
+        "us at: pr@ahrefs.com 2010 Founded in Singapore $0 Outside funding 4 Offices 150 Teammates Meet the",
+        "Hear from Ahrefs customers. INDUSTRY SURVEY, 2026 59.1 % of 518 link-building and search experts picked Ah",
+        "perts picked Ahrefs as their top all-in-one tool. 64.1 % chose Ahrefs DR and UR as their authority metric,",
+        "Poulet, Founder & CEO, Optimize 360 CASE STUDY +115 % organic traffic for IKEA Turkey via a 50,000 migr"
+      ],
+      "description": "See the why behind Ahrefs. Meet the team, explore our mission, and learn what drives us to build tools marketers love.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Ahrefs",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Ahrefs"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 20,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#111111",
+            "#f4f5f6",
+            "#3a57fc"
+          ],
+          "accents": [
+            "#ff8d00",
+            "#c9c47a"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "3px",
+          "buttonHeightPx": 32,
+          "images": 12,
+          "videos": 0,
+          "svgs": 44,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11981,
+          "domNodes": 2200,
+          "domContentLoadedMs": 755,
+          "loadMs": 1319
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 161
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "resources",
+      "title": "Ahrefs AI Content Helper | Create content that gets discovered in search and AI",
+      "url": "https://ahrefs.com/ai-content-helper",
+      "screenshot": "shots/ahrefs/step-8.webp",
+      "textFile": "data/captures/ahrefs/page-8.txt",
+      "elapsedMs": 57211,
+      "clicks": 0,
+      "via": "nav: AI Content HelperImprove your content with AI.",
+      "headings": [
+        "h1: AI Content Helper",
+        "h2: To rank higher in search results and get cited by AI, your content needs to be:",
+        "h2: Cut down on manual research. Learn what content performs best from the get-go.",
+        "h2: Streamline content creation with a content editor that acts like a real writing assistant.",
+        "h2: Ready to hit publish? Make sure your content is SEO optimized as a final check.",
+        "h2: Optimized for scale, reach, and sharing",
+        "h3: Go global? No problem. AI Content Helper supports 173+ languages – covering both SERPs and AI prompts.",
+        "h3: Share access. Invite team members* to collaborate on the same document.",
+        "h2: Create content that ranks and gets cited by AI",
+        "h2: More reasons to use Ahrefs as your go-to marketing platform",
+        "h3: Find valuable keywords for any niche",
+        "h3: Get more traffic from socials, on autopilot"
+      ],
+      "ctas": [
+        "Get Started",
+        "Start for Free",
+        "See Pricing",
+        "Learn more →"
+      ],
+      "prices": [
+        "Free Free 1 document/month AI Content Helper $99/mo 50 documents/month Content Kit $299/mo AI Con",
+        "Helper $99/mo 50 documents/month Content Kit $299/mo AI Content Helper: 250 documents/month AI Conte"
+      ],
+      "description": "Write content that ranks on Google and gets cited by AI. Match search intent, fill content gaps, and optimize for ChatGPT, Perplexity, and more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Ahrefs",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Ahrefs"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#000000",
+            "#3a57fc",
+            "#ffffff",
+            "#f4f5f6"
+          ],
+          "accents": [
+            "#ff8d00",
+            "#c9c47a"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "3px",
+          "buttonHeightPx": 32,
+          "images": 10,
+          "videos": 10,
+          "svgs": 41,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9498,
+          "domNodes": 1781,
+          "domContentLoadedMs": 681,
+          "loadMs": 1118
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 2,
+          "badges": [
+            "Free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 120
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "product",
+      "title": "AI Marketing Platform for Content Marketers | Ahrefs",
+      "url": "https://ahrefs.com/use-cases/content-marketing",
+      "screenshot": "shots/ahrefs/step-9.webp",
+      "textFile": "data/captures/ahrefs/page-9.txt",
+      "elapsedMs": 65237,
+      "clicks": 0,
+      "via": "nav: Content Marketing",
+      "headings": [
+        "h1: Ahrefs for Content Marketing",
+        "h2: Operate like a top content team. With Ahrefs, one content marketer can execute with the scale and insight of a full team.",
+        "h3: Never run out of content ideas",
+        "h3: Publish high-quality content, faster",
+        "h3: Scale your creativity with AI",
+        "h2: Give your audience exactly what they’re looking for. Get unmatched insights and endless content ideas.",
+        "h3: Target evergreen keywords using present and future volume trends.",
+        "h3: Brainstorm rare keyword ideas from one seed, with 10+ AI presets.",
+        "h3: Slice and dice through data with 20+ filters to find valuable keywords in any niche.",
+        "h3: Build topical authority faster. See keyword cluster ready to use. Prioritize topics at a click.",
+        "h2: Create high-quality content that gets seen. Get AI insights, structure, and inspiration on-demand.",
+        "h2: Optimize for search...and everything beyond. Scale your wins, shore up your tech, show up everywhere.",
+        "h3: See which keywords trigger AI-generated summaries, and optimize for better visibility.",
+        "h3: Outrank generic content with AI score as your guide to authentic writing.",
+        "h3: Optimize for multiple search intents. Get granular traffic % of a keyword’s real search intents.",
+        "h3: Compare SERPs side-by-side. Spot shifts in intent over time–across same or different keywords.",
+        "h2: Measure your content campaigns’ success. Track robust metrics and adjust your content strategy based on hard data.",
+        "h2: Be the brand that shows up everywhere, every time",
+        "h3: Track your brand’s AI visibility",
+        "h3: Find top content and link prospects using SEO and social filters",
+        "h2: See how Ahrefs fits into your content marketing goals"
+      ],
+      "ctas": [
+        "Get Started",
+        "Sign up",
+        "Sign up for Ahrefs",
+        "Learn more →"
+      ],
+      "prices": [],
+      "description": "Improve your content workflow at every stage. Find proven content topics, create top-tier articles with AI, and hit content marketing KPIs.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Ahrefs",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Ahrefs"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#000000",
+            "#3a57fc",
+            "#ffffff",
+            "#f4f5f6"
+          ],
+          "accents": [
+            "#ff8d00",
+            "#c9c47a"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "3px",
+          "buttonHeightPx": 32,
+          "images": 12,
+          "videos": 6,
+          "svgs": 37,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12420,
+          "domNodes": 1783,
+          "domContentLoadedMs": 566,
+          "loadMs": 1403
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 122
+        }
+      }
+    },
+    {
+      "n": 10,
+      "kind": "platform",
+      "title": "Ahrefs SEO API: SEO & AEO Data API for Developers",
+      "url": "https://ahrefs.com/seo-api",
+      "screenshot": "shots/ahrefs/step-10.webp",
+      "textFile": "data/captures/ahrefs/page-10.txt",
+      "elapsedMs": 71293,
+      "clicks": 0,
+      "via": "nav: SEO API",
+      "headings": [
+        "h1: Ahrefs SEO API",
+        "h2: Ahrefs API in numbers",
+        "h2: Ahrefs API features",
+        "h3: SEO and AEO in one integration",
+        "h3: Our own index behind every endpoint",
+        "h3: Fresh data, measured in minutes",
+        "h3: Predictable unit economics",
+        "h2: Ahrefs SEO API use cases",
+        "h3: Feed live SEO data to your AI agents",
+        "h3: Track your AI visibility in your own dashboards and workflows",
+        "h3: Automate SEO reporting for every client and product line",
+        "h3: Monitor rankings and SERPs at production scale",
+        "h3: Audit thousands of domains in batches",
+        "h2: Ahrefs SEO API for different teams and workflows",
+        "h3: 1/ SEO & AEO tool builders",
+        "h3: 2/ Agencies at scale",
+        "h3: 3/ In-house SEO & data teams",
+        "h3: 4/ Enterprise marketing teams",
+        "h3: 5/ AI-assisted workflows",
+        "h3: 6/ No-code teams",
+        "h2: One API, four ways to pull it in",
+        "h2: Data you can pull from Ahrefs API",
+        "h2: Try it for free before you commit",
+        "h3: Free when the target is ahrefs.com, yep.com, or firehose.com",
+        "h3: Free when the keyword is “ahrefs”, “yep”, or “firehose”",
+        "h2: Used by 3,000+ companies",
+        "h2: SEO API Pricing",
+        "h2: Frequently asked questions"
+      ],
+      "ctas": [
+        "Get Started",
+        "Sign up",
+        "Explore Ahrefs MCP ↗",
+        "Explore SERP data ↗",
+        "Try Batch Analysis ↗",
+        "Sign up for Ahrefs →",
+        "Learn More →",
+        "free test queries",
+        "See Plans",
+        "contact us"
+      ],
+      "prices": [
+        "very Ahrefs plan from Lite up. See limits: Lite $129/mo Standard $249/mo Advanced $449/mo Enterprise",
+        "om Lite up. See limits: Lite $129/mo Standard $249/mo Advanced $449/mo Enterprise Rows per reque",
+        "its: Lite $129/mo Standard $249/mo Advanced $449/mo Enterprise Rows per request 100 250 500",
+        "endpoints Not available on Ahrefs Free. Starter ($29/mo) includes free test queries only. Not sure how m"
+      ],
+      "description": "Get access to Ahrefs’ proprietary SEO and AEO data. One SEO API to power all apps, agents, and workflows at scale through four ways: REST API, MCP, in-app, and Ask Ahrefs.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Ahrefs",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Ahrefs"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#3546e0",
+            "#3a57fc"
+          ],
+          "accents": [
+            "#ff8d00",
+            "#c9c47a"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "3px",
+          "buttonHeightPx": 32,
+          "images": 24,
+          "videos": 0,
+          "svgs": 31,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12395,
+          "domNodes": 2010,
+          "domContentLoadedMs": 550,
+          "loadMs": 948
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 3,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 2,
+          "promos": [],
+          "links": 138
+        }
+      }
+    },
+    {
+      "n": 11,
+      "kind": "solutions",
+      "title": "Ahrefs for Enterprises | Ahrefs",
+      "url": "https://ahrefs.com/enterprise",
+      "screenshot": "shots/ahrefs/step-11.webp",
+      "textFile": "data/captures/ahrefs/page-11.txt",
+      "elapsedMs": 77548,
+      "clicks": 0,
+      "via": "nav: Enterprise",
+      "headings": [
+        "h1: Ahrefs Enterprise",
+        "h2: We tirelessly crawl the web 24/7, processing and sorting petabytes of data for search marketing professionals, all thanks to our seriously big tech infrastructure.",
+        "h2: Larger teams have different needs. These unique features will make your day-to-day SEO tasks easier.",
+        "h2: Work smarter, not harder. Use Ahrefs’ AI features to kickstart your keyword research process and optimize your content to rank higher against competitors.",
+        "h2: Leverage Ahrefs’ API and Data Studio connectors to elevate your SEO with enterprise-grade data and insights.",
+        "h2: Enjoy top-notch support through your entire Ahrefs journey.",
+        "h2: Ready for enterprise management. Ahrefs scales with your businesses' security.",
+        "h2: Read success stories from businesses like yours"
+      ],
+      "ctas": [
+        "Get Started",
+        "Talk to us",
+        "Site Explorer Connector ↗"
+      ],
+      "prices": [
+        "r latest features for your company. Marketers at 44% of the Fortune 500 use Ahrefs to stay ahead in se",
+        "their data used for training. WHY TRUST AHREFS? 44 % S&P 500 users rely on Ahrefs as their go-to SEO t",
+        ",000 + Paying companies as customers We’ve added $80M of annual traffic value in the last two years an",
+        "pgrades their SEO tools stack and slashes cost by 70% Optimize 360 switches to Ahrefs and achieves a 3",
+        "traffic GroupM increases non-branded traffic by 115% for IKEA Türkiye SUSO Digital migrates to a sing"
+      ],
+      "description": "Solutions for Enterprise-level sites looking to win organic search visibility. Get daily Rank Tracker updates, 1:1 customer support, higher limits and more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Ahrefs",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Ahrefs"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#000000",
+            "#111111",
+            "#3546e0",
+            "#3a57fc"
+          ],
+          "accents": [
+            "#ff8d00",
+            "#c9c47a"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "3px",
+          "buttonHeightPx": 32,
+          "images": 76,
+          "videos": 1,
+          "svgs": 47,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 12407,
+          "domNodes": 2155,
+          "domContentLoadedMs": 637,
+          "loadMs": 1200
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [],
+          "links": 128
+        }
+      }
+    },
+    {
+      "n": 12,
+      "kind": "product",
+      "title": "AI Marketing Platform for Brand & PR Specialists | Ahrefs",
+      "url": "https://ahrefs.com/use-cases/brand-marketing",
+      "screenshot": "shots/ahrefs/step-12.webp",
+      "textFile": "data/captures/ahrefs/page-12.txt",
+      "elapsedMs": 83693,
+      "clicks": 0,
+      "via": "nav: Brand Marketing",
+      "headings": [
+        "h1: Ahrefs for Brand Marketing",
+        "h2: The right competitive insights",
+        "h3: Monitor brand reputation",
+        "h3: Outbrand competitors",
+        "h3: Create branded content",
+        "h2: Stay on top of your brand’s presence at each step of the customer journey.",
+        "h3: Track brand mentions across LLMs",
+        "h3: Measure brand search demand",
+        "h3: Monitor brand presence",
+        "h2: Analyze any brand’s digital footprint, publication sources, and authors.",
+        "h3: Benchmark your brand’s performance",
+        "h3: Find the content types that build your competitors’ brand authority.",
+        "h3: Keep an eye on your competitors’ publishing frequency so you don’t get outpaced.",
+        "h3: Find high‑authority publications that link to competitors.",
+        "h3: Discover top authors for outreach contacts and guest blogging opportunities.",
+        "h2: Build content that establishes your brand as the industry leader.",
+        "h2: More reasons to use Ahrefs as your go-to marketing platform",
+        "h3: Create high-quality content that ranks",
+        "h3: Study ANY website’s:",
+        "h2: See how Ahrefs helps you become better at Branding & PR"
+      ],
+      "ctas": [
+        "Get Started",
+        "Sign up",
+        "Sign up for Ahrefs",
+        "Learn more →"
+      ],
+      "prices": [],
+      "description": "Uncover your competitors’ winning ads, bid on lucrative paid keywords, and build successful PPC campaigns.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Ahrefs",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Ahrefs"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#000000",
+            "#3a57fc",
+            "#3546e0",
+            "#ffffff"
+          ],
+          "accents": [
+            "#ff8d00",
+            "#c9c47a"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "3px",
+          "buttonHeightPx": 32,
+          "images": 19,
+          "videos": 1,
+          "svgs": 26,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11556,
+          "domNodes": 1582,
+          "domContentLoadedMs": 668,
+          "loadMs": 1330
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 120
+        }
+      }
+    },
+    {
+      "n": 13,
+      "kind": "product",
+      "title": "Ahrefs Brand Radar: Study your brand’s AI visibility",
+      "url": "https://ahrefs.com/brand-radar",
+      "screenshot": "shots/ahrefs/step-13.webp",
+      "textFile": "data/captures/ahrefs/page-13.txt",
+      "elapsedMs": 89897,
+      "clicks": 0,
+      "via": "nav: Brand Radar",
+      "headings": [
+        "h1: Brand Radar",
+        "h2: Track AI visibility two ways",
+        "h3: Prompt Tracking",
+        "h3: AI Visibility Index",
+        "h2: Track the prompts your buyers actually use",
+        "h3: Add the exact questions your buyers ask before they choose a brand.",
+        "h3: Use AI to generate relevant prompts from competitor comparisons, pricing data, and other signals Ahrefs collects.",
+        "h3: Discover the fanout queries AI generates behind the scenes when processing a prompt to find content gaps.",
+        "h3: Organize prompts into tags to track performance by topic, funnel stage, or campaign.",
+        "h3: Track prompts daily, weekly, or monthly to stay in the loop with real-time AI changes.",
+        "h2: Find out what AI says about your brand",
+        "h3: Track brand mentions across AI answers and see how often you appear in chats that matter.",
+        "h3: Benchmark your brand against competitors in AI search and spot who wins your niche.",
+        "h3: Find valuable AI citations to secure and create content AI loves to cite.",
+        "h3: Monitor brand sentiment across AI search, including the aspects that shape your AI narrative.",
+        "h3: Know exactly at which stage of the buyer journey your brand appears.",
+        "h3: Preview your AI visibility for free",
+        "h2: See which pages AI sends traffic and bots to",
+        "h3: Find the pages AI search already sends traffic to, then create more of what’s working.",
+        "h3: Watch AI crawlers in real time: when they read your pages and which ones they visit most.",
+        "h2: Track the offsite sources that influence AI visibility",
+        "h3: Scour YouTube for thumbnails, video titles, descriptions, and transcripts.",
+        "h3: See what’s trending on TikTok.",
+        "h3: Search across Reddit results in Google including titles, descriptions, and subreddit snippets.",
+        "h2: Used by 3,000+ companies",
+        "h2: Customer of Ahrefs?",
+        "h2: Pricing",
+        "h2: Give Brand Radar superpowers",
+        "h3: 1/ Control Brand Radar in bulk by creating and tagging hundreds of prompts at once.",
+        "h3: 2/ Automate summaries, alerts, and reports on your schedule.",
+        "h3: 3/ Build your perfect dashboard with your brands, competitors, and KPIs in one view.",
+        "h3: 4/ Create your own metrics to track what matters most to your business.",
+        "h3: 5/ Explain performance changes and understand what’s driving the numbers.",
+        "h3: 6/ Find answers faster by asking questions in plain English.",
+        "h3: See what marketers built",
+        "h3: Start with Ahrefs-built skills",
+        "h2: Questions? We have answers"
+      ],
+      "ctas": [
+        "Get Started",
+        "Sign up",
+        "Sign up for Brand Radar",
+        "Explore AI Visibility Index →",
+        "Explore Letaido →",
+        "contact us"
+      ],
+      "prices": [
+        "ite plan and above. See how it works → Starts at $50/mo EXPLORE AI Visibility Index See any brand’s AI v",
+        "search. Explore AI Visibility Index → Starts at $199/mo 1 CUSTOM PROMPTS Track the prompts your buyers ac",
+        "o specific to show up in any database. Starts at $ 50/mo $699/MO FOR ALL MODELS AI Visibility Index Map",
+        "ic to show up in any database. Starts at $ 50/mo $699/MO FOR ALL MODELS AI Visibility Index Map your AI",
+        "latforms. See who gets mentioned in your market. $ 199/mo +2,500 checks/month Overage $0.020/check billed m",
+        "our market. $ 199/mo +2,500 checks/month Overage $0.020/check billed monthly All platforms (Claude available) C"
+      ],
+      "description": "Track and grow your AI visibility. Check it across 625M+ prompts from 5 AI tools, or add your own prompts. Full AI coverage, zero setup.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Ahrefs",
+            "body": "Inter",
+            "distinct": [
+              "Inter",
+              "Ahrefs"
+            ]
+          },
+          "h1Px": 92,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#3a57fc",
+            "#000000",
+            "#f4f5f6",
+            "#ffffff"
+          ],
+          "accents": [
+            "#ff8d00",
+            "#c9c47a"
+          ],
+          "textColor": "#212121",
+          "buttonRadius": "3px",
+          "buttonHeightPx": 32,
+          "images": 40,
+          "videos": 2,
+          "svgs": 46,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 15273,
+          "domNodes": 2634,
+          "domContentLoadedMs": 602,
+          "loadMs": 1478
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 141
+        }
+      }
+    },
+    {
+      "n": 14,
+      "kind": "signup",
+      "title": "Just a moment...",
+      "url": "https://signin.letaido.com/sign-up?utm_source=ahrefs_website&utm_content=header-letaido-stats-banner",
+      "screenshot": "shots/ahrefs/step-14.webp",
+      "textFile": "data/captures/ahrefs/page-14.txt",
+      "elapsedMs": 10278,
+      "clicks": 1,
+      "via": "click: \"Get Started\"",
+      "headings": [
+        "h1: signin.letaido.com",
+        "h2: Performing security verification"
+      ],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "system-ui",
+            "body": "system-ui",
+            "distinct": [
+              "system-ui"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [],
+          "accents": [],
+          "textColor": "#313131",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 1,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 47,
+          "domContentLoadedMs": 492,
+          "loadMs": 1167
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 2
+        }
+      },
+      "form": {
+        "fields": [],
+        "alternatives": [],
+        "submit": [],
+        "consent": [
+          "Ray ID: a6e73b9b1b9eae0d Performance and Security by Cloudflare Privacy",
+          "Ray ID: a6e73b9b1b9eae0d Performance and Security by Cloudflare Privacy",
+          "Ray ID: a6e73b9b1b9eae0d Performance and Security by Cloudflare Privacy"
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    },
+    {
+      "n": 15,
+      "kind": "signup",
+      "title": "Just a moment...",
+      "url": "https://signin.letaido.com/sign-up?utm_source=ahrefs_website&utm_content=header-letaido-stats-banner",
+      "screenshot": "shots/ahrefs/step-15.webp",
+      "textFile": "data/captures/ahrefs/page-15.txt",
+      "elapsedMs": 15232,
+      "clicks": 2,
+      "via": "click: \"Sign up\"",
+      "headings": [
+        "h1: signin.letaido.com",
+        "h2: Performing security verification"
+      ],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "system-ui",
+            "body": "system-ui",
+            "distinct": [
+              "system-ui"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [],
+          "accents": [],
+          "textColor": "#313131",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 1,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 47,
+          "domContentLoadedMs": 492,
+          "loadMs": 1167
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 2
+        }
+      },
+      "form": {
+        "fields": [],
+        "alternatives": [],
+        "submit": [],
+        "consent": [
+          "Ray ID: a6e73b9b1b9eae0d Performance and Security by Cloudflare Privacy",
+          "Ray ID: a6e73b9b1b9eae0d Performance and Security by Cloudflare Privacy",
+          "Ray ID: a6e73b9b1b9eae0d Performance and Security by Cloudflare Privacy"
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    },
+    {
+      "n": 16,
+      "kind": "signup",
+      "title": "Just a moment...",
+      "url": "https://signin.letaido.com/sign-up?utm_source=ahrefs_website&utm_content=header-letaido-stats-banner",
+      "screenshot": "shots/ahrefs/step-16.webp",
+      "textFile": "data/captures/ahrefs/page-16.txt",
+      "elapsedMs": 20449,
+      "clicks": 3,
+      "via": "click: \"Get started\"",
+      "headings": [
+        "h1: signin.letaido.com",
+        "h2: Performing security verification"
+      ],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "system-ui",
+            "body": "system-ui",
+            "distinct": [
+              "system-ui"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [],
+          "accents": [],
+          "textColor": "#313131",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 1,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 47,
+          "domContentLoadedMs": 492,
+          "loadMs": 1167
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 2
+        }
+      },
+      "form": {
+        "fields": [],
+        "alternatives": [],
+        "submit": [],
+        "consent": [
+          "Ray ID: a6e73b9b1b9eae0d Performance and Security by Cloudflare Privacy",
+          "Ray ID: a6e73b9b1b9eae0d Performance and Security by Cloudflare Privacy",
+          "Ray ID: a6e73b9b1b9eae0d Performance and Security by Cloudflare Privacy"
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Site ExplorerStudy your competitors’ websites.",
+      "href": "https://ahrefs.com/site-explorer",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Website performance",
+      "href": "https://ahrefs.com/website-performance",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Site AuditAudit & optimize your website.",
+      "href": "https://ahrefs.com/site-audit",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Content marketing",
+      "href": "https://ahrefs.com/content-marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "AI Content HelperImprove your content with AI.",
+      "href": "https://ahrefs.com/ai-content-helper",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Reporting",
+      "href": "https://ahrefs.com/reporting",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Local SEO",
+      "href": "https://ahrefs.com/local-seo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Use Cases",
+      "href": "https://ahrefs.com/use-cases",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Competitive Intelligence",
+      "href": "https://ahrefs.com/use-cases/competitive-intelligence",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "PPC",
+      "href": "https://ahrefs.com/use-cases/ppc",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "SEO",
+      "href": "https://ahrefs.com/use-cases/seo",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "AEO",
+      "href": "https://ahrefs.com/use-cases/aeo",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Content Marketing",
+      "href": "https://ahrefs.com/use-cases/content-marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Brand Marketing",
+      "href": "https://ahrefs.com/use-cases/brand-marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Investing",
+      "href": "https://ahrefs.com/use-cases/investing",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Ahrefs AI",
+      "href": "https://ahrefs.com/ai",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Ask Ahrefs",
+      "href": "https://ahrefs.com/ask-ahrefs",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "SEO MCP",
+      "href": "https://ahrefs.com/seo-mcp",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "SEO API",
+      "href": "https://ahrefs.com/seo-api",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Discover all tools →",
+      "href": "https://ahrefs.com/all",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Our data",
+      "href": "https://ahrefs.com/big-data",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "BlogExpand your marketing knowledge.",
+      "href": "https://ahrefs.com/blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "EventsExplore Ahrefs events happening near you.",
+      "href": "https://ahrefs.com/events",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "SEO Tools",
+      "href": "https://ahrefs.com/free-seo-tools",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Visibility Checker",
+      "href": "https://ahrefs.com/ai-visibility-checker",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "AI Writing Tools",
+      "href": "https://ahrefs.com/writing-tools",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "SEO Browser Extension",
+      "href": "https://ahrefs.com/seo-toolbar",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://ahrefs.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Enterprise",
+      "href": "https://ahrefs.com/enterprise",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Sign up",
+      "href": "https://ahrefs.com/pricing?utm_source=homepage&utm_content=main-nav-btn",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Brand Radar",
+      "href": "https://ahrefs.com/brand-radar",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Dashboard",
+      "href": "https://ahrefs.com/dashboard",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Keywords Explorer",
+      "href": "https://ahrefs.com/keywords-explorer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Rank Tracker",
+      "href": "https://ahrefs.com/rank-tracker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "GSC Insights",
+      "href": "https://ahrefs.com/gsc-insights",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Content Explorer",
+      "href": "https://ahrefs.com/content-explorer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Traffic Explorer",
+      "href": "https://ahrefs.com/traffic-explorer",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Web Analytics",
+      "href": "https://ahrefs.com/web-analytics",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Bot Analytics",
+      "href": "https://ahrefs.com/bot-analytics",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "GBP Monitor",
+      "href": "https://ahrefs.com/gbp-monitor",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Social Media Manager",
+      "href": "https://ahrefs.com/social-media-manager",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Report Builder",
+      "href": "https://ahrefs.com/report-builder",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Domain Comparison",
+      "href": "https://ahrefs.com/domain-comparison",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Batch Analysis",
+      "href": "https://ahrefs.com/batch-analysis",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Link Intersect",
+      "href": "https://ahrefs.com/link-intersect",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Content Gap",
+      "href": "https://ahrefs.com/content-gap",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Email Alerts",
+      "href": "https://ahrefs.com/alerts",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "SEO Checker",
+      "href": "https://ahrefs.com/seo-checker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Traffic Checker",
+      "href": "https://ahrefs.com/traffic-checker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Data Studio Connectors",
+      "href": "https://ahrefs.com/google-data-studio-connectors",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Patches",
+      "href": "https://ahrefs.com/patches",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Portfolios",
+      "href": "https://ahrefs.com/portfolios",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "IndexNow",
+      "href": "https://ahrefs.com/index-now",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Tech SEO",
+      "href": "https://ahrefs.com/ai-tech-seo",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Ahrefs Free",
+      "href": "https://ahrefs.com/free",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Mode Tracker",
+      "href": "https://ahrefs.com/ai-mode-tracker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AI Overviews Tracker",
+      "href": "https://ahrefs.com/ai-overviews-tracker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Backlink Checker",
+      "href": "https://ahrefs.com/backlink-checker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Broken Link Checker",
+      "href": "https://ahrefs.com/broken-link-checker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Website Authority Checker",
+      "href": "https://ahrefs.com/website-authority-checker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Keyword Generator",
+      "href": "https://ahrefs.com/keyword-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "SERP Checker",
+      "href": "https://ahrefs.com/serp-checker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Keyword Rank Checker",
+      "href": "https://ahrefs.com/keyword-rank-checker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Keyword Difficulty Checker",
+      "href": "https://ahrefs.com/keyword-difficulty",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Website Checker",
+      "href": "https://ahrefs.com/website-checker",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "SEO Audit Tool",
+      "href": "https://ahrefs.com/seo-audit-tool",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sitemap Generator",
+      "href": "https://ahrefs.com/sitemap-generator",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Alternatives →",
+      "href": "https://ahrefs.com/vs",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Ahrefs vs Semrush",
+      "href": "https://ahrefs.com/vs/semrush",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Ahrefs vs Profound",
+      "href": "https://ahrefs.com/vs/profound",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AhrefsBot",
+      "href": "https://ahrefs.com/robot",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "API",
+      "href": "https://docs.ahrefs.com/api",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "What’s new?",
+      "href": "https://ahrefs.com/blog/category/product-blog/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "About",
+      "href": "https://ahrefs.com/about",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Testimonials",
+      "href": "https://ahrefs.com/reviews",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "Team",
+      "href": "https://ahrefs.com/team",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Careers",
+      "href": "https://ahrefs.com/careers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Tech",
+      "href": "https://ahrefs.com/tech",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Media kit",
+      "href": "https://ahrefs.com/media-kit",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "FAQ",
+      "href": "https://ahrefs.com/faq",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "cdn-cookieyes.com",
+      "static.ahrefs.com",
+      "ahrefs.com",
+      "connect.facebook.net",
+      "snap.licdn.com",
+      "www.googletagmanager.com",
+      "static.ads-twitter.com",
+      "www.redditstatic.com",
+      "googleads.g.doubleclick.net",
+      "static.cloudflareinsights.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://ahrefs.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Ahrefs has repositioned from an SEO toolset to a 'marketing intelligence platform for search and AI'. The pitch is that one proprietary web crawl powers both Google rankings and AI-answer visibility.",
+        "keyPoints": [
+          "Home headline: 'Make your business discoverable—in search, AI, and beyond'.",
+          "Use-case pages split the audience by role: content marketer, PPC specialist, SEO/link builder, AEO specialist, product marketer, brand specialist and investor.",
+          "A banner promotes Letaido, described as handling 'Marketing reports, apps, and automations', and it is the target of every sign-up button.",
+          "The line 'The only AI marketing platform built on Ahrefs’ proprietary web index' recurs in the banner on the solutions and API pages."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Seven tool families sit under one login, with AI-visibility tracking (Brand Radar) as the newest and most promoted. Several modules are tagged Soon or Beta.",
+        "keyPoints": [
+          "Tool families on the home page: Brand & AI Search, Competitive Intelligence, Content Marketing, Website Performance, Local Search, Social Media and Reporting.",
+          "Content Explorer is described as a database of 16.9 billion pages; Keywords Explorer filters 28.7 billion keywords from a 110 billion keyword database.",
+          "Social Media Manager and GBP Monitor are marked Beta on the pricing page; Content Inventory and Segmentation are marked Soon.",
+          "Access routes for data: API, MCP, an app and Ask Ahrefs."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Site Explorer",
+              "Backlink, organic and paid traffic reports for any site"
+            ],
+            [
+              "Keywords Explorer",
+              "Keyword metrics, ideas, clusters and search intents"
+            ],
+            [
+              "Brand Radar",
+              "Tracks brand mentions and citations across AI chatbots"
+            ],
+            [
+              "AI Content Helper",
+              "Editor that writes and optimizes content for search and AI citation"
+            ],
+            [
+              "Site Audit",
+              "Crawls a site and reports health issues"
+            ],
+            [
+              "SEO API",
+              "One API for SEO and AEO data, also reachable through MCP"
+            ]
+          ]
+        },
+        "gaps": [
+          "Social Media, Local Search and Web Analytics modules were listed in navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three self-serve plans from $129 a month, a $29 Starter plan with limited data, a free tier and Enterprise through sales. Brand Radar and AI Content Helper are sold separately on top.",
+        "keyPoints": [
+          "Paying annually saves up to 17%; prices are shown exclusive of tax.",
+          "Extra users cost $40, $60 and $80 a month each on Lite, Standard and Advanced respectively.",
+          "Brand Radar prompt tracking is free for every paid Lite plan and above; the AI Visibility Index starts at $199/mo.",
+          "API and MCP access is included from Lite up; Starter ($29/mo) includes free test queries only."
+        ],
+        "table": {
+          "columns": [
+            "Plan or item",
+            "Price and key limit"
+          ],
+          "rows": [
+            [
+              "Lite",
+              "$129/mo; 750 tracked keywords, 150 checks on AI prompts"
+            ],
+            [
+              "Standard",
+              "$249/mo; 2,000 tracked keywords, 300 checks on AI prompts"
+            ],
+            [
+              "Advanced",
+              "$449/mo; 5,000 tracked keywords, 600 checks on AI prompts"
+            ],
+            [
+              "Starter",
+              "$29/mo"
+            ],
+            [
+              "Enterprise",
+              "Custom, through sales"
+            ],
+            [
+              "AI Content Helper",
+              "$99/mo; Content Kit $299/mo"
+            ],
+            [
+              "AI Visibility Index",
+              "from $199/mo; overage $0.020 per check"
+            ]
+          ]
+        },
+        "gaps": [
+          "The Brand Radar page says it 'Starts at $50/mo' for prompt tracking while also calling it free on paid plans; the $50 starting point is not explained."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Ahrefs sells a three-step ladder where each tier unlocks the same tools with higher caps, then hangs paid add-ons off it. It is a tool for marketers, so it has no merchant catalogue tooling.",
+        "keyPoints": [
+          "Each plan card shows concrete caps (tracked keywords, AI prompt checks, crawl credits, years of history) so the upgrade reason is a number.",
+          "The cheapest entry points are a free tier and a $29/mo Starter, placed after the three main cards.",
+          "Standard and Advanced add gated features: Portfolios and Content Explorer, then Data Studio integration and agency directory listing.",
+          "Per-seat pricing rises with the tier, so team growth adds cost.",
+          "Not applicable: Ahrefs offers no catalogue, collections or storefront tools for merchants."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A documented API v3 with reference docs open to anyone, MCP access and Data Studio connectors. Marketing claims lean on its own web crawl and index.",
+        "keyPoints": [
+          "API v3 covers Site Explorer, Keywords Explorer, SERP Overview, Rank Tracker, Site Audit, Brand Radar, Social Media, Content Helper and Bot Analytics.",
+          "Docs list a changelog, filter syntax, rate limiting, errors and free test queries.",
+          "Marketing numbers for the index: 493.9 B pages, 35T live backlinks refreshed every 15–30 min, 217 locations.",
+          "Enterprise adds SSO, an audit log and 'No training on your data'.",
+          "The site runs behind Cloudflare and loads Google Tag Manager plus several ad pixels."
+        ],
+        "gaps": [
+          "API rate-limit values and uptime commitments were not read."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "Black, white and blue with an orange accent, one typeface (Inter) and very long pages. The pricing page is the most deliberate; sign-up is handed off to a different domain.",
+        "keyPoints": [
+          "Colours measured on the home page: #000000, #3a57fc and #ffffff, with an orange #ff8d00 accent.",
+          "Buttons are 3px rounded and 32px tall on both home and pricing.",
+          "Headline is 60px on home and 92px on pricing.",
+          "Home is 13518px tall; pricing is 9184px.",
+          "Design control for merchants: not applicable; no site-builder tooling shown. No screenshots were viewed."
+        ],
+        "gaps": [
+          "Mobile, dark mode and motion were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "A lean, founder-led story: founded in Singapore, no outside funding, a small team, and a large customer count. The two big proof numbers are worded inconsistently across pages.",
+        "keyPoints": [
+          "About page: founded 2010 in Singapore, $0 outside funding, 4 offices and 150 teammates.",
+          "The home and Enterprise pages say marketers at 44% of the Fortune 500 use Ahrefs; further down the Enterprise page the same 44% is attached to 'S&P 500 users'.",
+          "Testimonials page says over 50,000 companies choose Ahrefs; the Enterprise page lists 50,000 as paying companies.",
+          "An industry survey on the About page, cited by Ahrefs, reports its tools as the top all-in-one pick among link-building and search experts.",
+          "Customer proof includes a 115% non-branded traffic gain for IKEA Türkiye."
+        ],
+        "gaps": [
+          "Customer case studies were referenced but not opened."
+        ]
+      }
+    ]
+  },
+  "signupPath": "Every 'Get Started', 'Sign up' and 'Get started' button on the surveyed pages pointed to signin.letaido.com/sign-up, a different brand and domain from ahrefs.com. All three loads returned a Cloudflare 'Performing security verification' bot check, so no form was seen. The destination page, fields and consent line were not reached, and no workaround was attempted.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job (be discoverable in search and AI) and the use-cases page maps seven roles to jobs.",
+      "step": 5
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Tool descriptions and sample counts are public; the product sits behind sign-up, which was not reached.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Plan prices, caps, per-user costs and add-on prices are published; Enterprise is custom and the Brand Radar $50 starting price is unexplained.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Seven tool families plus API, MCP, content and AI-visibility products, with several tagged Soon or Beta.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "API v3 reference with changelog, filter syntax, rate limiting and free test queries; MCP and Data Studio connectors. Rate limits not read.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Sign-up was not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": 2,
+      "evidence": "Every sign-up button routes to another brand's domain, which returned a bot check; no form was reachable.",
+      "step": 14
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Named case studies and an industry survey with a stated sample, though the Fortune 500 and S&P 500 wording conflicts.",
+      "step": 11
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not reached.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not tested.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Make your business discoverable—in search, AI, and beyond' is clear; the 'marketing intelligence platform' frame is wider than the original SEO buyer expects.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Specific numbers, but 44% is attached to the Fortune 500 on one line and to the S&P 500 on another of the same page, and the live ticker has no source.",
+      "step": 11
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Plain limits on every plan card, no countdowns; a live 'users joined in the last 7 days' counter is unsourced.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Primary CTA is consistent, but it is the Letaido banner and sign-up route rather than an Ahrefs plan choice; Enterprise uses 'Talk to us'.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 4,
+      "evidence": "One crawler, one index story from home to About to API pages.",
+      "step": 7
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Three tiers with explicit caps and per-user prices, plus clearly separate add-ons.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Free, Starter, three tiers and Enterprise form a ladder, but the Starter plan sits after the main cards and Brand Radar has two starting prices.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not applicable: Ahrefs is not a merchant platform and sells no catalogue tools.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshots were viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": 4,
+      "evidence": "Same typeface, button radius and colours on home and pricing; headline size differs.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not applicable.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A marketing-tool site that sells by showing every limit as a number and ladders tiers on those caps. Its weakest spot is the funnel: every sign-up goes to another domain behind a bot check.",
+    "pros": [
+      "Plan cards show caps for keywords, AI prompt checks, crawl credits and history.",
+      "Brand Radar prompt tracking is free on paid plans, which pulls the new product into the base ladder.",
+      "API v3 docs are public.",
+      "About page discloses 'Outside funding' of $0 and team size."
+    ],
+    "cons": [
+      "Sign-up buttons lead to signin.letaido.com, not an Ahrefs page, and returned a bot check.",
+      "44% is credited to the Fortune 500 and to S&P 500 users on the same Enterprise page.",
+      "Brand Radar shows 'Starts at $50/mo' while also being free on paid plans.",
+      "A live 'joined in the last 7 days' counter has no source."
+    ],
+    "howItSells": "Sells a role-by-role story on one data asset, then makes the upgrade reason a number on each plan card.",
+    "copy": [
+      "Show the cap that triggers the upgrade on every plan card.",
+      "Bundle the new product's entry tier free into paid plans."
+    ],
+    "avoid": [
+      "Two different bases (Fortune 500 and S&P 500) for one percentage.",
+      "Routing every CTA to a differently branded domain."
+    ],
+    "tactics": [
+      "social_proof",
+      "authority",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What the sign-up form asks for.",
+      "Whether the Letaido hand-off is a test or permanent.",
+      "Whether the Brand Radar $50 price is a standalone plan."
+    ],
+    "hypothesis": {
+      "statement": "Pointing the home-page CTA at an Ahrefs-hosted plan picker rather than the Letaido banner link will raise sign-up starts that reach a paid plan.",
+      "metric": "Share of home-page CTA clicks that reach plan selection",
+      "guardrail": "Free-tier sign-ups and bot-check abandonment",
+      "decisionRule": "Ship if plan-selection reach rises over two weeks with no drop in free-tier sign-ups."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A ladder where limits do the selling. Add-ons hang off it, and the newest product has muddled starting prices.",
+        "pros": [
+          "Each tier lists numeric caps.",
+          "Brand Radar prompt tracking is included free from Lite.",
+          "Per-user prices are published."
+        ],
+        "cons": [
+          "Brand Radar shows both $50/mo and free.",
+          "Starter sits after the main cards."
+        ]
+      },
+      "design": {
+        "summary": "Consistent palette, typeface and button style across home and pricing; headline scale changes between them.",
+        "pros": [
+          "Same Inter typeface and 3px buttons on both pages.",
+          "Orange accent used for emphasis."
+        ],
+        "cons": [
+          "Sign-up leaves the brand entirely.",
+          "Pages are long (13518px home)."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Marketers at 44% of the Fortune 500 use Ahrefs to stay ahead in search and AI.",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Over 50,000 companies choose Ahrefs to drive their marketing decisions",
+      "verdict": "plausible",
+      "step": 6,
+      "evidenceStep": 11
+    },
+    {
+      "text": "S&P 500 users rely on Ahrefs as their go-to SEO tool",
+      "verdict": "unsupported",
+      "step": 11,
+      "evidenceStep": null
+    },
+    {
+      "text": "Free for every paid Ahrefs Lite plan and above.",
+      "verdict": "plausible",
+      "step": 13,
+      "evidenceStep": 2
+    },
+    {
+      "text": "The only AI marketing platform built on Ahrefs’ proprietary web index.",
+      "verdict": "unsupported",
+      "step": 5,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

@@ -1,0 +1,1126 @@
+{
+  "id": "moz",
+  "name": "Moz",
+  "category": "seo-local",
+  "url": "https://moz.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-23",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "no signup CTA found",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://moz.com/checkout/freetrial/signup/pro_medium/monthly?utm_content=homepage_header_start_free_trial",
+    "clicks": 1,
+    "from": "home",
+    "fields": [],
+    "alternatives": [],
+    "submit": [],
+    "consent": [
+      "Ray ID: a6e73d2238379837 Performance and Security by Cloudflare Privacy",
+      "Ray ID: a6e73d2238379837 Performance and Security by Cloudflare Privacy",
+      "Ray ID: a6e73d2238379837 Performance and Security by Cloudflare Privacy"
+    ],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Moz - SEO Software for Smarter Marketing",
+      "url": "https://moz.com/",
+      "screenshot": "shots/moz/step-1.webp",
+      "textFile": "data/captures/moz/page-1.txt",
+      "elapsedMs": 6577,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Show up in search. Show up in AI. Own the results.",
+        "h2: Trusted by 500,000+ brands and agencies",
+        "h2: Your SEO & digital marketing solutions",
+        "h3: Become the brand that AI recommends",
+        "h2: Meet AI Explorer",
+        "h2: Learn more about Moz tools",
+        "h2: Moz Pro: the all-in-one SEO and AI search toolkit",
+        "h2: STAT: the ultimate large-scale rank tracking platform",
+        "h2: Moz Local: the local SEO and reputation management tool",
+        "h2: Moz API: powering custom data solutions",
+        "h2: Propel your business forward with Moz Data",
+        "h2: Why marketers trust Moz Data & tools",
+        "h2: Learn SEO from our experts",
+        "h2: Ready to get started with Moz Pro?",
+        "h2: The latest from the Moz Blog",
+        "h2: How to Claim, Verify, and Manage Google Business Profiles at Scale",
+        "h2: Create High-Impact Content Using Backward Design — Whiteboard Friday",
+        "h2: 22 Black Friday Marketing Strategies to Maximize Your Profits",
+        "h3: Get started with Moz Pro!"
+      ],
+      "ctas": [
+        "Moz AI Explorer",
+        "Learn more",
+        "Free SEO Tools",
+        "Keyword Explorer",
+        "Link Explorer",
+        "More Free SEO Tools",
+        "Learn More",
+        "Start my free trial",
+        "Sign up now",
+        "Explore Moz Pro",
+        "Explore STAT",
+        "Explore Moz Local",
+        "Explore Moz API",
+        "Explore keywords"
+      ],
+      "prices": [
+        "Explorer Unbeatable AI Search Intelligence. Just $45/mo. Sign-up now Learn more about Moz tools Moz Pro:"
+      ],
+      "description": "Backed by the largest community of SEOs on the planet, Moz builds the tools that make SEO, content marketing, market research, digital PR, and local SEO easy. Start your free trial today!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Lato",
+            "body": "Lato",
+            "distinct": [
+              "Lato"
+            ]
+          },
+          "h1Px": 62,
+          "bodyPx": 20,
+          "bodyLineHeight": "24.5px",
+          "backgrounds": [
+            "#ffffff",
+            "#f0f7f7",
+            "#011731",
+            "#1d6b87"
+          ],
+          "accents": [
+            "#ffd262",
+            "#0077b3"
+          ],
+          "textColor": "#424a4f",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 50,
+          "videos": 0,
+          "svgs": 45,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10829,
+          "domNodes": 1804,
+          "domContentLoadedMs": 1258,
+          "loadMs": 1933
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start my free trial",
+            "Start my free trial"
+          ],
+          "links": 133
+        }
+      },
+      "mobileScreenshot": "shots/moz/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Moz - Moz API Pricing",
+      "url": "https://moz.com/products/api/pricing",
+      "screenshot": "shots/moz/step-2.webp",
+      "textFile": "data/captures/moz/page-2.txt",
+      "elapsedMs": 13961,
+      "clicks": 0,
+      "via": "nav: Find your plan",
+      "headings": [
+        "h1: Moz API Pricing",
+        "h2: Find a plan that suits your Data needs",
+        "h3: Starter",
+        "h2: $ 75 USD / mo",
+        "h3: Growth",
+        "h2: $ 250 USD / mo",
+        "h3: Enterprise",
+        "h2: Custom",
+        "h2: Compare plans at a glance",
+        "h2: All plans include the following calls:",
+        "h2: Get beta access to our endpoints as soon as they become available",
+        "h2: Need more than what you see here?",
+        "h2: Frequently Asked Questions",
+        "h3: Get started with Moz Pro!"
+      ],
+      "ctas": [
+        "Moz AI Explorer",
+        "Learn more",
+        "Free SEO Tools",
+        "Keyword Explorer",
+        "Link Explorer",
+        "More Free SEO Tools",
+        "Learn More",
+        "Get Started",
+        "or try it free!",
+        "contact our Sales team",
+        "Sign up now",
+        "Start my free trial",
+        "FREE SEO TOOLS",
+        "Contact"
+      ],
+      "prices": [
+        "API Pricing New affordable plans starting at just $20/month. Get started today and unlock exclusive savings w",
+        "t, contact our Sales team directly. Starter From $20 to $75/month Perfect for research or integrating",
+        "act our Sales team directly. Starter From $20 to $75/month Perfect for research or integrating into your re",
+        "lect a monthly volume: MOST POPULAR Growth From $125 to $500/month Provides the scale and flexibility",
+        "onthly volume: MOST POPULAR Growth From $125 to $500/month Provides the scale and flexibility that a growin",
+        "cluded Free Starter Growth Price per month (USD)* $0 MEDIUM: LARGE: $20 $75 SMALL: MEDIUM: LARGE: $125",
+        "r Growth Price per month (USD)* $0 MEDIUM: LARGE: $20 $75 SMALL: MEDIUM: LARGE: $125 $250 $500 Rows per",
+        "owth Price per month (USD)* $0 MEDIUM: LARGE: $20 $75 SMALL: MEDIUM: LARGE: $125 $250 $500 Rows per mon",
+        "* $0 MEDIUM: LARGE: $20 $75 SMALL: MEDIUM: LARGE: $125 $250 $500 Rows per month 50 MEDIUM: LARGE: 3,000",
+        "MEDIUM: LARGE: $20 $75 SMALL: MEDIUM: LARGE: $125 $250 $500 Rows per month 50 MEDIUM: LARGE: 3,000 15,00",
+        "M: LARGE: $20 $75 SMALL: MEDIUM: LARGE: $125 $250 $500 Rows per month 50 MEDIUM: LARGE: 3,000 15,000 SMA",
+        "500,000 Price per +1,000 rows — MEDIUM: LARGE: — $5 — — — Price per +10,000 rows — — — SMALL: MEDIUM:",
+        "rice per +10,000 rows — — — SMALL: MEDIUM: LARGE: $25 $20 $10 Beta access — MEDIUM: LARGE: SMALL: MEDIU",
+        "per +10,000 rows — — — SMALL: MEDIUM: LARGE: $25 $20 $10 Beta access — MEDIUM: LARGE: SMALL: MEDIUM: L",
+        "+10,000 rows — — — SMALL: MEDIUM: LARGE: $25 $20 $10 Beta access — MEDIUM: LARGE: SMALL: MEDIUM: LARGE"
+      ],
+      "description": "Get started with the Moz API for free or sign up for an affordable plan starting at only $5/month. Your custom data solutions are just a click away.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Lato",
+            "body": "Lato",
+            "distinct": [
+              "Lato"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 18,
+          "bodyLineHeight": "28.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#f0f7f7",
+            "#1d6b87",
+            "#002f50"
+          ],
+          "accents": [
+            "#ffd262"
+          ],
+          "textColor": "#606a7c",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 8,
+          "videos": 0,
+          "svgs": 50,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6170,
+          "domNodes": 1875,
+          "domContentLoadedMs": 753,
+          "loadMs": 891
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 1,
+          "badges": [
+            "MOST POPULAR"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start my free trial"
+          ],
+          "links": 100
+        }
+      },
+      "mobileScreenshot": "shots/moz/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Moz Pro: All-in-One SEO Toolkit - Moz",
+      "url": "https://moz.com/products/pro",
+      "screenshot": "shots/moz/step-3.webp",
+      "textFile": "data/captures/moz/page-3.txt",
+      "elapsedMs": 22822,
+      "clicks": 0,
+      "via": "nav: Moz Pro",
+      "headings": [
+        "h3: Moz Pro",
+        "h1: Simplify SEO, own AI search, and grow faster",
+        "h2: 500,000 marketers trust Moz Pro to drive measurable ROI",
+        "h2: Improve your search visibility and drive more qualified traffic",
+        "h2: Find your customers with AI-powered insights",
+        "h2: Simplified SEO workflows to power your business growth",
+        "h2: Every Moz Pro plan includes",
+        "h2: Your path to higher rankings, and SEO expertise",
+        "h2: Start your SEO growth journey today",
+        "h3: Get started with Moz Pro!"
+      ],
+      "ctas": [
+        "Moz AI Explorer",
+        "Learn more",
+        "Free SEO Tools",
+        "Keyword Explorer",
+        "Link Explorer",
+        "More Free SEO Tools",
+        "Learn More",
+        "Start My Free Trial",
+        "Start my free trial",
+        "FREE SEO TOOLS",
+        "Contact",
+        "Contact the Help team"
+      ],
+      "prices": [
+        "Director of SEO at TopSpot We prepared for a 7–10% loss in traffic after switching domains. But the",
+        "0 days after launch, organic traffic increased by 29%. It would have been much harder to navigate this"
+      ],
+      "description": "Moz Pro is the do-it-all SEO software you need to help you rank higher, drive qualified traffic to your website, optimize your content, and run high-impact SEO campaigns. Start your free trial today.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Lato",
+            "body": "Lato",
+            "distinct": [
+              "Lato"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 18,
+          "bodyLineHeight": "28.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#f0f7f7",
+            "#011731",
+            "#dfeeee"
+          ],
+          "accents": [
+            "#ffd262"
+          ],
+          "textColor": "#606a7c",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 50,
+          "videos": 0,
+          "svgs": 37,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9994,
+          "domNodes": 1527,
+          "domContentLoadedMs": 634,
+          "loadMs": 1153
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Start My Free Trial",
+            "Start my free trial",
+            "Start my free trial",
+            "Start my free trial",
+            "Start my free trial",
+            "Start my free trial"
+          ],
+          "links": 97
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Moz public API Documentation - Welcome - API documentation",
+      "url": "https://moz.com/api/docs",
+      "screenshot": "shots/moz/step-4.webp",
+      "textFile": "data/captures/moz/page-4.txt",
+      "elapsedMs": 28136,
+      "clicks": 0,
+      "via": "nav: API Docs",
+      "headings": [
+        "h1: Moz API",
+        "h3: Get the Moz Top 10"
+      ],
+      "ctas": [
+        "Free SEO Tools",
+        "Getting Started",
+        "Contact",
+        "Free Trial"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Lato",
+            "body": "Lato",
+            "distinct": [
+              "Lato"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 16,
+          "bodyLineHeight": "normal",
+          "backgrounds": [
+            "#f9f8f8",
+            "#ffffff",
+            "#f0f7f7",
+            "#3b0b4a"
+          ],
+          "accents": [
+            "#4dbdeb"
+          ],
+          "textColor": "#778283",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 0,
+          "videos": 0,
+          "svgs": 35,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4953,
+          "domNodes": 1051,
+          "domContentLoadedMs": 493,
+          "loadMs": 1829
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 120
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Moz Local - Your All-In-One local SEO tool and software - Moz",
+      "url": "https://moz.com/products/local",
+      "screenshot": "shots/moz/step-5.webp",
+      "textFile": "data/captures/moz/page-5.txt",
+      "elapsedMs": 34283,
+      "clicks": 0,
+      "via": "nav: Moz Local",
+      "headings": [
+        "h1: Maximize online visibility with our all-in-one local SEO tool",
+        "h2: 97% of people learn about a local business online Let's make sure they can find you",
+        "h2: Ensure the accuracy of your listing data, wherever it’s found",
+        "h2: One central dashboard to monitor and respond to reviews",
+        "h2: Looking to manage more than 50 locations with Moz Local?",
+        "h2: Moz Local is the complete toolkit to boost visibility, engagement, & local rankings",
+        "h2: Be found with Moz Local",
+        "h2: Not just a tool for local citation management",
+        "h2: The Future of Search is Local",
+        "h3: Get started with Moz Local!"
+      ],
+      "ctas": [
+        "Moz AI Explorer",
+        "Learn more",
+        "Free SEO Tools",
+        "Keyword Explorer",
+        "Link Explorer",
+        "More Free SEO Tools",
+        "Learn More",
+        "Get Started",
+        "Book Demo",
+        "Get started",
+        "Contact Us",
+        "FREE SEO TOOLS",
+        "Contact",
+        "Contact the Help team"
+      ],
+      "prices": [
+        "e health of your business. Get started View plans 97% of people learn about a local business online Let",
+        "rever it’s found Accuracy matters for local SEO. 52% of consumers say they have left a negative busine",
+        "tral dashboard to monitor and respond to reviews 60% of consumers expect a response within 2 days — me",
+        "nt Marketing Guide The Future of Search is Local 73% of Google search results contain a local feature."
+      ],
+      "description": "Improve your local SEO strategy with an all-in-one solution to manage listings, audit performance, and boost traffic. Monitor your listing health, increase visibility, and drive more traffic with Moz’s local SEO tool.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Lato",
+            "body": "Lato",
+            "distinct": [
+              "Lato"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 18,
+          "bodyLineHeight": "28.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#f0f7f7",
+            "#011731",
+            "#dfeeee"
+          ],
+          "accents": [
+            "#ffd262"
+          ],
+          "textColor": "#606a7c",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 21,
+          "videos": 0,
+          "svgs": 25,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7780,
+          "domNodes": 1317,
+          "domContentLoadedMs": 695,
+          "loadMs": 1013
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 101
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Just a moment...",
+      "url": "https://moz.com/checkout/freetrial/signup/pro_medium/monthly?utm_content=homepage_header_start_free_trial",
+      "screenshot": "shots/moz/step-6.webp",
+      "textFile": "data/captures/moz/page-6.txt",
+      "elapsedMs": 3825,
+      "clicks": 1,
+      "via": "click: \"Start my free trial\"",
+      "headings": [
+        "h1: moz.com",
+        "h2: Performing security verification"
+      ],
+      "ctas": [],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "system-ui",
+            "body": "system-ui",
+            "distinct": [
+              "system-ui"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [],
+          "accents": [],
+          "textColor": "#313131",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 1,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 47,
+          "domContentLoadedMs": 407,
+          "loadMs": 1007
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 2
+        }
+      },
+      "form": {
+        "fields": [],
+        "alternatives": [],
+        "submit": [],
+        "consent": [
+          "Ray ID: a6e73d2238379837 Performance and Security by Cloudflare Privacy",
+          "Ray ID: a6e73d2238379837 Performance and Security by Cloudflare Privacy",
+          "Ray ID: a6e73d2238379837 Performance and Security by Cloudflare Privacy"
+        ],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Moz Pro",
+      "href": "https://moz.com/products/pro",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Moz Local",
+      "href": "https://moz.com/products/local",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "STAT",
+      "href": "https://moz.com/products/stat",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Moz API",
+      "href": "https://moz.com/products/api",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Moz AI Explorer",
+      "href": "https://moz.com/products/ai-explorer",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Moz Data",
+      "href": "https://moz.com/moz-data",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Domain Analysis",
+      "href": "https://moz.com/domain-analysis",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Keyword Explorer",
+      "href": "https://moz.com/explorer",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Link Explorer",
+      "href": "https://moz.com/link-explorer",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Competitive Research",
+      "href": "https://moz.com/competitive-research",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "MozBar",
+      "href": "https://moz.com/products/pro/seo-toolbar",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "More Free SEO Tools",
+      "href": "https://moz.com/free-seo-tools",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Beginner's Guide to SEO",
+      "href": "https://moz.com/beginners-guide-to-seo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "SEO Learning Center",
+      "href": "https://moz.com/learn/seo",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Moz Academy",
+      "href": "https://moz.com/training",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "MozCon",
+      "href": "https://moz.com/mozcon/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Webinars, Whitepapers, & Guides",
+      "href": "https://moz.com/learn/seo/resources",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Blog",
+      "href": "https://moz.com/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Digital Marketers",
+      "href": "https://moz.com/digital-marketers",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Agency Solutions",
+      "href": "https://moz.com/agency-solutions",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Enterprise Solutions",
+      "href": "https://moz.com/enterprise-solutions",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Small Business Solutions",
+      "href": "https://moz.com/smb-solutions",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "The Moz Story",
+      "href": "https://moz.com/about",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "New Releases",
+      "href": "https://moz.com/whats-new",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Attend MozCon",
+      "href": "https://moz.com/mozcon",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Learn more",
+      "href": "https://moz.com/blog/ai-research-workflow-moz-pro",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Get found",
+      "href": "https://moz.com/products/local/check-listing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "On-Demand Webinars",
+      "href": "https://moz.com/learn/seo/resources?learnContentType=webinars",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "How-To Guides",
+      "href": "https://moz.com/learn/seo/guides",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Moz Academy",
+      "href": "https://academy.moz.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Find your plan",
+      "href": "https://moz.com/products/api/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Learn More",
+      "href": "https://moz.com/try-competitive-research-suite",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Sign up now",
+      "href": "https://moz.com/checkout/moz-ai-research/signup/pro_airesearch_build/monthly",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Plans & pricing",
+      "href": "https://moz.com/products/ai-explorer/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Sign up now",
+      "href": "https://moz.com/checkout/freetrial/signup/pro_medium/monthly",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Plans & pricing",
+      "href": "https://moz.com/products/pro/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "or book a demo",
+      "href": "https://moz.com/products/stat/demo",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Try Moz Pro free",
+      "href": "https://moz.com/moz-pro-pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "or sign up now",
+      "href": "https://moz.com/products/local/pricing",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Try Moz API free",
+      "href": "https://moz.com/checkout/moz-api/signup/api_free/monthly",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Elizabeth Rule",
+      "href": "https://moz.com/community/users/22322875",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Purna Virji",
+      "href": "https://moz.com/community/users/4092275",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Jonathan Berthold",
+      "href": "https://moz.com/community/users/21474599",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Start my free trial",
+      "href": "https://moz.com/checkout/freetrial",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Products",
+      "href": "https://moz.com/products",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Brand Authority Checker",
+      "href": "https://moz.com/brand-authority",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "MozCast",
+      "href": "https://moz.com/mozcast",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Help Hub",
+      "href": "https://moz.com/help",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "API Docs",
+      "href": "https://moz.com/api/docs",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Team",
+      "href": "https://moz.com/about/team",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Careers",
+      "href": "https://moz.com/about/jobs",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Contact",
+      "href": "https://moz.com/about/contact",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Case Studies",
+      "href": "https://moz.com/learn/seo/resources?learnContentType=case-studies",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Testimonials",
+      "href": "https://moz.com/products/pro/testimonials",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Become an Affiliate",
+      "href": "https://moz.com/moz-affiliate",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Practical Marketer Series",
+      "href": "https://moz.com/webinars",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "MozPod",
+      "href": "https://moz.com/mozpod",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Contact the Help team",
+      "href": "https://moz.com/help/contact",
+      "area": "footer",
+      "kind": "resources"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "moz.com",
+      "cloud.wordlift.io",
+      "cdn.cookielaw.org",
+      "cdn.ziffstatic.com",
+      "moz-static.moz.com",
+      "static.cloudflareinsights.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://moz.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Moz frames itself as the toolkit for both classic search and AI-answer visibility, with Moz Pro as the hub and four other products around it.",
+        "keyPoints": [
+          "Home headline: 'Show up in search. Show up in AI. Own the results.'",
+          "Home claims it is 'Trusted by 500,000+ brands and agencies'; the Moz Pro page says '500,000 marketers trust Moz Pro'.",
+          "Product line: Moz Pro, STAT, Moz Local, Moz API and AI Explorer."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "The pricing page reached was the API one: a free tier, two sized paid plans and a custom enterprise lane. Moz Pro pricing was not in the survey.",
+        "keyPoints": [
+          "Free API access allows one request every ten seconds, up to 50 rows per month.",
+          "Starter runs from $20 to $75/month and Growth from $125 to $500/month, with Growth tagged MOST POPULAR.",
+          "Growth rows per month range from 50,000 to 500,000.",
+          "The home page advertises AI Explorer 'Just $45/mo'."
+        ],
+        "gaps": [
+          "Moz Pro, Local and STAT prices were not surveyed."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A public API docs page positions Moz data for dashboards, scripts and SaaS enrichment, with attribution required for the last use.",
+        "keyPoints": [
+          "The docs say the API gives programmatic access to the data behind Moz Pro's link and keyword research.",
+          "Intended users listed include PR and marketing agencies, domain acquisition teams and online marketplaces."
+        ],
+        "gaps": [
+          "Rate limits, SDKs and versioning were not read."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Start my free trial' on the home page pointed to a moz.com checkout free-trial URL. It loaded a Cloudflare 'Performing security verification' bot check, so the form, fields and consent line were not seen and no workaround was attempted.",
+  "scores": {
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "product_breadth": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "proof_quality": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "trust": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "capability_visible": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "offer_architecture": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "persuasion_integrity": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "cta_logic": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": null,
+      "evidence": "Not assessed in a lite survey.",
+      "step": null
+    },
+    "friction": {
+      "score": 2,
+      "evidence": "'Start my free trial' led to a Cloudflare bot check, so no form was seen.",
+      "step": 6
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "API docs page describes link, keyword and domain data; the API pricing table lists calls included on all plans.",
+      "step": 4
+    },
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home headline 'Show up in search. Show up in AI. Own the results.' names the job; four product pages map to segments.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "The pricing page surveyed is Moz API pricing with published plan prices; Moz Pro prices were not seen, and the home page advertises AI Explorer at $45/mo.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "API plans are laid out as Free, Starter, Growth and Enterprise with row volumes and overage prices.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "Moz leads with AI visibility but its surveyed pricing page is the API's. Lite survey: scores are limited and confidence is low.",
+    "pros": [
+      "API plans show row volumes and overage prices.",
+      "Free API tier is described with an exact rate limit."
+    ],
+    "cons": [
+      "The trial button hit a bot check.",
+      "Home says 500,000+ brands and agencies while the Moz Pro page says 500,000 marketers."
+    ],
+    "howItSells": "Pairs a free trial CTA with a cheap AI-product entry price on the home page.",
+    "copy": [
+      "State the free tier's rate limit in plain numbers."
+    ],
+    "avoid": [
+      "Two different audiences (brands and agencies versus marketers) for the same 500,000."
+    ],
+    "tactics": [
+      "social_proof",
+      "anchoring"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Moz Pro plan prices.",
+      "What the trial form asks for."
+    ],
+    "hypothesis": {
+      "statement": "Showing Moz Pro plan prices beside the home-page $45/mo AI Explorer offer will lift trial starts.",
+      "metric": "Trial-start rate from the home page",
+      "guardrail": "AI Explorer purchases",
+      "decisionRule": "Ship if trial starts rise over two weeks and AI Explorer sales hold."
+    }
+  },
+  "claims": [
+    {
+      "text": "Trusted by 500,000+ brands and agencies",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "New affordable plans starting at just $20/month.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}

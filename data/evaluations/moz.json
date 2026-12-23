@@ -1,0 +1,203 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Moz frames itself as the toolkit for both classic search and AI-answer visibility, with Moz Pro as the hub and four other products around it.",
+    "keyPoints": [
+     "Home headline: 'Show up in search. Show up in AI. Own the results.'",
+     "Home claims it is 'Trusted by 500,000+ brands and agencies'; the Moz Pro page says '500,000 marketers trust Moz Pro'.",
+     "Product line: Moz Pro, STAT, Moz Local, Moz API and AI Explorer."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "The pricing page reached was the API one: a free tier, two sized paid plans and a custom enterprise lane. Moz Pro pricing was not in the survey.",
+    "keyPoints": [
+     "Free API access allows one request every ten seconds, up to 50 rows per month.",
+     "Starter runs from $20 to $75/month and Growth from $125 to $500/month, with Growth tagged MOST POPULAR.",
+     "Growth rows per month range from 50,000 to 500,000.",
+     "The home page advertises AI Explorer 'Just $45/mo'."
+    ],
+    "gaps": [
+     "Moz Pro, Local and STAT prices were not surveyed."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "A public API docs page positions Moz data for dashboards, scripts and SaaS enrichment, with attribution required for the last use.",
+    "keyPoints": [
+     "The docs say the API gives programmatic access to the data behind Moz Pro's link and keyword research.",
+     "Intended users listed include PR and marketing agencies, domain acquisition teams and online marketplaces."
+    ],
+    "gaps": [
+     "Rate limits, SDKs and versioning were not read."
+    ]
+   }
+  ]
+ },
+ "signupPath": "'Start my free trial' on the home page pointed to a moz.com checkout free-trial URL. It loaded a Cloudflare 'Performing security verification' bot check, so the form, fields and consent line were not seen and no workaround was attempted.",
+ "signupEnd": "The button was 'Start my free trial'; it led to a Cloudflare bot-check page on moz.com. Form fields, alternatives and consent line were not reached.",
+ "scores": {
+  "time_to_value": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "product_breadth": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "proof_quality": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "company_narrative": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "trust": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "capability_visible": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "offer_architecture": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "persuasion_integrity": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "cta_logic": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "friction": {
+   "score": 2,
+   "evidence": "'Start my free trial' led to a Cloudflare bot check, so no form was seen.",
+   "step": 6
+  },
+  "platform_depth": {
+   "score": 3,
+   "evidence": "API docs page describes link, keyword and domain data; the API pricing table lists calls included on all plans.",
+   "step": 4
+  },
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home headline 'Show up in search. Show up in AI. Own the results.' names the job; four product pages map to segments.",
+   "step": 1
+  },
+  "pricing_transparency": {
+   "score": 3,
+   "evidence": "The pricing page surveyed is Moz API pricing with published plan prices; Moz Pro prices were not seen, and the home page advertises AI Explorer at $45/mo.",
+   "step": 2
+  },
+  "offer_packaging": {
+   "score": 3,
+   "evidence": "API plans are laid out as Free, Starter, Growth and Enterprise with row volumes and overage prices.",
+   "step": 2
+  }
+ },
+ "read": {
+  "summary": "Moz leads with AI visibility but its surveyed pricing page is the API's. Lite survey: scores are limited and confidence is low.",
+  "pros": [
+   "API plans show row volumes and overage prices.",
+   "Free API tier is described with an exact rate limit."
+  ],
+  "cons": [
+   "The trial button hit a bot check.",
+   "Home says 500,000+ brands and agencies while the Moz Pro page says 500,000 marketers."
+  ],
+  "howItSells": "Pairs a free trial CTA with a cheap AI-product entry price on the home page.",
+  "copy": [
+   "State the free tier's rate limit in plain numbers."
+  ],
+  "avoid": [
+   "Two different audiences (brands and agencies versus marketers) for the same 500,000."
+  ],
+  "tactics": [
+   "social_proof",
+   "anchoring"
+  ],
+  "confidence": "low",
+  "unknowns": [
+   "Moz Pro plan prices.",
+   "What the trial form asks for."
+  ],
+  "hypothesis": {
+   "statement": "Showing Moz Pro plan prices beside the home-page $45/mo AI Explorer offer will lift trial starts.",
+   "metric": "Trial-start rate from the home page",
+   "guardrail": "AI Explorer purchases",
+   "decisionRule": "Ship if trial starts rise over two weeks and AI Explorer sales hold."
+  }
+ },
+ "claims": [
+  {
+   "text": "Trusted by 500,000+ brands and agencies",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "New affordable plans starting at just $20/month.",
+   "verdict": "plausible",
+   "step": 2,
+   "evidenceStep": 2
+  }
+ ]
+}

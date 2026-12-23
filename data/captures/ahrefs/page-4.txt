@@ -1,0 +1,111 @@
+URL: https://docs.ahrefs.com/en/api/docs/introduction
+TITLE: Introduction | Ahrefs for Developers
+DESCRIPTION: Access Ahrefs marketing and search data through our APIs and developer tools to build custom integrations and workflows.
+
+REFERENCE
+Introduction
+Limits consumption
+Free test queries
+API keys creation and management
+Parameters
+Filter syntax
+Page type and category classifications
+Changelog
+API
+Site Explorer
+Competitive Analysis
+Keywords Explorer
+Site Audit
+Rank Tracker
+SERP Overview
+Batch Analysis
+Subscription Information
+Management
+Brand Radar
+Content Helper
+Web Analytics
+Bot Analytics
+GSC Insights
+Social Media
+Public
+Introduction
+
+With Ahrefs API, you can use data from your Ahrefs workspace to create custom integrations and automations. Currently, API v3 allows you to pull data from the Site Explorer, Keywords Explorer, SERP Overview, Rank Tracker, Site Audit, Brand Radar, Social Media Management, Content Helper and Bot Analytics endpoints, as well as manage your Rank Tracker projects and Keywords Explorer lists:
+
+Site Explorer: Overview stats and historical charts, Backlinks, Organic and paid traffic reports
+Keywords Explorer: Metrics for a single keyword or a list of keywords, Search volume history and volume by country, Keyword ideas reports
+Site Audit: Projects' Health Scores, full issue reports and content of crawled pages
+SERP Overview: Top 100 SERP results
+Rank Tracker: Project overview, Competitor reports and Rank Tracker SERPs
+Batch Analysis: Metrics for up to 100 targets per request
+Brand Radar: Brand overview stats, historical performance charts, and real prompts with citations across multiple AI agents
+Social Media Management: Channels, posts, activity history and metrics for connected social media accounts
+Content Helper: The core topics covered by the pages ranking for a keyword, with per-page coverage scores
+Bot Analytics: Bot and AI crawler requests from your server or CDN logs, by crawler, page and HTTP status code
+Management: Endpoints to manage your Rank Tracker projects and Keywords Explorer lists
+Subscription information: Your API limits and usage
+Public endpoints: Our crawler's IP addresses and ranges
+
+If you need web search results rather than SEO data, use the Yep Search API. It returns ranked results and the matching text from each page, from Ahrefs' web index. Yep uses a separate account and API keys, and its requests don't consume Ahrefs API units. See the Yep docs to get started.
+
+Eligibility
+
+Ahrefs API is available on eligible paid plans. On all other plans, you'll still have access to a limited set of free test queries.
+
+Plan limits
+
+All requests besides free test queries and the Rank Tracker, Management, Public and some other endpoints consume API units. The cost depends on the number of rows in a response and the fields requested. The minimum cost for any request is 50 units. If an endpoint is free, you'll see a note about that on its documentation page; otherwise, it consumes units.
+
+Related guide: Limits consumption
+
+Please be advised that API units once consumed are non-refundable. We strongly encourage the use of our complimentary test queries for all development and testing purposes to mitigate any unintended usage of API units.
+
+We also recommend putting limits on your API keys, especially when you are in the testing and development stage.
+
+Eligible paid plans include a monthly API unit allowance. On plans that support pay-as-you-go usage, additional units are automatically charged once the included limit is exceeded.
+
+See also: Pricing page and Account settings / Limits & usage.
+
+Brand Radar access
+
+For prompts=ahrefs, the workspace needs the Brand Radar index for each selected data_source. For prompts=custom, the workspace needs Brand Radar Custom Prompts, not the model indexes. To use custom prompts, supply a saved report_id and select models that support custom prompts.
+
+If you omit prompts, the workspace's access and the presence of report_id determine which datasets the request uses. To choose a dataset explicitly, set prompts to ahrefs or custom.
+
+If a request uses both datasets, the workspace needs an index for each model that only supports Ahrefs prompts. For models that only support custom prompts, the workspace needs Brand Radar Custom Prompts. For models that support both, the workspace needs either all of their indexes or Brand Radar Custom Prompts.
+
+The Web Pages endpoint requires Brand Radar and Content Explorer access and does not accept prompts. The Brand Radar management endpoints require access to Brand Radar.
+
+API keys
+
+Most Ahrefs API operations require an API key. The crawler IP endpoints do not require a key. The free Domain Rating endpoints require a key.
+
+Workspace owners and admins can create and manage API keys in Account settings / API keys.
+
+Related guide: API keys creation and management
+
+Basic usage
+
+Get a quick start with these API buttons in Ahrefs reports. Click on them to display the request as a cURL command.
+
+These buttons can be used as a query builder since the cURL command will be updated dynamically with any filters you apply to the report.
+
+Note that cURL contains all the fields and metrics shown in the current report. You can remove the fields you don't need to reduce the cost of a request.
+
+For full usage details, view our API reference in these docs. The reference contains an OpenAPI-compatible specification of each endpoint's request and response format.
+
+Errors
+
+By default, API v3 returns a JSON object with an error string for endpoint errors. The message describes what went wrong with the request. Select a status under Responses in the API reference to see the documented causes and how to fix them.
+
+Rate limiting
+
+Ahrefs API is limited to 60 requests per minute by default. If this limit is exceeded, the API will respond with an HTTP 429 status code (Too Many Requests).
+
+Additionally, to maintain optimal performance and system stability, API requests may occasionally be rejected with the same HTTP 429 status code due to throttling. Throttling occurs dynamically based on real-time system load, resource availability, and the computational demands of your requests.
+
+Links
+Full OpenAPI spec
+Privacy policy
+Terms of use
+ON THIS PAGE

@@ -1,0 +1,297 @@
+URL: https://ahrefs.com/seo-api
+TITLE: Ahrefs SEO API: SEO & AEO Data API for Developers
+DESCRIPTION: Get access to Ahrefs’ proprietary SEO and AEO data. One SEO API to power all apps, agents, and workflows at scale through four ways: REST API, MCP, in-app, and Ask Ahrefs.
+
+We value your privacy
+
+This website or its third-party tools process personal data. You can opt out of the sale of your personal information by clicking on the “Do Not Sell or Share My Personal Information” link.
+
+Do Not Sell or Share My Personal Information
+Skip to content
+
+The only AI marketing platform built on Ahrefs’ proprietary web index.
+
+Get Started
+Ahrefs SEO API
+
+One SEO API to power all apps, agents, and workflows
+
+Get access to Ahrefs’ world-class SEO & AEO API. Power reporting, dashboards, and workflows four ways: API, MCP, App, and Ask Ahrefs.
+
+Get API Access
+Read the Docs
+Ahrefs API in numbers
+
+35T
+
+Live backlinks, refreshed every 15–30 min
+493.9
+B
+Pages in index
+28.7
+B
+Keywords filtered
+625
+M
+Monthly AI prompts
+16
+yr
+Of historical data
+217
+Locations covered
+More Ahrefs data →
+Ahrefs API features
+SEO and AEO in one integration
+
+The only API combining SEO and AEO data: Brand Radar endpoints return real AI prompts and citations alongside rankings and backlinks. One vendor covers Google and AI answers.
+
+Our own index behind every endpoint
+
+Every response comes from the same web index Ahrefs builds and maintains itself. No stitched-together third-party feeds, no metric mismatches between endpoints.
+
+Fresh data, measured in minutes
+
+The backlink index updates with fresh data every 15 to 30 minutes. Your dashboards reflect the live web, not last week’s crawl.
+
+Crawling
+Predictable unit economics
+
+The minimum cost for any request is 50 units. Rank Tracker, Management, and Public endpoints consume no API units at all.
+
+Ahrefs SEO API use cases
+Feed live SEO data to your AI agents
+
+Connect through MCP so assistants can fetch keyword volumes, backlink profiles, and AI visibility during a conversation. Good for internal copilots and agentic SEO workflows.
+
+Explore Ahrefs MCP ↗
+Track your AI visibility in your own dashboards and workflows
+
+Combine Brand Radar citations and prompts with organic ranking data in one pipeline. Good for teams reporting search visibility across both classic SERPs and AI agents.
+
+See Brand Radar endpoints ↗
+Automate SEO reporting for every client and product line
+
+Pull traffic, backlinks, and ranking data on a schedule into your reporting stack via REST API or Data Studio. Ideal for teams replacing manual exports.
+
+See reporting endpoints ↗
+Monitor rankings and SERPs at production scale
+
+Query the top 100 SERP results and pull Rank Tracker project reports, which do not consume API units. Good for rank monitoring products and internal position dashboards.
+
+Explore SERP data ↗
+Audit thousands of domains in batches
+
+Batch Analysis handles up to 100 targets per request, returning metrics for entire portfolios in a few calls. Good for prospecting, link vetting, and competitive sweeps.
+
+Try Batch Analysis ↗
+Ahrefs SEO API for different teams and workflows
+1/ SEO & AEO tool builders
+
+Embed backlink, keyword, rank, or AI-visibility data into your own product instead of building and maintaining a crawler.
+
+2/ Agencies at scale
+
+Automate client reporting across dozens of accounts: rank tracking, backlink audits, and AI visibility on a schedule instead of exported by hand.
+
+3/ In-house SEO & data teams
+
+Pipe DR, backlink counts, or keyword rankings into Looker Studio, BigQuery, or an internal warehouse alongside first-party analytics.
+
+4/ Enterprise marketing teams
+
+Standardize SEO reporting across brands or regions. One team queries via API, another works in the GUI, against the same numbers.
+
+5/ AI-assisted workflows
+
+Use Ahrefs MCP or Ask Ahrefs to pull live SEO and AEO context into an LLM-driven research or content process, no manual lookups.
+
+6/ No-code teams
+
+Skip the API entirely with Letaido, Ahrefs’ AI marketing platform for finished reports and automations built on the same index.
+
+One API, four ways to pull it in
+API docs
+In-app interface
+Ahrefs MCP
+Ask Ahrefs
+
+Call the API programmatically from your own code. Full developer reference covers every endpoint, parameter, and response.
+
+Read Docs ↗
+
+Explore and pull the same data directly inside the Ahrefs app. Build and preview a request visually before writing a line of code.
+
+Sign up for Ahrefs →
+
+Connect Ahrefs data to AI-native workflows through MCP. Let agents and assistants like Claude query the index directly, mid-conversation.
+
+Read Docs ↗
+
+Ask questions in plain language to the in-app chat assistant. Get data-backed answers drawn from the same index, no query building at all.
+
+Learn More →
+
+Data you can pull from Ahrefs API
+
+13 endpoint groups, all under one key. The reach goes well past backlinks and keywords.
+
+Site Explorer
+
+Backlinks, referring domains, DR/UR, organic & paid traffic reports, historical charts.
+
+Keywords Explorer
+
+Volume, difficulty, clickstream data, parent topics, keyword ideas for a single term or list.
+
+Rank Tracker
+
+Project overviews, competitor rank comparisons, SERP position history.
+
+Site Audit
+
+Health scores, full technical issue reports, crawled page content.
+
+SERP Overview
+
+Top 100 results for any keyword and location.
+
+Batch Analysis
+
+Core metrics for up to 100 domains or URLs in a single request.
+
+Brand Radar (AEO)
+
+Mentions, citations, and share of voice across AI Overviews, AI Mode, ChatGPT, Gemini, Copilot, Perplexity.
+
+Web Analytics
+
+First-party traffic data covering sources, pages, devices, and geography.
+
+GSC Insights
+
+Search Console performance data queried alongside third-party SEO metrics.
+
+Social Media Management
+
+Channels, posts, activity history, and metrics for connected accounts.
+
+Management
+
+Create and manage Rank Tracker projects and Keywords Explorer lists programmatically.
+
+Subscription Info
+
+Your current API unit limits and usage.
+
+Public
+
+AhrefsBot’s crawler IP addresses and ranges. Free, no key required.
+
+Try it for free before you commit
+
+Any paid Ahrefs plan can run a limited set of free test queries. You still need an API key, but the calls below cost zero units.
+
+Site Explorer
+Free when the target is ahrefs.com, yep.com, or firehose.com
+
+Point the target parameter at any of these domains (or a URL under them) and the request is free. Point it at any other domain and normal unit cost applies.
+
+Keywords Explorer
+SERP Overview
+Free when the keyword is “ahrefs”, “yep”, or “firehose”
+
+Use only one of those three words in the keywords or keyword parameter and the call is free. Mixing in any other keyword, or passing a keyword_list_id, charges the usual units. Free calls are capped at 100 results.
+
+Used by 3,000+ companies
+
+The Ahrefs Enterprise plan was a gamechanger for us because it provides our favourite SEO tools for the whole team, and reporting is much easier with the API and Looker Studio.
+
+Gyorgy Bolla,
+
+Search Performance Lead,
+
+Westpac
+
+SEO API Pricing
+
+API access runs on usage-based units, not a flat per-endpoint fee, so light lookups and high-volume pulls both pay a fair price.
+
+API access is included in every Ahrefs plan from Lite up. See limits:
+
+Lite
+
+$129/mo
+
+Standard
+
+$249/mo
+
+Advanced
+
+$449/mo
+
+Enterprise
+
+ 
+
+Rows per request
+
+100
+
+250
+
+500
+
+Unlimited
+
+API units/mo
+
+200,000
+
+800,000
+
+2M
+
+4M, Custom
+
+Custom API endpoints
+
+Not available on Ahrefs Free. Starter ($29/mo) includes free test queries only.
+
+Not sure how many units you need? See how units are counted.
+
+The prices shown are exclusive of tax. Consumption tax will be added separately.
+
+See Plans
+Read the Docs
+Frequently asked questions
+
+What data can I get from the Ahrefs API?
+
+Backlinks, keyword and search volume data, rank tracking, site audit issues, SERP results, organic and paid traffic estimates, AI visibility (Brand Radar), Web Analytics, GSC performance, topics in AI Content Helper, and social media metrics, all from the same index behind the Ahrefs app.
+
+Is this only for Site Explorer, Keywords Explorer, and Rank Tracker?
+
+No. Those are the most-used endpoints, but the API also covers Site Audit, SERP Overview, Batch Analysis, Brand Radar, Web Analytics, GSC Insights, AI Content Helper, and Social Media Manager. See the full reference.
+
+Does the SEO API cover AEO, not just SEO?
+
+Yes. The Brand Radar endpoint returns mentions, citations, and share of voice across AI Overviews, AI Mode, ChatGPT, Gemini, Copilot, and Perplexity, which most SEO-only APIs don’t offer.
+
+How is Ahrefs API pricing structured?
+
+Usage-based, via API units consumed per request, tied to your Ahrefs plan. See the pricing page and limits & consumption docs for current unit costs.
+
+Can I use Ahrefs data without writing code?
+
+Yes. The app itself requires no code, Ask Ahrefs lets you query the same data conversationally, and Letaido handles automated, no-code reporting built on the same index.
+
+How does Ahrefs MCP differ from the SEO API?
+
+Ahrefs MCP lets AI assistants like Claude query Ahrefs data directly inside a conversation, without custom integration code. The REST API is for developers building that integration themselves, calling endpoints directly from their own code. Both hit the same index; MCP is the no-code, agent-facing door in, the API is the developer-facing one.
+
+Is there a free tier or test queries?
+
+Yes, on any paid plan, as described above. Full production access at scale requires an eligible plan.
+Have other questions?
+If you have more questions, contact us so we can help.

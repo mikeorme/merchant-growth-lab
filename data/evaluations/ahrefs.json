@@ -1,0 +1,382 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Ahrefs has repositioned from an SEO toolset to a 'marketing intelligence platform for search and AI'. The pitch is that one proprietary web crawl powers both Google rankings and AI-answer visibility.",
+    "keyPoints": [
+     "Home headline: 'Make your business discoverable—in search, AI, and beyond'.",
+     "Use-case pages split the audience by role: content marketer, PPC specialist, SEO/link builder, AEO specialist, product marketer, brand specialist and investor.",
+     "A banner promotes Letaido, described as handling 'Marketing reports, apps, and automations', and it is the target of every sign-up button.",
+     "The line 'The only AI marketing platform built on Ahrefs’ proprietary web index' recurs in the banner on the solutions and API pages."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "Seven tool families sit under one login, with AI-visibility tracking (Brand Radar) as the newest and most promoted. Several modules are tagged Soon or Beta.",
+    "keyPoints": [
+     "Tool families on the home page: Brand & AI Search, Competitive Intelligence, Content Marketing, Website Performance, Local Search, Social Media and Reporting.",
+     "Content Explorer is described as a database of 16.9 billion pages; Keywords Explorer filters 28.7 billion keywords from a 110 billion keyword database.",
+     "Social Media Manager and GBP Monitor are marked Beta on the pricing page; Content Inventory and Segmentation are marked Soon.",
+     "Access routes for data: API, MCP, an app and Ask Ahrefs."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Site Explorer",
+       "Backlink, organic and paid traffic reports for any site"
+      ],
+      [
+       "Keywords Explorer",
+       "Keyword metrics, ideas, clusters and search intents"
+      ],
+      [
+       "Brand Radar",
+       "Tracks brand mentions and citations across AI chatbots"
+      ],
+      [
+       "AI Content Helper",
+       "Editor that writes and optimizes content for search and AI citation"
+      ],
+      [
+       "Site Audit",
+       "Crawls a site and reports health issues"
+      ],
+      [
+       "SEO API",
+       "One API for SEO and AEO data, also reachable through MCP"
+      ]
+     ]
+    },
+    "gaps": [
+     "Social Media, Local Search and Web Analytics modules were listed in navigation but not opened."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Three self-serve plans from $129 a month, a $29 Starter plan with limited data, a free tier and Enterprise through sales. Brand Radar and AI Content Helper are sold separately on top.",
+    "keyPoints": [
+     "Paying annually saves up to 17%; prices are shown exclusive of tax.",
+     "Extra users cost $40, $60 and $80 a month each on Lite, Standard and Advanced respectively.",
+     "Brand Radar prompt tracking is free for every paid Lite plan and above; the AI Visibility Index starts at $199/mo.",
+     "API and MCP access is included from Lite up; Starter ($29/mo) includes free test queries only."
+    ],
+    "table": {
+     "columns": [
+      "Plan or item",
+      "Price and key limit"
+     ],
+     "rows": [
+      [
+       "Lite",
+       "$129/mo; 750 tracked keywords, 150 checks on AI prompts"
+      ],
+      [
+       "Standard",
+       "$249/mo; 2,000 tracked keywords, 300 checks on AI prompts"
+      ],
+      [
+       "Advanced",
+       "$449/mo; 5,000 tracked keywords, 600 checks on AI prompts"
+      ],
+      [
+       "Starter",
+       "$29/mo"
+      ],
+      [
+       "Enterprise",
+       "Custom, through sales"
+      ],
+      [
+       "AI Content Helper",
+       "$99/mo; Content Kit $299/mo"
+      ],
+      [
+       "AI Visibility Index",
+       "from $199/mo; overage $0.020 per check"
+      ]
+     ]
+    },
+    "gaps": [
+     "The Brand Radar page says it 'Starts at $50/mo' for prompt tracking while also calling it free on paid plans; the $50 starting point is not explained."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "Ahrefs sells a three-step ladder where each tier unlocks the same tools with higher caps, then hangs paid add-ons off it. It is a tool for marketers, so it has no merchant catalogue tooling.",
+    "keyPoints": [
+     "Each plan card shows concrete caps (tracked keywords, AI prompt checks, crawl credits, years of history) so the upgrade reason is a number.",
+     "The cheapest entry points are a free tier and a $29/mo Starter, placed after the three main cards.",
+     "Standard and Advanced add gated features: Portfolios and Content Explorer, then Data Studio integration and agency directory listing.",
+     "Per-seat pricing rises with the tier, so team growth adds cost.",
+     "Not applicable: Ahrefs offers no catalogue, collections or storefront tools for merchants."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "A documented API v3 with reference docs open to anyone, MCP access and Data Studio connectors. Marketing claims lean on its own web crawl and index.",
+    "keyPoints": [
+     "API v3 covers Site Explorer, Keywords Explorer, SERP Overview, Rank Tracker, Site Audit, Brand Radar, Social Media, Content Helper and Bot Analytics.",
+     "Docs list a changelog, filter syntax, rate limiting, errors and free test queries.",
+     "Marketing numbers for the index: 493.9 B pages, 35T live backlinks refreshed every 15–30 min, 217 locations.",
+     "Enterprise adds SSO, an audit log and 'No training on your data'.",
+     "The site runs behind Cloudflare and loads Google Tag Manager plus several ad pixels."
+    ],
+    "gaps": [
+     "API rate-limit values and uptime commitments were not read."
+    ]
+   },
+   {
+    "id": "design",
+    "title": "Design",
+    "summary": "Black, white and blue with an orange accent, one typeface (Inter) and very long pages. The pricing page is the most deliberate; sign-up is handed off to a different domain.",
+    "keyPoints": [
+     "Colours measured on the home page: #000000, #3a57fc and #ffffff, with an orange #ff8d00 accent.",
+     "Buttons are 3px rounded and 32px tall on both home and pricing.",
+     "Headline is 60px on home and 92px on pricing.",
+     "Home is 13518px tall; pricing is 9184px.",
+     "Design control for merchants: not applicable; no site-builder tooling shown. No screenshots were viewed."
+    ],
+    "gaps": [
+     "Mobile, dark mode and motion were not assessed."
+    ]
+   },
+   {
+    "id": "company",
+    "title": "Company presentation",
+    "summary": "A lean, founder-led story: founded in Singapore, no outside funding, a small team, and a large customer count. The two big proof numbers are worded inconsistently across pages.",
+    "keyPoints": [
+     "About page: founded 2010 in Singapore, $0 outside funding, 4 offices and 150 teammates.",
+     "The home and Enterprise pages say marketers at 44% of the Fortune 500 use Ahrefs; further down the Enterprise page the same 44% is attached to 'S&P 500 users'.",
+     "Testimonials page says over 50,000 companies choose Ahrefs; the Enterprise page lists 50,000 as paying companies.",
+     "An industry survey on the About page, cited by Ahrefs, reports its tools as the top all-in-one pick among link-building and search experts.",
+     "Customer proof includes a 115% non-branded traffic gain for IKEA Türkiye."
+    ],
+    "gaps": [
+     "Customer case studies were referenced but not opened."
+    ]
+   }
+  ]
+ },
+ "signupPath": "Every 'Get Started', 'Sign up' and 'Get started' button on the surveyed pages pointed to signin.letaido.com/sign-up, a different brand and domain from ahrefs.com. All three loads returned a Cloudflare 'Performing security verification' bot check, so no form was seen. The destination page, fields and consent line were not reached, and no workaround was attempted.",
+ "signupEnd": "The buttons were 'Get Started', 'Sign up' and 'Get started'. They led to a Cloudflare bot-check page on signin.letaido.com; the form, fields, alternatives and consent line were not reached.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home names the job (be discoverable in search and AI) and the use-cases page maps seven roles to jobs.",
+   "step": 5
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Tool descriptions and sample counts are public; the product sits behind sign-up, which was not reached.",
+   "step": 3
+  },
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Plan prices, caps, per-user costs and add-on prices are published; Enterprise is custom and the Brand Radar $50 starting price is unexplained.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 4,
+   "evidence": "Seven tool families plus API, MCP, content and AI-visibility products, with several tagged Soon or Beta.",
+   "step": 1
+  },
+  "platform_depth": {
+   "score": 4,
+   "evidence": "API v3 reference with changelog, filter syntax, rate limiting and free test queries; MCP and Data Studio connectors. Rate limits not read.",
+   "step": 4
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Sign-up was not reached.",
+   "step": null
+  },
+  "friction": {
+   "score": 2,
+   "evidence": "Every sign-up button routes to another brand's domain, which returned a bot check; no form was reachable.",
+   "step": 14
+  },
+  "trust": {
+   "score": 4,
+   "evidence": "Named case studies and an industry survey with a stated sample, though the Fortune 500 and S&P 500 wording conflicts.",
+   "step": 11
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not reached.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not tested.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 4,
+   "evidence": "'Make your business discoverable—in search, AI, and beyond' is clear; the 'marketing intelligence platform' frame is wider than the original SEO buyer expects.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "Specific numbers, but 44% is attached to the Fortune 500 on one line and to the S&P 500 on another of the same page, and the live ticker has no source.",
+   "step": 11
+  },
+  "persuasion_integrity": {
+   "score": 4,
+   "evidence": "Plain limits on every plan card, no countdowns; a live 'users joined in the last 7 days' counter is unsourced.",
+   "step": 1
+  },
+  "cta_logic": {
+   "score": 3,
+   "evidence": "Primary CTA is consistent, but it is the Letaido banner and sign-up route rather than an Ahrefs plan choice; Enterprise uses 'Talk to us'.",
+   "step": 1
+  },
+  "company_narrative": {
+   "score": 4,
+   "evidence": "One crawler, one index story from home to About to API pages.",
+   "step": 7
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Three tiers with explicit caps and per-user prices, plus clearly separate add-ons.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 3,
+   "evidence": "Free, Starter, three tiers and Enterprise form a ladder, but the Starter plan sits after the main cards and Brand Radar has two starting prices.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "Not applicable: Ahrefs is not a merchant platform and sells no catalogue tools.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "No screenshots were viewed.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": 4,
+   "evidence": "Same typeface, button radius and colours on home and pricing; headline size differs.",
+   "step": 2
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not applicable.",
+   "step": null
+  }
+ },
+ "read": {
+  "summary": "A marketing-tool site that sells by showing every limit as a number and ladders tiers on those caps. Its weakest spot is the funnel: every sign-up goes to another domain behind a bot check.",
+  "pros": [
+   "Plan cards show caps for keywords, AI prompt checks, crawl credits and history.",
+   "Brand Radar prompt tracking is free on paid plans, which pulls the new product into the base ladder.",
+   "API v3 docs are public.",
+   "About page discloses 'Outside funding' of $0 and team size."
+  ],
+  "cons": [
+   "Sign-up buttons lead to signin.letaido.com, not an Ahrefs page, and returned a bot check.",
+   "44% is credited to the Fortune 500 and to S&P 500 users on the same Enterprise page.",
+   "Brand Radar shows 'Starts at $50/mo' while also being free on paid plans.",
+   "A live 'joined in the last 7 days' counter has no source."
+  ],
+  "howItSells": "Sells a role-by-role story on one data asset, then makes the upgrade reason a number on each plan card.",
+  "copy": [
+   "Show the cap that triggers the upgrade on every plan card.",
+   "Bundle the new product's entry tier free into paid plans."
+  ],
+  "avoid": [
+   "Two different bases (Fortune 500 and S&P 500) for one percentage.",
+   "Routing every CTA to a differently branded domain."
+  ],
+  "tactics": [
+   "social_proof",
+   "authority",
+   "commitment_ladder"
+  ],
+  "confidence": "medium",
+  "unknowns": [
+   "What the sign-up form asks for.",
+   "Whether the Letaido hand-off is a test or permanent.",
+   "Whether the Brand Radar $50 price is a standalone plan."
+  ],
+  "hypothesis": {
+   "statement": "Pointing the home-page CTA at an Ahrefs-hosted plan picker rather than the Letaido banner link will raise sign-up starts that reach a paid plan.",
+   "metric": "Share of home-page CTA clicks that reach plan selection",
+   "guardrail": "Free-tier sign-ups and bot-check abandonment",
+   "decisionRule": "Ship if plan-selection reach rises over two weeks with no drop in free-tier sign-ups."
+  },
+  "subjects": {
+   "merchandising": {
+    "summary": "A ladder where limits do the selling. Add-ons hang off it, and the newest product has muddled starting prices.",
+    "pros": [
+     "Each tier lists numeric caps.",
+     "Brand Radar prompt tracking is included free from Lite.",
+     "Per-user prices are published."
+    ],
+    "cons": [
+     "Brand Radar shows both $50/mo and free.",
+     "Starter sits after the main cards."
+    ]
+   },
+   "design": {
+    "summary": "Consistent palette, typeface and button style across home and pricing; headline scale changes between them.",
+    "pros": [
+     "Same Inter typeface and 3px buttons on both pages.",
+     "Orange accent used for emphasis."
+    ],
+    "cons": [
+     "Sign-up leaves the brand entirely.",
+     "Pages are long (13518px home)."
+    ]
+   }
+  }
+ },
+ "claims": [
+  {
+   "text": "Marketers at 44% of the Fortune 500 use Ahrefs to stay ahead in search and AI.",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "Over 50,000 companies choose Ahrefs to drive their marketing decisions",
+   "verdict": "plausible",
+   "step": 6,
+   "evidenceStep": 11
+  },
+  {
+   "text": "S&P 500 users rely on Ahrefs as their go-to SEO tool",
+   "verdict": "unsupported",
+   "step": 11,
+   "evidenceStep": null
+  },
+  {
+   "text": "Free for every paid Ahrefs Lite plan and above.",
+   "verdict": "plausible",
+   "step": 13,
+   "evidenceStep": 2
+  },
+  {
+   "text": "The only AI marketing platform built on Ahrefs’ proprietary web index.",
+   "verdict": "unsupported",
+   "step": 5,
+   "evidenceStep": null
+  }
+ ]
+}

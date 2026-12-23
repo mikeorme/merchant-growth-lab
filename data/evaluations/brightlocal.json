@@ -1,0 +1,235 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "BrightLocal sells local SEO as something simple, with a do-it-yourself platform and a done-for-you service side by side.",
+    "keyPoints": [
+     "Home headline: 'Shine bright, locally.'",
+     "Social proof: 15,000+ happy local SEO customers with four review-site ratings.",
+     "Banner promotes a fully-managed local SEO service ('We do the work—you get the wins')."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Three tiers priced by number of locations, with a monthly or annual switch, and two services priced separately.",
+    "keyPoints": [
+     "Track is $31/mo billed annually ($369), Manage $40/mo ($485) and Grow $49/mo ($584) for one location.",
+     "Annual billing carries a SAVE 25% badge.",
+     "The FAQ says no credit card is required and the trial gives 14 days of full access.",
+     "Home lists Citation building from $2/citation and Managed SEO Services from $499/mo."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "One location, billed annually"
+     ],
+     "rows": [
+      [
+       "Track",
+       "$31/mo"
+      ],
+      [
+       "Manage",
+       "$40/mo"
+      ],
+      [
+       "Grow",
+       "$49/mo"
+      ],
+      [
+       "Managed SEO Services",
+       "from $499/mo"
+      ]
+     ]
+    },
+    "gaps": [
+     "Per-location rates for 100+ locations were not read."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "The API page sells to SaaS platforms, developers and agencies, but offers a contact form rather than public pricing.",
+    "keyPoints": [
+     "Claims 99.9% uptime and the ability to connect to AI tools.",
+     "Covers rankings, reviews, listings and citations."
+    ],
+    "gaps": [
+     "Reference docs and rate limits were not seen."
+    ]
+   }
+  ]
+ },
+ "signupPath": "The survey's 'Get Started' clicks only reloaded the home page, so no signup page was seen. The pricing FAQ says no credit card is required for the 14-day free trial. What the trial form asks for was not reached.",
+ "signupEnd": "The 'Get Started' and 'Get started with BrightLocal' buttons returned to the home page. Form fields, alternatives and consent line were not reached; the FAQ states no credit card is required.",
+ "scores": {
+  "time_to_value": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "product_breadth": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "proof_quality": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "company_narrative": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "trust": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "capability_visible": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "offer_architecture": {
+   "score": 4,
+   "evidence": "14-day free trial with no card, three-step ladder, plus citations and managed SEO as separate lanes.",
+   "step": 2
+  },
+  "persuasion_integrity": {
+   "score": 4,
+   "evidence": "Annual saving is shown as a dollar amount per plan; the SAVE 25% badge is close to the $41 to $31 monthly drop.",
+   "step": 2
+  },
+  "cta_logic": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "friction": {
+   "score": null,
+   "evidence": "Not assessed in a lite survey.",
+   "step": null
+  },
+  "platform_depth": {
+   "score": 2,
+   "evidence": "API page is a contact-the-team pitch with a 99.9% uptime claim and 'Full developer documentation' but no reference seen.",
+   "step": 3
+  },
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home splits 'For Local Businesses' and 'For Agencies & Consultants' with a local-visibility promise.",
+   "step": 1
+  },
+  "pricing_transparency": {
+   "score": 5,
+   "evidence": "Three plans, a locations-based price table, monthly and annual prices, plus citation and managed-service starting prices are published.",
+   "step": 2
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Track, Manage and Grow each build on the previous tier; price scales by locations managed.",
+   "step": 2
+  }
+ },
+ "read": {
+  "summary": "BrightLocal publishes a full price grid by location count and wraps it in a 14-day no-card trial. Lite survey: low confidence.",
+  "pros": [
+   "Prices for 1 to many locations are in one table.",
+   "Each tier shows the annual saving in dollars.",
+   "FAQ answers the credit-card question directly."
+  ],
+  "cons": [
+   "'Get Started' buttons looped back to the home page in the survey.",
+   "API pricing is behind a contact form."
+  ],
+  "howItSells": "Ladders three tiers and adds done-for-you services as an escape hatch for buyers who don't want the platform.",
+  "copy": [
+   "Put the annual saving in dollars on each card.",
+   "Answer the card question in the FAQ."
+  ],
+  "avoid": [
+   "Generic 'Get Started' buttons that don't lead to a visible signup."
+  ],
+  "tactics": [
+   "commitment_ladder",
+   "social_proof"
+  ],
+  "confidence": "low",
+  "unknowns": [
+   "What the trial signup asks for.",
+   "API pricing."
+  ],
+  "hypothesis": {
+   "statement": "Linking the home 'Get Started' button directly to the Track free-trial form will raise trial starts.",
+   "metric": "Trial-start rate from home",
+   "guardrail": "Demo bookings",
+   "decisionRule": "Ship if trial starts rise over two weeks and demo bookings do not fall."
+  }
+ },
+ "claims": [
+  {
+   "text": "BRIGHTLOCAL: BEST VALUE, ALWAYS TRANSPARENT",
+   "verdict": "plausible",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "15,000+ HAPPY LOCAL SEO CUSTOMERS",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "99.9% uptime",
+   "verdict": "unsupported",
+   "step": 3,
+   "evidenceStep": null
+  }
+ ]
+}
