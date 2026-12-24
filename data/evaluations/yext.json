@@ -1,0 +1,314 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Yext sells an 'enterprise agentic marketing platform' to multi-location brands, with the pitch that AI search now decides who gets chosen. Industry pages repeat the frame for financial services and healthcare.",
+        "keyPoints": [
+          "Home headline: 'Agents aren't the edge. It's you.'",
+          "Industry pages (financial services, healthcare, retail, food, hospitality) reuse the same discovery-in-AI-search story.",
+          "Aimed at enterprise marketing and compliance teams, not small merchants."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A modular platform built on a Knowledge Graph of verified location data, with product modules for visibility, listings, reviews, social, pages and email.",
+        "keyPoints": [
+          "Navigation lists Scout, Listings, Knowledge Graph, Reviews, Social, Pages, Email, Hearsay Relate and Yext AI.",
+          "The email page is written for financial advisors and multi-location brands.",
+          "Nothing on the surveyed pages maps a module to a price or a plan."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Scout",
+              "AI-search visibility analysis across locations"
+            ],
+            [
+              "Knowledge Graph",
+              "Verified source of truth for every location"
+            ],
+            [
+              "Email",
+              "Locked brand templates that advisors personalise, with compliance review"
+            ]
+          ]
+        },
+        "gaps": [
+          "Listings, Reviews, Social and Pages were in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No prices appear anywhere in the surveyed pages. Every call to action routes to a demo or sales contact.",
+        "keyPoints": [
+          "Header buttons are 'Contact sales', 'Login' and 'Get started'.",
+          "Industry and product pages use 'Get a demo'."
+        ],
+        "gaps": [
+          "No plans, rates or price anchors were found in any of the 9 pages."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Yext merchandises its own offer by industry rather than by plan, and sells merchants control over brand and compliance more than catalogue tools.",
+        "keyPoints": [
+          "Entry route is a sales demo; there is no tier ladder or self-serve entry offer on the surveyed pages.",
+          "The email product lets corporate lock sections such as branding and disclosures and unlock the rest for local advisors.",
+          "Pages and Listings point to location-level content; catalogue, collections and promotions tooling were not shown."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A public documentation hub lists four APIs plus a CLI and Config-as-Code, so the platform is real and readable without an account.",
+        "keyPoints": [
+          "Management API pushes or pulls data from the Knowledge Graph, Analytics, Reviews or Listings.",
+          "Content Delivery API serves entity data to locators, mobile apps and email applications.",
+          "Agreements API lets partners create and manage sub-accounts; Events API sends client-side analytics events.",
+          "The site runs on Next.js behind Cloudflare."
+        ],
+        "gaps": [
+          "SDKs, rate limits and versioning were not read."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A dark, high-contrast marketing site with a proprietary typeface. Docs and the blog are visibly separate from the main site.",
+        "keyPoints": [
+          "Home uses the Yext Entity typeface with Helvetica fallback, a 60px headline and 14px body text on black (#000000) and #1a1b1c.",
+          "The home page is 6230px tall with a cookie banner over the top.",
+          "For merchants, the email product offers no-code template design with locked and unlocked sections."
+        ],
+        "gaps": [
+          "No screenshots were viewed; layout and imagery were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "A scale-led story: 9M+ locations on the home page, more than 12 million business locations on the About page, 1,200+ employees and a long run of named customer outcomes.",
+        "keyPoints": [
+          "About page: 1,200+ employees and 6 global offices; founded 2006.",
+          "Customer proof leads with outcomes: Cox Communications at 51%, Fazoli's at 3.6x online sales, CeX at 47% review response.",
+          "Home says 9M+ locations; About says Scout covers more than 12 million business locations. The two figures describe different things but are not reconciled.",
+          "The blog is current, with posts dated Dec 17, 2026."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup path was captured. 'Get started' appears in the header, but the survey found no account form; the industry pages and product pages lead to 'Get a demo'. The route in is a sales conversation.",
+  "signupEnd": "The buttons were 'Contact sales', 'Get started' and 'Get a demo'. The survey did not reach an account form, email box or landing page for any of them.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Industry pages name the job: win discovery in AI and traditional search, then run compliant engagement across locations.",
+      "step": 4
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Docs hub and an email product walkthrough are public; the platform itself sits behind a demo.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "No price or plan appears on any surveyed page.",
+      "step": 1
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Many modules are listed in navigation, but only Scout and Email were described in the surveyed text.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Four APIs, a CLI and Config-as-Code are documented publicly; SDKs and rate limits were not seen.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "No signup or trial path was reached.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "No form was reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Named customers with specific outcomes (Cox, Fazoli's, CeX), though the 9M+ and 12 million location figures are unreconciled.",
+      "step": 5
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "'Agents aren't the edge. It's you.' takes a few more lines to turn into a concrete product.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Case studies carry specific figures; the 200+ direct integrations and 9M+ location claims have no source.",
+      "step": 5
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "No countdowns or scarcity; the pitch rests on trend argument and case results.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Three header calls to action (Contact sales, Login, Get started) with the demo as the real route.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "The agentic and AI discovery story holds from home to About to industry pages, but location counts differ.",
+      "step": 6
+    },
+    "offer_packaging": {
+      "score": 2,
+      "evidence": "Modules are listed by name, with no tiers, bundles or comparison.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 2,
+      "evidence": "Only a demo route is visible; no entry offer, anchor or add-on ladder.",
+      "step": 1
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Location pages and email templates are shown; catalogue, search and promotions tooling were not.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": 3,
+      "evidence": "Dark high-contrast design with a proprietary typeface; imagery and layout were not viewed.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": 3,
+      "evidence": "Home and docs are clearly separate properties, while marketing pages share the same header pattern.",
+      "step": 3
+    },
+    "merchant_design_control": {
+      "score": 3,
+      "evidence": "Email offers no-code templates with locked and unlocked sections; no theme or brand kit tooling beyond that.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "An enterprise platform with a clear AI-search thesis and a public API hub, but nothing about cost or packaging. A buyer cannot tell what it would pay or which module to start with.",
+    "pros": [
+      "Industry pages make the same discovery argument for each vertical.",
+      "The email product turns brand control into a concrete mechanism: locked sections plus unlocked ones.",
+      "API documentation is public and lists four APIs.",
+      "Customer proof includes specific outcomes."
+    ],
+    "cons": [
+      "No price, plan or entry offer anywhere.",
+      "The 9M+ locations claim on home and the 12 million locations on About are not reconciled.",
+      "The 200+ direct integrations claim has no list on the pages surveyed.",
+      "The signup button leads nowhere self-serve."
+    ],
+    "howItSells": "Sells a trend: AI now decides who customers choose. It then offers governance (locked templates, compliance review) as the reason to centralise, and closes with a demo.",
+    "copy": [
+      "Show how a central team locks the parts of a template that cannot change and unlocks the rest for local teams.",
+      "Pair every industry page with outcomes from that industry."
+    ],
+    "avoid": [
+      "Two different location counts with no explanation.",
+      "An 'integrations' claim without a list."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What any module costs.",
+      "What happens after 'Get started'.",
+      "Mobile experience.",
+      "Which modules exist beyond Scout and Email."
+    ],
+    "hypothesis": {
+      "statement": "Adding a one-line starting-price or typical-deal-size range to the demo request page will raise qualified demo requests from mid-market multi-location brands.",
+      "metric": "Qualified demo request rate from mid-market visitors",
+      "guardrail": "Enterprise demo volume and sales-accepted rate",
+      "decisionRule": "Keep the range if qualified requests rise over four weeks without a drop in enterprise volume."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Yext packages by industry and routes everything through sales. For merchants it offers brand governance rather than catalogue tooling.",
+        "pros": [
+          "Industry pages give each buyer a tailored story.",
+          "Locked and unlocked template sections let a brand control what locals can change."
+        ],
+        "cons": [
+          "No tiers, entry offer or price anchors.",
+          "No catalogue, collections or promotions tools were shown."
+        ]
+      },
+      "design": {
+        "summary": "A dark, type-led marketing site with a proprietary typeface and a separate docs property.",
+        "pros": [
+          "Single large headline on the home page (60px).",
+          "No-code email template builder with lock controls."
+        ],
+        "cons": [
+          "Cookie banner opens the home page.",
+          "Docs and blog look like separate sites."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Trusted by global brands managing 9M+ locations worldwide",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Yext provides real-time updates across 200+ direct integrations, leaving aggregator-based solutions behind.",
+      "verdict": "unsupported",
+      "step": 9,
+      "evidenceStep": null
+    },
+    {
+      "text": "Fazoli's sees 3.6x growth in online sales after kicking off a Yext-assisted digital transformation.",
+      "verdict": "plausible",
+      "step": 5,
+      "evidenceStep": null
+    },
+    {
+      "text": "Scout analyzes 10 billion signals monthly across four AI models and more than 12 million business locations",
+      "verdict": "unsupported",
+      "step": 6,
+      "evidenceStep": null
+    }
+  ]
+}

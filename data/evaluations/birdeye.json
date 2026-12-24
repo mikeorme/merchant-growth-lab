@@ -1,0 +1,300 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Birdeye positions itself as 'AI Coworkers for Multi-location Brands', a set of named agents on an agent operating system called BirdAI.",
+        "keyPoints": [
+          "Home h1: 'AI Coworkers for Multi-location Brands'.",
+          "Three named coworkers: Jay (marketing), Myna (front desk) and Robin (customer experience).",
+          "The pricing page description says plans are for 'small to fast-growing businesses', which differs from the multi-location framing on the home page."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Products are packaged as three named AI coworkers, each bundling several modules.",
+        "keyPoints": [
+          "Jay covers AI Search, Reviews, Listings, Social, Marketing Automation, Chatbot, Pages and Content.",
+          "Myna covers Frontdesk, Appointments, Reminders, Waitlist and Insurance Verification across voice, email and text.",
+          "Robin is the customer experience coworker; its module list was not read."
+        ],
+        "table": {
+          "columns": [
+            "Coworker",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Jay",
+              "Marketing coworker: AI visibility, reviews, listings, social and automation"
+            ],
+            [
+              "Myna",
+              "Front desk coworker: answers calls and books appointments"
+            ],
+            [
+              "Robin",
+              "Customer experience coworker"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Prices are not shown. A configurator asks for a business email before it will show customised pricing.",
+        "keyPoints": [
+          "Each coworker card shows a '$' with '/location/month' but no number in the page text.",
+          "The configurator says 'Provide a few details to see your customized pricing' and asks for a business email.",
+          "A consent line about communications sits under the email box."
+        ],
+        "gaps": [
+          "No plan prices were visible without submitting an email."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Birdeye merchandises by coworker and per-location pricing, with module lists as the differentiator and an email gate as the price reveal.",
+        "keyPoints": [
+          "Per-location monthly unit, so cost scales with locations.",
+          "The pricing page also lists add-ons.",
+          "Merchandising tools for merchants were not shown in the surveyed pages."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A public REST API reference exists, and the docs offer a machine-readable index.",
+        "keyPoints": [
+          "Docs describe resource-oriented URLs, standard HTTP response codes and built-in HTTP authentication.",
+          "The docs index points to /llms.txt for AI discovery.",
+          "Navigation also lists integrations, a Birdeye MCP page and multi-agent orchestration."
+        ],
+        "gaps": [
+          "SDKs, rate limits and webhooks were not read."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A light, rounded design on the Geist typeface, with a sticky header and pill buttons.",
+        "keyPoints": [
+          "Home uses Geist, a 56px headline and 16px body text; the pricing page uses 14px body text.",
+          "Buttons are pill-shaped (100px radius) and 60px high on home.",
+          "The home page is 8680px tall and the header is sticky.",
+          "Background colours differ: #ffffff, #4d403a and #f1f0ee on home, #000000, #f1f0ee, #ffffff and #8f8f8f on pricing."
+        ],
+        "gaps": [
+          "No screenshots were viewed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Awards and logos first, then outcome statistics for each module on the Jay page.",
+        "keyPoints": [
+          "Header banner: 30 #1 rankings from G2 Winter Awards 2027, including 12 #1 Enterprise Rankings.",
+          "Jay page quotes +61% AI visibility in 60 days, +29% reviews, +175% listing actions and a 47% average open rate.",
+          "Client logos include Jiffy Lube, Orkin and Six Flags."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup path was captured. The site's own routes are 'Watch Demo', 'See Pricing' and 'Book a Demo of Jay'; the pricing route asks for a business email and shows a consent line about communications.",
+  "signupEnd": "The buttons were 'Watch Demo', 'See Pricing' and 'Get Pricing'. 'Get Pricing' is an email box rather than an account form; it was not submitted, so what follows was not reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Names the job per coworker: AI visibility, reviews, appointments.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Docs are public and the Jay page lists modules with metrics; the product itself needs a demo.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "Per-location per-month unit is shown but no figure appears; the configurator asks for an email first.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Three named coworkers, each with a module list.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "REST docs and a /llms.txt index exist; scope was not read in depth.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named client logos and awards, with unsourced average-result statistics.",
+      "step": 1
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'AI Coworkers for Multi-location Brands' is clear in a few seconds.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 2,
+      "evidence": "Statistics are quoted as 'on average' with no source or sample.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "Award banner and averages lead the page; no scarcity devices seen.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Demo and pricing routes are clear but price sits behind an email box.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Home says multi-location brands; pricing page description says small to fast-growing businesses.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Three coworkers with module lists, but per-location price is not visible.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Coworkers plus add-ons; no entry offer visible.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Not shown on surveyed pages.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshots viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": 3,
+      "evidence": "Same typeface family across pages; body text is 16px on home and 14px on pricing.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not shown on surveyed pages.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A clearly named three-agent line with per-location pricing, held back by hidden prices and averages that carry no source.",
+    "pros": [
+      "Each coworker has a plain job and module list.",
+      "Per-location unit tells a buyer how cost scales.",
+      "API docs are public with an /llms.txt index."
+    ],
+    "cons": [
+      "No price is visible without giving an email.",
+      "Result figures (+61%, +29%, +175%, 47%) are averages with no source.",
+      "Pricing page speaks to small businesses while the home page speaks to multi-location brands."
+    ],
+    "howItSells": "Sells agents as hires: a named coworker with a job and a headline result, then an award banner and big-brand logos for credibility.",
+    "copy": [
+      "Name each agent and give it one job.",
+      "Put one measured outcome beside each module."
+    ],
+    "avoid": [
+      "Averages with no stated sample or period.",
+      "Gating the price behind an email box."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Actual prices.",
+      "Robin's modules.",
+      "What happens after the email is submitted."
+    ],
+    "hypothesis": {
+      "statement": "Showing a starting per-location price range before the email box will raise configurator completion.",
+      "metric": "Configurator completion rate",
+      "guardrail": "Lead quality and sales-accepted rate",
+      "decisionRule": "Keep if completions rise two weeks running without a drop in sales-accepted leads."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Per-location coworker packaging with the price held back behind an email.",
+        "pros": [
+          "Per-location unit is visible.",
+          "Add-ons are listed."
+        ],
+        "cons": [
+          "No price shown.",
+          "No merchant merchandising tools surveyed."
+        ]
+      },
+      "design": {
+        "summary": "Light, rounded, pill-button design on Geist; body size shifts between pages.",
+        "pros": [
+          "Pill buttons and a sticky header on home."
+        ],
+        "cons": [
+          "Body text is 16px on home and 14px on pricing."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "30 #1 rankings, including 12 #1 Enterprise Rankings.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "AI visibility in 60 days, on average",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "47% avg. open rate—2x benchmark",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ]
+}

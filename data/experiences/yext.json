@@ -1,0 +1,1255 @@
+{
+  "id": "yext",
+  "name": "Yext",
+  "category": "seo-local",
+  "url": "https://www.yext.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-24",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Get started"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Yext | Enterprise Agentic Marketing Platform | Yext",
+      "url": "https://www.yext.com/",
+      "screenshot": "shots/yext/step-1.webp",
+      "textFile": "data/captures/yext/page-1.txt",
+      "elapsedMs": 7361,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Agents aren’t the edge. It’s you.",
+        "h3: Trusted by global brands managing 9M+ locations worldwide",
+        "h2: 10x your growth, not your workload",
+        "h3: Know where to focus",
+        "h3: Get your teams and agents working together",
+        "h3: Take action everywhere that shapes visibility",
+        "h2: A flexible foundation for agentic marketing",
+        "h3: Put agents to work, fast",
+        "h3: Connect your own AI",
+        "h3: Develop custom workflows",
+        "h2: How the world's leading brands win with Yext",
+        "h2: Visibility insights you can actually act on",
+        "h3: The citation behavior study",
+        "h3: The Google ranking study",
+        "h3: The retail citation study",
+        "h2: The brands building a strong AI foundation today will be easier to discover tomorrow"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Get started",
+        "Learn more",
+        "Talk to an expert",
+        "Get a demo"
+      ],
+      "prices": [],
+      "description": "Yext is the enterprise agentic marketing platform — intelligence, verified data, and distribution to win every discovery moment across AI and search.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Yext Entity",
+            "body": "Helvetica",
+            "distinct": [
+              "Helvetica",
+              "Yext Entity"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#000000",
+            "#1a1b1c"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 47,
+          "videos": 1,
+          "svgs": 39,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6230,
+          "domNodes": 770,
+          "domContentLoadedMs": 852,
+          "loadMs": 2753
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 60
+        }
+      },
+      "mobileScreenshot": "shots/yext/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "Email Marketing for Financial Advisors & Local Teams | Yext | Yext",
+      "url": "https://www.yext.com/platform/email",
+      "screenshot": "shots/yext/step-2.webp",
+      "textFile": "data/captures/yext/page-2.txt",
+      "elapsedMs": 13580,
+      "clicks": 0,
+      "via": "nav: Email",
+      "headings": [
+        "h1: Scale compliant, on-brand email across every advisor and local team",
+        "h2: Bring corporate, the field, and compliance onto one email platform",
+        "h3: Keep your brand consistent",
+        "h3: Let advisors sound like themselves",
+        "h3: Give compliance a review on every send",
+        "h2: Create, send, and track emails and campaigns across your advisor network",
+        "h3: Design branded email templates without code",
+        "h3: Decide what advisors can change",
+        "h3: Give advisors personalized emails that are ready to send",
+        "h3: Launch one email campaign across every advisor and location",
+        "h3: Catch FINRA and SEC compliance issues before emails reach clients",
+        "h3: Keep clients subscribed to what they value",
+        "h3: Track email performance by template and campaign",
+        "h2: Frequently Asked Questions",
+        "h3: What is Yext Email?",
+        "h3: Why do financial services firms need a compliant email platform?",
+        "h3: Can I use Yext Email if I'm not a financial services brand?",
+        "h3: How is Yext Email different from standard email tools?",
+        "h3: Can advisors personalize emails and still stay compliant?",
+        "h3: How does compliance review work in Yext Email?",
+        "h3: Can emails be sent from individual advisors instead of the brand?",
+        "h3: Can I orchestrate email campaigns with Yext?",
+        "h3: How do subscription preferences work?",
+        "h3: What reporting does Yext Email provide?",
+        "h3: Do we need to replace our marketing automation platform?",
+        "h3: Can Yext Email use contacts from our CRM?",
+        "h3: How is Yext Email different from Salesforce Marketing Cloud, Seismic, and FMG?",
+        "h2: Give every advisor a compliant way to email clients"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Get started",
+        "Get a demo"
+      ],
+      "prices": [],
+      "description": "Build branded email templates that financial advisors and local teams personalize and send to their own contacts, with compliance review built in.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Yext Entity",
+            "body": "Helvetica",
+            "distinct": [
+              "Yext Entity"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 13,
+          "videos": 0,
+          "svgs": 43,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7455,
+          "domNodes": 666,
+          "domContentLoadedMs": 766,
+          "loadMs": 1541
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 55
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Docs",
+      "url": "https://docs.yext.com/",
+      "screenshot": "shots/yext/step-3.webp",
+      "textFile": "data/captures/yext/page-3.txt",
+      "elapsedMs": 18637,
+      "clicks": 0,
+      "via": "nav: API Documentation",
+      "headings": [
+        "h1: Yext Documentation"
+      ],
+      "ctas": [],
+      "prices": [],
+      "description": "Yext Docs",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Yext Entity",
+            "body": "Helvetica",
+            "distinct": [
+              "Yext Entity"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 16,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#eeeff0",
+            "#1a1b1c"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 3,
+          "videos": 0,
+          "svgs": 3,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 1542,
+          "domNodes": 251,
+          "domContentLoadedMs": 1109,
+          "loadMs": 2092
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 26
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "solutions",
+      "title": "Financial Services & Insurance | Yext",
+      "url": "https://www.yext.com/industries/financial-services",
+      "screenshot": "shots/yext/step-4.webp",
+      "textFile": "data/captures/yext/page-4.txt",
+      "elapsedMs": 24408,
+      "clicks": 0,
+      "via": "nav: Financial Services",
+      "headings": [
+        "h1: Win every moment of discovery — from first search to lasting client relationship.",
+        "h3: Trusted by the world’s leading financial institutions",
+        "h2: Explore our other financial services industries",
+        "h3: Insurance",
+        "h3: Banking",
+        "h3: Mortgage",
+        "h3: Wealth Management",
+        "h3: Win client trust in AI discovery",
+        "h3: Grow visibility that drives acquisition",
+        "h3: Scale compliant engagement everywhere",
+        "h2: Uncover visibility gaps that block growth",
+        "h2: Structure your data for AI visibility",
+        "h2: Keep information accurate everywhere clients search",
+        "h2: Turn discovery into trusted client action",
+        "h2: Send personalized advisor campaigns, on-brand and compliant",
+        "h2: Engage authentically, stay fully compliant",
+        "h2: Strengthen credibility with reputation at scale",
+        "h2: Deepen loyalty with compliant texting",
+        "h2: Provide instant answers on your website",
+        "h3: How does AI change financial services discovery, and how does Yext help firms adapt?",
+        "h3: How can financial firms improve visibility across AI platforms and search engines?",
+        "h3: Why is local visibility critical for banks, insurers, mortgage lenders, and wealth managers?",
+        "h3: How can financial institutions ensure advisor and branch data stays accurate across all search engines and AI platforms?",
+        "h3: How do financial marketers track local visibility and competitive performance?",
+        "h3: What makes Yext different from traditional SEO or listings management vendors?",
+        "h3: How does Yext help financial advisors and firms improve reviews and reputation?",
+        "h3: Why are local advisor and branch pages important for financial services firms?",
+        "h3: What tools help financial firms scale compliant advisor and branch pages across thousands of profiles?",
+        "h3: How can financial advisors and field teams engage on social media while staying compliant?",
+        "h3: What technology can support compliant 1:1 messaging between advisors and clients?",
+        "h3: How does Yext support FINRA, CFPB, and other financial services compliance requirements?",
+        "h3: Which platforms offer both visibility (listings, pages, search) and engagement (reviews, social, messaging) in one system?",
+        "h3: How can Yext connect visibility improvements to measurable growth in client acquisition and retention?",
+        "h3: How does Yext work with major financial institutions today?",
+        "h3: How does Yext compare to Hearsay for financial advisor marketing?",
+        "h3: How does Yext scale across thousands of advisors and branches while ensuring compliance?",
+        "h2: Be found first. Be trusted most."
+      ],
+      "ctas": [
+        "Contact sales",
+        "Get started",
+        "Get a demo",
+        "Explore Scout →",
+        "Explore Knowledge Graph →",
+        "Explore Listings →",
+        "Explore Pages →",
+        "Explore Email →",
+        "Explore Social →",
+        "Explore Reviews →",
+        "Explore Hearsay Relate →",
+        "Explore Search →"
+      ],
+      "prices": [],
+      "description": "Give search engines and consumers the information they need to choose your brand, every time. Deliver direct answers with AI powered search experiences.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Yext Entity",
+            "body": "Helvetica",
+            "distinct": [
+              "Yext Entity"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 18,
+          "bodyLineHeight": "16px",
+          "backgrounds": [],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 27,
+          "videos": 0,
+          "svgs": 47,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11517,
+          "domNodes": 787,
+          "domContentLoadedMs": 661,
+          "loadMs": 1458
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 68
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "customers",
+      "title": "Customer Stories | Yext",
+      "url": "https://www.yext.com/customers",
+      "screenshot": "shots/yext/step-5.webp",
+      "textFile": "data/captures/yext/page-5.txt",
+      "elapsedMs": 29800,
+      "clicks": 0,
+      "via": "nav: Customer Stories",
+      "headings": [
+        "h1: Customer Stories",
+        "h3: Case Study: Cox Communications Provides Direct Answers to Customer Questions With Yext",
+        "h3: Case Study: Samsung Increases Customer Satisfaction and Streamlines the Resolution Journey with Yext Help Site Search",
+        "h3: Case Study: Fazoli’s Uses Yext to Triple Online Sales",
+        "h3: Case Study: Cox Communications Provides Direct Answers to Customer Questions With Yext",
+        "h3: Case Study: Samsung Increases Customer Satisfaction and Streamlines the Resolution Journey with Yext Help Site Search",
+        "h3: See how our customers are delivering better results with Yext",
+        "h3: Explore More Resources",
+        "h3: Turn your brand’s data into an AI strategy with a foundation that builds trust, visibility, and credibility. Yext helps your brand be found and chosen wherever customers are looking."
+      ],
+      "ctas": [
+        "Contact Us",
+        "GET STARTED",
+        "INDUSTRY NAME",
+        "GET A DEMO"
+      ],
+      "prices": [
+        "ing Yext Search, Cox Communications experienced a 51% increase in site search conversion rate and a 59%",
+        "51% increase in site search conversion rate and a 59% decrease in repeat on-site searches. READ CUSTOM",
+        "ors is a global asset manager, managing more than £253 billion in assets on behalf of clients worldwide.",
+        "Case Study: How Indigo grew Google impressions by 30% and engagement by 32% across international market",
+        "grew Google impressions by 30% and engagement by 32% across international markets Indigo manages more",
+        ", Indigo saw impressions on Google grow more than 30% and engagement climb 32% year over year. READ CA",
+        "on Google grow more than 30% and engagement climb 32% year over year. READ CASE STUDY CASE STUDY Cas",
+        "Yext Discover how CeX scaled review response by 47%, boosted their average rating, and drove 190M Goo"
+      ],
+      "description": "See how our customers are winning big with AI search and see how your business can deliver answers to help drive discoverability and revenue.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Yext Entity",
+            "body": "Helvetica",
+            "distinct": [
+              "Yext Entity"
+            ]
+          },
+          "h1Px": 65,
+          "bodyPx": 16,
+          "bodyLineHeight": "27.6px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#eeeff0",
+            "#c5cace"
+          ],
+          "accents": [
+            "#0f70f0"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "40px",
+          "buttonHeightPx": 42,
+          "images": 69,
+          "videos": 1,
+          "svgs": 49,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4647,
+          "domNodes": 1377,
+          "domContentLoadedMs": 472,
+          "loadMs": 911
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 77
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "company",
+      "title": "About Us | Yext",
+      "url": "https://www.yext.com/about",
+      "screenshot": "shots/yext/step-6.webp",
+      "textFile": "data/captures/yext/page-6.txt",
+      "elapsedMs": 35131,
+      "clicks": 0,
+      "via": "nav: About",
+      "headings": [
+        "h1: The future of marketing is agentic. We're building the platform it runs on.",
+        "h2: 1,200 +",
+        "h2: Our Story",
+        "h3: More About Yext",
+        "h3: Ready to win every moment of discovery?"
+      ],
+      "ctas": [
+        "Contact Us",
+        "GET STARTED",
+        "GET A DEMO",
+        "START BUILDING FOR FREE"
+      ],
+      "prices": [],
+      "description": "Yext is the enterprise agentic marketing platform — intelligence, verified data, and distribution to win every moment of discovery across AI and search.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Yext Entity",
+            "body": "Helvetica",
+            "distinct": [
+              "Yext Entity"
+            ]
+          },
+          "h1Px": 65,
+          "bodyPx": 16,
+          "bodyLineHeight": "27.6px",
+          "backgrounds": [
+            "#eeeff0",
+            "#ffffff",
+            "#000000",
+            "#343333"
+          ],
+          "accents": [
+            "#0f70f0"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "40px",
+          "buttonHeightPx": 42,
+          "images": 62,
+          "videos": 0,
+          "svgs": 48,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4783,
+          "domNodes": 1099,
+          "domContentLoadedMs": 536,
+          "loadMs": 898
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 59
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "resources",
+      "title": "Yext Blog | News and Stories from Yext | Yext",
+      "url": "https://www.yext.com/blog",
+      "screenshot": "shots/yext/step-7.webp",
+      "textFile": "data/captures/yext/page-7.txt",
+      "elapsedMs": 40118,
+      "clicks": 0,
+      "via": "nav: Blog",
+      "headings": [
+        "h2: Latest News: The Search Shift",
+        "h2: Search Is Everywhere. Winning Brands Are Too.",
+        "h2: Be the Answer: Yext Leaders on AI Visibility, Trust, and the Future of Marketing",
+        "h2: 7 Data-Backed Stats on AI Search Trust and Consumer Decision-Making in 2026",
+        "h3: Building Location Pages Has Never Been Easier. But Making Them Perform Has Never Been Harder",
+        "h3: Latest News: The Search Shift",
+        "h3: Your Customers Already Know Your Name. AI Still Decides the Sale.",
+        "h3: Why Patients, Surveys, and AI Each Describe Your Health System Differently",
+        "h3: What AI Agents Change About Local Paid Media in 2027",
+        "h3: How to Set a Review Target for Each Healthcare Location",
+        "h3: The DMA Changed Google's Interface, Not What Makes a Brand Visible",
+        "h3: Your Customer Isn’t the Only One Shopping: How AI Agents Are Changing Search and Discovery",
+        "h3: Reviews Aren't Just for Reputation Management. They're Feeding Answers in AI."
+      ],
+      "ctas": [
+        "Contact sales",
+        "Get started",
+        "Industry Solutions",
+        "Get a demo"
+      ],
+      "prices": [],
+      "description": "The Yext Blog is where you'll find industry standards and tips to help you provide brand verified answers about your business. Yext helps brands take back…",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Yext Entity",
+            "body": "Helvetica",
+            "distinct": [
+              "Yext Entity"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [
+            "#f7f5f1"
+          ],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 24,
+          "videos": 0,
+          "svgs": 27,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3572,
+          "domNodes": 672,
+          "domContentLoadedMs": 599,
+          "loadMs": 1621
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 114
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "platform",
+      "title": "Yext Partners | Yext",
+      "url": "https://www.yext.com/partners",
+      "screenshot": "shots/yext/step-8.webp",
+      "textFile": "data/captures/yext/page-8.txt",
+      "elapsedMs": 44423,
+      "clicks": 0,
+      "via": "nav: Partners",
+      "headings": [
+        "h1: Yext Partners",
+        "h3: The Power of Partnership",
+        "h3: Maximize the power of the Yext platform with partner integrations"
+      ],
+      "ctas": [
+        "Contact Us",
+        "GET STARTED",
+        "EXPLORE INTEGRATIONS",
+        "GET A DEMO"
+      ],
+      "prices": [],
+      "description": "Partner Page",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Yext Entity",
+            "body": "Helvetica",
+            "distinct": [
+              "Yext Entity"
+            ]
+          },
+          "h1Px": 65,
+          "bodyPx": 16,
+          "bodyLineHeight": "27.6px",
+          "backgrounds": [
+            "#000000",
+            "#ffffff",
+            "#eeeff0",
+            "#343333"
+          ],
+          "accents": [
+            "#0f70f0"
+          ],
+          "textColor": "#ffffff",
+          "buttonRadius": "40px",
+          "buttonHeightPx": 42,
+          "images": 39,
+          "videos": 0,
+          "svgs": 34,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2003,
+          "domNodes": 872,
+          "domContentLoadedMs": 289,
+          "loadMs": 500
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 55
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "solutions",
+      "title": "Healthcare Solutions | Yext",
+      "url": "https://www.yext.com/industries/healthcare",
+      "screenshot": "shots/yext/step-9.webp",
+      "textFile": "data/captures/yext/page-9.txt",
+      "elapsedMs": 50068,
+      "clicks": 0,
+      "via": "nav: Healthcare",
+      "headings": [
+        "h1: Win every moment of patient discovery — across AI and traditional search.",
+        "h3: Leading healthcare innovators trust Yext to make care more discoverable",
+        "h2: Explore our other healthcare industries",
+        "h3: Hospitals & Health Systems",
+        "h3: Health Insurers",
+        "h3: Providers",
+        "h3: The largest direct publisher network",
+        "h3: Turning AI insights into action",
+        "h3: Centralized control with scalable reach",
+        "h2: Act on insights that drive patient growth",
+        "h2: Future-proof your data and increase visibility",
+        "h2: Ensure accuracy everywhere patients search",
+        "h2: Build trust with authentic patient reviews",
+        "h2: Capture high-intent searches at scale",
+        "h2: Deliver instant answers patients can trust",
+        "h3: How can healthcare organizations improve local visibility?",
+        "h3: Why are business listings critical in healthcare?",
+        "h3: How can healthcare teams manage patient reviews at scale?",
+        "h3: What value do local pages bring to healthcare organizations?",
+        "h3: How does website search improve digital patient experiences?",
+        "h3: What role does structured data play in healthcare discovery?",
+        "h3: Does Yext help healthcare organizations stay HIPAA-compliant?",
+        "h2: Be visible everywhere patients search"
+      ],
+      "ctas": [
+        "Contact sales",
+        "Get started",
+        "Explore Scout →",
+        "Explore Knowledge Graph →",
+        "Explore Listings →",
+        "Explore Reviews →",
+        "Explore Pages →",
+        "Explore Search →",
+        "Get a demo"
+      ],
+      "prices": [
+        "ging 3rd Party Review Generation, we have seen an 850% increase in 5 star reviews over 2 months. We also"
+      ],
+      "description": "Exceed expectations with AI-powered search solutions for healthcare. Give search engines, patients, members, and consumers the information they need to choose…",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Yext Entity",
+            "body": "Helvetica",
+            "distinct": [
+              "Yext Entity"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 14,
+          "bodyLineHeight": "16px",
+          "backgrounds": [],
+          "accents": [],
+          "textColor": "#ffffff",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 40,
+          "videos": 0,
+          "svgs": 40,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8966,
+          "domNodes": 740,
+          "domContentLoadedMs": 539,
+          "loadMs": 1336
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 64
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Get a demo",
+      "href": "https://www.yext.com/demo",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "About",
+      "href": "https://www.yext.com/about",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.yext.com/careers",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Press",
+      "href": "https://www.yext.com/about/news-media",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Partners",
+      "href": "https://www.yext.com/partners",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Office Locations",
+      "href": "https://www.yext.com/locations",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Yext Directory",
+      "href": "https://directory.yext.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Scout",
+      "href": "https://www.yext.com/platform/scout",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Listings",
+      "href": "https://www.yext.com/platform/listings",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Knowledge Graph",
+      "href": "https://www.yext.com/platform/content",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Reviews",
+      "href": "https://www.yext.com/platform/reviews",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Social",
+      "href": "https://www.yext.com/platform/social",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Pages",
+      "href": "https://www.yext.com/platform/pages",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Email",
+      "href": "https://www.yext.com/platform/email",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Hearsay Relate",
+      "href": "https://www.yext.com/platform/relate",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Yext AI",
+      "href": "https://www.yext.com/platform/yext-ai",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Blog",
+      "href": "https://www.yext.com/blog",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Publications",
+      "href": "https://www.yext.com/resources/publications",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Customer Stories",
+      "href": "https://www.yext.com/customers",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "Events",
+      "href": "https://www.yext.com/resources/webinars",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Trust Center",
+      "href": "https://trustcenter.yext.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Yext Research",
+      "href": "https://www.yext.com/research",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Knowledge Center",
+      "href": "https://www.yext.com/knowledge-center",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Financial Services",
+      "href": "https://www.yext.com/industries/financial-services",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Healthcare",
+      "href": "https://www.yext.com/industries/healthcare",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Retail",
+      "href": "https://www.yext.com/industries/retail",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Food",
+      "href": "https://www.yext.com/industries/food-services",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Hospitality",
+      "href": "https://www.yext.com/industries/hospitality",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Help Center",
+      "href": "https://help.yext.com/hc/en-us",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Training",
+      "href": "https://academy.yext.com/trainings",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "API Documentation",
+      "href": "https://docs.yext.com/",
+      "area": "footer",
+      "kind": "platform"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "tags.clickagy.com",
+      "munchkin.marketo.net",
+      "cdn.dreamdata.cloud",
+      "www.redditstatic.com",
+      "snap.licdn.com",
+      "connect.facebook.net",
+      "pixel.byspotify.com",
+      "www.googletagmanager.com",
+      "j.6sc.co",
+      "bat.bing.com",
+      "www.yext.com",
+      "cmp.osano.com",
+      "googleads.g.doubleclick.net",
+      "metadata-static-files.sfo2.cdn.digitaloceanspaces.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": "Next.js"
+  },
+  "sources": [
+    "https://www.yext.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Yext sells an 'enterprise agentic marketing platform' to multi-location brands, with the pitch that AI search now decides who gets chosen. Industry pages repeat the frame for financial services and healthcare.",
+        "keyPoints": [
+          "Home headline: 'Agents aren't the edge. It's you.'",
+          "Industry pages (financial services, healthcare, retail, food, hospitality) reuse the same discovery-in-AI-search story.",
+          "Aimed at enterprise marketing and compliance teams, not small merchants."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "A modular platform built on a Knowledge Graph of verified location data, with product modules for visibility, listings, reviews, social, pages and email.",
+        "keyPoints": [
+          "Navigation lists Scout, Listings, Knowledge Graph, Reviews, Social, Pages, Email, Hearsay Relate and Yext AI.",
+          "The email page is written for financial advisors and multi-location brands.",
+          "Nothing on the surveyed pages maps a module to a price or a plan."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Scout",
+              "AI-search visibility analysis across locations"
+            ],
+            [
+              "Knowledge Graph",
+              "Verified source of truth for every location"
+            ],
+            [
+              "Email",
+              "Locked brand templates that advisors personalise, with compliance review"
+            ]
+          ]
+        },
+        "gaps": [
+          "Listings, Reviews, Social and Pages were in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "No prices appear anywhere in the surveyed pages. Every call to action routes to a demo or sales contact.",
+        "keyPoints": [
+          "Header buttons are 'Contact sales', 'Login' and 'Get started'.",
+          "Industry and product pages use 'Get a demo'."
+        ],
+        "gaps": [
+          "No plans, rates or price anchors were found in any of the 9 pages."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Yext merchandises its own offer by industry rather than by plan, and sells merchants control over brand and compliance more than catalogue tools.",
+        "keyPoints": [
+          "Entry route is a sales demo; there is no tier ladder or self-serve entry offer on the surveyed pages.",
+          "The email product lets corporate lock sections such as branding and disclosures and unlock the rest for local advisors.",
+          "Pages and Listings point to location-level content; catalogue, collections and promotions tooling were not shown."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A public documentation hub lists four APIs plus a CLI and Config-as-Code, so the platform is real and readable without an account.",
+        "keyPoints": [
+          "Management API pushes or pulls data from the Knowledge Graph, Analytics, Reviews or Listings.",
+          "Content Delivery API serves entity data to locators, mobile apps and email applications.",
+          "Agreements API lets partners create and manage sub-accounts; Events API sends client-side analytics events.",
+          "The site runs on Next.js behind Cloudflare."
+        ],
+        "gaps": [
+          "SDKs, rate limits and versioning were not read."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A dark, high-contrast marketing site with a proprietary typeface. Docs and the blog are visibly separate from the main site.",
+        "keyPoints": [
+          "Home uses the Yext Entity typeface with Helvetica fallback, a 60px headline and 14px body text on black (#000000) and #1a1b1c.",
+          "The home page is 6230px tall with a cookie banner over the top.",
+          "For merchants, the email product offers no-code template design with locked and unlocked sections."
+        ],
+        "gaps": [
+          "No screenshots were viewed; layout and imagery were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "A scale-led story: 9M+ locations on the home page, more than 12 million business locations on the About page, 1,200+ employees and a long run of named customer outcomes.",
+        "keyPoints": [
+          "About page: 1,200+ employees and 6 global offices; founded 2006.",
+          "Customer proof leads with outcomes: Cox Communications at 51%, Fazoli's at 3.6x online sales, CeX at 47% review response.",
+          "Home says 9M+ locations; About says Scout covers more than 12 million business locations. The two figures describe different things but are not reconciled.",
+          "The blog is current, with posts dated Dec 17, 2026."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup path was captured. 'Get started' appears in the header, but the survey found no account form; the industry pages and product pages lead to 'Get a demo'. The route in is a sales conversation.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Industry pages name the job: win discovery in AI and traditional search, then run compliant engagement across locations.",
+      "step": 4
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Docs hub and an email product walkthrough are public; the platform itself sits behind a demo.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "No price or plan appears on any surveyed page.",
+      "step": 1
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Many modules are listed in navigation, but only Scout and Email were described in the surveyed text.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Four APIs, a CLI and Config-as-Code are documented publicly; SDKs and rate limits were not seen.",
+      "step": 3
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "No signup or trial path was reached.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "No form was reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Named customers with specific outcomes (Cox, Fazoli's, CeX), though the 9M+ and 12 million location figures are unreconciled.",
+      "step": 5
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "'Agents aren't the edge. It's you.' takes a few more lines to turn into a concrete product.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Case studies carry specific figures; the 200+ direct integrations and 9M+ location claims have no source.",
+      "step": 5
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "No countdowns or scarcity; the pitch rests on trend argument and case results.",
+      "step": 1
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Three header calls to action (Contact sales, Login, Get started) with the demo as the real route.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "The agentic and AI discovery story holds from home to About to industry pages, but location counts differ.",
+      "step": 6
+    },
+    "offer_packaging": {
+      "score": 2,
+      "evidence": "Modules are listed by name, with no tiers, bundles or comparison.",
+      "step": 1
+    },
+    "offer_architecture": {
+      "score": 2,
+      "evidence": "Only a demo route is visible; no entry offer, anchor or add-on ladder.",
+      "step": 1
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Location pages and email templates are shown; catalogue, search and promotions tooling were not.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": 3,
+      "evidence": "Dark high-contrast design with a proprietary typeface; imagery and layout were not viewed.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": 3,
+      "evidence": "Home and docs are clearly separate properties, while marketing pages share the same header pattern.",
+      "step": 3
+    },
+    "merchant_design_control": {
+      "score": 3,
+      "evidence": "Email offers no-code templates with locked and unlocked sections; no theme or brand kit tooling beyond that.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "An enterprise platform with a clear AI-search thesis and a public API hub, but nothing about cost or packaging. A buyer cannot tell what it would pay or which module to start with.",
+    "pros": [
+      "Industry pages make the same discovery argument for each vertical.",
+      "The email product turns brand control into a concrete mechanism: locked sections plus unlocked ones.",
+      "API documentation is public and lists four APIs.",
+      "Customer proof includes specific outcomes."
+    ],
+    "cons": [
+      "No price, plan or entry offer anywhere.",
+      "The 9M+ locations claim on home and the 12 million locations on About are not reconciled.",
+      "The 200+ direct integrations claim has no list on the pages surveyed.",
+      "The signup button leads nowhere self-serve."
+    ],
+    "howItSells": "Sells a trend: AI now decides who customers choose. It then offers governance (locked templates, compliance review) as the reason to centralise, and closes with a demo.",
+    "copy": [
+      "Show how a central team locks the parts of a template that cannot change and unlocks the rest for local teams.",
+      "Pair every industry page with outcomes from that industry."
+    ],
+    "avoid": [
+      "Two different location counts with no explanation.",
+      "An 'integrations' claim without a list."
+    ],
+    "tactics": [
+      "authority",
+      "social_proof"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What any module costs.",
+      "What happens after 'Get started'.",
+      "Mobile experience.",
+      "Which modules exist beyond Scout and Email."
+    ],
+    "hypothesis": {
+      "statement": "Adding a one-line starting-price or typical-deal-size range to the demo request page will raise qualified demo requests from mid-market multi-location brands.",
+      "metric": "Qualified demo request rate from mid-market visitors",
+      "guardrail": "Enterprise demo volume and sales-accepted rate",
+      "decisionRule": "Keep the range if qualified requests rise over four weeks without a drop in enterprise volume."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Yext packages by industry and routes everything through sales. For merchants it offers brand governance rather than catalogue tooling.",
+        "pros": [
+          "Industry pages give each buyer a tailored story.",
+          "Locked and unlocked template sections let a brand control what locals can change."
+        ],
+        "cons": [
+          "No tiers, entry offer or price anchors.",
+          "No catalogue, collections or promotions tools were shown."
+        ]
+      },
+      "design": {
+        "summary": "A dark, type-led marketing site with a proprietary typeface and a separate docs property.",
+        "pros": [
+          "Single large headline on the home page (60px).",
+          "No-code email template builder with lock controls."
+        ],
+        "cons": [
+          "Cookie banner opens the home page.",
+          "Docs and blog look like separate sites."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Trusted by global brands managing 9M+ locations worldwide",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Yext provides real-time updates across 200+ direct integrations, leaving aggregator-based solutions behind.",
+      "verdict": "unsupported",
+      "step": 9,
+      "evidenceStep": null
+    },
+    {
+      "text": "Fazoli's sees 3.6x growth in online sales after kicking off a Yext-assisted digital transformation.",
+      "verdict": "plausible",
+      "step": 5,
+      "evidenceStep": null
+    },
+    {
+      "text": "Scout analyzes 10 billion signals monthly across four AI models and more than 12 million business locations",
+      "verdict": "unsupported",
+      "step": 6,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

@@ -3082,7 +3082,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 236,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.yext.com/"
@@ -3095,7 +3095,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 237,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://birdeye.com/"
@@ -3108,10 +3108,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 238,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://www.podium.com/"
+      "finalUrl": "https://www.podium.com/",
+      "blockedReason": "Only home page captured after one retry; nav not followable"
     },
     {
       "id": "surfer",
