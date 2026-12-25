@@ -1,0 +1,382 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Surfer sells itself as an AI visibility platform: track whether ChatGPT, Gemini and Perplexity name your brand, then produce the content those models cite. The pitch has moved from classic SEO tooling to being 'the answer' in AI search.",
+        "keyPoints": [
+          "Home headline: 'Be the answer in Claude – everywhere buyers search.'",
+          "Audience pages cover CMOs, agencies, enterprise, SEO specialists, in-house teams, writers, eCommerce and brand managers.",
+          "The marketing-manager page frames visibility as revenue: buyers shortlist vendors in an AI chat before they contact anyone.",
+          "Home states 150,000+ companies tracking AI visibility and a 4.8/5 G2 rating from 546 reviews."
+        ],
+        "gaps": [
+          "The eCommerce audience page was in the navigation but not opened."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "One platform with three jobs: track AI visibility, plan content and write or optimise it, plus an MCP connector that puts the same tools inside Claude and ChatGPT.",
+        "keyPoints": [
+          "The agency page promises an article in under 20 minutes, written manually or with AI.",
+          "Free tools sit in the nav: Chrome Extension, AI Detector, AI Humanizer.",
+          "Comparison pages exist against AirOps, Profound and Peec AI."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "AI Tracker",
+              "Visibility, position and sentiment in ChatGPT, Gemini, Perplexity, AI Mode and AI Overviews"
+            ],
+            [
+              "Content Editor",
+              "Live guidelines for writing and refreshing pages for AI answers and Google"
+            ],
+            [
+              "Sites",
+              "Hub built on Google Search Console: dashboard, content audit and topical map"
+            ],
+            [
+              "Surfer MCP",
+              "Surfer data and actions inside Claude, ChatGPT, Perplexity and Gemini"
+            ],
+            [
+              "Enterprise",
+              "Dedicated customer success manager and advisory program on top of the platform"
+            ]
+          ]
+        },
+        "gaps": [
+          "Product pages for the tracker and editor themselves were not opened; the product list is drawn from the home, pricing, MCP and updates pages."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Five self-serve plans billed yearly, from 49 to 299 USD a month, plus a custom Enterprise tier. Plans split by prompts tracked and refresh frequency, and by how many documents you can create.",
+        "keyPoints": [
+          "Every plan card carries a 'Start for Free' button.",
+          "Plans show the yearly saving, for example $156 off the 82 USD plan and $720 off the 299 USD plan.",
+          "Discovery is placed under 'Not sure yet? Start smaller' as the entry offer, beside Enterprise as the 'go bigger' option.",
+          "Standard at 99 USD tracks 25 prompts refreshed weekly; the cheaper 82 USD plan tracks 50 prompts refreshed daily."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price (billed yearly)",
+            "What it includes"
+          ],
+          "rows": [
+            [
+              "Discovery",
+              "49 USD a month",
+              "120 documents, 10 tracked pages, AI SEO guidelines"
+            ],
+            [
+              "AI Search Analytics",
+              "82 USD a month",
+              "50 AI prompts refreshed daily, 5 brand spaces, MCP"
+            ],
+            [
+              "Standard",
+              "99 USD a month",
+              "25 AI prompts refreshed weekly, 360 documents, team collaboration"
+            ],
+            [
+              "Pro",
+              "182 USD a month",
+              "50 AI prompts refreshed daily, 360 documents, internal linking, cannibalization report"
+            ],
+            [
+              "Peace of Mind",
+              "299 USD a month",
+              "100 prompts refreshed daily, unlimited* documents, API access, dedicated success manager"
+            ],
+            [
+              "Enterprise",
+              "Custom",
+              "SSO, white-label, custom limits, advisory program"
+            ]
+          ]
+        },
+        "gaps": [
+          "Monthly (not yearly) prices and any trial or refund terms were not on the page text; the FAQ answers on cancellation and payment were collapsed."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Surfer merchandises with a two-sided ladder: a cheap writing entry plan, a tracking-first plan, and bundles above them, all with free-start buttons. Merchants (here, marketers) get tools to merchandise their own content and visibility, not a catalogue.",
+        "keyPoints": [
+          "Plans are named by job: tracking-only ('AI Search Analytics') versus plan-write-track (Standard), so buyers pick a use case rather than a size.",
+          "The yearly saving is shown on each card as a dollar figure.",
+          "The 'Peace of Mind' tier name sells reassurance rather than a count.",
+          "MCP appears as a feature row on several plans, a hook that links pricing to the agent story.",
+          "Not applicable: catalogue, collections or product search; Surfer sells to marketers, not to store owners."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "An agent-first platform story: an MCP server is listed in the Claude and ChatGPT directories, there is API access on the top self-serve plan, and integrations cover WordPress, Google Docs, Contentful and Zapier.",
+        "keyPoints": [
+          "MCP server at mcp.surferseo.com with a five-step manual setup for Claude as a custom connector.",
+          "The MCP page lists use cases: track visibility, get daily recommendations, create and update content, automate reporting.",
+          "Integrations listed by plan: WordPress, Google Docs, Contentful and Zapier.",
+          "Data Export and API Access appear as rows in the plan comparison.",
+          "The site runs behind Cloudflare and Google Tag Manager."
+        ],
+        "gaps": [
+          "No API reference or public developer docs were opened; rate limits and versioning were not seen."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A dark, high-contrast home page with a purple accent and a green highlight, set in a single typeface. The pricing page switches to a light background but keeps the same buttons.",
+        "keyPoints": [
+          "One typeface, Inter Variable, across home and pricing.",
+          "Accent colours #783afb (purple) and #02d16b (green); backgrounds include #000000 and #0b1420 on home, mostly #ffffff on pricing.",
+          "Buttons are 48px tall with 12px corners on both pages.",
+          "The home page headline is 56px; the pricing headline is 40px.",
+          "Home is 11512px tall; pricing is 8877px, with a plan comparison table as the long tail.",
+          "For marketers, the platform offers Custom Voices and Templates on Pro, and white-label on Enterprise."
+        ],
+        "gaps": [
+          "No screenshots were viewed in this run, so layout, imagery and motion were not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "A Wrocław-based company that leans on volume and a rating: 150,000+ customers, 4.8/5 on G2, and a stack of percentage-growth case studies. The community page shows an unmoderated side.",
+        "keyPoints": [
+          "Registered as Surfer Sp. z o.o., Wrocław, Poland.",
+          "Case studies lead with growth multiples, for example 740% growth in visibility and 677% SEO growth in 6 months.",
+          "Enterprise page pairs customer quotes with a dedicated CSM and 24/5 expert support.",
+          "The community feed surveyed was dominated by off-topic posts, including '[Hiring]' income offers.",
+          "Own proof: over 27% of Surfer's customers find it through LLMs, a figure it states without a source."
+        ],
+        "gaps": [
+          "About page and leadership details were not in the surveyed navigation."
+        ]
+      }
+    ]
+  },
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and the CMO page name the job: be cited when buyers ask AI tools about a category.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Home shows tracker and chat demos and the MCP page lists use cases, but no live product was reachable logged out.",
+      "step": 8
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Six tiers with dollar prices, prompt counts and refresh rates; only the yearly price is shown and FAQ answers were collapsed.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Tracking, writing, site audit and MCP are described, but the page set does not give each product its own page or buyer.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "MCP, API Access and four integrations are listed, but no API reference or docs were opened.",
+      "step": 8
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup was not reached, so time to first value was not observed.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "The Start for Free click did not navigate in capture; the form was not seen.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "G2 count, customer quotes and growth figures are present, but headline claims are unsourced and the community feed shows off-topic hiring posts.",
+      "step": 7
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "No error or empty states reached.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not tested.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Be the answer in Claude' plus a one-sentence explanation of what is tracked and what is produced.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Named case studies with percentages, but '2x more likely to be cited' and '27% of our own customers find us through LLMs' carry no source.",
+      "step": 3
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Savings are stated as dollars on each plan; no countdowns or scarcity were seen.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "'Start for Free' on every plan and 'Book a Demo' or 'Talk to Surfer Expert' for larger buyers.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "The same AI-visibility story runs through home, audience pages and MCP, but the 'AI Detector' and 'Humanizer' tools in the nav sit awkwardly beside it.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Plans are named by job and a cheaper entry plan sits apart under 'Not sure yet?'.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Pricing steps do not rise cleanly: the 99 USD Standard plan tracks 25 prompts weekly while the 82 USD plan tracks 50 daily.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Surfer does not sell catalogue or storefront tools; the eCommerce audience page was not opened.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshots were viewed; only measured type and colour signals were read.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": 4,
+      "evidence": "Same typeface and 48px, 12px-radius buttons on home and pricing.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Custom Voices and white-label are listed, but no design tooling was surveyed.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "An AI-visibility platform with a clear pitch and a tidy price ladder, supported by agent integrations (MCP). The pricing ladder is not monotonic, and its sharpest proof claims are unsourced.",
+    "pros": [
+      "Plans are named by job, so a buyer can pick tracking-only or tracking-plus-writing.",
+      "Every plan has a visible free-start button and an annual saving in dollars.",
+      "MCP listing in Claude and ChatGPT directories puts the product where the buyer already works."
+    ],
+    "cons": [
+      "Standard (99 USD) tracks fewer prompts, less often, than the 82 USD plan.",
+      "'2x more likely to be cited' and '27% of our own customers' have no source on the page.",
+      "The community feed is filled with off-topic hiring posts."
+    ],
+    "howItSells": "Sells a fear (buyers shortlist vendors in an AI chat before you hear about it) and then a fix, with growth percentages from case studies as proof. Free-start buttons carry the low-commitment path; demos carry the big buyers.",
+    "copy": [
+      "Name plans by the job they do.",
+      "Show the saving in dollars on each plan card.",
+      "List the agent connector as a plan feature."
+    ],
+    "avoid": [
+      "Quoting a multiplier with no source.",
+      "A higher-priced plan that tracks less than a lower one without saying why."
+    ],
+    "tactics": [
+      "fear_of_missing_out",
+      "social_proof",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What the Start for Free button leads to and whether a card is required.",
+      "Whether the 25-prompt weekly plan is a deliberate content-first bundle.",
+      "Product depth: no logged-in screens were viewed.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Adding a one-line comparison under the Standard card ('content tools, tracking weekly') will cut plan-change confusion between the $82 and 99 USD plans.",
+      "metric": "Share of visitors who start a plan from the pricing page",
+      "guardrail": "Average revenue per new plan and support tickets about plan choice",
+      "decisionRule": "Ship if plan starts rise over two weeks with no drop in revenue per new plan."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A job-named ladder with an entry plan set apart, but the price steps and the prompt counts do not rise together.",
+        "pros": [
+          "Plans are named by job.",
+          "The entry plan sits under 'Not sure yet? Start smaller'.",
+          "Dollar savings are shown per plan."
+        ],
+        "cons": [
+          "The 99 USD plan tracks less than the 82 USD plan.",
+          "Unlimited* documents carries an asterisk and a fair-usage note."
+        ]
+      },
+      "design": {
+        "summary": "Consistent type and buttons between a dark home page and a light pricing page; screenshots were not viewed so craft is not scored.",
+        "pros": [
+          "One typeface across pages.",
+          "Same 48px, 12px-radius buttons."
+        ],
+        "cons": [
+          "Home and pricing differ in headline size, 56px to 40px, and background colour."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "150,000+ companies tracking AI visibility",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "94% of B2B buyers now use generative AI in their buying process.",
+      "verdict": "plausible",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "Surfer content is 2x more likely to be cited in AI answers",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "over 27% of our own customers find us through LLMs",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "Create an article in under 20 minutes",
+      "verdict": "unsupported",
+      "step": 9,
+      "evidenceStep": null
+    }
+  ],
+  "signupPath": "'Start for Free' appears on the home page and on every plan card, but the capture's click did not navigate, so no signup page was saved. The pricing page lists Google Sign-In under Support, which suggests a Google option. What the form asks for, whether a card is needed and any trial terms were not seen."
+}
