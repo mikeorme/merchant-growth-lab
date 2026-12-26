@@ -1,0 +1,359 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Clearscope pitches itself as one workspace for the whole content lifecycle, aimed at ranking in Google and being named in AI answers. It is a content-team tool, not a merchant tool.",
+        "keyPoints": [
+          "Home headline: 'Write what Google ranks and AI mentions'; the four steps are Discover, Track, Write and Monitor.",
+          "Sells replacing a stack: 'One tool instead of four' (keyword tool, prompt tracker, writing tool, spreadsheet).",
+          "Audience is content strategists and agencies: projects per brand or client, 'Taking on a new client' as a use case.",
+          "No page speaks to a store owner or a seller of physical goods."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Four modules that hand off to each other: find questions, track AI mentions, draft, then monitor live pages.",
+        "keyPoints": [
+          "Each product page opens with 'When teams reach for...' scenarios, which makes the job concrete."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Discover",
+              "Returns the questions buyers ask Google and AI, with search volume, intent and the brands each engine names"
+            ],
+            [
+              "Track",
+              "Mention rate by engine for tracked queries, next to watched competitors, with the full answers readable"
+            ],
+            [
+              "Write",
+              "Outline and AI draft from a question, a content grade from A++ to F, brief templates and brand guidelines"
+            ],
+            [
+              "Monitor",
+              "Search Console data per page, saved views for content decay and quick wins, Google updates marked on charts"
+            ]
+          ]
+        },
+        "gaps": [
+          "No product catalogue beyond the four modules; no sample reports opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Two published plans and a custom Enterprise lane, with usage add-ons priced per block. A 14-day free trial is stated.",
+        "keyPoints": [
+          "The page says 'No contracts. No hidden costs. 14 day free trial.'",
+          "Users and projects are unlimited on every plan; the limits are tracked queries, pages, discoveries and drafts.",
+          "Business has the same 20 monthly drafts as Essentials, so the higher price buys queries, pages, discoveries and an account manager rather than more drafting."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Included"
+          ],
+          "rows": [
+            [
+              "Essentials",
+              "$129/month",
+              "50 tracked queries, 50 pages, 20 monthly discoveries, 20 monthly drafts"
+            ],
+            [
+              "Business",
+              "$399/month",
+              "300 tracked queries, 300 pages, 50 monthly discoveries, 20 monthly drafts, dedicated account manager"
+            ],
+            [
+              "Enterprise",
+              "Custom",
+              "Everything in Business plus custom credits, custom agreements, crawler whitelisting and SSO"
+            ],
+            [
+              "Extra tracked queries",
+              "$6.50/mo or $5.50/mo",
+              "Per block; Enterprise custom"
+            ],
+            [
+              "Extra pages",
+              "$25/mo or $15/mo",
+              "Per block; Enterprise custom"
+            ]
+          ]
+        },
+        "gaps": [
+          "The add-on columns are Essentials and Business in order; draft add-on prices are shown without a period."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Clearscope merchandises with a low entry price repeated on every page and a ladder of add-ons. It sells content tooling, not merchant catalogue tools.",
+        "keyPoints": [
+          "Every product page ends with 'No contract · Plans from $129/month · See pricing', so the entry price is always one line away.",
+          "Entry offer is a 14-day trial; Essentials is the anchor, Business adds an account manager, Enterprise is a sales lane.",
+          "All three plan buttons read 'Start for free', including the custom Enterprise plan.",
+          "Add-on blocks let a team grow queries and pages without changing plan.",
+          "For merchants: no catalogue, collections, product search or promotion tools; the nearest thing is brief templates and brand guidelines for writers."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "An integrations page and no public developer docs in the survey. The platform story is plug-ins for writing tools and data connections, not an API.",
+        "keyPoints": [
+          "Editor plug-ins for Google Docs, Microsoft Word and WordPress, each listed from its own marketplace.",
+          "Connects to Google Search Console; Google Search, ChatGPT, Gemini and Claude are described as built in.",
+          "Hosted on Heroku, with Google Tag Manager on the page.",
+          "No API reference, SDK or extension model appeared in the nav."
+        ],
+        "gaps": [
+          "API availability and data export formats were not found."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A monospaced display face with a pale blue palette, and large type. Distinctive and consistent across the four pages checked.",
+        "keyPoints": [
+          "One typeface family, GT-Pressura-Mono, on home and pricing, with 77px headlines and 18px body text.",
+          "Background tints #eef3fc and #eef2f7 with a #356ad4 blue.",
+          "Headlines are all capitals on every page captured.",
+          "No theme or brand-kit control is offered to merchants; brand control is limited to AI-draft guidelines."
+        ],
+        "gaps": [
+          "No screenshots viewed; visual judgement is limited to measured values."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "Customer proof does most of the work: named brands with percentage results, and a hiring link in the nav.",
+        "keyPoints": [
+          "Customer page headlines include Webflow (130% organic traffic growth), IBM, Toast, Algolia, G2 and Hotjar.",
+          "Other quoted outcomes: Moosend 87% more organic traffic and Paired 2,000% in under a year.",
+          "Blog leads with AI visibility (AEO) and an experiment Clearscope runs on itself.",
+          "The customers page is titled 'We build customer trust'."
+        ],
+        "gaps": [
+          "No about page, leadership or funding information in the survey."
+        ]
+      }
+    ]
+  },
+  "signupPath": "Every 'Start for free' button on home, pricing and the product pages is the signup entry. The capture did not reach a signup page, so the form fields, whether a card is asked for and any consent line are unknown. The pricing page says 14 day free trial.",
+  "signupEnd": "Button 'Start for free'; the destination page was not captured, so what it asks for is not known.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home names the job in four verbs (Discover, Track, Write, Monitor) and each product page lists scenarios such as 'The Monday update'.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Pages describe views and charts in words; no live demo or sample report was in the text.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Two plans and add-on blocks are priced; Enterprise is custom and draft add-on prices are shown without a period.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Four modules, each with a job, a buyer scenario and a CTA.",
+      "step": 3
+    },
+    "platform_depth": {
+      "score": 2,
+      "evidence": "Plug-ins for Docs, Word and WordPress and a Search Console link, but no API or developer docs in the survey.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "Signup form not reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 4,
+      "evidence": "Named customers with percentages (Webflow 130%, Moosend 87%) and case-study pages; sources for figures are not given.",
+      "step": 9
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "No error or empty states reached.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not tested.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Write what Google ranks and AI mentions' plus the four-step cycle is clear to content teams in one read.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Specific percentages by named customer, but the home page and customer page numbers are customer-reported and unsourced.",
+      "step": 9
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "No countdowns or scarcity; 'No contract' and trial terms are stated.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "One CTA repeated everywhere, including on the custom Enterprise plan where a sales contact would fit.",
+      "step": 2
+    },
+    "company_narrative": {
+      "score": 3,
+      "evidence": "Home, pricing and the plan page agree on the plan story, but engine coverage differs between pages (see read).",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Plans differ by clear counts, though Business has the same drafts as Essentials.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Trial, $129 entry, $399 anchor, add-on blocks and a custom lane form a clear ladder.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": null,
+      "evidence": "Product is not aimed at merchant catalogue merchandising.",
+      "step": null
+    },
+    "visual_craft": {
+      "score": 4,
+      "evidence": "Strong, distinct typography at 77px with a restrained blue palette.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": 4,
+      "evidence": "Same font, size and spacing values on home and pricing.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "No theme or brand tooling for merchants in the survey.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A tidy four-step content product with an open price list and a repeated low entry price. It sells to content teams, so the merchant lessons are in its pricing ladder and proof format, not in merchant tooling.",
+    "pros": [
+      "Plan limits are numeric and add-on blocks are priced.",
+      "Every product page repeats the entry price and 'No contract'.",
+      "Each module opens with named use scenarios.",
+      "Customer proof carries named brands and percentages."
+    ],
+    "cons": [
+      "The pricing page says tracking covers ChatGPT and Gemini, while the home page also lists Claude.",
+      "'Start for free' also labels the custom Enterprise plan.",
+      "No API or developer docs in the survey.",
+      "Customer figures have no sources."
+    ],
+    "howItSells": "Sells the one-workspace story against a four-tool stack, then anchors with a $129 entry plan and a 14-day trial. Customer percentages do the proof work.",
+    "copy": [
+      "Repeat the entry price and cancellation term in the footer band of every product page.",
+      "Open each module with named use scenarios.",
+      "Price add-ons in visible blocks."
+    ],
+    "avoid": [
+      "Naming a different set of engines on different pages.",
+      "Using the same button label for self-serve and custom plans."
+    ],
+    "tactics": [
+      "social_proof",
+      "anchoring",
+      "commitment_ladder"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What the signup form asks for.",
+      "Whether the free trial needs a card.",
+      "Whether an API exists."
+    ],
+    "hypothesis": {
+      "statement": "Changing the Enterprise button from 'Start for free' to 'Talk to sales' will increase qualified large-account leads.",
+      "metric": "Enterprise-plan clicks that become sales conversations",
+      "guardrail": "Total trial starts",
+      "decisionRule": "Ship if qualified conversations rise over two weeks and trial starts fall by less than a pre-agreed margin."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A clear ladder with a repeated entry price. Weakness is identical CTA labels and a Business plan that adds no drafts.",
+        "pros": [
+          "Entry price repeated on every product page.",
+          "Add-on blocks priced per size."
+        ],
+        "cons": [
+          "Enterprise uses the self-serve button label.",
+          "Business and Essentials both include 20 monthly drafts."
+        ]
+      },
+      "design": {
+        "summary": "Distinct monospaced type and one palette, applied the same on the pages measured.",
+        "pros": [
+          "77px headlines on a single typeface.",
+          "Consistent colour values."
+        ],
+        "cons": [
+          "All-capital headings everywhere.",
+          "No merchant design control."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "NO CONTRACT · PLANS FROM $129/MONTH · SEE PRICING",
+      "verdict": "proven",
+      "step": 1,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Simple, transparent pricing for SEO and AI search visibility. No contracts. No hidden costs. 14 day free trial.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Track specific queries across ChatGPT and Gemini to see when and how your brand gets mentioned",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 6
+    },
+    {
+      "text": "Webflow Exceeds 130% Organic Traffic Growth with Clearscope",
+      "verdict": "unsupported",
+      "step": 9,
+      "evidenceStep": null
+    }
+  ]
+}

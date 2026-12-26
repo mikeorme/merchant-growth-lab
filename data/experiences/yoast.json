@@ -1,0 +1,1020 @@
+{
+  "id": "yoast",
+  "name": "Yoast",
+  "category": "seo-local",
+  "url": "https://yoast.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-26",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://apps.shopify.com/yoast-seo#utm_source=yoast.com&utm_medium=referral&utm_campaign=shopify&utm_term=buy-button&utm_content=homepage",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "select",
+        "label": "Change your language"
+      }
+    ],
+    "alternatives": [],
+    "submit": [],
+    "consent": [
+      "Resources Privacy policy FAQ Tutorial App Documentation",
+      "This app needs access to the following data to work on your store. Learn why in the developer's privacy policy .",
+      "Terms of service"
+    ],
+    "pageHeightPx": 4447,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "SEO for everyone • Yoast",
+      "url": "https://yoast.com/",
+      "screenshot": "shots/yoast/step-1.webp",
+      "textFile": "data/captures/yoast/page-1.txt",
+      "elapsedMs": 10546,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: SEO starts with",
+        "h2: All the help you need for SEO",
+        "h2: Yoast SEO",
+        "h2: Real feedback from real Yoast customers",
+        "h2: SEO for your site, your store, and your brand",
+        "h2: Subscribe to our newsletter",
+        "h2: Upcoming events",
+        "h3: SEO for beginners webinar",
+        "h3: WordPress Campus Connect Uganda 2026",
+        "h3: The SEO Update by Yoast – January 2027",
+        "h2: Our top SEO guides",
+        "h3: Holistic SEO: Improve all aspects of your website",
+        "h3: Is AI content helping or hurting your website?",
+        "h3: How to write a blog post that people want to read",
+        "h2: Let us help you!"
+      ],
+      "ctas": [
+        "Download FREE",
+        "Explore Yoast SEO Premium!",
+        "Download Yoast SEO (free)",
+        "Buy Product",
+        "Try for free",
+        "Buy product",
+        "Yes, give me your free tips!",
+        "Free support forums",
+        "Contact us",
+        "Facebook"
+      ],
+      "prices": [
+        "nd drives visibility, no expert knowledge needed $9.90 / month, billed annually at $118.80 (ex. VAT) Bu",
+        "wledge needed $9.90 / month, billed annually at $118.80 (ex. VAT) Buy Product Premium Yoast SEO for Shopi",
+        "ith real-time SEO guidance, no expertise needed. $19 / 30 days (ex. VAT) Try for free WORDPRESS PLUG",
+        "my 24/7 support: get answers, advice and guidance $9.90 / month, billed annually at $118.80 (ex. VAT) Bu",
+        "e and guidance $9.90 / month, billed annually at $118.80 (ex. VAT) Buy product Read more» Now includes:",
+        "my 24/7 support: get answers, advice and guidance $14.90 / month, billed annually at $178.80 (ex. VAT) Bu",
+        "and guidance $14.90 / month, billed annually at $178.80 (ex. VAT) Buy product Read more» Now includes:",
+        "Full access to Yoast SEO Academy and 24/7 support $29.90 / month, billed annually at $358.80 (ex. VAT) Bu",
+        "24/7 support $29.90 / month, billed annually at $358.80 (ex. VAT) Buy product Read more» Now includes:",
+        "Insights available with Yoast SEO AI+ for Shopify $19 / 30 days (ex. VAT) Try for free Read more» Subs"
+      ],
+      "description": "Yoast helps you with your website's search engine optimization, with our internationally loved software and our online SEO courses.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Open Sans",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3e5ed",
+            "#f8f9fa",
+            "#f3f4f6"
+          ],
+          "accents": [
+            "#fcd34d",
+            "#a61e69"
+          ],
+          "textColor": "#a61e69",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 36,
+          "images": 56,
+          "videos": 0,
+          "svgs": 2,
+          "stickyHeader": true,
+          "colorSchemeMeta": "only light",
+          "pageHeightPx": 7880,
+          "domNodes": 1152,
+          "domContentLoadedMs": 1215,
+          "loadMs": 1605
+        },
+        "merch": {
+          "planCards": 4,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 117
+        }
+      },
+      "mobileScreenshot": "shots/yoast/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Browse the Yoast Shop • Yoast",
+      "url": "https://yoast.com/shop/",
+      "screenshot": "shots/yoast/step-2.webp",
+      "textFile": "data/captures/yoast/page-2.txt",
+      "elapsedMs": 18212,
+      "clicks": 0,
+      "via": "nav: Plans & pricing",
+      "headings": [
+        "h1: Plans and pricing",
+        "h2: Find the best Yoast product for you",
+        "h3: Want to stay ahead of the SEO game?"
+      ],
+      "ctas": [
+        "Download FREE",
+        "Buy product",
+        "Try for free",
+        "Yes, give me your free tips!",
+        "Contact us",
+        "Facebook"
+      ],
+      "prices": [
+        "my 24/7 support: get answers, advice and guidance $14.90 / month, billed annually at $178.80 (ex. VAT) Bu",
+        "and guidance $14.90 / month, billed annually at $178.80 (ex. VAT) Buy product Read more» Now includes:",
+        "my 24/7 support: get answers, advice and guidance $9.90 / month, billed annually at $118.80 (ex. VAT) Bu",
+        "e and guidance $9.90 / month, billed annually at $118.80 (ex. VAT) Buy product Read more» Now includes:",
+        "Full access to Yoast SEO Academy and 24/7 support $29.90 / month, billed annually at $358.80 (ex. VAT) Bu",
+        "24/7 support $29.90 / month, billed annually at $358.80 (ex. VAT) Buy product Read more» Now includes:",
+        "ollaborate smoothly with clients and team members $5 / month (ex. VAT) Buy product Read more» Free tr",
+        "Insights available with Yoast SEO AI+ for Shopify $19 / 30 days (ex. VAT) Try for free Read more» Yoas"
+      ],
+      "description": "Browse all Yoast SEO products. Let Yoast help you improve your site's SEO with AI-powered tools, guidance and 24/7 support",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Open Sans",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 14,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f9f1f6",
+            "#f8f9fa",
+            "#fcd34d"
+          ],
+          "accents": [
+            "#fcd34d"
+          ],
+          "textColor": "#a61e69",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 48,
+          "images": 43,
+          "videos": 0,
+          "svgs": 3,
+          "stickyHeader": true,
+          "colorSchemeMeta": "only light",
+          "pageHeightPx": 6647,
+          "domNodes": 1404,
+          "domContentLoadedMs": 383,
+          "loadMs": 2100
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [
+            "Free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Get 24/7 expert support and a 30-day money-back guarantee."
+          ],
+          "links": 99
+        }
+      },
+      "mobileScreenshot": "shots/yoast/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Checkout • Yoast",
+      "url": "https://yoast.com/checkout/",
+      "screenshot": "shots/yoast/step-3.webp",
+      "textFile": "data/captures/yoast/page-3.txt",
+      "elapsedMs": 26718,
+      "clicks": 0,
+      "via": "nav: Cart",
+      "headings": [
+        "h2: Bestseller: Yoast SEO Premium",
+        "h2: Check out all our SEO products!",
+        "h2: Log in to MyYoast"
+      ],
+      "ctas": [
+        "$9.90 / month* - Buy now »",
+        "Start shopping »"
+      ],
+      "prices": [
+        "l SEO, Video SEO & News SEO in your purchase! $9.90 / month* - Buy now » * billed annually at $118.80 (ex VAT",
+        "$9.90 / month* - Buy now » * billed annually at $118.80 (ex VAT) Check out all our SEO products! Optimiz"
+      ],
+      "description": "Thanks for shopping at yoast.com! If you need help completing your order, of if you have any questions, let us know via support@yoast.com.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "-apple-system",
+            "distinct": [
+              "-apple-system"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 15,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f8f9fa",
+            "#dbeafe",
+            "#a61e69"
+          ],
+          "accents": [
+            "#a61e69",
+            "#fcd34d"
+          ],
+          "textColor": "#4b5563",
+          "buttonRadius": "6px",
+          "buttonHeightPx": 37,
+          "images": 6,
+          "videos": 0,
+          "svgs": 2,
+          "stickyHeader": true,
+          "colorSchemeMeta": "only light",
+          "pageHeightPx": 933,
+          "domNodes": 254,
+          "domContentLoadedMs": 2369,
+          "loadMs": 2667
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 7
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Yoast developer portal - The home of Yoast SEO APIs",
+      "url": "https://developer.yoast.com/",
+      "screenshot": "shots/yoast/step-4.webp",
+      "textFile": "data/captures/yoast/page-4.txt",
+      "elapsedMs": 31357,
+      "clicks": 0,
+      "via": "nav: Developer Documentation",
+      "headings": [
+        "h1: Yoast developer portal",
+        "h2: Explore core features​",
+        "h2: Browse technical specifications​",
+        "h2: Integrating​",
+        "h3: Yoast SEO for Shopify​",
+        "h2: Explore our APIs​"
+      ],
+      "ctas": [
+        "Explore core features",
+        "Explore our APIs"
+      ],
+      "prices": [],
+      "description": "Yoast developer portal - The home of Yoast SEO APIs",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "system-ui",
+            "body": "system-ui",
+            "distinct": [
+              "system-ui"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "26.4px",
+          "backgrounds": [
+            "#303846",
+            "#a4286a",
+            "#ffffff",
+            "#000000"
+          ],
+          "accents": [],
+          "textColor": "#1c1e21",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 4,
+          "videos": 0,
+          "svgs": 21,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2074,
+          "domNodes": 742,
+          "domContentLoadedMs": 679,
+          "loadMs": 1415
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 58
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Yoast SEO: the #1 WordPress SEO plugin",
+      "url": "https://yoast.com/product/yoast-seo-wordpress/",
+      "screenshot": "shots/yoast/step-5.webp",
+      "textFile": "data/captures/yoast/page-5.txt",
+      "elapsedMs": 40019,
+      "clicks": 0,
+      "via": "nav: Yoast SEO",
+      "headings": [
+        "h1: Yoast SEO: The #1 WordPress SEO plugin",
+        "h2: SEO that works round the clock",
+        "h2: Yoast SEO features are built for content optimization",
+        "h2: See actionable feedback instantly",
+        "h2: Help search engines discover your content",
+        "h2: Search engines understand your site automatically",
+        "h2: Get rich results without coding",
+        "h2: Help visitors and search engines navigate",
+        "h2: SEO analysis in 25+ languages",
+        "h2: Prevent indexation issues",
+        "h2: Ensuring site efficiency",
+        "h2: Save time on SEO by focusing on what matters",
+        "h2: Compatible with everything you already use",
+        "h2: You don’t need to be a WordPress SEO expert",
+        "h2: Bloggers and content creators",
+        "h2: Small business owners",
+        "h2: In-house marketing teams",
+        "h2: Agencies and SMEs",
+        "h2: Optimize your content for search engines today!"
+      ],
+      "ctas": [
+        "Download FREE",
+        "Is Yoast SEO really free forever?",
+        "Contact us",
+        "Facebook"
+      ],
+      "prices": [
+        "le with Gutenberg, Classic Editor, Elementor, and 99% of themes. Can I use Yoast SEO in languages oth"
+      ],
+      "description": "Yoast SEO helps you improve your site’s content and structure with built-in tools for keywords, schema and readability, no expertise required.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Open Sans",
+            "body": "Open Sans",
+            "distinct": [
+              "Open Sans",
+              "Merriweather-Italic"
+            ]
+          },
+          "h1Px": 56,
+          "bodyPx": 18,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3e5ed",
+            "#f3f4f6",
+            "#f8f9fa"
+          ],
+          "accents": [
+            "#a61e69"
+          ],
+          "textColor": "#a61e69",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 63,
+          "videos": 0,
+          "svgs": 3,
+          "stickyHeader": true,
+          "colorSchemeMeta": "only light",
+          "pageHeightPx": 12159,
+          "domNodes": 1151,
+          "domContentLoadedMs": 3215,
+          "loadMs": 3581
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Is there a money-back guarantee?",
+            "30-day money-back guarantee."
+          ],
+          "links": 64
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Yoast SEO ‑ Store optimization - Optimize your store for search engines and AI-powered results! | Shopify App ",
+      "url": "https://apps.shopify.com/yoast-seo#utm_source=yoast.com&utm_medium=referral&utm_campaign=shopify&utm_term=buy-button&utm_content=homepage",
+      "screenshot": "shots/yoast/step-6.webp",
+      "textFile": "data/captures/yoast/page-6.txt",
+      "elapsedMs": 11235,
+      "clicks": 1,
+      "via": "click: \"Try for free\"",
+      "headings": [
+        "h1: Yoast SEO ‑ Store optimization",
+        "h2: Featured images gallery",
+        "h2: We guide you through SEO best practice so your products get found by search engines and AI.",
+        "h2: Pricing",
+        "h3: $19 / month",
+        "h3: $45 / month",
+        "h2: Reviews (174)",
+        "h2: Support",
+        "h3: Resources",
+        "h3: Developer",
+        "h3: Data access",
+        "h2: More apps like this",
+        "h2: Want to add an app?"
+      ],
+      "ctas": [
+        "Start for free",
+        "Try Shopify free for 3 days"
+      ],
+      "prices": [
+        "free Yoast SEO ‑ Store optimization Pricing From $19/month. Free trial available. Popular with stores like y",
+        "that best fits your business. Yoast SEO Premium $19 / month or $190/year and save 17% Features SEO Analysi",
+        "our business. Yoast SEO Premium $19 / month or $190/year and save 17% Features SEO Analysis Readability",
+        "t SEO Premium $19 / month or $190/year and save 17% Features SEO Analysis Readability Analysis Auto",
+        "icated support 14-day free trial Yoast SEO AI+ $45 / month or $450/year and save 17% Features SEO & reada",
+        "14-day free trial Yoast SEO AI+ $45 / month or $450/year and save 17% Features SEO & readability analysi",
+        "Yoast SEO AI+ $45 / month or $450/year and save 17% Features SEO & readability analysis Scalable te",
+        "our site. This resulted in a revenue loss of over €5,000, and destabilized our Meta and Google Ads, which w"
+      ],
+      "description": "Cut ad spend and grow your Shopify store with Yoast SEO. Drive free, organic traffic by optimizing your products for search engines and AI systems.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter var",
+            "body": "Inter var",
+            "distinct": [
+              "Inter var"
+            ]
+          },
+          "h1Px": 18,
+          "bodyPx": 16,
+          "bodyLineHeight": "20.3px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#fafaf9",
+            "#f5f5f4"
+          ],
+          "accents": [
+            "#4ade80"
+          ],
+          "textColor": "#000000",
+          "buttonRadius": "9999px",
+          "buttonHeightPx": 49,
+          "images": 38,
+          "videos": 0,
+          "svgs": 64,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4447,
+          "domNodes": 1199,
+          "domContentLoadedMs": 1199,
+          "loadMs": 3530
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 2,
+          "badges": [
+            "Free"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "From $19/month. Free trial available.",
+            "14-day free trial",
+            "14-day free trial"
+          ],
+          "links": 72
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "select",
+            "label": "Change your language"
+          }
+        ],
+        "alternatives": [],
+        "submit": [],
+        "consent": [
+          "Resources Privacy policy FAQ Tutorial App Documentation",
+          "This app needs access to the following data to work on your store. Learn why in the developer's privacy policy .",
+          "Terms of service"
+        ],
+        "pageHeightPx": 4447,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Plans & pricing",
+      "href": "https://yoast.com/shop/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Get a custom quoteGot multiple sites? Let's talk",
+      "href": "https://yoast.com/yoast-partners/resellers/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Learn SEO",
+      "href": "https://yoast.com/academy/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "SEO basicsRead up on the basic concepts of SEO",
+      "href": "https://yoast.com/tag/seo-basics/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://yoast.com/seo-blog/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Content SEOLearn about content SEO on our blog",
+      "href": "https://yoast.com/tag/content-seo/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Technical SEOLearn about technical SEO on our blog",
+      "href": "https://yoast.com/tag/technical-seo/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Help",
+      "href": "https://yoast.com/help/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Release notesWhat’s new at Yoast, month by month",
+      "href": "https://yoast.com/release-notes/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "About us",
+      "href": "https://yoast.com/about-us/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "CareersJoin Yoast, make an impact",
+      "href": "https://yoast.com/jobs/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "CommunityGiving back to our community",
+      "href": "https://yoast.com/about-us/community/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Case studiesGrowth stories from brands like yours",
+      "href": "https://yoast.com/case-studies",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "EventsNetwork, learn, grow",
+      "href": "https://yoast.com/about-us/events/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Team and leadershipMeet the Yoasters",
+      "href": "https://yoast.com/about-us/team/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Download FREE",
+      "href": "https://yoast.com/download-yoast-seo/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Cart",
+      "href": "https://yoast.com/checkout/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Werken bij Yoast (NL)",
+      "href": "https://yoast.com/werken-bij/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Press",
+      "href": "https://yoast.com/press/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Become a Yoast partner",
+      "href": "https://yoast.com/yoast-partners/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Yoast SEO",
+      "href": "https://yoast.com/product/yoast-seo-wordpress/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Yoast SEO for Shopify",
+      "href": "https://yoast.com/product/yoast-seo-shopify/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Yoast SEO Premium",
+      "href": "https://yoast.com/product/yoast-seo-premium-wordpress/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Yoast SEO AI+",
+      "href": "https://yoast.com/product/yoast-seo-ai-plus/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Yoast WooCommerce SEO",
+      "href": "https://yoast.com/product/yoast-woocommerce-seo/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Yoast SEO Google Docs Add-On",
+      "href": "https://yoast.com/product/google-docs-addon/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Other platforms",
+      "href": "https://yoast.com/yoast-seo-platforms/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "24/7 Premium Support",
+      "href": "https://yoast.com/help/support/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Yoast SEO Shopify guide",
+      "href": "https://yoast.com/help/guide-for-yoast-seo-for-shopify/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Yoast SEO training",
+      "href": "https://yoast.com/academy/yoast-seo-wordpress-training/",
+      "area": "header",
+      "kind": "company"
+    },
+    {
+      "label": "Developer Documentation",
+      "href": "https://developer.yoast.com/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "SEO Checker",
+      "href": "https://yoast.com/tools/seo-checker/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "SEO essentials",
+      "href": "https://yoast.com/must-reads-for-website-seo/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "SEO glossary",
+      "href": "https://yoast.com/seo-glossary/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "SEO news",
+      "href": "https://yoast.com/series/seo-news-webinar/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://yoast.com/webinar/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Zo werkt Yoast SEO (NL boek)",
+      "href": "https://yoast.com/zo-werkt-yoast-seo/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Some rights reserved",
+      "href": "https://yoast.com/reserved-rights/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Review notice",
+      "href": "https://yoast.com/review-notice/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://yoast.com/contact/",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "analytics.tiktok.com",
+      "www.redditstatic.com",
+      "bat.bing.com",
+      "www.googletagmanager.com",
+      "beacon-v2.helpscout.net",
+      "cdn.cookielaw.org",
+      "cdn-4.convertexperiments.com",
+      "yoast.com",
+      "googleads.g.doubleclick.net",
+      "widget.trustpilot.com",
+      "mbyoastbv.activehosted.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://yoast.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Yoast sells SEO help for WordPress and Shopify sites, now framed as getting found in search and in AI answers.",
+        "keyPoints": [
+          "Home: 'SEO starts with' and 'join 13+ million happy Yoast customers'.",
+          "Pricing page says 'Trusted by 13 million websites' and '15+ years of SEO expertise'.",
+          "Audiences: your site, your store and your brand; a WooCommerce bundle exists for stores."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Free plugin with paid subscriptions; prices differ between pages.",
+        "keyPoints": [
+          "Home shows $9.90 / month billed annually at $118.80 (ex. VAT) for one plan and $29.90 / month billed annually at $358.80 for another.",
+          "The pricing page shows a $14.90 / month plan billed annually at $178.80.",
+          "Shopify app: Premium $19 / month or $190/year, AI+ $45 / month or $450/year, with a 14-day free trial.",
+          "The pricing page promises 24/7 expert support and a 30-day money-back guarantee."
+        ],
+        "gaps": [
+          "Which plan the $14.90 price belongs to was not clear from the text."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A free entry product, a bestseller push and a store bundle form the ladder.",
+        "keyPoints": [
+          "Home offers 'Download Yoast SEO (free)' beside 'Explore Yoast SEO Premium!'.",
+          "The empty checkout page promotes 'Bestseller: Yoast SEO Premium' at $9.90 / month.",
+          "Annual billing is shown as the monthly price, with ex. VAT noted."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Try for free' on the home page leads to the Yoast SEO listing on the Shopify App Store, not to a Yoast account form. The page shows 'Start for free' and install buttons owned by Shopify. Nothing was entered and the Yoast install steps were not reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and product pages name the job: help sites get found in search and AI answers.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Developer portal and product page describe features; plugin is free to download.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Prices are public but differ between home ($9.90) and pricing ($14.90) pages and by platform.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Many products in the nav; fit between them is not obvious.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public developer portal with specs, schema and APIs sections.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "No account form reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "'13+ million' sites and a Shopify rating of 4.3 with 174 reviews, no named merchants.",
+      "step": 6
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not reached.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not tested.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "SEO for sites, stores and blogs is clear.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "13 million is stated with varied wording and no source.",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Money-back guarantee and ex. VAT noted.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Two top CTAs (free and Premium) side by side.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "About page not surveyed.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Plans exist per platform but compare across pages with effort.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free plugin, Premium, AI+ and WooCommerce bundle form a ladder.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "WooCommerce bundle offers product titles and descriptions with AI and SEO analysis for product pages.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshots viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A free-to-paid SEO ladder across WordPress and Shopify with public prices, but the price for the same product differs between pages.",
+    "pros": [
+      "Free plugin as entry offer.",
+      "Public developer portal.",
+      "Store bundle for WooCommerce."
+    ],
+    "cons": [
+      "$9.90 on home versus $14.90 on pricing.",
+      "Signup lands on a third-party store page.",
+      "13 million is unsourced."
+    ],
+    "howItSells": "Sells a free download first, then Premium and a store bundle with a money-back guarantee.",
+    "copy": [
+      "Offer a free entry product beside the paid one."
+    ],
+    "avoid": [
+      "Different prices for the same plan on different pages."
+    ],
+    "tactics": [
+      "commitment_ladder",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Which plan holds each price.",
+      "Plugin install flow."
+    ],
+    "hypothesis": {
+      "statement": "Showing one price for Premium on home and pricing pages will raise checkout starts.",
+      "metric": "Checkout starts per pricing-page visit",
+      "guardrail": "Refund requests",
+      "decisionRule": "Ship if starts rise over two weeks and refunds do not."
+    }
+  },
+  "claims": [
+    {
+      "text": "join 13+ million happy Yoast customers",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Get 24/7 expert support and a 30-day money-back guarantee.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ],
+  "focus": "whole-site survey"
+}

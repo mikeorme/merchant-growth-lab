@@ -1,0 +1,203 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Yoast sells SEO help for WordPress and Shopify sites, now framed as getting found in search and in AI answers.",
+        "keyPoints": [
+          "Home: 'SEO starts with' and 'join 13+ million happy Yoast customers'.",
+          "Pricing page says 'Trusted by 13 million websites' and '15+ years of SEO expertise'.",
+          "Audiences: your site, your store and your brand; a WooCommerce bundle exists for stores."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Free plugin with paid subscriptions; prices differ between pages.",
+        "keyPoints": [
+          "Home shows $9.90 / month billed annually at $118.80 (ex. VAT) for one plan and $29.90 / month billed annually at $358.80 for another.",
+          "The pricing page shows a $14.90 / month plan billed annually at $178.80.",
+          "Shopify app: Premium $19 / month or $190/year, AI+ $45 / month or $450/year, with a 14-day free trial.",
+          "The pricing page promises 24/7 expert support and a 30-day money-back guarantee."
+        ],
+        "gaps": [
+          "Which plan the $14.90 price belongs to was not clear from the text."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A free entry product, a bestseller push and a store bundle form the ladder.",
+        "keyPoints": [
+          "Home offers 'Download Yoast SEO (free)' beside 'Explore Yoast SEO Premium!'.",
+          "The empty checkout page promotes 'Bestseller: Yoast SEO Premium' at $9.90 / month.",
+          "Annual billing is shown as the monthly price, with ex. VAT noted."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Try for free' on the home page leads to the Yoast SEO listing on the Shopify App Store, not to a Yoast account form. The page shows 'Start for free' and install buttons owned by Shopify. Nothing was entered and the Yoast install steps were not reached.",
+  "signupEnd": "Button 'Try for free'; led to the Shopify App Store listing page, which shows pricing and reviews; no account form was reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and product pages name the job: help sites get found in search and AI answers.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Developer portal and product page describe features; plugin is free to download.",
+      "step": 5
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "Prices are public but differ between home ($9.90) and pricing ($14.90) pages and by platform.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Many products in the nav; fit between them is not obvious.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 4,
+      "evidence": "Public developer portal with specs, schema and APIs sections.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": null,
+      "evidence": "No account form reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "'13+ million' sites and a Shopify rating of 4.3 with 174 reviews, no named merchants.",
+      "step": 6
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not reached.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not tested.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "SEO for sites, stores and blogs is clear.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "13 million is stated with varied wording and no source.",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "Money-back guarantee and ex. VAT noted.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 3,
+      "evidence": "Two top CTAs (free and Premium) side by side.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": null,
+      "evidence": "About page not surveyed.",
+      "step": null
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Plans exist per platform but compare across pages with effort.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Free plugin, Premium, AI+ and WooCommerce bundle form a ladder.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "WooCommerce bundle offers product titles and descriptions with AI and SEO analysis for product pages.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshots viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "merchant_design_control": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    }
+  },
+  "read": {
+    "summary": "A free-to-paid SEO ladder across WordPress and Shopify with public prices, but the price for the same product differs between pages.",
+    "pros": [
+      "Free plugin as entry offer.",
+      "Public developer portal.",
+      "Store bundle for WooCommerce."
+    ],
+    "cons": [
+      "$9.90 on home versus $14.90 on pricing.",
+      "Signup lands on a third-party store page.",
+      "13 million is unsourced."
+    ],
+    "howItSells": "Sells a free download first, then Premium and a store bundle with a money-back guarantee.",
+    "copy": [
+      "Offer a free entry product beside the paid one."
+    ],
+    "avoid": [
+      "Different prices for the same plan on different pages."
+    ],
+    "tactics": [
+      "commitment_ladder",
+      "social_proof"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Which plan holds each price.",
+      "Plugin install flow."
+    ],
+    "hypothesis": {
+      "statement": "Showing one price for Premium on home and pricing pages will raise checkout starts.",
+      "metric": "Checkout starts per pricing-page visit",
+      "guardrail": "Refund requests",
+      "decisionRule": "Ship if starts rise over two weeks and refunds do not."
+    }
+  },
+  "claims": [
+    {
+      "text": "join 13+ million happy Yoast customers",
+      "verdict": "unsupported",
+      "step": 1,
+      "evidenceStep": null
+    },
+    {
+      "text": "Get 24/7 expert support and a 30-day money-back guarantee.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    }
+  ]
+}

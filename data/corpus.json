@@ -3135,7 +3135,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 240,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.clearscope.io/"
@@ -3148,10 +3148,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 241,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://ubersuggest.com/en"
+      "finalUrl": "https://ubersuggest.com/en",
+      "blockedReason": "Only 1 page captured; no signup CTA found"
     },
     {
       "id": "yoast",
@@ -3161,7 +3162,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 242,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://yoast.com/"
