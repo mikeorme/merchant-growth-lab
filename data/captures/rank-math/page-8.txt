@@ -1,0 +1,146 @@
+URL: https://rankmath.com/kb/analytics/
+TITLE: Making the Most of the Analytics in Rank Math
+DESCRIPTION: Learn how to use Rank Math Analytics to combine Search Console and Analytics data with your WordPress data for meaningful SEO insights.
+
+🎄 Christmas Sale: Up to 40% OFF + 2x Rank Math PRO Benefits
+
+Claim Offer →
+03
+days
+
+22
+hr
+
+25
+min
+
+33
+sec
+SEARCH
+Making the Most of the Analytics in Rank Math
+
+As Clive Humby famously said in 2006, “data is the new oil”. It couldn’t be more true – especially today. We all use, need, consume, and require data to go about our day. To succeed in SEO, you need data as well.
+
+Data, that gives you insights into what your visitors are doing.
+
+Data, of how your website is doing in search engines so you know where you are lacking and where you can improve.
+
+Data, of what content and what type of content is working with your audience so you can produce more of that.
+
+Rank Math takes all this data from your search console, your Google Analytics profile, and from your WordPress website and turns it into meaningful graphs and insights.
+
+Note: If you also want to understand how your brand is surfacing on AI platforms such as ChatGPT and Google AI Overviews, you should consider Rank Math’s AI Visibility. It complements Analytics by tracking your brand’s rankings, mentions, citations, and sentiment across AI platforms. You can refer to this guide on tracking your brand across AI platforms using AI Visibility.
+
+With the Analytics feature of Rank Math, you will:
+
+Know how optimized your content really is.
+Identify traffic from AI search engines. 
+Get a bird’s eye view of your search performance.
+Track rankings and keywords including metrics like your avg. search position, CTR, and more.
+See which posts are performing well.
+Keep track of what content isn’t performing as you had expected.
+
+Let’s dive into each feature and find out how you can make the most out of this module.
+
+Before you start looking into the data shown by the Analytics module, you must configure the Analytics data first. Under Rank Math SEO → General Settings → Analytics, you should configure Search Console and Analytics property. You can do that by following this guide.
+
+Once you’ve configured the essential settings, you can access the Analytics dashboard under Rank Math SEO → Analytics inside your WordPress admin area.
+
+Table of Contents
+Rank Math Analytics Dashboard
+Site Analytics
+SEO Performance
+Keywords
+Rank Tracker
+Index Status
+Settings in the Rank Math Analytics
+Frequently Asked Questions
+1 Rank Math Analytics Dashboard
+
+The Analytics dashboard is where you will see an overview of your current SEO standing and also your immediate SEO progress. The idea is that you should be able to glance at the dashboard and see where your website’s current state with respect to organic traffic. Here is what the dashboard looks like.
+
+Few of the options are available in the PRO and Business versions of our plugin, which we’ve discussed later.
+
+1.1 Selecting a Timeframe
+
+On the dashboard, and technically on all reports that we’ll discuss after this, you’ll see a timeframe option on the top right.
+
+The default value is set to 30 days. That means any data you see in the dashboard or reports is limited to the past 30 days. If you click the drop-down menu, you’ll be able to select from many different timeframes.
+
+And as you select a different timeframe, the data in the dashboard and all the reports will reflect the change. The frequency of data update in the free version is 3 days, and in the PRO version is daily.
+
+1.2 Selecting Traffic Source PRO
+
+Along with the dropdown to choose the timeframe, you will also see an option to choose the traffic source. From the dropdown, you can either choose to display all traffic or only AI traffic.
+
+Note: The AI traffic report shows visits that AI platforms send to your website. If you also want to know whether AI platforms mention your brand, even when they don’t send traffic, use AI Visibility. It tracks your brand’s rankings, mentions, citations, and sentiment across AI platforms.
+
+When you select AI Only as a traffic source, Rank Math Analytics would update the Search Traffic to display only the page views your site has received from AI search engines like Gemini, ChatGPT, Perplexity, Deepseek, Claude, Grok, Meta, and Mistral.
+
+Note: This option only updates the Search Traffic metric that is sourced from Google Analytics. Other metrics, such as Total Impressions, Total Keywords, and Average Position, will remain unchanged as they are based on Google Search Console data.
+
+1.3 Overall Optimization Chart
+
+One of the most useful features of Rank Math is the on-page tips that it gives you. Based on the focus keywords that you provide, Rank Math gives you practical advice on how to optimize your post to maximize the potential for organic traffic. To quickly know how well you’ve optimized your post, Rank Math also assigns it an optimization score. We’ve described all this in detail in our guide on how to score 100/100 with Rank Math.
+
+You can check the score of the individual posts when you edit them or in the all posts section. You can even filter them quickly using the powerful filters and bulk actions in Rank Math. But, that does not give you a complete picture.
+
+The Overall Optimization report does exactly that. It gives you a bird’ eye view of the overall optimization of your posts. It shows you the average optimization score across your website and the number of posts that have good, fair, or poor optimization. Here is how the report looks.
+
+At the bottom right, you also have a link to the full report. Clicking that will take you to the Site Analytics Report, which we’ve discussed later in this article.
+
+1.4 SEO Performance Overview Report
+
+The SEO performance overview gives you a quick update on your search traffic, overall impressions, clicks generated, the total number of keywords you’re ranking for, and the average position. The handy line graph gives you a quick view of the overall trend for all these metrics. Here is how it appears:
+
+One the free version, Rank Math would fetch the Total Clicks from the Google Search Console and includes it in the overview. However, for PRO users, Rank Math would fetch the Search Traffic and displays it as shown above. The free version does not fetch any data from Google Analytics. We only get the Google Search Console data in the free version.
+
+On the bottom right, you have a link to the full report. Clicking the link will take you to the SEO Performance tab, which we’ve discussed later in this article.
+
+1.5 Keyword Report Overview PRO
+
+After the SEO Performance section, we show you a brief overview of your top winning keywords, top losing keywords, and a separate tab for showing the top winning and losing tracked keywords.
+
+Top Winning Keywords
+
+These keywords have gained the most number of search positions in Google for your website. In other words, these are the best performing keywords as far as position improvement is concerned. The current search position is mentioned in black, followed by the number of search positions gained (in green) in the last 30 days.
+
+Top Losing Keywords
+
+These are the keywords your website ranks for and have lost the most number of search positions in Google. In other words, these are the worst-performing keywords as far as search positions are concerned. The current search position is mentioned in black, followed by the number of search positions lost (in red) in the last 30 days.
+
+In the screenshot below, how does seo work? keyword is currently ranking on number 3 spot on Google and has gained 45 search positions in the last 30 days. So, it was ranking at 3+45 = 48th spot before 30 days.
+
+In contrast, wordpress blog is currently ranking at 50th position in Google and has dropped 44 positions in the last 30 days.
+
+Top Winning Tracked Keywords
+
+These are similar to top winning and losing keywords, but instead of checking the whole website for that data, we only check the “tracked keywords” and show you how they are performing. For a keyword to appear in this list, it needs to be in your Keyword Tracker AND have gained the most search positions in the last 30 days.
+
+Top Losing Tracked Keywords
+
+For a keyword to appear in this list, it needs to be in your Keyword Tracker AND have lost the most search positions in the last 30 days.
+
+1.6 Keyword Positions
+
+The Keyword Positions report gives you a quick overview of your current standing in the search results. The handy bar graphs give you a quick picture of where your posts rank. The default view shows the number of posts in the top 3 positions, 4-10 positions, and 10-50 positions, respectively. The report also displays the data for the last 5 consecutive weeks, so you can identify a trend.
+
+On the bottom right, you also have the link to open the full report. Clicking the link will bring you to the Keywords tab, which is discussed later in this article.
+
+1.7 Top 5 Winning and Losing Posts PRO
+
+Below the Keyword Positions section in the Analytics Dashboard, you get to see the top 5 winning and losing posts from across your website.
+
+Like the top winning & losing keywords we covered above, this one also tracks the change in search position during the last 30 days.
+
+We take a look at the position change of all your posts and show you the posts that have gained the most search positions and lost the most search positions on Google.
+
+We show this information in a beautiful table format along with a graph that gives you an overview of how your posts have been performing over the past few weeks.
+
+Use the drop-down to toggle between the top 5 winning and top 5 losing posts:
+
+You can click on the 3-dot icon on the top right corner to see even more information about your top winning and losing posts like the Position, Search Traffic you are getting, Impressions on your target terms (number of times your post appeared in search results), Search Clicks (number of times those impressions turned into clicks), Average CTR (percentage of people that saw your result and clicked) and Position history.
+
+2 Site Analytics PRO
+
+If you’ve ever broken down your website traffic, then you probably know that 20% of your posts bring 80% of your

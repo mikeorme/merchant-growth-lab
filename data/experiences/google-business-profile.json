@@ -1,0 +1,880 @@
+{
+  "id": "google-business-profile",
+  "name": "Google Business Profile",
+  "category": "seo-local",
+  "url": "https://business.google.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-27",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-navigation",
+    "clicks": 1,
+    "from": "home",
+    "clicked": "Start now"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Get Listed on Google - Google Business Profile US",
+      "url": "https://business.google.com/us/business-profile/?ppsrc=GPDA2",
+      "screenshot": "shots/google-business-profile/step-1.webp",
+      "textFile": "data/captures/google-business-profile/page-1.txt",
+      "elapsedMs": 11728,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Stand out on Google with a free Business Profile",
+        "h2: Easily connect with customers",
+        "h3: Show what you offer, from products to services",
+        "h3: Built trust with reviews",
+        "h3: Keep your customers updated",
+        "h2: Turn online searches into sales",
+        "h3: Get discovered for what you sell",
+        "h3: Offer more ways to shop",
+        "h3: Turn shoppers into lasting customers",
+        "h2: What success looks like",
+        "h2: Gain insights into how customers find your business",
+        "h2: Get a free Business Profile in 3 simple steps",
+        "h3: Create",
+        "h3: Personalize",
+        "h2: Frequently asked questions",
+        "h3: Is a Business Profile on Google free? add remove",
+        "h2: Footer links",
+        "h3: Products",
+        "h3: Learning and support",
+        "h3: Partners and developers",
+        "h3: More solutions"
+      ],
+      "ctas": [
+        "Where to start?",
+        "Start now",
+        "Explore retail features",
+        "Learn more arrow_outward"
+      ],
+      "prices": [],
+      "description": "List your business on Google with a free Business Profile. Turn people who find you on Search & Maps into new customers.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Google Sans",
+            "body": "Google Sans",
+            "distinct": [
+              "Google Sans",
+              "sans-serif",
+              "Google Sans Text"
+            ]
+          },
+          "h1Px": 68,
+          "bodyPx": 16,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#ffffff",
+            "#202124",
+            "#f8f9fa",
+            "#fdd663"
+          ],
+          "accents": [
+            "#1a73e8"
+          ],
+          "textColor": "#1f1f1f",
+          "buttonRadius": "1000px",
+          "buttonHeightPx": 42,
+          "images": 42,
+          "videos": 1,
+          "svgs": 30,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6736,
+          "domNodes": 1771,
+          "domContentLoadedMs": 1643,
+          "loadMs": 2557
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 47
+        }
+      },
+      "mobileScreenshot": "shots/google-business-profile/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "product",
+      "title": "Google Analytics",
+      "url": "https://accounts.google.com/v3/signin/identifier?continue=https://analytics.google.com/analytics/web/%23&followup=https://analytics.google.com/analytics/web/&passive=1209600&service=analytics&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S252302475:1798373091826899",
+      "screenshot": "shots/google-business-profile/step-2.webp",
+      "textFile": "data/captures/google-business-profile/page-2.txt",
+      "elapsedMs": 18094,
+      "clicks": 0,
+      "via": "nav: Google Analytics",
+      "headings": [
+        "h1: Sign in"
+      ],
+      "ctas": [
+        "Learn more about using Guest mode"
+      ],
+      "prices": [],
+      "description": "Google Analytics lets you measure your advertising ROI as well as track your Flash, video, and social networking sites and applications.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "arial",
+            "body": "arial",
+            "distinct": [
+              "arial"
+            ]
+          },
+          "h1Px": 24,
+          "bodyPx": 14,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#ffffff",
+            "#1a73e8"
+          ],
+          "accents": [
+            "#1a73e8"
+          ],
+          "textColor": "#202124",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 1,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 178,
+          "domContentLoadedMs": 465,
+          "loadMs": 727
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 6
+        }
+      }
+    },
+    {
+      "n": 3,
+      "kind": "platform",
+      "title": "Google for Developers | Build with Gemini",
+      "url": "https://developers.google.com/",
+      "screenshot": "shots/google-business-profile/step-3.webp",
+      "textFile": "data/captures/google-business-profile/page-3.txt",
+      "elapsedMs": 23339,
+      "clicks": 0,
+      "via": "nav: Google Developers site",
+      "headings": [
+        "h1: Build with Gemini",
+        "h2: Integrate Gemini directly into your apps",
+        "h2: News & Announcements",
+        "h2: Community & Events",
+        "h2: Build and manage in one place",
+        "h3: ENGAGE",
+        "h3: CONNECT",
+        "h3: BUILD",
+        "h2: Page info"
+      ],
+      "ctas": [
+        "LEARN MORE"
+      ],
+      "prices": [],
+      "description": "From AI and Cloud to Mobile and Web: Explore developer resources and community events to help you build with Gemini.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Google Sans Flex",
+            "body": "Google Sans Flex",
+            "distinct": [
+              "Google Sans Flex",
+              "Google Sans Code",
+              "Roboto",
+              "Material Icons",
+              "Google Sans"
+            ]
+          },
+          "h1Px": 72,
+          "bodyPx": 18,
+          "bodyLineHeight": "25.38px",
+          "backgrounds": [
+            "#ffffff",
+            "#000000",
+            "#1e1f22",
+            "#121317"
+          ],
+          "accents": [
+            "#3186ff"
+          ],
+          "textColor": "#45474d",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 25,
+          "videos": 1,
+          "svgs": 5,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5429,
+          "domNodes": 1176,
+          "domContentLoadedMs": 594,
+          "loadMs": 2551
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 47
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "product",
+      "title": "Analytics US - Google Analytics Tools & Solutions for your Business",
+      "url": "https://business.google.com/us/google-analytics/",
+      "screenshot": "shots/google-business-profile/step-4.webp",
+      "textFile": "data/captures/google-business-profile/page-4.txt",
+      "elapsedMs": 29420,
+      "clicks": 0,
+      "via": "nav: Google Analytics Understand your website traffic",
+      "headings": [
+        "h1: Make smarter decisions with insights in Google Analytics",
+        "h2: Go from data to decisions with confidence",
+        "h2: Get insights, powered by Google AI",
+        "h2: Take action to improve your ROI",
+        "h2: Boost your marketing ROI",
+        "h2: Questions? Just Ask Advisor in Google Analytics",
+        "h2: Unify your data with seamless integrations",
+        "h2: Google Analytics drives real results",
+        "h2: Unlock actionable insights for your business today in just a few steps",
+        "h3: Talk to Small Business Advisors",
+        "h3: Learn the basics in Learning Center",
+        "h3: Grow your skills with Analytics Academy",
+        "h2: Footer links",
+        "h3: Products",
+        "h3: Learning and support",
+        "h3: Partners and developers",
+        "h3: More solutions"
+      ],
+      "ctas": [
+        "Where to start?",
+        "Create a free account",
+        "Create your free account",
+        "Get started"
+      ],
+      "prices": [
+        "rrow_outward Google Analytics drives real results 9% Fewer drop-offs at checkout Gymshark achieves ne",
+        "ckout Gymshark achieves new personal best with a 9% reduction in drop offs Gymshark, a UK fitness ap",
+        "erce reports to help reduce checkout drop-offs by 9%. chevron_backward chevron_forward Performance s"
+      ],
+      "description": "Google Analytics gives you the tools you need to uncover customer insights to help you devise business solutions to reach your business goals.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Google Sans",
+            "body": "Google Sans",
+            "distinct": [
+              "Google Sans",
+              "sans-serif",
+              "Google Sans Text"
+            ]
+          },
+          "h1Px": 60,
+          "bodyPx": 14,
+          "bodyLineHeight": "21px",
+          "backgrounds": [
+            "#ffffff",
+            "#202124",
+            "#f1f3f4",
+            "#f8f9fa"
+          ],
+          "accents": [
+            "#1a73e8"
+          ],
+          "textColor": "#1f1f1f",
+          "buttonRadius": "1000px",
+          "buttonHeightPx": 50,
+          "images": 37,
+          "videos": 0,
+          "svgs": 29,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8165,
+          "domNodes": 1526,
+          "domContentLoadedMs": 766,
+          "loadMs": 2192
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 53
+        }
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Skip to content",
+      "href": "https://business.google.com/us/business-profile/?ppsrc=GPDA2",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Manage your Google account",
+      "href": "https://myaccount.google.com/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Google Ads",
+      "href": "https://ads.google.com/nav/selectaccount?dst=%2Faw%2Fcampaigns%2Fnew%2Fexpress&subid=us-en-awhp-g-aw-c-bgc-sso-bgc!o2",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Merchant Center",
+      "href": "https://merchants.google.com/mc/default?mcsubid=us-en-bgc-mc-web!o3&gfr_referral=true&hl=en&fmp=2&referral=true",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Google Analytics",
+      "href": "https://analytics.google.com/analytics/?utm_campaign=bgc-website-ga&utm_source=google&utm_medium=ga-organic-website&utm_content=ga-create-account&utm_term=cta-website-ga-organic",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Overview",
+      "href": "https://business.google.com/us/business-profile/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Retail",
+      "href": "https://business.google.com/us/business-profile/retail/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Services",
+      "href": "https://business.google.com/us/business-profile/services/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Restaurants",
+      "href": "https://business.google.com/us/business-profile/restaurants/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Business essentials Build your presence online",
+      "href": "https://business.google.com/us/essentials/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Overview Explore all that Google Ads has to offer",
+      "href": "https://business.google.com/us/google-ads/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "How it works Create, set up, and launch a campaign",
+      "href": "https://business.google.com/us/google-ads/how-ads-work/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Cost Get the most out of your budget",
+      "href": "https://business.google.com/us/google-ads/campaign-budget/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Demand Gen Create and convert new customer demand",
+      "href": "https://business.google.com/us/ad-solutions/demand-generation/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Local Services Ads Attract more local customers",
+      "href": "https://business.google.com/us/ad-solutions/local-service-ads/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "View all",
+      "href": "https://business.google.com/us/ad-solutions/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Manager Accounts Manage multiple ads accounts",
+      "href": "https://business.google.com/us/ad-tools/manage-accounts/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Keyword Planner Optimize with the right keyword",
+      "href": "https://business.google.com/us/ad-tools/keyword-planner/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "View all",
+      "href": "https://business.google.com/us/ad-tools/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Google Analytics Understand your website traffic",
+      "href": "https://business.google.com/us/google-analytics/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Get help Browse help topics",
+      "href": "https://business.google.com/us/support/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Start now",
+      "href": "https://business.google.com/create/new?gmbsrc=us-en-z-z-z-gmb-s-z-u%7Ebgcmhp-hom_nav-u&hl=en&skipLandingPage=true&skipPagesList=1&cbl=nav&cbp=hom&cbt=now",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "YouTube Ads",
+      "href": "https://business.google.com/us/ad-solutions/youtube-ads/",
+      "area": "footer",
+      "kind": "solutions"
+    },
+    {
+      "label": "Merchant Center",
+      "href": "https://business.google.com/us/merchant-center/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Manufacturer Center",
+      "href": "https://business.google.com/us/merchant-center/manufacturer-center/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Accelerate with Google",
+      "href": "https://business.google.com/us/accelerate/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Think with Google",
+      "href": "https://business.google.com/us/think/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Google Ads Help Center",
+      "href": "https://support.google.com/google-ads/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Your guide to Merchant Center",
+      "href": "https://support.google.com/merchants/answer/12159157",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Your guide to Google Ads",
+      "href": "https://support.google.com/google-ads/answer/6146252?utm_medium=et&utm_campaign=en&utm_source=ww-ww-et-b2bfooter_adwords",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Google Advertiser Community",
+      "href": "https://support.google.com/google-ads/community?ctx=lithium",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Google Partners",
+      "href": "https://partnersdirectory.withgoogle.com/?premier=true",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Google Developers site",
+      "href": "https://developers.google.com/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Google Ads Scripts",
+      "href": "https://developers.google.com/google-ads/scripts/docs/start",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Google Ads Remarketing Tags",
+      "href": "https://support.google.com/google-ads/answer/2476688",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Google Ads API",
+      "href": "https://business.google.com/us/ad-tools/google-ads-api/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Workspace",
+      "href": "https://workspace.google.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Chrome",
+      "href": "https://www.google.com/chrome/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Google Cloud",
+      "href": "https://cloud.google.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AdSense",
+      "href": "https://adsense.google.com/start/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "AdMob",
+      "href": "https://admob.google.com/home/get-started/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "About Google",
+      "href": "https://www.google.com/intl/en/about",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Google products",
+      "href": "https://www.google.com/intl/en/about/products",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Help (Open in a new tab) help",
+      "href": "https://support.google.com/business/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Australia and New Zealand - English",
+      "href": "https://business.google.com/aunz/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Brasil - Português (Brasil)",
+      "href": "https://business.google.com/br/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Canada - English",
+      "href": "https://business.google.com/ca-en/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Canada - Français",
+      "href": "https://business.google.com/ca-fr/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Česká Republika - Čeština",
+      "href": "https://business.google.com/cz/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Deutschland - Deutsch",
+      "href": "https://business.google.com/de/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "English (Global)",
+      "href": "https://business.google.com/en-all/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "España - Español",
+      "href": "https://business.google.com/es/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Español (Latinoamérica)",
+      "href": "https://business.google.com/es-all/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "France - Français",
+      "href": "https://business.google.com/fr/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "India - English",
+      "href": "https://business.google.com/in/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Indonesia - Bahasa Indonesia",
+      "href": "https://business.google.com/id/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Italia - Italiano",
+      "href": "https://business.google.com/it/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Nederland - Nederlands",
+      "href": "https://business.google.com/nl/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Polska - Polski",
+      "href": "https://business.google.com/pl/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Русский",
+      "href": "https://business.google.com/ru-all/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "România - Română",
+      "href": "https://business.google.com/ro/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Sverige - Svenska",
+      "href": "https://business.google.com/se/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Türkiye - Türkçe",
+      "href": "https://business.google.com/tr/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "United Kingdom - English",
+      "href": "https://business.google.com/uk/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Việt Nam - Tiếng Việt",
+      "href": "https://business.google.com/vn/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "ישראל - עברית",
+      "href": "https://business.google.com/il/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "العربية",
+      "href": "https://business.google.com/ar-all/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "简体中文",
+      "href": "https://business.google.com/cn/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "繁體中文",
+      "href": "https://business.google.com/tw/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "日本 - 日本語",
+      "href": "https://business.google.com/jp/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "대한민국 - 한국어",
+      "href": "https://business.google.com/kr/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "ไทย - ไทย",
+      "href": "https://business.google.com/th/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Україна - Українська",
+      "href": "https://business.google.com/ua/business-profile/",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "apis.google.com",
+      "www.gstatic.com",
+      "www.google.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "ESF",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://business.google.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Google pitches the Business Profile as a free listing that turns Search and Maps visits into customers. The same page splits into retail, services and restaurants.",
+        "keyPoints": [
+          "Headline: 'Stand out on Google with a free Business Profile'.",
+          "Features named: photos, reviews, hours, posts about offers and events.",
+          "Retail variant: show products, curbside pickup or delivery, and links to ordering services such as Instacart."
+        ],
+        "gaps": [
+          "Only the home page was a Business Profile page; two other surveyed pages are Google Analytics and the Google developers site."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "The profile is described as free; no paid plan appears on the surveyed Business Profile page.",
+        "keyPoints": [
+          "The word 'free' is in the headline and the lead paragraph."
+        ],
+        "gaps": [
+          "Advertising prices were not reached."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The capture's 'Start now' click did not reach a profile creation form. The surveyed sign-in page belongs to Google Analytics and asks only for an email or phone with a 'Create account' link; the Business Profile flow itself was not reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "The page names the jobs: be found, show what you sell, collect reviews, post updates.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "States the profile is free; no other prices were on the surveyed pages.",
+      "step": 1
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Product display, stock, pickup and delivery options and offer posts are described.",
+      "step": 1
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "One headline and three feature blocks explain what a business gets.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "A clear free-listing pitch with retail, services and restaurant lanes. The survey reached only one real Business Profile page, so conclusions are limited.",
+    "pros": [
+      "Free is in the headline.",
+      "Retail lane names concrete merchandising features: products, stock, pickup, delivery."
+    ],
+    "cons": [
+      "The nav-driven survey landed on Analytics and developer pages, not on the profile flow.",
+      "No signup form was reached."
+    ],
+    "howItSells": "Sells reach: your listing appears on Search and Maps, free, with reviews and offer posts as trust and promotion tools.",
+    "copy": [
+      "Split the pitch by retail, services and restaurants."
+    ],
+    "avoid": [],
+    "tactics": [
+      "reciprocity"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "The profile creation flow.",
+      "Any paid upgrade.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Opening the profile-creation form directly from the hero button will raise profile starts.",
+      "metric": "Profile creation starts per home visit",
+      "guardrail": "Verified profile rate",
+      "decisionRule": "Ship if starts rise over two weeks and the verified rate holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Stand out on Google with a free Business Profile",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

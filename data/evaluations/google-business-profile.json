@@ -1,0 +1,92 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Google pitches the Business Profile as a free listing that turns Search and Maps visits into customers. The same page splits into retail, services and restaurants.",
+    "keyPoints": [
+     "Headline: 'Stand out on Google with a free Business Profile'.",
+     "Features named: photos, reviews, hours, posts about offers and events.",
+     "Retail variant: show products, curbside pickup or delivery, and links to ordering services such as Instacart."
+    ],
+    "gaps": [
+     "Only the home page was a Business Profile page; two other surveyed pages are Google Analytics and the Google developers site."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "The profile is described as free; no paid plan appears on the surveyed Business Profile page.",
+    "keyPoints": [
+     "The word 'free' is in the headline and the lead paragraph."
+    ],
+    "gaps": [
+     "Advertising prices were not reached."
+    ]
+   }
+  ]
+ },
+ "signupPath": "The capture's 'Start now' click did not reach a profile creation form. The surveyed sign-in page belongs to Google Analytics and asks only for an email or phone with a 'Create account' link; the Business Profile flow itself was not reached.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "The page names the jobs: be found, show what you sell, collect reviews, post updates.",
+   "step": 1
+  },
+  "pricing_transparency": {
+   "score": 3,
+   "evidence": "States the profile is free; no other prices were on the surveyed pages.",
+   "step": 1
+  },
+  "merchant_merch_tools": {
+   "score": 3,
+   "evidence": "Product display, stock, pickup and delivery options and offer posts are described.",
+   "step": 1
+  },
+  "value_prop_clarity": {
+   "score": 4,
+   "evidence": "One headline and three feature blocks explain what a business gets.",
+   "step": 1
+  }
+ },
+ "read": {
+  "summary": "A clear free-listing pitch with retail, services and restaurant lanes. The survey reached only one real Business Profile page, so conclusions are limited.",
+  "pros": [
+   "Free is in the headline.",
+   "Retail lane names concrete merchandising features: products, stock, pickup, delivery."
+  ],
+  "cons": [
+   "The nav-driven survey landed on Analytics and developer pages, not on the profile flow.",
+   "No signup form was reached."
+  ],
+  "howItSells": "Sells reach: your listing appears on Search and Maps, free, with reviews and offer posts as trust and promotion tools.",
+  "copy": [
+   "Split the pitch by retail, services and restaurants."
+  ],
+  "avoid": [],
+  "tactics": [
+   "reciprocity"
+  ],
+  "confidence": "low",
+  "unknowns": [
+   "The profile creation flow.",
+   "Any paid upgrade.",
+   "Mobile experience."
+  ],
+  "hypothesis": {
+   "statement": "Opening the profile-creation form directly from the hero button will raise profile starts.",
+   "metric": "Profile creation starts per home visit",
+   "guardrail": "Verified profile rate",
+   "decisionRule": "Ship if starts rise over two weeks and the verified rate holds."
+  }
+ },
+ "claims": [
+  {
+   "text": "Stand out on Google with a free Business Profile",
+   "verdict": "plausible",
+   "step": 1,
+   "evidenceStep": null
+  }
+ ]
+}

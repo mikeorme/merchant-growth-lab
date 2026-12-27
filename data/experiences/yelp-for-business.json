@@ -1,0 +1,937 @@
+{
+  "id": "yelp-for-business",
+  "name": "Yelp for Business",
+  "category": "seo-local",
+  "url": "https://business.yelp.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-27",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://biz.yelp.com/claim?utm_medium=y4bweb&utm_source=local-business-pricing-page&utm_content=get-started-hero-btn&utm_campaign=claim-flow-y4bweb",
+    "clicks": 1,
+    "from": "pricing",
+    "fields": [
+      {
+        "type": "text",
+        "label": "Your business name"
+      }
+    ],
+    "alternatives": [],
+    "submit": [
+      "submit"
+    ],
+    "consent": [],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Yelp for Business: Free and paid advertising solutions",
+      "url": "https://business.yelp.com/",
+      "screenshot": "shots/yelp-for-business/step-1.webp",
+      "textFile": "data/captures/yelp-for-business/page-1.txt",
+      "elapsedMs": 5484,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: It’s free to be on Yelp",
+        "h2: Join the millions of other auto repairers",
+        "h3: Yelp Host is always on the line",
+        "h2: Claim your free page",
+        "h3: Establish trust and help customers get to know your business",
+        "h2: Yelp Ads",
+        "h3: Businesses get 4x more leads with Yelp Ads5",
+        "h3: Filling your restaurants has never been easier with Yelp Guest Manager.",
+        "h3: Ready to get started? It’s free, easy, and only takes a few minutes.",
+        "h3: Download our app"
+      ],
+      "ctas": [
+        "Verify my free listing",
+        "Learn more",
+        "Claim your free Yelp Business Page",
+        "Taking advantage of Yelp’s free tools"
+      ],
+      "prices": [
+        "74+ million people visit Yelp each month1 82% of users hire or buy from a business they found o",
+        "by Yelp in October 2024. Participants received a $5 gift card. Methodology used Comscore demographics"
+      ],
+      "description": "Find new customers with Yelp. Grow your business for free today!",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Open Sans",
+            "distinct": [
+              "Poppins",
+              "Open Sans",
+              "Arial"
+            ]
+          },
+          "h1Px": 50,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#f4f4f4",
+            "#ffffff",
+            "#2b273c",
+            "#fff1f2"
+          ],
+          "accents": [
+            "#d71616"
+          ],
+          "textColor": "#6b6d6f",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 16,
+          "videos": 4,
+          "svgs": 26,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5700,
+          "domNodes": 777,
+          "domContentLoadedMs": 1110,
+          "loadMs": 2827
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [
+            "free",
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 53
+        }
+      },
+      "mobileScreenshot": "shots/yelp-for-business/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Yelp Local Business Pricing | Yelp Business Page, Yelp Ads, Upgrade Package",
+      "url": "https://business.yelp.com/local-business-pricing/",
+      "screenshot": "shots/yelp-for-business/step-2.webp",
+      "textFile": "data/captures/yelp-for-business/page-2.txt",
+      "elapsedMs": 18140,
+      "clicks": 0,
+      "via": "nav: Local business pricing",
+      "headings": [
+        "h1: Strategic solutions to help you win more customers",
+        "h2: Yelp Business Page",
+        "h3: Yelp Ads",
+        "h3: Upgrade Package",
+        "h3: Yelp Ads & Upgrade Package",
+        "h2: Success stories",
+        "h3: Download our app"
+      ],
+      "ctas": [
+        "Verify my free listing",
+        "Get started",
+        "Claim your free Yelp Business Page",
+        "Taking advantage of Yelp’s free tools"
+      ],
+      "prices": [
+        "businesses who want to get 4x more leads.3 From $150/ month Cancel anytime. Get started Yelp Busines",
+        "sses who want to stand out from the competition. $180/ month Cancel anytime. Get started Yelp Busines",
+        "de Package For businesses who want it all. From $270/ month Cancel anytime. Get started Yelp Busines"
+      ],
+      "description": "Explore Yelp's products and pricing for local businesses, including Yelp Business Page, Yelp Ads, and Upgrade Package. Compare products, see what’s included, and choose the right tools to grow your business on Yelp.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Open Sans",
+            "distinct": [
+              "Poppins",
+              "Open Sans"
+            ]
+          },
+          "h1Px": 50,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#ffffff",
+            "#f4f4f4",
+            "#eaf8f5",
+            "#d71616"
+          ],
+          "accents": [
+            "#d71616"
+          ],
+          "textColor": "#6b6d6f",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 48,
+          "images": 9,
+          "videos": 0,
+          "svgs": 29,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 3515,
+          "domNodes": 737,
+          "domContentLoadedMs": 4822,
+          "loadMs": 5577
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 1,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 49
+        }
+      },
+      "mobileScreenshot": "shots/yelp-for-business/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Why Claim Your Business Page on Yelp | Yelp for Business",
+      "url": "https://business.yelp.com/products/business-page/",
+      "screenshot": "shots/yelp-for-business/step-3.webp",
+      "textFile": "data/captures/yelp-for-business/page-3.txt",
+      "elapsedMs": 31582,
+      "clicks": 0,
+      "via": "nav: Yelp Business Page",
+      "headings": [
+        "h1: Get found by customers who mean business",
+        "h2: Trusted by over 7 million businesses2",
+        "h3: 2.4 million",
+        "h3: 74% of users",
+        "h3: 80% of users",
+        "h2: What is a Yelp Business Page?",
+        "h2: Benefits of claiming your free Yelp Business Page",
+        "h3: Get found by the right customers",
+        "h3: Connect with customers directly",
+        "h3: Build trust through reviews",
+        "h3: Show off your work",
+        "h3: Keep your info current",
+        "h3: Track your success",
+        "h2: Managing multiple locations?",
+        "h2: Success stories",
+        "h3: How Rescue Air uses Yelp to capture leads and drive long-term ROI",
+        "h3: How Rock N Block Turf N Hardscapes secures $2M in annual revenue from Yelp",
+        "h3: How Yelp boosted brand awareness for Christian Brothers Automotive",
+        "h2: Unlock Yelp’s free tools",
+        "h2: Master online reviews",
+        "h2: Level up your business with expert tips",
+        "h3: Your guide to successful small business management",
+        "h2: Got a question?",
+        "h3: Ready to take the first step to getting new customers?",
+        "h3: Download our app"
+      ],
+      "ctas": [
+        "Get started",
+        "Claim your free Yelp Business Page",
+        "Taking advantage of Yelp’s free tools"
+      ],
+      "prices": [
+        "Get found by customers who mean business 82% of users hire or buy from a business they found o",
+        "esses2 2.4 million people visit Yelp each day.3 74% of users say they are most likely to use Yelp to",
+        "Yelp to evaluate a business over other methods.4 80% of users contact a business they researched on Y",
+        "by Yelp in October 2024. Participants received a $5 gift card. Methodology used Comscore demographics"
+      ],
+      "description": "Claim and manage your business page on Yelp for free. Get more customers to choose you by building a strong presence on Yelp.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Open Sans",
+            "distinct": [
+              "Poppins",
+              "Open Sans",
+              "Arial"
+            ]
+          },
+          "h1Px": 50,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#f4f4f4",
+            "#ffffff",
+            "#2b273c",
+            "#d71616"
+          ],
+          "accents": [
+            "#d71616"
+          ],
+          "textColor": "#6b6d6f",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 48,
+          "images": 29,
+          "videos": 4,
+          "svgs": 24,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 9295,
+          "domNodes": 1179,
+          "domContentLoadedMs": 2303,
+          "loadMs": 3218
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 65
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Become a Yelp Advertising Partner – Tools, Support & Incentives",
+      "url": "https://business.yelp.com/partners/",
+      "screenshot": "shots/yelp-for-business/step-4.webp",
+      "textFile": "data/captures/yelp-for-business/page-4.txt",
+      "elapsedMs": 37053,
+      "clicks": 0,
+      "via": "nav: Advertising agencies",
+      "headings": [
+        "h2: Join the program built for agencies that drive results.",
+        "h3: Grow your agency with unmatched support and tools",
+        "h3: Partner Sales Consulting Individualized support, including co-selling, tailored client insights, and detailed audits.",
+        "h3: Partner Hub Save time by managing tasks and client data for all your clients in one place.",
+        "h3: Partner APIs & Integrations Connect Yelp to your systems and manage clients alongside other channels.",
+        "h3: Partner Incentives Unlock rebates for your agency and promos for your clients—rewards that grow as your Yelp revenue increases.",
+        "h2: See if the Yelp Advertising Partner Program is the right fit for your agency",
+        "h3: How Yelp helps your agency and your clients succeed",
+        "h3: 74 million",
+        "h3: Being a Yelp Advertising Partner offers more than just a cool title",
+        "h2: Meet your (soon to be) peers",
+        "h2: Still have questions? Ask away.",
+        "h3: Download our app"
+      ],
+      "ctas": [],
+      "prices": [
+        "d 74 million people visit Yelp each month.1 87% of searches on Yelp are for a product or service",
+        "a product or service, not a specific business.2 96% of people on Yelp compare businesses before deci"
+      ],
+      "description": "Grow your agency with Yelp’s partner program. Access tools, co-selling support, APIs, and incentives to win new clients and grow revenue.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Open Sans",
+            "distinct": [
+              "Poppins",
+              "Open Sans",
+              "Arial"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#f4f4f4",
+            "#ffffff",
+            "#2b273c",
+            "#d71616"
+          ],
+          "accents": [
+            "#d71616"
+          ],
+          "textColor": "#6b6d6f",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 15,
+          "videos": 1,
+          "svgs": 23,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5000,
+          "domNodes": 822,
+          "domContentLoadedMs": 411,
+          "loadMs": 1474
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 34
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Yelp Ads | Use Yelp's advertising solutions to reach more customers",
+      "url": "https://business.yelp.com/products/yelp-ads/",
+      "screenshot": "shots/yelp-for-business/step-5.webp",
+      "textFile": "data/captures/yelp-for-business/page-5.txt",
+      "elapsedMs": 42983,
+      "clicks": 0,
+      "via": "nav: Yelp Advertising",
+      "headings": [
+        "h1: Drive more leads. Advertise your business on Yelp.",
+        "h2: Over half a million businesses advertise on Yelp.2",
+        "h2: What are Yelp Ads?",
+        "h2: Benefits of using Yelp Ads",
+        "h3: Stand out in Yelp searches",
+        "h3: Reach beyond Yelp",
+        "h3: Set a budget that works for you",
+        "h3: Track your boosted success",
+        "h3: Stay in control",
+        "h3: Customize your ad",
+        "h2: Create and manage your ad with ease",
+        "h3: Customize your ad",
+        "h3: Create your ad goal",
+        "h3: Define your target audience",
+        "h3: Set a budget that works for you",
+        "h3: Track your results",
+        "h2: Additional ad solutions for large businesses",
+        "h3: Showcase Ads",
+        "h3: Yelp Audiences",
+        "h3: Spotlight Ads",
+        "h3: Shopping Ads",
+        "h2: Success stories",
+        "h3: How Movers Best earns a 90% advertising ROI with Yelp",
+        "h3: Discover how LaserAway thrives by utilizing Yelp Ads",
+        "h3: How Cars Best Care made $115k in three months with Yelp Advertising Partner YoungCow Media",
+        "h2: Learn more about Yelp Ads",
+        "h2: Maximize your ad strategy with tips and tricks",
+        "h3: How Yelp Ads drove a 28% jump in AI citations for a home services brand",
+        "h2: Got a question?",
+        "h3: Reach more people and win more business with Yelp Ads",
+        "h3: Download our app"
+      ],
+      "ctas": [
+        "Get started",
+        "Learn more",
+        "Claim your free Yelp Business Page",
+        "Taking advantage of Yelp’s free tools"
+      ],
+      "prices": [
+        "Adjust your ad spend anytime. Spend as little as $5 a day on average.3 Track your boosted success M",
+        "t a budget that works for you Spend as little as $5/day on average. You can also adjust your budget or pa",
+        "trategy with tips and tricks How Yelp Ads drove a 28% jump in AI citations for a home services brand B",
+        "d a national home service brand’s AI citations by 28% using targeted Yelp ad campaigns. Read more Got"
+      ],
+      "description": "Learn how Yelp's advertising solutions help businesses attract potential customers and convert them.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Open Sans",
+            "distinct": [
+              "Poppins",
+              "Open Sans",
+              "Arial"
+            ]
+          },
+          "h1Px": 50,
+          "bodyPx": 18,
+          "bodyLineHeight": "28px",
+          "backgrounds": [
+            "#f4f4f4",
+            "#ffffff",
+            "#2b273c",
+            "#f0f0f0"
+          ],
+          "accents": [
+            "#d71616"
+          ],
+          "textColor": "#6b6d6f",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 48,
+          "images": 33,
+          "videos": 3,
+          "svgs": 23,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 10437,
+          "domNodes": 1165,
+          "domContentLoadedMs": 377,
+          "loadMs": 1427
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 66
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "Search or add your business | Yelp for Business",
+      "url": "https://biz.yelp.com/claim?utm_medium=y4bweb&utm_source=local-business-pricing-page&utm_content=get-started-hero-btn&utm_campaign=claim-flow-y4bweb",
+      "screenshot": "shots/yelp-for-business/step-6.webp",
+      "textFile": "data/captures/yelp-for-business/page-6.txt",
+      "elapsedMs": 10152,
+      "clicks": 1,
+      "via": "click: \"Get started\"",
+      "headings": [
+        "h1: Hello! Let’s start with your business name!"
+      ],
+      "ctas": [
+        "Sign Up"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Open Sans",
+            "distinct": [
+              "Times New Roman",
+              "Open Sans",
+              "Poppins",
+              "Arial"
+            ]
+          },
+          "h1Px": 28,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#d71616",
+            "#f0f0f0"
+          ],
+          "accents": [
+            "#d71616"
+          ],
+          "textColor": "#2d2e2f",
+          "buttonRadius": "20px",
+          "buttonHeightPx": 40,
+          "images": 10,
+          "videos": 0,
+          "svgs": 7,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 389,
+          "domContentLoadedMs": 1080,
+          "loadMs": 1807
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 5
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "text",
+            "label": "Your business name"
+          }
+        ],
+        "alternatives": [],
+        "submit": [
+          "submit"
+        ],
+        "consent": [],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Home & local services",
+      "href": "https://business.yelp.com/services/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Restaurants",
+      "href": "https://business.yelp.com/restaurants/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Advertising agencies",
+      "href": "https://business.yelp.com/partners/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "See full category list",
+      "href": "https://business.yelp.com/resources/articles/yelp-category-list/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "For small businesses",
+      "href": "https://business.yelp.com/solutions/home-local-services/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Yelp Host AI phone answering for restaurants",
+      "href": "https://business.yelp.com/restaurants/products/yelp-host/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Yelp Business Page",
+      "href": "https://business.yelp.com/products/business-page/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Yelp Advertising",
+      "href": "https://business.yelp.com/products/yelp-ads/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Page Upgrades",
+      "href": "https://business.yelp.com/products/upgrades/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Request a Quote",
+      "href": "https://business.yelp.com/services/products/request-a-quote/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Yelp Guest Manager",
+      "href": "https://business.yelp.com/restaurants/products/yelp-guest-manager/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Data Licensing",
+      "href": "https://business.yelp.com/data/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "How to use Yelp",
+      "href": "https://business.yelp.com/resources/how-to-use-yelp/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Success stories",
+      "href": "https://business.yelp.com/resources/success-stories/",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Product updates",
+      "href": "https://business.yelp.com/products/new-yelp-for-business-products-features/",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Articles & guides",
+      "href": "https://business.yelp.com/resources/articles/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Full resource library",
+      "href": "https://business.yelp.com/resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Support",
+      "href": "https://biz.yelp.com/support-center",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Verify my free listing",
+      "href": "https://biz.yelp.com/claim?utm_medium=y4bweb&utm_source=y4b-home&utm_content=verify-free-listing-header-btn&utm_campaign=claim-flow-y4bweb",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Local business pricing",
+      "href": "https://business.yelp.com/local-business-pricing/",
+      "area": "footer",
+      "kind": "pricing"
+    },
+    {
+      "label": "Restaurant pricing",
+      "href": "https://business.yelp.com/restaurants/yelp-restaurants-pricing/",
+      "area": "footer",
+      "kind": "pricing"
+    },
+    {
+      "label": "Yelp data for B2C",
+      "href": "https://business.yelp.com/data/products/places-api/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Yelp data for B2B",
+      "href": "https://business.yelp.com/data/products/insights-api/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "For multiple-location businesses",
+      "href": "https://business.yelp.com/brands/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Claim your free Yelp Business Page",
+      "href": "https://biz.yelp.com/claim?utm_medium=y4bweb&utm_source=y4b-footer&utm_content=footer-link",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Why Yelp?",
+      "href": "https://business.yelp.com/resources/articles/study-shows-high-intent-consumers-are-contacting-businesses-quickly-on-yelp/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Support Center",
+      "href": "https://biz.yelp.com/support-center/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Trust & Safety",
+      "href": "https://trust.yelp.com/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Yelp Blog",
+      "href": "https://blog.yelp.com/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "The simple steps to claiming your Yelp Page",
+      "href": "https://business.yelp.com/resources/articles/ultimate-guide-to-claiming-your-yelp-page/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Taking advantage of Yelp’s free tools",
+      "href": "https://business.yelp.com/resources/articles/getting-started-with-yelp/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "How to get job requests from customers on Yelp",
+      "href": "https://business.yelp.com/resources/articles/using-yelp-request-a-quote/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "5 things to know about advertising on Yelp",
+      "href": "https://business.yelp.com/resources/articles/things-to-know-about-advertising-on-yelp/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Yelp for Business app",
+      "href": "https://business.yelp.com/business-mobile-app/",
+      "area": "footer",
+      "kind": "platform"
+    }
+  ],
+  "stack": {
+    "generator": "performance-lab 4.2.0; plugins: webp-uploads",
+    "scriptHosts": [
+      "brands.yelpmail.com",
+      "www.googletagmanager.com",
+      "utt.impactcdn.com",
+      "connect.facebook.net",
+      "bat.bing.com",
+      "www.youtube.com",
+      "a.omappapi.com",
+      "cdn.cookielaw.org",
+      "googleads.g.doubleclick.net",
+      "ajax.googleapis.com",
+      "business.yelp.com",
+      "cdnjs.cloudflare.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "nginx",
+    "poweredBy": "WP Engine"
+  },
+  "sources": [
+    "https://business.yelp.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Yelp sells itself as a free listing that leads to paid ads and an upgrade package. The home page leads with reach and with a new AI phone answering product for restaurants.",
+        "keyPoints": [
+          "Headline: 'It’s free to be on Yelp'.",
+          "Home cites 74+ million monthly visitors and says 82% of users hire or buy from a business they found on Yelp.",
+          "Yelp Host, an AI phone answering service, is marked New and is free for up to 30 days."
+        ],
+        "gaps": [
+          "Restaurant pricing and advertising agency pages were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three paid rungs above a free page. A combined package is listed at a 'From' price.",
+        "keyPoints": [
+          "Yelp Business Page is free and includes 20+ free features.",
+          "Yelp Ads start at $150 per month.",
+          "Upgrade Package is $180 per month.",
+          "Yelp Ads and Upgrade Package together start at $270 per month, with cancel anytime shown on each."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Yelp Business Page",
+              "Free"
+            ],
+            [
+              "Yelp Ads",
+              "From $150/month"
+            ],
+            [
+              "Upgrade Package",
+              "$180/month"
+            ],
+            [
+              "Yelp Ads & Upgrade Package",
+              "From $270/month"
+            ]
+          ]
+        },
+        "gaps": [
+          "Minimum budgets are noted as subject to change."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The ladder moves from free page to ads to an upgrade, and a combined bundle. The upgrade is sold on merchant-facing presentation tools.",
+        "keyPoints": [
+          "Upgrade Package adds eye-catching visuals, the ability to promote seasonal and special offers, and no competitor ads on your page.",
+          "Combined plan adds a Verified License badge.",
+          "Free page lets customers request quotes (eligible service categories only)."
+        ]
+      }
+    ]
+  },
+  "signupPath": "'Get started' on the pricing page leads to biz.yelp.com/claim, which asks only for 'Your business name' in a search box, not an account form. No email, password or consent line was shown; the account step after claiming was not reached.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and pricing name the jobs: get found, get leads, respond to reviews.",
+      "step": 1
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Free, $150, $180 and $270 rungs are listed with cancel anytime.",
+      "step": 2
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "One click from pricing to a single business-name box.",
+      "step": 6
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Visitor and conversion statistics are footnoted but come from Yelp or a commissioned survey.",
+      "step": 1
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Four rungs from free to bundle with clear 'plus' lists.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Offer promotion and visuals exist in the paid upgrade, not the free page.",
+      "step": 2
+    }
+  },
+  "read": {
+    "summary": "A clean free-to-paid ladder with published monthly prices, sold on audience size. The upgrade is where merchandising tools sit.",
+    "pros": [
+      "Prices are published for every paid rung.",
+      "The claim flow starts with one field.",
+      "Upgrade benefits are specific: offers, visuals, no competitor ads."
+    ],
+    "cons": [
+      "Minimum budgets are 'subject to change'.",
+      "Lead and usage statistics are the company's own."
+    ],
+    "howItSells": "Sells audience reach first, then converts a free page to paid ads or a presentation upgrade with cancel-anytime terms.",
+    "copy": [
+      "List the combined plan beside its parts."
+    ],
+    "avoid": [
+      "Unsourced lead multipliers."
+    ],
+    "tactics": [
+      "social_proof",
+      "commitment_ladder",
+      "default_plan"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Cost of Yelp Ads beyond the starting budget.",
+      "What happens after the business name is entered.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Showing the 4x leads claim with its sample and period beside the Yelp Ads price will raise Ads starts.",
+      "metric": "Yelp Ads start rate from pricing page",
+      "guardrail": "Cancellation within the first month",
+      "decisionRule": "Ship if starts rise over two weeks and early cancellations do not."
+    }
+  },
+  "claims": [
+    {
+      "text": "It’s free to be on Yelp",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": 2
+    },
+    {
+      "text": "For businesses who want to get 4x more leads.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "82% of users hire or buy from a business they found on Yelp within a week.",
+      "verdict": "unsupported",
+      "step": 3,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

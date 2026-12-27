@@ -1,0 +1,156 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Yelp sells itself as a free listing that leads to paid ads and an upgrade package. The home page leads with reach and with a new AI phone answering product for restaurants.",
+    "keyPoints": [
+     "Headline: 'It’s free to be on Yelp'.",
+     "Home cites 74+ million monthly visitors and says 82% of users hire or buy from a business they found on Yelp.",
+     "Yelp Host, an AI phone answering service, is marked New and is free for up to 30 days."
+    ],
+    "gaps": [
+     "Restaurant pricing and advertising agency pages were not opened."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Three paid rungs above a free page. A combined package is listed at a 'From' price.",
+    "keyPoints": [
+     "Yelp Business Page is free and includes 20+ free features.",
+     "Yelp Ads start at $150 per month.",
+     "Upgrade Package is $180 per month.",
+     "Yelp Ads and Upgrade Package together start at $270 per month, with cancel anytime shown on each."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Price"
+     ],
+     "rows": [
+      [
+       "Yelp Business Page",
+       "Free"
+      ],
+      [
+       "Yelp Ads",
+       "From $150/month"
+      ],
+      [
+       "Upgrade Package",
+       "$180/month"
+      ],
+      [
+       "Yelp Ads & Upgrade Package",
+       "From $270/month"
+      ]
+     ]
+    },
+    "gaps": [
+     "Minimum budgets are noted as subject to change."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "The ladder moves from free page to ads to an upgrade, and a combined bundle. The upgrade is sold on merchant-facing presentation tools.",
+    "keyPoints": [
+     "Upgrade Package adds eye-catching visuals, the ability to promote seasonal and special offers, and no competitor ads on your page.",
+     "Combined plan adds a Verified License badge.",
+     "Free page lets customers request quotes (eligible service categories only)."
+    ]
+   }
+  ]
+ },
+ "signupPath": "'Get started' on the pricing page leads to biz.yelp.com/claim, which asks only for 'Your business name' in a search box, not an account form. No email, password or consent line was shown; the account step after claiming was not reached.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home and pricing name the jobs: get found, get leads, respond to reviews.",
+   "step": 1
+  },
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Free, $150, $180 and $270 rungs are listed with cancel anytime.",
+   "step": 2
+  },
+  "friction": {
+   "score": 4,
+   "evidence": "One click from pricing to a single business-name box.",
+   "step": 6
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "Visitor and conversion statistics are footnoted but come from Yelp or a commissioned survey.",
+   "step": 1
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Four rungs from free to bundle with clear 'plus' lists.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": 3,
+   "evidence": "Offer promotion and visuals exist in the paid upgrade, not the free page.",
+   "step": 2
+  }
+ },
+ "read": {
+  "summary": "A clean free-to-paid ladder with published monthly prices, sold on audience size. The upgrade is where merchandising tools sit.",
+  "pros": [
+   "Prices are published for every paid rung.",
+   "The claim flow starts with one field.",
+   "Upgrade benefits are specific: offers, visuals, no competitor ads."
+  ],
+  "cons": [
+   "Minimum budgets are 'subject to change'.",
+   "Lead and usage statistics are the company's own."
+  ],
+  "howItSells": "Sells audience reach first, then converts a free page to paid ads or a presentation upgrade with cancel-anytime terms.",
+  "copy": [
+   "List the combined plan beside its parts."
+  ],
+  "avoid": [
+   "Unsourced lead multipliers."
+  ],
+  "tactics": [
+   "social_proof",
+   "commitment_ladder",
+   "default_plan"
+  ],
+  "confidence": "low",
+  "unknowns": [
+   "Cost of Yelp Ads beyond the starting budget.",
+   "What happens after the business name is entered.",
+   "Mobile experience."
+  ],
+  "hypothesis": {
+   "statement": "Showing the 4x leads claim with its sample and period beside the Yelp Ads price will raise Ads starts.",
+   "metric": "Yelp Ads start rate from pricing page",
+   "guardrail": "Cancellation within the first month",
+   "decisionRule": "Ship if starts rise over two weeks and early cancellations do not."
+  }
+ },
+ "claims": [
+  {
+   "text": "It’s free to be on Yelp",
+   "verdict": "plausible",
+   "step": 1,
+   "evidenceStep": 2
+  },
+  {
+   "text": "For businesses who want to get 4x more leads.",
+   "verdict": "plausible",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "82% of users hire or buy from a business they found on Yelp within a week.",
+   "verdict": "unsupported",
+   "step": 3,
+   "evidenceStep": null
+  }
+ ]
+}
