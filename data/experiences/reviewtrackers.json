@@ -1,0 +1,1277 @@
+{
+  "id": "reviewtrackers",
+  "name": "ReviewTrackers",
+  "category": "seo-local",
+  "url": "https://www.reviewtrackers.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-28",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://www.reviewtrackers.com/",
+    "clicks": 1,
+    "from": "home",
+    "fields": [],
+    "alternatives": [],
+    "submit": [],
+    "consent": [
+      "Company About Us Careers Contact Us Security Privacy Web Accessibility Legal",
+      "Company About Us Careers Contact Us Security Privacy Web Accessibility Legal"
+    ],
+    "pageHeightPx": 8246,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "ReviewTrackers | Online Reputation Management Software",
+      "url": "https://www.reviewtrackers.com/",
+      "screenshot": "shots/reviewtrackers/step-1.webp",
+      "textFile": "data/captures/reviewtrackers/page-1.txt",
+      "elapsedMs": 7146,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: The success of your brand depends on the voice of your customer.",
+        "h2: Build a customer-obsessed organization leveraging reviews and improve brand loyalty, retention, and growth",
+        "h3: TRUSTED BY THOUSANDS",
+        "h3: Elevate your customer experiences",
+        "h3: Supercharge your customer acquisition strategy",
+        "h3: Business intelligence",
+        "h3: Competitive market analysis",
+        "h3: Crisis control",
+        "h3: Mitigate risk",
+        "h3: Local listings management",
+        "h3: Ensure brand consistency",
+        "h3: Improve online visibility",
+        "h3: Engage with consumers",
+        "h3: Drive more conversions",
+        "h2: We take feedback seriously",
+        "h3: Gain actionable insight into your current online reputation"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Start generating reviews",
+        "Sign up",
+        "Contact Us"
+      ],
+      "prices": [
+        ". If that could be fixed, then this tool would be 10000% phenomenal... See More Submitted to us Verified"
+      ],
+      "description": "ReviewTrackers is an award-winning online reputation management software company that helps businesses discover actionable insights about their customers. Request a demo.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Metropolis",
+            "body": "Metropolis",
+            "distinct": [
+              "Metropolis"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.31px",
+          "backgrounds": [
+            "#e6eef7",
+            "#ffffff",
+            "#272e39",
+            "#fef5d6"
+          ],
+          "accents": [
+            "#097ae6"
+          ],
+          "textColor": "#272e39",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 40,
+          "images": 74,
+          "videos": 0,
+          "svgs": 86,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8246,
+          "domNodes": 1226,
+          "domContentLoadedMs": 987,
+          "loadMs": 2840
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 66
+        }
+      },
+      "mobileScreenshot": "shots/reviewtrackers/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing and Packages - ReviewTrackers",
+      "url": "https://www.reviewtrackers.com/plans/",
+      "screenshot": "shots/reviewtrackers/step-2.webp",
+      "textFile": "data/captures/reviewtrackers/page-2.txt",
+      "elapsedMs": 13557,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Drive business growth with ReviewTrackers",
+        "h2: Our pricing is location-based and designed to fit companies of all sizes.",
+        "h2: Enter the number of locations you want to monitor",
+        "h3: Our plans",
+        "h3: Data Only",
+        "h3: Starter",
+        "h3: Essential",
+        "h3: ADD-ONS:",
+        "h2: Find the plan that best fits your reputation management goals",
+        "h3: Not ready for a demo yet?"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Learn more",
+        "Contact Us",
+        "Schedule demo",
+        "Request a Demo",
+        "Sign up"
+      ],
+      "prices": [],
+      "description": "ReviewTrackers helps businesses generate more reviews, improve experiences, and acquire more customers. Request a demo to learn more. Start a free trial.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Metropolis",
+            "body": "Metropolis",
+            "distinct": [
+              "Metropolis"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.31px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6f8fa",
+            "#272e39",
+            "#76b442"
+          ],
+          "accents": [
+            "#097ae6"
+          ],
+          "textColor": "#272e39",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 40,
+          "images": 16,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5846,
+          "domNodes": 1192,
+          "domContentLoadedMs": 927,
+          "loadMs": 2417
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [
+            "Add-on"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 59
+        }
+      },
+      "mobileScreenshot": "shots/reviewtrackers/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Customer Experience Analytics Software | ReviewTrackers",
+      "url": "https://www.reviewtrackers.com/customer-experience-analytics/",
+      "screenshot": "shots/reviewtrackers/step-3.webp",
+      "textFile": "data/captures/reviewtrackers/page-3.txt",
+      "elapsedMs": 20581,
+      "clicks": 0,
+      "via": "nav: Customer experience metrics",
+      "headings": [
+        "h1: Insights into the voice of the customer",
+        "h2: Staying in touch with ever-changing customer needs ensures long-term brand success",
+        "h2: TRUSTED BY THOUSANDS",
+        "h3: Turn review insights into action.",
+        "h3: Mitigate Brand Risk.",
+        "h3: Drive loyalty in crowded markets.",
+        "h3: ReviewTrackers plays nice with your other technology",
+        "h2: We take feedback seriously"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Sign up",
+        "Contact Us"
+      ],
+      "prices": [
+        ". If that could be fixed, then this tool would be 10000% phenomenal... See More Submitted to us Verified"
+      ],
+      "description": "Our customer experience analytics technology helps brands achieve a more complete, accurate understanding of customers. Request a demo to learn more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Metropolis",
+            "body": "Metropolis",
+            "distinct": [
+              "Metropolis"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.31px",
+          "backgrounds": [
+            "#ffffff",
+            "#272e39",
+            "#e6eef7",
+            "#f1ebf2"
+          ],
+          "accents": [
+            "#097ae6"
+          ],
+          "textColor": "#272e39",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 40,
+          "images": 28,
+          "videos": 0,
+          "svgs": 85,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5058,
+          "domNodes": 1017,
+          "domContentLoadedMs": 537,
+          "loadMs": 1895
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 51
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Partnerships | ReviewTrackers",
+      "url": "https://www.reviewtrackers.com/partners/",
+      "screenshot": "shots/reviewtrackers/step-4.webp",
+      "textFile": "data/captures/reviewtrackers/page-4.txt",
+      "elapsedMs": 25421,
+      "clicks": 0,
+      "via": "nav: Partners",
+      "headings": [
+        "h1: Grow your business with ReviewTrackers",
+        "h2: Enable your clients with the reputation management and insights solution to grow their business and increase customer satisfaction",
+        "h3: PROUD PARTNERS",
+        "h2: Increase your overall value by partnering with us",
+        "h2: Partner Scorecards",
+        "h3: Multi-Tenant Accounts",
+        "h2: Partner add ons:",
+        "h3: JAMIE HUNTER"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Sign up",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "Enable your clients with reputation management and insights solutions to grow their business and increase customer satisfaction.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Metropolis",
+            "body": "Metropolis",
+            "distinct": [
+              "Metropolis"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.31px",
+          "backgrounds": [
+            "#f7f7f7",
+            "#ffffff",
+            "#272e39",
+            "#f6f8fa"
+          ],
+          "accents": [
+            "#097ae6"
+          ],
+          "textColor": "#272e39",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 40,
+          "images": 16,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5035,
+          "domNodes": 651,
+          "domContentLoadedMs": 371,
+          "loadMs": 1075
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 51
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "solutions",
+      "title": "Enterprise Reputation Management | ReviewTrackers",
+      "url": "https://www.reviewtrackers.com/enterprise/",
+      "screenshot": "shots/reviewtrackers/step-5.webp",
+      "textFile": "data/captures/reviewtrackers/page-5.txt",
+      "elapsedMs": 30701,
+      "clicks": 0,
+      "via": "nav: Enterprise",
+      "headings": [
+        "h1: Streamline the management and growth of your brand reputation across all of your business locations",
+        "h2: Why partner with ReviewTrackers for online reputation management?",
+        "h3: Manage all business reviews",
+        "h3: Tools for location managers",
+        "h3: Optimize your brand's visibility",
+        "h3: Generate new reviews",
+        "h3: Never miss a review response",
+        "h3: Track the competition",
+        "h3: ReviewTrackers plays nice with your existing technology and review sites",
+        "h2: Review management as an untapped SEO strategy",
+        "h3: Generate reviews",
+        "h3: Respond to reviews",
+        "h3: Amplify reviews",
+        "h3: Manage local listings",
+        "h2: Book your enterprise reputation management strategy session for multi-location and franchise brands.",
+        "h3: TRUSTED BY THOUSANDS"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Book a strategy session",
+        "Sign up",
+        "Contact Us"
+      ],
+      "prices": [
+        "s that maintain a rating between 4-4.5 stars earn 28% more revenue annually, compared to lower rated bu",
+        "so that we can better understand how to improve. 33% of people who leave a negative review will update",
+        "ebsite can increase conversions on sales pages by 34%. Manage local listings Accuracy in business nam",
+        "me Up-to-date and accurate citations account for 7% of Google local search signals. Book your enterp",
+        ". If that could be fixed, then this tool would be 10000% phenomenal... See More Submitted to us Verified"
+      ],
+      "description": "Utilize enterprise reputation management from ReviewTrackers to grow your digital brand presence across all of your locations.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Metropolis",
+            "body": "Metropolis",
+            "distinct": [
+              "Metropolis"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 12,
+          "bodyLineHeight": "17.31px",
+          "backgrounds": [
+            "#f6f8fa",
+            "#ffffff",
+            "#272e39",
+            "#e8eef4"
+          ],
+          "accents": [
+            "#097ae6"
+          ],
+          "textColor": "#272e39",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 40,
+          "images": 38,
+          "videos": 0,
+          "svgs": 85,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6458,
+          "domNodes": 1161,
+          "domContentLoadedMs": 431,
+          "loadMs": 1663
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 53
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "customers",
+      "title": "ReviewTrackers Case Studies - ReviewTrackers",
+      "url": "https://www.reviewtrackers.com/case-studies/",
+      "screenshot": "shots/reviewtrackers/step-6.webp",
+      "textFile": "data/captures/reviewtrackers/page-6.txt",
+      "elapsedMs": 35532,
+      "clicks": 0,
+      "via": "nav: Case studies",
+      "headings": [
+        "h3: Customer Success Stories",
+        "h3: How Betty’s Burgers Transformed Customer Feedback Into Online Reputation Growth",
+        "h3: How This Hospitality Brand Mastered Online Reputation Management",
+        "h3: JAX Tyres & Auto Drives Success with InMoment’s Reputation Management Technology",
+        "h3: Yo-Chi Increases Location Foot Traffic by 92% in Less Than a Year",
+        "h3: Reflecting on a Decade+ of ReviewTrackers",
+        "h3: Westland Insurance Uses ReviewTrackers to Streamline Operations and Overcome Location Management Challenges",
+        "h3: Retail Brand evo Puts Customer Experience at the Forefront with ReviewTrackers Technology",
+        "h3: With ReviewTrackers, Award-Winning nbkc bank Surpasses Financial Industry’s Reputation Benchmarks",
+        "h3: How Ardent Health Services Drives Patient Acquisition Using ReviewTrackers",
+        "h3: Ted’s Montana Grill Supercharges Its Brand Reputation Through Successful Review Management",
+        "h3: How This National Hospitality Brand Uses ReviewTrackers to Respond to Reviews and Act on Customer Feedback",
+        "h3: How DecisionOne Dental Uses Reviews to Grow Its Online Presence and Build Lasting Patient Relationships",
+        "h3: Exceptional Patient Experience Serves as the Foundation of This Healthcare Group’s 5-Star Reputation",
+        "h3: Custom Alerts and Quick Response Highlight Wood Partners’ Winning Reputation Management Strategy",
+        "h3: HGEM Harnesses Reputational Data from ReviewTrackers to Help Clients Manage the Guest Experience",
+        "h3: How This Healthcare Group Uses ReviewTrackers to Expand its Digital Footprint",
+        "h3: Ziebart Is Tuned into the Voice of the Customer",
+        "h3: Find Out How American Family Insurance Strives to Make Lives Better with New Technology",
+        "h3: Learn How Chem-Dry Used ReviewTrackers to Improve Local Search Rankings",
+        "h3: How Concourse Sports Increased Reviews 2,800 Percent in Two Months",
+        "h3: How Ashley Furniture Increased its Average Review Rating by 14 Percent",
+        "h3: Fit Athletic Club Tracks Real-time Review Performance for Its Locations",
+        "h3: Hwy 55 Burgers, Shakes, and Fries: 75 Percent Faster Review Response",
+        "h3: How Nicklaus Children’s Hospital Improves Service and Responds to Patient Reviews",
+        "h3: How PACK & SEND Franchisees Provide Exceptional Customer Service"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Sign up",
+        "Contact Us"
+      ],
+      "prices": [
+        "ad more Yo-Chi Increases Location Foot Traffic by 92% in Less Than a Year Read more Reflecting on a Dec"
+      ],
+      "description": "ReviewTrackers case studies: How brands use technology to manage reviews, build a 5-star reputation, and deliver great customer experiences.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Metropolis",
+            "distinct": [
+              "Metropolis"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.31px",
+          "backgrounds": [
+            "#ffffff",
+            "#272e39",
+            "#fef5d6",
+            "#e6eef7"
+          ],
+          "accents": [
+            "#097ae6"
+          ],
+          "textColor": "#272e39",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 40,
+          "images": 33,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4837,
+          "domNodes": 844,
+          "domContentLoadedMs": 450,
+          "loadMs": 1895
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 77
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "company",
+      "title": "About Us | Award-Winning Reputation Software | ReviewTrackers",
+      "url": "https://www.reviewtrackers.com/about-us/",
+      "screenshot": "shots/reviewtrackers/step-7.webp",
+      "textFile": "data/captures/reviewtrackers/page-7.txt",
+      "elapsedMs": 40266,
+      "clicks": 0,
+      "via": "nav: About Us",
+      "headings": [
+        "h3: Sign up for a free trial.",
+        "h3: Request a demo of the product.",
+        "h3: See our open positions."
+      ],
+      "ctas": [
+        "Request a demo",
+        "Get started",
+        "Learn more",
+        "Sign up",
+        "Contact Us"
+      ],
+      "prices": [],
+      "description": "ReviewTrackers builds award-winning software that helps brands manage their reputation and see their business through the eyes of customers. Read our story.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": null,
+            "body": "Metropolis",
+            "distinct": [
+              "Metropolis"
+            ]
+          },
+          "h1Px": null,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.31px",
+          "backgrounds": [
+            "#272e39",
+            "#ffffff",
+            "#f7f7f7",
+            "#f6f8fa"
+          ],
+          "accents": [
+            "#097ae6"
+          ],
+          "textColor": "#272e39",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 40,
+          "images": 46,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4989,
+          "domNodes": 752,
+          "domContentLoadedMs": 214,
+          "loadMs": 1030
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Sign up for a free trial."
+          ],
+          "links": 52
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "resources",
+      "title": "Resources - ReviewTrackers",
+      "url": "https://www.reviewtrackers.com/resources/",
+      "screenshot": "shots/reviewtrackers/step-8.webp",
+      "textFile": "data/captures/reviewtrackers/page-8.txt",
+      "elapsedMs": 44973,
+      "clicks": 0,
+      "via": "nav: Resources",
+      "headings": [
+        "h1: ReviewTrackers Online Review and Reputation Management Resources",
+        "h1: Customer success stories",
+        "h1: Guides",
+        "h1: Webinars",
+        "h1: Reports",
+        "h1: Tools",
+        "h1: Reputation Marketing Leaders",
+        "h1: Support"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Tools Try the tools",
+        "Sign up",
+        "Contact Us"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Metropolis",
+            "body": "Metropolis",
+            "distinct": [
+              "Metropolis"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.31px",
+          "backgrounds": [
+            "#ffffff",
+            "#272e39",
+            "#097ae6",
+            "#fbcd33"
+          ],
+          "accents": [
+            "#097ae6"
+          ],
+          "textColor": "#272e39",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 40,
+          "images": 7,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 2654,
+          "domNodes": 666,
+          "domContentLoadedMs": 703,
+          "loadMs": 1362
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 57
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "product",
+      "title": "App Store Review Management and Monitoring Software | ReviewTrackers",
+      "url": "https://www.reviewtrackers.com/app-store-monitoring/",
+      "screenshot": "shots/reviewtrackers/step-9.webp",
+      "textFile": "data/captures/reviewtrackers/page-9.txt",
+      "elapsedMs": 49757,
+      "clicks": 0,
+      "via": "nav: App store monitoring",
+      "headings": [
+        "h1: Improve your brand reputation through app store feedback",
+        "h2: Keep tabs on your brand reputation, streamline your feedback process, and increase customer satisfaction.",
+        "h3: Aggregate reviews to monitor your brand reputation and mitigate risk",
+        "h3: Personalized and seamless customer engagement",
+        "h3: Actionable insights to drive loyalty",
+        "h3: ReviewTrackers plays nice with your other technology",
+        "h2: We take feedback seriously"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Sign up",
+        "Contact Us"
+      ],
+      "prices": [
+        ". If that could be fixed, then this tool would be 10000% phenomenal... See More Submitted to us Verified"
+      ],
+      "description": "Manage user reviews across app marketplaces with app store monitoring. Improve brand reputation and user experience today. Request a demo to learn more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Metropolis",
+            "body": "Metropolis",
+            "distinct": [
+              "Metropolis"
+            ]
+          },
+          "h1Px": 36,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.31px",
+          "backgrounds": [
+            "#ffffff",
+            "#272e39",
+            "#e6eef7",
+            "#e3f2d6"
+          ],
+          "accents": [
+            "#097ae6"
+          ],
+          "textColor": "#272e39",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 40,
+          "images": 16,
+          "videos": 0,
+          "svgs": 85,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4809,
+          "domNodes": 988,
+          "domContentLoadedMs": 420,
+          "loadMs": 1798
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 50
+        }
+      }
+    },
+    {
+      "n": 10,
+      "kind": "signup",
+      "title": "ReviewTrackers | Online Reputation Management Software",
+      "url": "https://www.reviewtrackers.com/",
+      "screenshot": "shots/reviewtrackers/step-10.webp",
+      "textFile": "data/captures/reviewtrackers/page-10.txt",
+      "elapsedMs": 9945,
+      "clicks": 1,
+      "via": "click: \"Sign up\"",
+      "headings": [
+        "h1: The success of your brand depends on the voice of your customer.",
+        "h2: Build a customer-obsessed organization leveraging reviews and improve brand loyalty, retention, and growth",
+        "h3: TRUSTED BY THOUSANDS",
+        "h3: Elevate your customer experiences",
+        "h3: Supercharge your customer acquisition strategy",
+        "h3: Business intelligence",
+        "h3: Competitive market analysis",
+        "h3: Crisis control",
+        "h3: Mitigate risk",
+        "h3: Local listings management",
+        "h3: Ensure brand consistency",
+        "h3: Improve online visibility",
+        "h3: Engage with consumers",
+        "h3: Drive more conversions",
+        "h2: We take feedback seriously",
+        "h3: Gain actionable insight into your current online reputation"
+      ],
+      "ctas": [
+        "Request a demo",
+        "Start generating reviews",
+        "Sign up",
+        "Contact Us"
+      ],
+      "prices": [
+        ". If that could be fixed, then this tool would be 10000% phenomenal... See More Submitted to us Verified"
+      ],
+      "description": "ReviewTrackers is an award-winning online reputation management software company that helps businesses discover actionable insights about their customers. Request a demo.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Metropolis",
+            "body": "Metropolis",
+            "distinct": [
+              "Metropolis"
+            ]
+          },
+          "h1Px": 48,
+          "bodyPx": 16,
+          "bodyLineHeight": "17.31px",
+          "backgrounds": [
+            "#e6eef7",
+            "#ffffff",
+            "#1e1e1e",
+            "#272e39"
+          ],
+          "accents": [
+            "#097ae6"
+          ],
+          "textColor": "#272e39",
+          "buttonRadius": "24px",
+          "buttonHeightPx": 40,
+          "images": 73,
+          "videos": 0,
+          "svgs": 93,
+          "stickyHeader": true,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 8246,
+          "domNodes": 1246,
+          "domContentLoadedMs": 258,
+          "loadMs": 655
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 66
+        }
+      },
+      "form": {
+        "fields": [],
+        "alternatives": [],
+        "submit": [],
+        "consent": [
+          "Company About Us Careers Contact Us Security Privacy Web Accessibility Legal",
+          "Company About Us Careers Contact Us Security Privacy Web Accessibility Legal"
+        ],
+        "pageHeightPx": 8246,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Enterprise",
+      "href": "https://www.reviewtrackers.com/enterprise/",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Resources",
+      "href": "https://www.reviewtrackers.com/resources/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.reviewtrackers.com/plans/",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Request a demo",
+      "href": "https://www.reviewtrackers.com/request-demo/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "About Us",
+      "href": "https://www.reviewtrackers.com/about-us/",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://www.reviewtrackers.com/contact/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Web Accessibility",
+      "href": "https://www.reviewtrackers.com/web-accessibility/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Reputation management",
+      "href": "https://www.reviewtrackers.com/reputation-management-software/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Customer experience metrics",
+      "href": "https://www.reviewtrackers.com/customer-experience-analytics/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Boost local SEO",
+      "href": "https://www.reviewtrackers.com/local-seo-software/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Competitive data and insights",
+      "href": "https://www.reviewtrackers.com/competitor-analysis/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Employer brand monitoring",
+      "href": "https://www.reviewtrackers.com/employer-brand-monitoring/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Software brand monitoring",
+      "href": "https://www.reviewtrackers.com/software-brand-monitoring/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "App store monitoring",
+      "href": "https://www.reviewtrackers.com/app-store-monitoring/",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Partners",
+      "href": "https://www.reviewtrackers.com/partners/",
+      "area": "footer",
+      "kind": "platform"
+    },
+    {
+      "label": "Case studies",
+      "href": "https://www.reviewtrackers.com/case-studies/",
+      "area": "footer",
+      "kind": "customers"
+    },
+    {
+      "label": "Blog posts",
+      "href": "https://www.reviewtrackers.com/blog/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Guides",
+      "href": "https://www.reviewtrackers.com/guides/",
+      "area": "footer",
+      "kind": "resources"
+    },
+    {
+      "label": "Reports",
+      "href": "https://www.reviewtrackers.com/reports/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Help center",
+      "href": "https://support.reviewtrackers.com/hc/en-us",
+      "area": "footer",
+      "kind": "resources"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "j.6sc.co",
+      "munchkin.marketo.net",
+      "ws.zoominfo.com",
+      "www.google-analytics.com",
+      "www.googletagmanager.com",
+      "js.hs-analytics.net",
+      "js.hs-banner.com",
+      "www.reviewtrackers.com",
+      "js.hs-scripts.com",
+      "go.forsta.com",
+      "js.hsforms.net",
+      "vidassets.terminus.services"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": "WP Engine"
+  },
+  "sources": [
+    "https://www.reviewtrackers.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "ReviewTrackers sells review and reputation management to multi-location brands, framed as voice-of-the-customer intelligence rather than a tool for a single shop.",
+        "keyPoints": [
+          "Home h1: the success of your brand depends on the voice of your customer.",
+          "Enterprise page targets managing reputation across all business locations.",
+          "Partner page sells a white-label route for agencies."
+        ],
+        "gaps": [
+          "No small single-location pitch found."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Three plan tiers plus add-ons, with reviews, local listings and competitor insight as the core jobs.",
+        "keyPoints": [
+          "Customer experience analytics uses natural language processing to categorise feedback.",
+          "Integrates with over 1000 apps via Zapier, plus an API.",
+          "App store monitoring is sold as an add-on."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Starter",
+              "Alerts, dashboards, review requests and review responding with unlimited users"
+            ],
+            [
+              "Essential",
+              "Starter plus experience analysis and competitor insights"
+            ],
+            [
+              "Data Only",
+              "Review data from 100+ sources delivered to the buyers platform"
+            ],
+            [
+              "Local listings management",
+              "Add-on to keep business listings consistent"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Location-based pricing with no prices published. Every plan ends in Request a Demo.",
+        "keyPoints": [
+          "A slider asks for number of locations, from 0 up to 500+.",
+          "Plans are marked Per location.",
+          "Phone numbers are given for four countries for visitors who are not sure which plan fits."
+        ],
+        "gaps": [
+          "No price for any plan appears in the page text."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "A three-tier ladder (Data Only, Starter, Essential) with six add-ons, all routed to a demo. Merchants get review-driven social proof tools rather than catalogue tools.",
+        "keyPoints": [
+          "Plan names step from Cover the basics to Maximum insights.",
+          "Add-ons include local listings, local search rank, managed services and white label.",
+          "An Amplify Widget puts reviews on the merchants own site, and a Carousel-only variant appears on Starter.",
+          "No catalogue, collections or promotion tooling."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Integration-led: Zapier, an API and a partner program with multi-tenant accounts. No public developer docs were surveyed.",
+        "keyPoints": [
+          "Partner add-ons: white label, API access, custom billing.",
+          "Site runs on WordPress hosted at WP Engine behind Cloudflare."
+        ],
+        "gaps": [
+          "No API reference found in the surveyed nav."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "Conventional B2B marketing site on one typeface with a blue accent.",
+        "keyPoints": [
+          "Font Metropolis; accent #097ae6; pill buttons.",
+          "Pricing page adds a green #76b442 accent not seen on home."
+        ],
+        "gaps": [
+          "No screenshots viewed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "A believers-in-reviews mission with awards and case studies.",
+        "keyPoints": [
+          "About page: We believe in reviews.",
+          "Case study: Yo-Chi increases location foot traffic by 92% in less than a year.",
+          "Every new hire spends a 2-week exercise managing reviews manually."
+        ],
+        "gaps": [
+          "Case study outcomes were not opened."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The signup CTA could not be clicked in the capture, so the signup step shows the homepage nav. The visible routes are Request a demo and Contact Us; the About page also mentions a free trial link that was not followed.",
+  "scores": {
+    "time_to_value": {
+      "score": null,
+      "evidence": "Signup was not reached.",
+      "step": null
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not reached.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not tested.",
+      "step": null
+    },
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and Enterprise pages name reviews, local listings and competitor tracking per location.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product pages describe features and a video; no product screens or sandbox in text.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 1,
+      "evidence": "Location slider and plan cards show no price; every plan says Request a Demo.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Three plans and six add-ons are listed, but how plans differ is in a feature grid that is hard to read as text.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": 2,
+      "evidence": "Zapier and API access exist; API is a partner add-on and no docs are public.",
+      "step": 4
+    },
+    "friction": {
+      "score": null,
+      "evidence": "No form was reached.",
+      "step": null
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named case studies with outcomes, but one headline quote is anonymous and several stats are unsourced.",
+      "step": 6
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "Home headline is abstract; the jobs show only on lower sections.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Pricing page cites 92.4 percent via NRC Health; Yo-Chi 92% is named but not opened.",
+      "step": 2
+    },
+    "persuasion_integrity": {
+      "score": 4,
+      "evidence": "No countdowns or fake scarcity in the text.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 4,
+      "evidence": "Request a demo is the consistent primary CTA on every page.",
+      "step": 1
+    },
+    "company_narrative": {
+      "score": 4,
+      "evidence": "We believe in reviews carries from About to the pricing statistic.",
+      "step": 7
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "Tiers are named and add-ons are listed but nothing is priced.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Data Only to Essential ladder with add-ons, but no entry trial and demo-only.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Review widget and listings help local discovery; no catalogue tools.",
+      "step": 2
+    },
+    "visual_craft": {
+      "score": 3,
+      "evidence": "Standard B2B layout; not viewed in an image.",
+      "step": 1
+    },
+    "system_coherence": {
+      "score": 3,
+      "evidence": "Green accent #76b442 appears on pricing only.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": 2,
+      "evidence": "White label and a carousel widget are the only brand controls named.",
+      "step": 4
+    }
+  },
+  "read": {
+    "summary": "A multi-location reviews platform that publishes tiers and add-ons but no prices, sending every visitor to a demo.",
+    "pros": [
+      "Plan names and add-ons are laid out clearly.",
+      "A location slider tells visitors pricing scales per location.",
+      "Named partner (Hootsuite) quote on the partner page."
+    ],
+    "cons": [
+      "No price on any plan.",
+      "Developer access is a partner add-on, not public docs.",
+      "Signup CTA captured nothing usable."
+    ],
+    "howItSells": "Sells risk and revenue from reviews to brand leaders, then funnels to a demo with phone numbers for four countries.",
+    "copy": [
+      "Per-location slider that frames cost by size."
+    ],
+    "avoid": [
+      "Hiding every price while stating that pricing is simple."
+    ],
+    "tactics": [
+      "Review-statistic banner on the pricing page",
+      "Add-on shelf under three tiers"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "Actual plan prices",
+      "Free trial terms"
+    ],
+    "hypothesis": {
+      "statement": "Showing a from-price per location on the Starter card will raise demo requests from qualified small multi-location brands.",
+      "metric": "Qualified demo-request rate from pricing page visitors",
+      "guardrail": "Total demo volume and sales-accepted rate",
+      "decisionRule": "Ship if qualified rate rises over two weeks without losing sales-accepted rate."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "Clear ladder and add-on shelf, no prices.",
+        "pros": [
+          "Three named tiers",
+          "Six add-ons"
+        ],
+        "cons": [
+          "No price anchor"
+        ]
+      },
+      "design": {
+        "summary": "Plain and consistent apart from one accent.",
+        "pros": [
+          "One typeface"
+        ],
+        "cons": [
+          "Green accent on pricing only"
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "92.4 percent of consumers use online reviews to guide most of their ordinary purchasing decisions.",
+      "verdict": "plausible",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Integrate ReviewTrackers data with over 1000 apps via Zapier",
+      "verdict": "plausible",
+      "step": 3,
+      "evidenceStep": null
+    },
+    {
+      "text": "Yo-Chi Increases Location Foot Traffic by 92% in Less Than a Year",
+      "verdict": "unsupported",
+      "step": 6,
+      "evidenceStep": null
+    }
+  ],
+  "focus": "whole-site survey"
+}

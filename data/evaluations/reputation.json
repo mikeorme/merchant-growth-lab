@@ -1,0 +1,125 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Reputation sells an AI-native reputation platform to multi-location brands, with the home page currently leading on dealerships.",
+        "keyPoints": [
+          "Home h1 reads REPUTATION PERFORMANCE ENGINE.",
+          "Industry pages include retail chains and franchise networks.",
+          "Platform page argues bolt-on tools cannot win in the AI era."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Prices are published per location per month, with Talk to Sales on each plan.",
+        "keyPoints": [
+          "Rep Core is $80 per location per month.",
+          "Rep Core + Pulse is $115 and marked MOST POPULAR.",
+          "Rep Core + Surveys is $150 per location per month.",
+          "An Enterprise tier and upgrades are listed."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Rep Core",
+              "$80 / location / mo"
+            ],
+            [
+              "Rep Core + Pulse",
+              "$115 / location / mo"
+            ],
+            [
+              "Rep Core + Surveys",
+              "$150 / location / mo"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Three priced tiers with a middle MOST POPULAR badge, then an upgrade shelf.",
+        "keyPoints": [
+          "Each tier builds on the one below (Everything in Rep Core, plus).",
+          "Upgrades include Competitive Insights, Actions and Ticketing, Social Suite."
+        ]
+      }
+    ]
+  },
+  "signupPath": "No signup CTA was found; the visible route is Get a Demo and Talk to Sales.",
+  "signupEnd": "No form reached. Buttons seen: Get a Demo, Talk to Sales.",
+  "scores": {
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Three plans show a per-location monthly price; Enterprise and upgrades are not priced.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Good-better-best with a MOST POPULAR badge on the middle tier.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Core, then Pulse, then Surveys, then Enterprise, with upgrades.",
+      "step": 2
+    },
+    "platform_depth": {
+      "score": null,
+      "evidence": "Not surveyed beyond overview.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 3,
+      "evidence": "Home headline is a product label; the promise appears in the h2.",
+      "step": 1
+    }
+  },
+  "read": {
+    "summary": "A reputation platform that publishes per-location prices where its closest peer does not.",
+    "pros": [
+      "Three prices are public.",
+      "Middle tier badged MOST POPULAR."
+    ],
+    "cons": [
+      "Every plan still says Talk to Sales.",
+      "Home page is dominated by an automotive webinar."
+    ],
+    "howItSells": "Leads with AI visibility anxiety and a webinar, then a priced ladder.",
+    "copy": [
+      "Publish a per-location price beside Talk to Sales."
+    ],
+    "avoid": [
+      "Product-label headlines."
+    ],
+    "tactics": [
+      "MOST POPULAR badge on the middle plan"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "Contract terms",
+      "Enterprise price"
+    ],
+    "hypothesis": {
+      "statement": "Adding a location-count calculator to the priced cards will raise Talk to Sales conversion.",
+      "metric": "Sales conversation rate from pricing",
+      "guardrail": "Lead quality",
+      "decisionRule": "Ship if conversion rises over two weeks and lead quality holds."
+    }
+  },
+  "claims": [
+    {
+      "text": "Most dealerships have between 4.2 and 4.9 stars, so AI reads what customers wrote to choose between them.",
+      "verdict": "plausible",
+      "step": 1,
+      "evidenceStep": null
+    }
+  ]
+}

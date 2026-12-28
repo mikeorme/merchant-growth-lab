@@ -3214,7 +3214,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 246,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.reviewtrackers.com/"
@@ -3227,7 +3227,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 247,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://reputation.com/"
@@ -3240,10 +3240,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 248,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://whitespark.ca/"
+      "finalUrl": "https://whitespark.ca/",
+      "blockedReason": "captured only 3 pages, no signup path"
     },
     {
       "id": "localo",
