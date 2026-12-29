@@ -3254,7 +3254,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 249,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://localo.com/"
@@ -3267,10 +3267,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 250,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://mangools.com/"
+      "finalUrl": "https://mangools.com/",
+      "blockedReason": "only 3 pages captured after one retry"
     },
     {
       "id": "se-ranking",
@@ -3280,7 +3281,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 251,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://seranking.com/"

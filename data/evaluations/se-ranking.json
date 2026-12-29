@@ -1,0 +1,305 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "SE Ranking presents itself as an all-in-one SEO platform with data credibility as the lead promise.",
+    "keyPoints": [
+     "H1: 'Search data you can trust. Results you can explain.'",
+     "Claims 40,000+ agencies as customers and SEO pros from 150+ countries.",
+     "Adds an AI visibility line for brand tracking across AI engines."
+    ],
+    "gaps": [
+     "Company and customer pages were not read."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "A suite spanning AI visibility, research, monitoring, content, local marketing and an API.",
+    "keyPoints": [
+     "Home groups the cycle into AI Visibility, SEO Research, SEO Monitoring, Content Marketing and Local Marketing.",
+     "Local marketing covers rank tracking, GBP posts, listings and reviews."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Local Marketing Software",
+       "Local and map rank tracking, GBP posts scheduler, listing and review management"
+      ],
+      [
+       "Content Marketing Tool",
+       "Content editor and an AI Writer"
+      ],
+      [
+       "SEO API",
+       "Keyword, backlink, domain, audit and AI search data, plus MCP access"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Subscription tiers with from-prices, an agency pack and a separate API price list.",
+    "keyPoints": [
+     "API plans have a free 100K-credit trial, a $50 Wallet for 250K credits and an annual plan.",
+     "Annual billing saves up to 20%.",
+     "Home shows Core from $103.20 /mo and Growth from $223.20 /mo."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Price"
+     ],
+     "rows": [
+      [
+       "Core",
+       "From $103.20 /mo (home)"
+      ],
+      [
+       "Growth",
+       "From $223.20 /mo (home)"
+      ],
+      [
+       "Agency Pack",
+       "From $69 /mo"
+      ],
+      [
+       "API Wallet",
+       "$50 for 250K credits"
+      ]
+     ]
+    },
+    "gaps": [
+     "Subscription pricing page not surveyed."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "Core and Growth tiers, an agency add-on pack and API add-ons form an upgrade ladder from the same plan cards.",
+    "keyPoints": [
+     "Plan cards repeat across product pages with 'Start free trial' as the only CTA.",
+     "The API page badges Most popular on the standalone plan and Add-on on an extension to a subscription.",
+     "A free trial of 100K credits lowers the entry cost."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "A strong developer story: documented APIs per data type, MCP for AI assistants and Claude skills.",
+    "keyPoints": [
+     "API pages cover keyword, backlinks, domain analysis, rank tracker, traffic, audit and AI visibility.",
+     "Claims a 188 country database.",
+     "API access is included in every plan, per the API page."
+    ]
+   },
+   {
+    "id": "design",
+    "title": "Design",
+    "summary": "Clean blue-and-white SaaS look with TT Fors and 8px buttons across home and pricing.",
+    "keyPoints": [
+     "Accent #123af8 on both pages.",
+     "Buttons are 8px radius and 40px high on both.",
+     "Home h1 is 48px, API pricing h1 is 36px."
+    ]
+   },
+   {
+    "id": "company",
+    "title": "Company presentation",
+    "summary": "Credibility through scale and customer metrics.",
+    "keyPoints": [
+     "Trusted by 40,000+ agencies.",
+     "Case snippets cite 50% less time spent on reporting and 59% of target keywords in the top 5."
+    ],
+    "gaps": [
+     "About page not read."
+    ]
+   }
+  ]
+ },
+ "signupPath": "'Start free trial' leads to seranking.com/sign-up.html, which returned a Cloudflare 'Performing security verification' bot check. The signup form was not reached and no workaround was attempted.",
+ "signupEnd": "Button: 'Start free trial'. It led to a Cloudflare bot-verification page. Nothing was entered; the form fields were not seen.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home lays out the full SEO cycle by job.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Product tour and feature pages are public; the app was not reached.",
+   "step": 3
+  },
+  "pricing_transparency": {
+   "score": 3,
+   "evidence": "From-prices on home and API prices are shown; .",
+   "step": 4
+  },
+  "product_breadth": {
+   "score": 4,
+   "evidence": "Six cycle areas plus an API, each with its own page.",
+   "step": 1
+  },
+  "platform_depth": {
+   "score": 4,
+   "evidence": "API per data type, MCP and Claude skills are described.",
+   "step": 4
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Signup not reached.",
+   "step": null
+  },
+  "friction": {
+   "score": null,
+   "evidence": "Signup hit a bot check.",
+   "step": null
+  },
+  "trust": {
+   "score": 3,
+   "evidence": "Large counts and metrics, few named customers read.",
+   "step": 1
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not reached.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not tested.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 3,
+   "evidence": "Data-trust headline is abstract until the cycle list.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "Specific percentages but unsourced counts.",
+   "step": 1
+  },
+  "persuasion_integrity": {
+   "score": 4,
+   "evidence": "No card required stated plainly.",
+   "step": 1
+  },
+  "cta_logic": {
+   "score": 4,
+   "evidence": "Start free trial with request a demo as the secondary.",
+   "step": 1
+  },
+  "company_narrative": {
+   "score": null,
+   "evidence": "Company page not read.",
+   "step": null
+  },
+  "offer_packaging": {
+   "score": 3,
+   "evidence": "Two tiers plus add-ons.",
+   "step": 4
+  },
+  "offer_architecture": {
+   "score": 4,
+   "evidence": "Plan, agency pack and API add-on ladder.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "Not applicable.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": 4,
+   "evidence": "Clean and consistent.",
+   "step": 1
+  },
+  "system_coherence": {
+   "score": 4,
+   "evidence": "Same font, accent and button across measured pages.",
+   "step": 2
+  },
+  "merchant_design_control": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  }
+ },
+ "read": {
+  "summary": "A broad SEO suite with a serious API and MCP story. Signup sits behind a bot check.",
+  "pros": [
+   "API is included in plans and documented per data type.",
+   "Upgrade ladder runs from trial to add-ons."
+  ],
+  "cons": [
+   "Signup sits behind a bot check."
+  ],
+  "howItSells": "Leads with data credibility and scale, then offers a no-card trial.",
+  "copy": [
+   "Source every headline count."
+  ],
+  "avoid": [
+   "Unsourced headline counts."
+  ],
+  "tactics": [
+   "authority",
+   "commitment_ladder"
+  ],
+  "confidence": "low",
+  "unknowns": [
+   "Subscription price page.",
+   "What signup asks for."
+  ],
+  "hypothesis": {
+   "statement": "Showing Core from-prices on the API page will lift trial starts from the API page.",
+   "metric": "Trial starts per API page visit",
+   "guardrail": "Support tickets about billing",
+   "decisionRule": "Ship if starts rise over two weeks with no rise in billing tickets."
+  },
+  "subjects": {
+   "merchandising": {
+    "summary": "A clear upgrade ladder.",
+    "pros": [
+     "Add-on badge."
+    ],
+    "cons": [
+     "Counts unsourced."
+    ]
+   },
+   "design": {
+    "summary": "Consistent.",
+    "pros": [
+     "One accent."
+    ],
+    "cons": []
+   }
+  }
+ },
+ "claims": [
+  {
+   "text": "No credit card required",
+   "verdict": "plausible",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "100% ACCURATE KEYWORD RANKINGS",
+   "verdict": "unsupported",
+   "step": 4,
+   "evidenceStep": null
+  }
+ ]
+}

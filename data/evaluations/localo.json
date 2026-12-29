@@ -1,0 +1,331 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Localo sells local SEO software for Google Business Profiles (GBPs), pitched at three audiences at once: agencies, freelancers and local business owners.",
+    "keyPoints": [
+     "Homepage promise: automate local search marketing and build visibility in Google search and AI answers.",
+     "Audience split into agencies, freelancers and local business owners, each with a solutions page.",
+     "Scale claims: 18,014 users, 154 countries and 25,016 Google Business Profiles on the home page.",
+     "The pricing and blog pages quote different profile counts (26,815+ on pricing)."
+    ],
+    "gaps": [
+     "Agency and freelancer solution pages were not opened."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "One product, sold as modules around the GBP: tracking, content publishing, review management, reports, audits and a website builder.",
+    "keyPoints": [
+     "Navigation names Smart Tasks, Protection, GBP Audit, Tracking, Content Publisher, Review Manager and Reports.",
+     "An MCP link sits in the nav, pointing at AI-assistant use.",
+     "The website builder generates a one-page site from GBP data."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Smart Tasks",
+       "Weekly tasks for GBP optimization"
+      ],
+      [
+       "Protection",
+       "Keeps Business Profile information safe"
+      ],
+      [
+       "GBP Audit",
+       "Shows what to fix first"
+      ],
+      [
+       "Website builder",
+       "Generates a business website from GBP data; hosting and updates are Localo's"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Tiers are sold by the number of Business Profiles managed, with a 14-day free start and a 30-day money-back guarantee.",
+    "keyPoints": [
+     "Yearly billing is advertised as 2 months free.",
+     "Both paid plans say the trial needs no card.",
+     "Tax is added at checkout."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Price",
+      "Profiles / seats"
+     ],
+     "rows": [
+      [
+       "Single Business",
+       "$39 /month (+tax)",
+       "1 profile, 1 seat"
+      ],
+      [
+       "Pro 10",
+       "$69 /month (+tax)",
+       "10 profiles, up to 5 optimization seats"
+      ],
+      [
+       "Enterprise",
+       "Let's talk",
+       "Custom"
+      ]
+     ]
+    },
+    "gaps": [
+     "Per-feature plan differences below the first rows of the comparison table were not read."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "The offer is packaged by role: a one-profile plan for owners, a ten-profile plan for agencies and a custom lane for volume. Agencies get a resale angle on the website builder.",
+    "keyPoints": [
+     "Plan cards carry audience copy ('busy business owners', 'agencies & freelancers') rather than feature lists.",
+     "A New badge marks Brand voice and the Website builder in the feature table.",
+     "The builder page pitches an upsell: offer clients a site 'at no cost to you'.",
+     "Merchant tools are GBP-centred: posts, reviews, keyword tracking; no product catalogue tools apply."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "Marketing site on Cloudflare with standard analytics and a chat widget. No public API or developer docs appeared in the surveyed navigation.",
+    "keyPoints": [
+     "MCP is named in the nav but the page was not surveyed.",
+     "Scripts include Google Tag Manager, Intercom and Cookiebot consent.",
+     "Generator not detected."
+    ],
+    "gaps": [
+     "No API reference or integrations page found."
+    ]
+   },
+   {
+    "id": "design",
+    "title": "Design",
+    "summary": "Soft blue brand with a rounded, friendly feel and one typeface, consistent across home and pricing.",
+    "keyPoints": [
+     "Typeface is Nunito on both pages; accent #466afa.",
+     "Buttons have 24px corners and are 50px tall on both pages.",
+     "Home h1 is 48px with 20px body text; pricing uses 32px and 16px.",
+     "Merchants control the builder's subdomain; no theme or layout controls were seen."
+    ]
+   },
+   {
+    "id": "company",
+    "title": "Company presentation",
+    "summary": "Specialist-built, Europe-rooted, with a blog that publishes its own data studies as proof.",
+    "keyPoints": [
+     "Home says it was created by experienced local SEO specialists from Europe.",
+     "Rating shown: 4.9 out of 5.",
+     "Success stories span services, healthcare, automotive and agencies.",
+     "Blog posts cite datasets, e.g. 89,199 AI Overviews and AI Mode clicks and 49,756 negative reviews."
+    ]
+   }
+  ]
+ },
+ "signupPath": "Every 'Start 14 days free' button on the surveyed pages is the entry point, and the pricing page says no card is needed. The capture found no signup page to open, so the form fields, social sign-in options and consent wording were not seen.",
+ "signupEnd": "Button: 'Start 14 days free'. The capture did not follow it to a page, so what it asks for was not reached.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home names three audiences and the GBP jobs for each.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Feature names and a website-builder walkthrough are public; no product demo screens were read.",
+   "step": 4
+  },
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Two plans priced at $39 and $69 with profile and seat limits; Enterprise is custom.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 3,
+   "evidence": "Modules are named in the nav, but the product pages were not opened.",
+   "step": 1
+  },
+  "platform_depth": {
+   "score": null,
+   "evidence": "No API or docs surfaced in the surveyed pages.",
+   "step": null
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Signup flow not reached.",
+   "step": null
+  },
+  "friction": {
+   "score": null,
+   "evidence": "Signup form not reached.",
+   "step": null
+  },
+  "trust": {
+   "score": 3,
+   "evidence": "4.9 rating and user counts shown; counts differ between pages.",
+   "step": 2
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not reached.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not tested.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 4,
+   "evidence": "H1 states local SEO tools; audience cards follow immediately.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "Success stories and data studies exist; headline counts vary between pages.",
+   "step": 5
+  },
+  "persuasion_integrity": {
+   "score": 4,
+   "evidence": "No card, 14 days and a 30-day guarantee are stated plainly.",
+   "step": 2
+  },
+  "cta_logic": {
+   "score": 4,
+   "evidence": "One repeated CTA, with Watch Demo as the secondary on home.",
+   "step": 1
+  },
+  "company_narrative": {
+   "score": 3,
+   "evidence": "Specialist story is consistent, but profile counts differ (25,016 vs 26,815+).",
+   "step": 2
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Plans are framed by who they serve, with a yearly saving.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 3,
+   "evidence": "Tiers scale by profile count; add-ons are not shown.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": null,
+   "evidence": "Not applicable to a catalogue; GBP tools only.",
+   "step": null
+  },
+  "visual_craft": {
+   "score": 4,
+   "evidence": "Consistent type, colour and button shape on home and pricing.",
+   "step": 2
+  },
+  "system_coherence": {
+   "score": 4,
+   "evidence": "Same font, accent and button style on both pages measured.",
+   "step": 2
+  },
+  "merchant_design_control": {
+   "score": 2,
+   "evidence": "Builder lets the client choose a subdomain; no theme control seen.",
+   "step": 4
+  }
+ },
+ "read": {
+  "summary": "A narrow, clearly priced local SEO tool whose tiers follow the buyer type. It is stronger at packaging than at proof, since its headline counts do not match between pages.",
+  "pros": [
+   "Plans are priced from $39 and tied to buyer type.",
+   "The builder doubles as an agency upsell.",
+   "Own data studies serve as proof."
+  ],
+  "cons": [
+   "User and profile counts differ between pages.",
+   "No API or developer story surfaced.",
+   "Signup was not reached in the capture."
+  ],
+  "howItSells": "Sells a repeatable local-SEO process with a free start, a guarantee and role-specific tiers.",
+  "copy": [
+   "Tie each plan to a named buyer.",
+   "Offer an upsell product the buyer can resell."
+  ],
+  "avoid": [
+   "Quoting two different profile totals on different pages."
+  ],
+  "tactics": [
+   "commitment_ladder",
+   "social_proof"
+  ],
+  "confidence": "medium",
+  "unknowns": [
+   "What the signup asks for.",
+   "What the MCP link offers.",
+   "Mobile behaviour."
+  ],
+  "hypothesis": {
+   "statement": "Showing a single audience-matched plan above the fold on the homepage will raise trial starts from local business owners.",
+   "metric": "Trial starts per owner-segment visit",
+   "guardrail": "Agency trial starts and refund requests",
+   "decisionRule": "Ship if owner trial starts rise by a pre-agreed margin over two weeks and agency starts hold."
+  },
+  "subjects": {
+   "merchandising": {
+    "summary": "Packaged by buyer type with a clear free start and an agency upsell angle.",
+    "pros": [
+     "Audience copy on each plan.",
+     "Yearly saving stated."
+    ],
+    "cons": [
+     "Add-ons not shown.",
+     "No tools beyond GBP."
+    ]
+   },
+   "design": {
+    "summary": "Friendly, consistent and measurable across the two pages checked.",
+    "pros": [
+     "One font and one accent.",
+     "Same button style."
+    ],
+    "cons": [
+     "No merchant theme control seen."
+    ]
+   }
+  }
+ },
+ "claims": [
+  {
+   "text": "Works in every language and country",
+   "verdict": "unsupported",
+   "step": 1,
+   "evidenceStep": null
+  },
+  {
+   "text": "No card required to start",
+   "verdict": "plausible",
+   "step": 1,
+   "evidenceStep": 2
+  },
+  {
+   "text": "Included in all paid plans for every location",
+   "verdict": "plausible",
+   "step": 4,
+   "evidenceStep": null
+  }
+ ]
+}
