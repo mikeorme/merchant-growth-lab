@@ -1,0 +1,363 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Frase pitches one loop for winning both Google and AI answers: research, write, publish, monitor and fix. The pitch has moved from SEO writer to agentic CMS.",
+    "keyPoints": [
+     "Home headline: 'Rank on Google. Get cited by AI.'",
+     "Keeps your CMS: publishes to WordPress, Webflow, Sanity or Wix with zero migration, or hosts on FraseCMS.",
+     "Segment pages for content marketers, SEO teams, agencies and enterprise.",
+     "The About page still describes a content optimization tool, not a site builder."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "A research and scoring editor, a hosted CMS, daily AI answer tracking and agent access, sold as one subscription.",
+    "keyPoints": [
+     "SEO and GEO scores shown together on each draft.",
+     "Content Guard watches live pages for decay and drafts the fix.",
+     "Programmatic SEO and Multilingual (70+ languages) are separate feature pages."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Research and content",
+       "Analyzes top-ranking pages and drafts in your Brand Voice with live SEO and GEO scores"
+      ],
+      [
+       "FraseCMS",
+       "Hosted agentic CMS for full sites, tools, quizzes and booking flows"
+      ],
+      [
+       "AI Visibility",
+       "Daily tracking across ChatGPT, Perplexity, Claude, Gemini and Google AI"
+      ],
+      [
+       "Content Guard",
+       "Catches slipping rankings and drafts the fix"
+      ],
+      [
+       "MCP, CLI and API",
+       "Connects Claude, ChatGPT and other agents"
+      ]
+     ]
+    },
+    "gaps": [
+     "Site Audit, Backlinks and Frase Answers pages were not opened."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Three published seat-based plans plus a custom Enterprise lane, with a 20% yearly discount and a 7-day trial with no credit card.",
+    "keyPoints": [
+     "Yearly price is shown large, with the monthly price struck beside it.",
+     "Extra seats are $29/mo on Professional and Scale; overages are off by default.",
+     "Standalone FraseCMS sites cost $19/mo Basic or $99/mo Pro beyond a plan's hosted sites."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Yearly rate",
+      "Monthly rate",
+      "Scope"
+     ],
+     "rows": [
+      [
+       "Starter",
+       "$55/mo",
+       "$69/mo",
+       "1 seat, 1 hosted site"
+      ],
+      [
+       "Professional",
+       "$127/mo",
+       "$159/mo",
+       "3 seats, up to 5 hosted sites"
+      ],
+      [
+       "Scale",
+       "$359/mo",
+       "$449/mo",
+       "5 seats, up to 10 hosted sites"
+      ],
+      [
+       "Enterprise",
+       "Custom",
+       "Custom",
+       "SSO, SLA, white-label reports"
+      ]
+     ]
+    },
+    "gaps": [
+     "Overage rates for content were not stated."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "Frase merchandises on limits rather than features: seats, hosted sites, articles, audit pages and tracked questions step up by tier, with Professional flagged as the pick.",
+    "keyPoints": [
+     "Yearly toggle with a Save 20% badge and a Most popular tag on Professional.",
+     "Every plan carries the same feature set; the ladder is volume.",
+     "Every page repeats a 7-day free trial CTA.",
+     "For merchants, FraseCMS can build product finders, quizzes and booking flows; no catalogue or collections tooling was shown."
+    ],
+    "gaps": [
+     "No product search or recommendation tooling for merchants."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "Agent-first: MCP, CLI and REST API are on every plan, and the CMS can run headless into Next.js.",
+    "keyPoints": [
+     "OAuth MCP connects Claude, ChatGPT, Codex and Grok Build.",
+     "Publishing connectors for WordPress, Webflow, Sanity and Wix; analytics sync with GSC, GA4 and Bing.",
+     "Sites ship with JSON-LD, llms.txt and WebMCP built in.",
+     "Stack signals: Vercel host and Google Tag Manager."
+    ],
+    "gaps": [
+     "No public API reference or changelog was surveyed."
+    ]
+   },
+   {
+    "id": "design",
+    "title": "Design",
+    "summary": "A serif headline over Inter body text with a single purple accent, applied the same way on home and pricing.",
+    "keyPoints": [
+     "Measured on home: Libre Baskerville and Inter, 68px headline, #7e22ce accent, 10px button corners.",
+     "Pricing uses the same fonts, accent and button radius.",
+     "Sticky header; image-heavy pages with in-page product mockups."
+    ],
+    "gaps": [
+     "No screenshot was viewed, so layout and motion are not assessed.",
+     "Merchant theme controls were not seen."
+    ]
+   },
+   {
+    "id": "company",
+    "title": "Company presentation",
+    "summary": "Customer-outcome led, with a G2 rating and agency case studies; the About page lags the product story.",
+    "keyPoints": [
+     "4.8/5 on G2 and Capterra is repeated on every page.",
+     "Case studies lead with named results such as 40 clinics and 180 hours a month saved.",
+     "Affiliate program pays 30% recurring for 12 months.",
+     "About page describes WordPress, Google Docs and Chrome integrations, not the CMS."
+    ],
+    "gaps": [
+     "No leadership or funding information."
+    ]
+   }
+  ]
+ },
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home and the segment pages name the job: rank on Google and get cited by AI answers, then ship the fix.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 4,
+   "evidence": "Home and feature pages show in-page mockups of the editor, audit and scores; the live app sits behind the trial.",
+   "step": 3
+  },
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Three plans with yearly and monthly rates, seat and site limits are published; Enterprise is custom and overage rates are not stated.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 3,
+   "evidence": "Many named modules (FraseCMS, Content Guard, AI Visibility, Programmatic, Multilingual) but the line moved from an SEO writer to a CMS, so fit is hard to place.",
+   "step": 3
+  },
+  "platform_depth": {
+   "score": 4,
+   "evidence": "MCP, CLI and REST API on every plan, OAuth MCP and CMS publishing connectors are described; no public API reference was surveyed.",
+   "step": 4
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Signup page was not reached in the survey.",
+   "step": null
+  },
+  "friction": {
+   "score": null,
+   "evidence": "Signup page was not reached in the survey.",
+   "step": null
+  },
+  "trust": {
+   "score": 3,
+   "evidence": "4.8/5 on G2 and Capterra and named case studies; the review count is a rounded 500+ and case metrics are self-reported.",
+   "step": 6
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 5,
+   "evidence": "'Rank on Google. Get cited by AI.' is clear in seconds.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "Case studies carry specific numbers (40 clinics, 180 hours a month) but they are vendor-published; the home stat is a rounded review count.",
+   "step": 6
+  },
+  "persuasion_integrity": {
+   "score": 4,
+   "evidence": "Trial is described as 7 days with no credit card; pricing page notes overages are off by default.",
+   "step": 2
+  },
+  "cta_logic": {
+   "score": 4,
+   "evidence": "Start free trial repeats on every page with a sales route for Enterprise.",
+   "step": 2
+  },
+  "company_narrative": {
+   "score": 2,
+   "evidence": "About page still describes an SEO and GEO content optimizer with WordPress, Google Docs and Chrome integrations; home and features sell an agentic CMS that builds whole sites.",
+   "step": 7
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Three tiers priced by seats, hosted sites, articles, audit pages and tracked questions, with Professional marked Most popular.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 4,
+   "evidence": "Yearly toggle with Save 20%, monthly anchor above the yearly rate, 7-day trial, Enterprise custom, plus standalone site add-ons and extra seats.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": 2,
+   "evidence": "Sells content and site tooling, not catalogue tools; FraseCMS builds product finders, quizzes and booking flows.",
+   "step": 3
+  },
+  "visual_craft": {
+   "score": 3,
+   "evidence": "Serif headline at 68px over Inter body, purple accent; read from measured signals only, no screenshot viewed.",
+   "step": 1
+  },
+  "system_coherence": {
+   "score": 4,
+   "evidence": "Same fonts, accent and button radius measured on home and pricing.",
+   "step": 2
+  },
+  "merchant_design_control": {
+   "score": 3,
+   "evidence": "FraseCMS lets merchants describe whole sites and custom components in words; theme and brand controls beyond Brand Voice were not seen.",
+   "step": 9
+  }
+ },
+ "read": {
+  "summary": "A clear, well-packaged pitch with transparent pricing, undercut by a company page that still tells the old SEO-writer story.",
+  "pros": [
+   "Home headline is clear in seconds.",
+   "Pricing, seats and site limits are public, with a yearly discount and a trial with no credit card.",
+   "MCP, CLI and API are included on every plan.",
+   "Case studies give specific outcomes."
+  ],
+  "cons": [
+   "About page and home describe different products.",
+   "Review count is rounded and case metrics are self-reported.",
+   "Signup page was not reached in the survey.",
+   "Overage rates are not published."
+  ],
+  "howItSells": "Sells a closed loop against point tools: audit, fix, publish and monitor in one subscription, backed by a review rating and agency case studies, with a repeated free trial CTA.",
+  "copy": [
+   "Tie the price ladder to limits that scale with customer value and keep features the same.",
+   "Show the yearly rate large with the monthly rate beside it.",
+   "Use one trial CTA on every page."
+  ],
+  "avoid": [
+   "An About page that lags the product story.",
+   "Rounded proof such as '500+' with no source."
+  ],
+  "tactics": [
+   "social_proof",
+   "anchoring",
+   "commitment_ladder"
+  ],
+  "confidence": "medium",
+  "unknowns": [
+   "What happens after trial signup and time to first value.",
+   "Mobile experience.",
+   "Overage rates."
+  ],
+  "hypothesis": {
+   "statement": "Rewriting the About page to match the agentic CMS pitch will raise trial starts from visitors who arrive through it.",
+   "metric": "Trial-start rate for sessions that view the About page",
+   "guardrail": "Trial-to-paid conversion",
+   "decisionRule": "Ship if trial starts rise by a pre-agreed margin over two weeks and trial-to-paid holds."
+  },
+  "subjects": {
+   "merchandising": {
+    "summary": "Volume-based ladder with identical features per tier; clear and easy to compare.",
+    "pros": [
+     "Yearly toggle with Save 20% and a Most popular tag.",
+     "Same features on every plan keeps the choice simple."
+    ],
+    "cons": [
+     "Overage rates are not shown.",
+     "No merchant catalogue tools."
+    ]
+   },
+   "design": {
+    "summary": "Consistent type and accent across measured pages; screenshots were not reviewed.",
+    "pros": [
+     "Same fonts, accent and button radius on home and pricing."
+    ],
+    "cons": [
+     "Layout and merchant design control were not assessed."
+    ]
+   }
+  }
+ },
+ "claims": [
+  {
+   "text": "4.8/5 · 500+ reviews on G2 & Capterra",
+   "verdict": "plausible",
+   "step": 1,
+   "evidenceStep": 6
+  },
+  {
+   "text": "Keep your current CMS",
+   "verdict": "proven",
+   "step": 1,
+   "evidenceStep": 4
+  },
+  {
+   "text": "Write content that ranks in 70+ languages",
+   "verdict": "plausible",
+   "step": 13,
+   "evidenceStep": null
+  }
+ ],
+ "signupPath": "The survey followed the 'Start free trial' buttons, which the pages describe as a 7-day trial with no credit card. The signup page itself was not captured, so what the form asks for and any alternatives were not seen.",
+ "signupEnd": {
+  "button": "Start free trial",
+  "reached": false,
+  "note": "Signup page not captured; form fields and consent line not seen."
+ }
+}
