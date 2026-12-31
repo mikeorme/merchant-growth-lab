@@ -1,0 +1,1336 @@
+{
+  "id": "sendlane",
+  "name": "Sendlane",
+  "category": "email-sms-popups",
+  "url": "https://www.sendlane.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-31",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "blockedReason": "signup CTA not clickable",
+  "surveyMode": "full",
+  "signupEnd": {
+    "state": "no-form",
+    "url": "https://auth.sendlane.com/register",
+    "clicks": 1,
+    "from": "pricing",
+    "fields": [],
+    "alternatives": [
+      "Sign up with Privy"
+    ],
+    "submit": [],
+    "consent": [],
+    "pageHeightPx": 900,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "Sendlane: Unified Email, SMS, Reviews & Forms",
+      "url": "https://www.sendlane.com/",
+      "screenshot": "shots/sendlane/step-1.webp",
+      "textFile": "data/captures/sendlane/page-1.txt",
+      "elapsedMs": 6997,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: Smarter Email & SMS",
+        "h3: Chat with a Sendlane expert. Your business will thank you, trust us.",
+        "h3: Meet our community of happy eCommerce brands",
+        "h3: Chat with a Sendlane expert. Your business will thank you, trust us.",
+        "h3: Meet our community of happy eCommerce brands",
+        "h2: The retention revolution has arrived — you in?",
+        "h2: Our strategic support combines intelligent AI assistance with real human experts",
+        "h2: Find out why brands everywhere are joining the High ROI Club",
+        "h2: We’ll let the people do the talking for us",
+        "h2: No more digging; unify your customer data for smarter, more strategic decisions",
+        "h2: Create personalized multi-channel experiences faster than you can read this sentence",
+        "h2: Join forces with your favorite business tools",
+        "h2: Sendlane Resource Library",
+        "h3: Sendlane Has Been Acquired by Privy",
+        "h3: A New Era for Deliverability: Scaling the Core of Sendlane",
+        "h3: 7 Consumer Shopping Trends to Inform Your Black Friday and Cyber Monday Strategies",
+        "h3: How to Monitor Performance Using Revenue Attribution",
+        "h3: See it for yourself"
+      ],
+      "ctas": [
+        "Request a Demo",
+        "eBooks & Guides"
+      ],
+      "prices": [
+        "merce brands \"One of the emails we sent generated $30k alone, other campaigns can easily bring in $10k-",
+        "d $30k alone, other campaigns can easily bring in $10k-$15k each time, and our revenue per contact has",
+        "k alone, other campaigns can easily bring in $10k-$15k each time, and our revenue per contact has incre",
+        "d our revenue per contact has increased to almost $83. Our goal is a million in revenue per month from",
+        "o Sendlane. On average, we are currently seeing a 34.37% revenue attribution, a 15% open rate, 8-9% click",
+        "currently seeing a 34.37% revenue attribution, a 15% open rate, 8-9% click rate, and a 99.9% deliverab",
+        "a 34.37% revenue attribution, a 15% open rate, 8-9% click rate, and a 99.9% deliverability rate. It’s",
+        "ribution, a 15% open rate, 8-9% click rate, and a 99.9% deliverability rate. It’s been mindblowing, and w"
+      ],
+      "description": "Save money by unifying your stack, supported by a team that has your back.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins",
+              "Inter",
+              "Icomoon",
+              "Gt walsheim"
+            ]
+          },
+          "h1Px": 68,
+          "bodyPx": 16,
+          "bodyLineHeight": "22.08px",
+          "backgrounds": [
+            "#ffffff",
+            "#e9f3ff"
+          ],
+          "accents": [
+            "#ff3c78",
+            "#325aff"
+          ],
+          "textColor": "#1e1e1e",
+          "buttonRadius": "20px",
+          "buttonHeightPx": 50,
+          "images": 95,
+          "videos": 0,
+          "svgs": 4,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7899,
+          "domNodes": 4421,
+          "domContentLoadedMs": 1286,
+          "loadMs": 6683
+        },
+        "merch": {
+          "planCards": 1,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 85
+        }
+      },
+      "mobileScreenshot": "shots/sendlane/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Pricing | Sendlane",
+      "url": "https://www.sendlane.com/pricing",
+      "screenshot": "shots/sendlane/step-2.webp",
+      "textFile": "data/captures/sendlane/page-2.txt",
+      "elapsedMs": 15220,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Unlimited Contacts - Pay for sends, not profiles",
+        "h2: Sendlane Support Tiers",
+        "h3: Professional",
+        "h3: Enterprise",
+        "h3: Enterprise Plus",
+        "h2: Got Questions?",
+        "h2: These great companies have opted to trust us.",
+        "h2: Add-ons",
+        "h3: SMS Credits",
+        "h3: Cost (a la carte)",
+        "h2: Sendlane Support Tiers",
+        "h3: See it for yourself"
+      ],
+      "ctas": [
+        "Request a Demo",
+        "Get Started",
+        "eBooks & Guides"
+      ],
+      "prices": [
+        "00+ - Need more? Get a quote 50,000 Plan Features $100 50,000 emails per month Paid monthly Paid annuall",
+        "nnually Includes: Unlimited Profiles CPM Overage: $2.00 24/7/365 chat support - even on holidays Sending",
+        "monitoring SMS Packages SMS available starting at $0.009 per credit inclusive of carrier fees Get Started Sendlane Su",
+        "ched to Sendlane, email deliverability went up by 39%, and revenue from email just keeps growing. One o",
+        "eeps growing. One of the emails we sent generated $30k alone, other campaigns can easily bring in $10k-",
+        "d $30k alone, other campaigns can easily bring in $10k-$15k each time, and our revenue per contact has",
+        "k alone, other campaigns can easily bring in $10k-$15k each time, and our revenue per contact has incre",
+        "d our revenue per contact has increased to almost $83. Our goal is a million in revenue per month from",
+        "Agency only SMS Credits Cost (a la carte) 250 $6.25 500 $11 1,000 $21 2,500 $50 5,000 $90 10",
+        "SMS Credits Cost (a la carte) 250 $6.25 500 $11 1,000 $21 2,500 $50 5,000 $90 10,000 $175",
+        "s Cost (a la carte) 250 $6.25 500 $11 1,000 $21 2,500 $50 5,000 $90 10,000 $175 Monthly Ac",
+        "carte) 250 $6.25 500 $11 1,000 $21 2,500 $50 5,000 $90 10,000 $175 Monthly Activation: $1",
+        "$6.25 500 $11 1,000 $21 2,500 $50 5,000 $90 10,000 $175 Monthly Activation: $10 Setup incl",
+        "$11 1,000 $21 2,500 $50 5,000 $90 10,000 $175 Monthly Activation: $10 Setup includes phone num",
+        "50 5,000 $90 10,000 $175 Monthly Activation: $10 Setup includes phone number & module activation S"
+      ],
+      "description": "Only pay for what you use... because let's face it, paying for contacts sucks.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Gt walsheim",
+            "body": "Gt walsheim",
+            "distinct": [
+              "Gt walsheim",
+              "Poppins",
+              "Inter",
+              "Icomoon"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 20,
+          "bodyLineHeight": "26px",
+          "backgrounds": [
+            "#ffffff",
+            "#f5f5f5",
+            "#dcf5f4",
+            "#f6f6f6"
+          ],
+          "accents": [
+            "#ff3c78"
+          ],
+          "textColor": "#1e1e1e",
+          "buttonRadius": "19px",
+          "buttonHeightPx": 63,
+          "images": 46,
+          "videos": 0,
+          "svgs": 9,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5975,
+          "domNodes": 1168,
+          "domContentLoadedMs": 1078,
+          "loadMs": 1747
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 7,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 1,
+          "promos": [
+            "Do you offer a free trial?"
+          ],
+          "links": 57
+        }
+      },
+      "mobileScreenshot": "shots/sendlane/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Forms",
+      "url": "https://www.sendlane.com/features-forms",
+      "screenshot": "shots/sendlane/step-3.webp",
+      "textFile": "data/captures/sendlane/page-3.txt",
+      "elapsedMs": 23319,
+      "clicks": 0,
+      "via": "nav: Forms",
+      "headings": [
+        "h1: Advanced forms for better customer acquisition",
+        "h2: Don't just take our word for it, hear from our happy customers.",
+        "h3: Collect the data you need to send shoppers the content they want",
+        "h3: Display customizable questionnaires for deeper insights",
+        "h3: No complex coding required with customizable layouts",
+        "h2: Products designed to help you maximize your store revenue",
+        "h3: See it for yourself"
+      ],
+      "ctas": [
+        "Request a Demo",
+        "Try For Free",
+        "Explore",
+        "eBooks & Guides"
+      ],
+      "prices": [],
+      "description": "Grow your audience and convert more window shoppers with easy pop-up forms for eCommerce email & SMS marketing.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Gt walsheim",
+            "body": "Gt walsheim",
+            "distinct": [
+              "Poppins",
+              "Inter",
+              "Gt walsheim",
+              "Icomoon"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 26,
+          "bodyLineHeight": "33.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#ffaa00",
+            "#ff3c78"
+          ],
+          "accents": [
+            "#ff3c78"
+          ],
+          "textColor": "#1e1e1e",
+          "buttonRadius": "20px",
+          "buttonHeightPx": 60,
+          "images": 34,
+          "videos": 0,
+          "svgs": 9,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5819,
+          "domNodes": 3449,
+          "domContentLoadedMs": 457,
+          "loadMs": 819
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 50
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "Partner with Sendlane | Sendlane",
+      "url": "https://www.sendlane.com/partner-with-sendlane",
+      "screenshot": "shots/sendlane/step-4.webp",
+      "textFile": "data/captures/sendlane/page-4.txt",
+      "elapsedMs": 28298,
+      "clicks": 0,
+      "via": "nav: Partner with Sendlane",
+      "headings": [
+        "h1: Partner with Sendlane",
+        "h2: Why Join Our Partner Program?",
+        "h3: Earn more revenue",
+        "h3: Extend your reach",
+        "h3: Experience true support",
+        "h3: Unify your tech stack",
+        "h2: What We Offer",
+        "h3: Agency Partner",
+        "h3: Tech Partner",
+        "h2: Hundreds of partners, endless opportunities",
+        "h2: Not Your Average Set & Forget Partner",
+        "h3: Become a Partner",
+        "h3: Become a Tech Partner",
+        "h3: See it for yourself"
+      ],
+      "ctas": [
+        "Request a Demo",
+        "eBooks & Guides"
+      ],
+      "prices": [],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Gt walsheim",
+            "body": "Gt walsheim",
+            "distinct": [
+              "Poppins",
+              "Inter",
+              "Gt walsheim",
+              "Icomoon"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 23,
+          "bodyLineHeight": "32.2px",
+          "backgrounds": [
+            "#ffffff",
+            "#f8f8f8",
+            "#ebf3fe",
+            "#ff3c78"
+          ],
+          "accents": [
+            "#ff3c78",
+            "#325aff"
+          ],
+          "textColor": "#4b4b4b",
+          "buttonRadius": "20px",
+          "buttonHeightPx": 50,
+          "images": 32,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5616,
+          "domNodes": 385,
+          "domContentLoadedMs": 336,
+          "loadMs": 777
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 54
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "customers",
+      "title": "Customer Stories | Sendlane",
+      "url": "https://www.sendlane.com/customer-stories",
+      "screenshot": "shots/sendlane/step-5.webp",
+      "textFile": "data/captures/sendlane/page-5.txt",
+      "elapsedMs": 36447,
+      "clicks": 0,
+      "via": "nav: Customer Stories",
+      "headings": [
+        "h2: Featured Resources",
+        "h2: Subscribe to Sendlane Newsletter",
+        "h3: Subscribe to The eCommerce Hustle",
+        "h1: Let Our Customers Do the Talking",
+        "h3: See it for yourself"
+      ],
+      "ctas": [
+        "Books & Guides",
+        "Request a Demo",
+        "E-book",
+        "eBooks & Guides"
+      ],
+      "prices": [
+        "ry The Fresh Chile Co. Increases Email Revenue by 35% After Unifying with Sendlane “I like to have all",
+        "ssion Increases Email & SMS-Attributed Revenue by 41% After Moving to Sendlane Customer Story Follow Yo",
+        "tory Follow Your Legend Skyrockets Click Rates by 67% After Migrating to Sendlane Customer Story Sene I",
+        "tomer Story Sene Increases Email & SMS Revenue by 28% Since Moving to Sendlane Customer Story Doe Beaut",
+        "ne Customer Story Doe Beauty Trims Email Costs by 30% and Boosts Revenue by 23% Monthly with Sendlane C",
+        "ty Trims Email Costs by 30% and Boosts Revenue by 23% Monthly with Sendlane Customer Story 80sTees Seam",
+        "s Seamlessly Migrates to Sendlane & Boosts ROI by 127% Customer Story Obvi Unifies Their Stack & Boosts",
+        "Unifies Their Stack & Boosts Subscriber Value by 33% with Sendlane Customer Story Rx Smart Gear Drives",
+        "th Sendlane Customer Story Rx Smart Gear Drives a 20% Increase in Revenue after Switching to Sendlane C",
+        "mer Story Skybound Entertainment Increases AOV by 58% in the first 6 months with Sendlane Customer Stor",
+        "r Story Milk Bar Increases Email & SMS Revenue by 27% Within 3 Months of Moving to Sendlane Black Frida"
+      ],
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Gt walsheim",
+            "body": "Gt walsheim",
+            "distinct": [
+              "Gt walsheim",
+              "Inter",
+              "Icomoon",
+              "Poppins"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 24,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#ffffff",
+            "#1e1e1e",
+            "#f5f5f5"
+          ],
+          "accents": [
+            "#325aff",
+            "#ff3c78"
+          ],
+          "textColor": "#1e1e1e",
+          "buttonRadius": "20px",
+          "buttonHeightPx": 50,
+          "images": 331,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4213,
+          "domNodes": 2989,
+          "domContentLoadedMs": 541,
+          "loadMs": 5362
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 93
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "resources",
+      "title": "Events | Sendlane",
+      "url": "https://www.sendlane.com/events",
+      "screenshot": "shots/sendlane/step-6.webp",
+      "textFile": "data/captures/sendlane/page-6.txt",
+      "elapsedMs": 44603,
+      "clicks": 0,
+      "via": "nav: Events & Webinars",
+      "headings": [
+        "h2: Featured Resources",
+        "h2: Subscribe to Sendlane Newsletter",
+        "h3: Subscribe to The eCommerce Hustle",
+        "h1: Events",
+        "h2: Upcoming Events & Webinars",
+        "h3: Previous Events",
+        "h2: Never miss a thing! Keep up with all things eCommerce.",
+        "h3: See it for yourself"
+      ],
+      "ctas": [
+        "Books & Guides",
+        "Request a Demo",
+        "E-book",
+        "eBooks & Guides"
+      ],
+      "prices": [],
+      "description": "Join the email marketing conversation during on of the Sendlane events.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Gt walsheim",
+            "body": "Gt walsheim",
+            "distinct": [
+              "Gt walsheim",
+              "Inter",
+              "Icomoon",
+              "Poppins"
+            ]
+          },
+          "h1Px": 52,
+          "bodyPx": 24,
+          "bodyLineHeight": "30px",
+          "backgrounds": [
+            "#ffffff",
+            "#1e1e1e",
+            "#f5f5f5"
+          ],
+          "accents": [
+            "#ff3c78"
+          ],
+          "textColor": "#1e1e1e",
+          "buttonRadius": "20px",
+          "buttonHeightPx": 50,
+          "images": 328,
+          "videos": 0,
+          "svgs": 0,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 4988,
+          "domNodes": 2996,
+          "domContentLoadedMs": 534,
+          "loadMs": 4930
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 69
+        }
+      }
+    },
+    {
+      "n": 7,
+      "kind": "product",
+      "title": "Email Marketing | Sendlane",
+      "url": "https://www.sendlane.com/features/email-marketing",
+      "screenshot": "shots/sendlane/step-7.webp",
+      "textFile": "data/captures/sendlane/page-7.txt",
+      "elapsedMs": 49859,
+      "clicks": 0,
+      "via": "nav: Email Marketing",
+      "headings": [
+        "h1: Create winning campaigns fast with personalized email marketing",
+        "h2: Don't just take our word for it, hear from our happy customers.",
+        "h3: Turn heads with professionally designed, pre-built email templates",
+        "h3: Retarget shoppers and recover sales with dynamic abandoned cart emails",
+        "h3: Leverage your contacts habits & patterns with machine learning open predictability",
+        "h2: Products designed to help you maximize your store revenue",
+        "h3: See it for yourself"
+      ],
+      "ctas": [
+        "Request a Demo",
+        "Try For Free",
+        "Explore",
+        "eBooks & Guides"
+      ],
+      "prices": [],
+      "description": "Spend less time building emails and more time creating experiences that drive your store growth with Sendlane's easy-to-use email builder and eCommerce marketing features.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Gt walsheim",
+            "body": "Gt walsheim",
+            "distinct": [
+              "Poppins",
+              "Inter",
+              "Gt walsheim",
+              "Icomoon"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 26,
+          "bodyLineHeight": "33.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6f6f6",
+            "#ff3c78",
+            "#eeeeee"
+          ],
+          "accents": [
+            "#ff3c78"
+          ],
+          "textColor": "#1e1e1e",
+          "buttonRadius": "20px",
+          "buttonHeightPx": 60,
+          "images": 31,
+          "videos": 0,
+          "svgs": 9,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6117,
+          "domNodes": 432,
+          "domContentLoadedMs": 533,
+          "loadMs": 974
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 50
+        }
+      }
+    },
+    {
+      "n": 8,
+      "kind": "product",
+      "title": "SMS Marketing for eCommerce | Sendlane",
+      "url": "https://www.sendlane.com/features/sms-marketing",
+      "screenshot": "shots/sendlane/step-8.webp",
+      "textFile": "data/captures/sendlane/page-8.txt",
+      "elapsedMs": 55010,
+      "clicks": 0,
+      "via": "nav: SMS Marketing",
+      "headings": [
+        "h1: Everything your brand needs to sell more with SMS",
+        "h2: Don't just take our word for it, hear from our happy customers.",
+        "h3: Tap into multi-channel revenue opportunities",
+        "h3: Make every customer feel like your only customer with Two-Way Reply",
+        "h3: Don’t worry about the heavy lifting; we've got your back",
+        "h2: Products designed to help you maximize your store revenue",
+        "h3: See it for yourself"
+      ],
+      "ctas": [
+        "Request a Demo",
+        "Try For Free",
+        "Explore",
+        "eBooks & Guides"
+      ],
+      "prices": [],
+      "description": "Get everything your eCommerce brand needs to sell more with SMS marketing—From built-in compliance, link tagging, two-way reply, and more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Gt walsheim",
+            "body": "Gt walsheim",
+            "distinct": [
+              "Poppins",
+              "Inter",
+              "Gt walsheim",
+              "Icomoon"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 26,
+          "bodyLineHeight": "33.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#325aff",
+            "#ff3c78"
+          ],
+          "accents": [
+            "#ff3c78"
+          ],
+          "textColor": "#1e1e1e",
+          "buttonRadius": "20px",
+          "buttonHeightPx": 60,
+          "images": 30,
+          "videos": 0,
+          "svgs": 9,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 5935,
+          "domNodes": 3321,
+          "domContentLoadedMs": 411,
+          "loadMs": 825
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 50
+        }
+      }
+    },
+    {
+      "n": 9,
+      "kind": "product",
+      "title": "Reviews | Sendlane",
+      "url": "https://www.sendlane.com/features/reviews",
+      "screenshot": "shots/sendlane/step-9.webp",
+      "textFile": "data/captures/sendlane/page-9.txt",
+      "elapsedMs": 60144,
+      "clicks": 0,
+      "via": "nav: Reviews",
+      "headings": [
+        "h1: Turn sales into reviews and reviews into more sales. All for FREE.",
+        "h2: Don't just take our word for it, hear from our happy customers.",
+        "h3: Make the decision process a no-brainer for cart abandoners with dynamic UGC",
+        "h3: Work smarter, not harder, with easy review collection and moderation",
+        "h3: Ditch the third-party integrations and bring your email & reviews under one roof",
+        "h2: Products designed to help you maximize your store revenue",
+        "h3: See it for yourself"
+      ],
+      "ctas": [
+        "Request a Demo",
+        "Try For Free",
+        "Explore",
+        "eBooks & Guides"
+      ],
+      "prices": [],
+      "description": "Turn sales into reviews and reviews into more sales—All for free! Use Sendlane's free eCommerce reviews product to collect, monitor, and leverage to sell more.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Gt walsheim",
+            "body": "Gt walsheim",
+            "distinct": [
+              "Poppins",
+              "Inter",
+              "Gt walsheim",
+              "Icomoon"
+            ]
+          },
+          "h1Px": 64,
+          "bodyPx": 26,
+          "bodyLineHeight": "33.8px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6f6f6",
+            "#583cff",
+            "#eeeeee"
+          ],
+          "accents": [
+            "#ff3c78"
+          ],
+          "textColor": "#1e1e1e",
+          "buttonRadius": "20px",
+          "buttonHeightPx": 60,
+          "images": 31,
+          "videos": 0,
+          "svgs": 9,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 6407,
+          "domNodes": 1211,
+          "domContentLoadedMs": 291,
+          "loadMs": 664
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 50
+        }
+      }
+    },
+    {
+      "n": 10,
+      "kind": "signup",
+      "title": "Sendlane",
+      "url": "https://auth.sendlane.com/register",
+      "screenshot": "shots/sendlane/step-10.webp",
+      "textFile": "data/captures/sendlane/page-10.txt",
+      "elapsedMs": 10244,
+      "clicks": 1,
+      "via": "click: \"Get Started\"",
+      "headings": [
+        "h1: Sendlane has been acquired by Privy!"
+      ],
+      "ctas": [
+        "Sign up with Privy",
+        "Contact Support"
+      ],
+      "prices": [],
+      "description": "Better features. Better support. Better customer experience.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Poppins",
+            "distinct": [
+              "Poppins"
+            ]
+          },
+          "h1Px": 24,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#f2f2f2",
+            "#ffffff",
+            "#ff3c78"
+          ],
+          "accents": [
+            "#ff3c78"
+          ],
+          "textColor": "#4a4a4a",
+          "buttonRadius": "14px",
+          "buttonHeightPx": 48,
+          "images": 4,
+          "videos": 0,
+          "svgs": 2,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 900,
+          "domNodes": 133,
+          "domContentLoadedMs": 1383,
+          "loadMs": 2671
+        },
+        "merch": {
+          "planCards": 0,
+          "priceElements": 0,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 4
+        }
+      },
+      "form": {
+        "fields": [],
+        "alternatives": [
+          "Sign up with Privy"
+        ],
+        "submit": [],
+        "consent": [],
+        "pageHeightPx": 900,
+        "passwordAsked": false
+      }
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Email Marketing",
+      "href": "https://www.sendlane.com/features/email-marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "SMS Marketing",
+      "href": "https://www.sendlane.com/features/sms-marketing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Reviews",
+      "href": "https://www.sendlane.com/features/reviews",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Forms",
+      "href": "https://www.sendlane.com/features-forms",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Deep-Data Integrations",
+      "href": "https://www.sendlane.com/features/deep-data-integrations",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Multi Channel Automations",
+      "href": "https://www.sendlane.com/features/multichannel-automations",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Multivariable Segmentation",
+      "href": "https://www.sendlane.com/features/multivariable-segmentation",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Real-Time Analytics",
+      "href": "https://www.sendlane.com/features/real-time-analytics",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Multivariate Testing",
+      "href": "https://www.sendlane.com/features/multivariate-testing",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Audiences",
+      "href": "https://www.sendlane.com/features/audience",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Sendlane Beacon",
+      "href": "https://www.sendlane.com/features/sendlane-beacon",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Customer Stories",
+      "href": "https://www.sendlane.com/customer-stories",
+      "area": "header",
+      "kind": "customers"
+    },
+    {
+      "label": "Events & Webinars",
+      "href": "https://www.sendlane.com/events",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "eBooks & Guides",
+      "href": "https://www.sendlane.com/ebooks",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "The Sendlane Blog",
+      "href": "https://www.sendlane.com/blog",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "The Knowledge Base",
+      "href": "https://help.sendlane.com/",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Partner with Sendlane",
+      "href": "https://www.sendlane.com/partner-with-sendlane",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Template Center",
+      "href": "https://www.sendlane.com/templates",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Podcast",
+      "href": "https://www.sendlane.com/podcast",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Save Time",
+      "href": "https://www.sendlane.com/differences",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Request a Demo",
+      "href": "https://www.sendlane.com/request-demo",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Pricing",
+      "href": "https://www.sendlane.com/pricing",
+      "area": "header",
+      "kind": "pricing"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "js-na2.hscollectedforms.net",
+      "js-na2.hs-analytics.net",
+      "js-na2.hs-banner.com",
+      "js-na2.hsadspixel.net",
+      "tag.demandbase.com",
+      "connect.facebook.net",
+      "ajax.googleapis.com",
+      "app.optibase.io",
+      "challenges.cloudflare.com",
+      "hubspotv2.use1-marketplace-1p-apps-prod-red.if.webflow.services",
+      "googleads.g.doubleclick.net",
+      "d3e54v103j8qbb.cloudfront.net",
+      "cdn.prod.website-files.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.sendlane.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "Sendlane sells email and SMS marketing to ecommerce brands, framed as a 'retention' tool that unifies customer data. The most important fact on the site is that it has been acquired by Privy and no longer takes new signups.",
+        "keyPoints": [
+          "Home headline: 'Smarter Email & SMS', aimed at eCommerce brands, with a 'retention revolution' section.",
+          "A banner on the pricing page says Sendlane has been acquired by Privy.",
+          "The signup page says new Sendlane signups are closed and sends new customers to Privy.",
+          "The home page, product pages and pricing page still carry 'Try For Free' and 'Get Started' calls to action."
+        ],
+        "gaps": [
+          "No Privy pages were surveyed, so what happens to existing customers is not known."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Four named products sit under one platform: email, SMS, forms and reviews, with automations, segmentation and analytics listed as capabilities.",
+        "keyPoints": [
+          "Navigation also lists Audiences, Multivariate Testing, Real-Time Analytics and Sendlane Beacon, which were not opened.",
+          "Reviews are described as free, with collection, moderation and display included."
+        ],
+        "table": {
+          "columns": [
+            "Product",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Email Marketing",
+              "Pre-built templates, dynamic abandoned cart emails and send-time prediction from contact behaviour"
+            ],
+            [
+              "SMS Marketing",
+              "Two-way reply, built-in compliance features and pre-built automation funnels"
+            ],
+            [
+              "Forms",
+              "Targeted, multi-step forms and questionnaires with drag-and-drop layouts"
+            ],
+            [
+              "Reviews",
+              "Review collection, moderation and dynamic reviews inserted into abandoned cart emails"
+            ]
+          ]
+        },
+        "gaps": [
+          "Beacon, Audiences and Deep-Data Integrations pages were in navigation but not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Pricing is by send volume, not by contact count. The page leads with 'Unlimited Contacts - Pay for sends, not profiles' and a volume selector.",
+        "keyPoints": [
+          "The selector starts at 50,000 emails and goes up to 1,000,000, with a quote route above that.",
+          "At 50,000 emails per month the plan shown is $100, billed monthly or annually.",
+          "Overage is a $2.00 CPM; SMS starts at $0.009 per credit including carrier fees.",
+          "Three support tiers (Professional, Enterprise, Enterprise Plus) add onboarding and a dedicated contact; the page says dedicated services need an annual contract."
+        ],
+        "table": {
+          "columns": [
+            "Item",
+            "Rate"
+          ],
+          "rows": [
+            [
+              "50,000 emails per month",
+              "$100"
+            ],
+            [
+              "Overage",
+              "CPM $2.00"
+            ],
+            [
+              "SMS",
+              "from $0.009 per credit, carrier fees included"
+            ]
+          ]
+        },
+        "gaps": [
+          "Prices for the other volume steps are only visible by moving the selector, so they are not in the saved text.",
+          "The page asks 'Do you offer a free trial?' but the answer was not captured."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "Sendlane packages one usage-priced plan and puts the differentiator, unlimited contacts, in the page title. Merchant-facing tools are about audience capture and messaging, not catalogue merchandising.",
+        "keyPoints": [
+          "Entry offer is a volume selector with a single plan card, so the shopper chooses a number rather than a tier.",
+          "Support is the upsell ladder: Professional, Enterprise, Enterprise Plus.",
+          "Reviews are bundled free and used as a cross-sell into abandoned cart emails.",
+          "Forms with targeting rules and questionnaires are the merchant's data-capture tools.",
+          "No product catalogue, collection or search tooling is shown; the product feeds come from the store platform."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "Little is public. The survey found a partner programme and an integration pitch, but no API reference or developer docs.",
+        "keyPoints": [
+          "Partner page splits Agency Partner and Tech Partner, and says integrations extend the core product.",
+          "The partner page claims reach to 2,000+ merchants and businesses.",
+          "A Knowledge Base exists in navigation but was not opened.",
+          "Site runs on Webflow-hosted assets behind Cloudflare, with HubSpot and Google tags."
+        ],
+        "gaps": [
+          "No API or developer documentation was seen in the surveyed pages."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "A bright, rounded marketing design with a pink accent that changes typeface between the home page and pricing page.",
+        "keyPoints": [
+          "Home uses Poppins with a 68px headline, accents #ff3c78 and #325aff, and 20px rounded buttons.",
+          "Pricing switches to Gt walsheim with a 52px headline and 19px button corners.",
+          "Pages are long: 7899px on the home page and 5975px on pricing.",
+          "Merchants get drag-and-drop form layouts; no theme or brand tools were surveyed."
+        ],
+        "gaps": [
+          "No screenshots were viewed, so layout and imagery are not assessed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "The site is built on customer-outcome numbers, but the central company fact, the acquisition, is a banner rather than the story.",
+        "keyPoints": [
+          "Customer stories list outcomes such as 35% email revenue, 41% attributed revenue and 127% ROI.",
+          "A pricing testimonial quotes a 39% deliverability gain.",
+          "Events page shows 'No upcoming events & webinars'.",
+          "The acquisition is stated on pricing, the blog feature and the signup page, but the home page headline still sells new signups."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The 'Get Started' button on the pricing page leads to auth.sendlane.com/register, which is not a form. It states that Sendlane has been acquired by Privy, that new Sendlane signups are no longer accepted, and offers a 'Sign up with Privy' button plus login and support links for existing customers.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home and product pages name ecommerce retention via email and SMS as the job.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Product pages describe features in copy; no screenshots or demo were part of the saved text.",
+      "step": 7
+    },
+    "pricing_transparency": {
+      "score": 3,
+      "evidence": "A $100 price at 50,000 emails and a $2.00 CPM overage are shown, but other volumes sit behind a selector and the trial answer was not captured.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 4,
+      "evidence": "Email, SMS, Forms and Reviews each have a page with a clear job.",
+      "step": 7
+    },
+    "platform_depth": {
+      "score": 2,
+      "evidence": "Only a partner programme page was found; no API reference or docs were surveyed.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "The signup path is closed, so time to value could not be assessed.",
+      "step": null
+    },
+    "friction": {
+      "score": 1,
+      "evidence": "Every 'Get Started' path ends at a notice that new signups are closed.",
+      "step": 10
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Named customer stories and quotes with outcome figures, but the acquisition notice sits outside the main pitch.",
+      "step": 5
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "'Smarter Email & SMS' plus ecommerce brands is clear at the top of the home page.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Customer stories carry specific percentages, but each is the customer's own claim with no method.",
+      "step": 5
+    },
+    "persuasion_integrity": {
+      "score": 2,
+      "evidence": "The site keeps selling 'Try For Free' while signups are closed.",
+      "step": 10
+    },
+    "cta_logic": {
+      "score": 1,
+      "evidence": "The primary CTA leads to a page saying the product cannot be signed up for.",
+      "step": 10
+    },
+    "company_narrative": {
+      "score": 2,
+      "evidence": "Pricing and the blog announce the Privy acquisition; the home page and product pages do not.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": 3,
+      "evidence": "One volume-priced plan with support tiers; no free tier or trial answer captured.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 3,
+      "evidence": "Pay for sends, not profiles is a distinct anchor, and reviews are bundled as a free add-on.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 2,
+      "evidence": "Forms with targeting and dynamic reviews in email help capture and conversion; catalogue merchandising is not offered.",
+      "step": 3
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshots viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": 2,
+      "evidence": "Typeface changes from Poppins on the home page to Gt walsheim on pricing, and the accent set differs.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": 3,
+      "evidence": "Drag-and-drop form layouts and email templates are offered; no brand kit or theming was surveyed.",
+      "step": 3
+    }
+  },
+  "read": {
+    "summary": "A usage-priced email and SMS platform whose live site still sells a product it has stopped selling to new customers. The priced-on-sends idea is worth copying; the live funnel is not.",
+    "pros": [
+      "Pricing by sends instead of contacts is stated in the page title and tied to unlimited profiles.",
+      "Reviews are bundled free and wired into abandoned cart emails.",
+      "Named customer stories carry specific outcome percentages."
+    ],
+    "cons": [
+      "Every signup path ends at a closed-signup notice that points to Privy.",
+      "The home page does not mention the acquisition.",
+      "No API or developer documentation surfaced.",
+      "Only one price point is visible without using the selector."
+    ],
+    "howItSells": "Sells outcomes to ecommerce brands: revenue per contact, deliverability and ROI percentages from customers, with a free reviews module as a bonus. The pitch is intact; the close is not.",
+    "copy": [
+      "Price on the unit the merchant controls (sends) and say so in the title.",
+      "Bundle a free module that feeds the core product."
+    ],
+    "avoid": [
+      "Keep 'Try For Free' buttons live after signups close.",
+      "Announce an acquisition on some pages and not on the home page."
+    ],
+    "tactics": [
+      "social_proof",
+      "anchoring"
+    ],
+    "confidence": "medium",
+    "unknowns": [
+      "What happens to existing customers after the acquisition.",
+      "Prices at volumes other than 50,000.",
+      "Whether any developer docs exist.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Replacing 'Try For Free' and 'Get Started' with a single 'Sign up with Privy' route will raise completed signups from the paid and organic landing pages.",
+      "metric": "Share of CTA clicks that reach a Privy account form",
+      "guardrail": "Existing-customer login and support contact volume",
+      "decisionRule": "Ship if the share of CTA clicks reaching an account form rises over two weeks without a rise in support contacts."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "One volume-priced plan with support tiers on top, plus a free reviews module. The packaging is simple; the unit of price is the idea.",
+        "pros": [
+          "Unlimited contacts is the pricing anchor.",
+          "Reviews are free and feed abandoned cart emails.",
+          "Support tiers give a clear upsell path."
+        ],
+        "cons": [
+          "Only one plan card is shown at a time.",
+          "No catalogue or collection tools.",
+          "The free-trial answer was not captured."
+        ]
+      },
+      "design": {
+        "summary": "Bright and rounded, but the typeface and accents change between home and pricing.",
+        "pros": [
+          "Rounded buttons and a strong pink accent give a recognisable look.",
+          "Drag-and-drop form layouts give merchants some control."
+        ],
+        "cons": [
+          "Poppins on home, Gt walsheim on pricing.",
+          "Long pages with repeated testimonial blocks."
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "text": "Unlimited Contacts - Pay for sends, not profiles",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "As soon as we switched to Sendlane, email deliverability went up by 39%",
+      "verdict": "unsupported",
+      "step": 2,
+      "evidenceStep": null
+    },
+    {
+      "text": "Turn sales into reviews and reviews into more sales. All for FREE.",
+      "verdict": "plausible",
+      "step": 9,
+      "evidenceStep": 9
+    },
+    {
+      "text": "we are no longer accepting new Sendlane signups",
+      "verdict": "proven",
+      "step": 10,
+      "evidenceStep": 10
+    }
+  ],
+  "focus": "whole-site survey"
+}

@@ -3307,7 +3307,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 253,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.sendlane.com/"
@@ -3320,10 +3320,11 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 254,
-      "status": "backlog",
+      "status": "blocked",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
-      "finalUrl": "https://kit.com/"
+      "finalUrl": "https://kit.com/",
+      "blockedReason": "capture returned only the home page after one retry"
     },
     {
       "id": "aweber",
@@ -3333,7 +3334,7 @@
       "flow": "site survey",
       "focus": "whole-site survey",
       "priority": 255,
-      "status": "backlog",
+      "status": "evaluated",
       "source": "seed-2026-12-06",
       "urlVerified": "ok",
       "finalUrl": "https://www.aweber.com/"

@@ -1,0 +1,1157 @@
+{
+  "id": "aweber",
+  "name": "AWeber",
+  "category": "email-sms-popups",
+  "url": "https://www.aweber.com",
+  "flow": "site survey",
+  "capturedAt": "2026-12-31",
+  "rubricVersion": "1.2.0",
+  "status": "evaluated",
+  "surveyMode": "lite",
+  "signupEnd": {
+    "state": "account-form",
+    "url": "https://www.aweber.com/",
+    "clicks": 1,
+    "from": "home",
+    "fields": [
+      {
+        "type": "email",
+        "label": "Email address"
+      },
+      {
+        "type": "text",
+        "label": "First Name"
+      },
+      {
+        "type": "text",
+        "label": "Last Name"
+      },
+      {
+        "type": "text",
+        "label": "Email Address"
+      }
+    ],
+    "alternatives": [
+      "Continue with Google"
+    ],
+    "submit": [
+      "Continue with Google",
+      "Start growing today"
+    ],
+    "consent": [
+      "© AWeber Communications. Chalfont, Pennsylvania. Privacy Contact"
+    ],
+    "pageHeightPx": 13578,
+    "passwordAsked": false
+  },
+  "steps": [
+    {
+      "n": 1,
+      "kind": "home",
+      "title": "An Email Marketing Team for One-Person Businesses | AWeber",
+      "url": "https://www.aweber.com/",
+      "screenshot": "shots/aweber/step-1.webp",
+      "textFile": "data/captures/aweber/page-1.txt",
+      "elapsedMs": 8296,
+      "clicks": 0,
+      "via": "entry",
+      "headings": [
+        "h1: An email marketing team for the one-person business.",
+        "h2: The team you'd hire if you could.",
+        "h3: Digital Designer",
+        "h3: Conversion Copywriter",
+        "h3: Inbox specialist",
+        "h3: Sales expert",
+        "h3: Marketing analyst",
+        "h3: Human support",
+        "h2: The proof is in the inbox.",
+        "h3: Your team builds your booking page and welcome series, so people book that first call.",
+        "h2: Ask your team from ChatGPT or Claude.",
+        "h3: Knows what generic AI doesn't.",
+        "h3: Person or AI? Both.",
+        "h3: The people make the product.",
+        "h2: A day with your team.",
+        "h2: Your team checks every email before it goes out.",
+        "h3: Every link, name, and list",
+        "h3: Unsubscribe, sender, and spam check",
+        "h2: Names you know send with AWeber.",
+        "h2: The people behind AWeber",
+        "h3: What we know, built in.",
+        "h3: Built to reach the inbox.",
+        "h3: Your list stays yours.",
+        "h3: Real people, 24/7.",
+        "h2: Stuck? Talk to a person.",
+        "h2: Start with your team for free.",
+        "h3: Included on the free plan",
+        "h2: Email marketing, answered.",
+        "h2: Ready to hire your marketing team?",
+        "h2: One useful email a week. From us, about yours."
+      ],
+      "ctas": [
+        "Start free",
+        "Contact support",
+        "Still unsure? Talk to our team.",
+        "Free workshops",
+        "Contact"
+      ],
+      "prices": [
+        "now Email designed On brand 6 Purchase Order +$48.00 Maya bought +37 this week An email marketing te",
+        "ched workouts a week. Starts June 3. Small group $129 1:1 $249 At home $79 Save my spot On brand Conver",
+        "outs a week. Starts June 3. Small group $129 1:1 $249 At home $79 Save my spot On brand Conversion Copy",
+        "Starts June 3. Small group $129 1:1 $249 At home $79 Save my spot On brand Conversion Copywriter Emai",
+        "keeps your emails landing in the inbox, backed by 99%+ monthly deliverability. Primary 5 Promotions So",
+        "day New This week's market box Wildflower honey $14 Add to order Sourdough loaf $9 Add to order C",
+        "ildflower honey $14 Add to order Sourdough loaf $9 Add to order Cold brew 32 oz $12 Add to order",
+        "Sourdough loaf $9 Add to order Cold brew 32 oz $12 Add to order 18 orders from this email · $642 i",
+        "oz $12 Add to order 18 orders from this email · $642 in sales Marketing analyst A clear read on what",
+        "d on what's working and what to try next. Opened 52.4% Clicked 8.3% Clicks by send day Last 30 days M",
+        "king and what to try next. Opened 52.4% Clicked 8.3% Clicks by send day Last 30 days M T W T F S S",
+        "of Exploding Topics. 1M+ small businesses served 99%+ monthly deliverability 4.9 from 2,056 Google rev",
+        "mail you send. Monthly deliverability stays above 99%. Your list stays yours. You own your data. Your",
+        "rt Help center Free plan No card. No time limit. $ 0 Everything you need to build a list and send you"
+      ],
+      "description": "Hire your own AI-powered team of designers, writers, and deliverability pros, with real people on support 24/7. Five AI specialists on every plan. Start free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Gabarito",
+            "body": "Figtree",
+            "distinct": [
+              "Figtree",
+              "Gabarito",
+              "Georgia"
+            ]
+          },
+          "h1Px": 65,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3f5fa",
+            "#121a47",
+            "#ff6a1f"
+          ],
+          "accents": [
+            "#121a47",
+            "#ff6a1f"
+          ],
+          "textColor": "#c3cdee",
+          "buttonRadius": "999px",
+          "buttonHeightPx": 48,
+          "images": 71,
+          "videos": 0,
+          "svgs": 82,
+          "stickyHeader": true,
+          "colorSchemeMeta": "light dark",
+          "pageHeightPx": 13578,
+          "domNodes": 1526,
+          "domContentLoadedMs": 1036,
+          "loadMs": 3920
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 6,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 45
+        }
+      },
+      "mobileScreenshot": "shots/aweber/step-1-mobile.webp"
+    },
+    {
+      "n": 2,
+      "kind": "pricing",
+      "title": "Affordable Pricing for Email Marketing and More | AWeber",
+      "url": "https://www.aweber.com/pricing.htm",
+      "screenshot": "shots/aweber/step-2.webp",
+      "textFile": "data/captures/aweber/page-2.txt",
+      "elapsedMs": 16416,
+      "clicks": 0,
+      "via": "nav: Pricing",
+      "headings": [
+        "h1: Try AWeber free with a 14-day trial.",
+        "h3: Full email marketing setup done in 7 days.",
+        "h2: $20.00/month",
+        "h3: Creators - take your business to the next level.",
+        "h2: $20.00/month",
+        "h3: Time to upgrade your email game.",
+        "h2: $12.50/month",
+        "h3: Get started for free",
+        "h3: Support center",
+        "h3: About",
+        "h3: Developers",
+        "h3: Press & media",
+        "h3: Comparisons"
+      ],
+      "ctas": [
+        "Start for $79",
+        "Get AWeber Free",
+        "Contact Customer Solutions 24/7",
+        "Free account migration service",
+        "Free workshops",
+        "Start your 14-day trial",
+        "Contact us",
+        "Sign up today →"
+      ],
+      "prices": [
+        "us on your business while we handle email setup. $20.00/month Billed annually. + $599 $79 setup fee Get Expe",
+        "e email setup. $20.00/month Billed annually. + $599 $79 setup fee Get Expert Services Everything in",
+        "il setup. $20.00/month Billed annually. + $599 $79 setup fee Get Expert Services Everything in Plu",
+        "w. Start today and see the results for yourself. $20.00/month Billed annually. Start your 14-day trial Send",
+        "through email. Let's level up your side hustle. $12.50/month Billed annually. Start your 14-day trial Send",
+        "es tracking Purchase tagging Low transaction fees 0.6% 0.6% 1.0% Team/Account Management Users Unlimited",
+        "acking Purchase tagging Low transaction fees 0.6% 0.6% 1.0% Team/Account Management Users Unlimited Unli",
+        "g Purchase tagging Low transaction fees 0.6% 0.6% 1.0% Team/Account Management Users Unlimited Unlimited"
+      ],
+      "description": "An email marketing solution and so much more at a price you can afford. Check out AWeber's pricing structure which includes a free option.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Heebo",
+            "distinct": [
+              "Heebo",
+              "Poppins"
+            ]
+          },
+          "h1Px": 40,
+          "bodyPx": 14,
+          "bodyLineHeight": "27px",
+          "backgrounds": [
+            "#ffffff",
+            "#f6f9fe",
+            "#d3f5fe",
+            "#f0f3f5"
+          ],
+          "accents": [
+            "#ffaf62",
+            "#ffc641"
+          ],
+          "textColor": "#151b1e",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 43,
+          "images": 10,
+          "videos": 0,
+          "svgs": 9,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 7841,
+          "domNodes": 1127,
+          "domContentLoadedMs": 807,
+          "loadMs": 2555
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 3,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 2,
+          "promos": [],
+          "links": 75
+        }
+      },
+      "mobileScreenshot": "shots/aweber/step-2-mobile.webp"
+    },
+    {
+      "n": 3,
+      "kind": "product",
+      "title": "Email Marketing for Small Businesses | AWeber",
+      "url": "https://www.aweber.com/email-marketing-features.htm",
+      "screenshot": "shots/aweber/step-3.webp",
+      "textFile": "data/captures/aweber/page-3.txt",
+      "elapsedMs": 24773,
+      "clicks": 0,
+      "via": "nav: Tagging and segments",
+      "headings": [
+        "h1: Email marketing that helps small businesses grow faster with less work",
+        "h2: Create pro-quality emails in minutes",
+        "h3: Canva",
+        "h3: Theme Settings",
+        "h3: Smart Designer",
+        "h2: Write high-converting emails with built-in AI",
+        "h3: Subject Line Generator",
+        "h3: AI Writing Assistant",
+        "h3: Newsletter Assistant",
+        "h2: Write, preview, and send on any device",
+        "h3: Mobile Editor",
+        "h3: Link Previews",
+        "h3: Keyboard Shortcuts",
+        "h2: Beautiful emails — no design skills needed",
+        "h3: Before AWeber",
+        "h3: With AWeber",
+        "h3: Ready to send beautiful emails? Sign up for free.",
+        "h2: Turn signups into sales with email automation",
+        "h3: RSS Triggered Emails",
+        "h3: Email Automation",
+        "h3: Behavioral Automation",
+        "h2: Stay out of the spam folder",
+        "h2: Personalize every email",
+        "h3: Dynamic Content",
+        "h3: Tagging",
+        "h3: Segmentation",
+        "h2: Don’t just take our word for it",
+        "h2: Your questions—answered",
+        "h3: What is AWeber?",
+        "h3: What email marketing features does AWeber offer?",
+        "h3: Who should use AWeber for email marketing?",
+        "h3: What is email marketing?",
+        "h3: How effective is email marketing?",
+        "h3: What is an email marketing service provider?",
+        "h3: Why is email marketing important?",
+        "h3: What is email marketing software?",
+        "h3: How much does email marketing cost?",
+        "h3: How to start email marketing?",
+        "h2: Stop losing customers to email procrastination",
+        "h3: Get started for free"
+      ],
+      "ctas": [
+        "Start for $79",
+        "Get AWeber Free",
+        "Contact Customer Solutions 24/7",
+        "Free account migration service",
+        "Free workshops",
+        "Start for free →",
+        "Get started for free →",
+        "Start your setup today",
+        "Sign up today →",
+        "Contact us"
+      ],
+      "prices": [
+        "and internal deliverability consistently exceeds 99%. Personalize every email Dynamic Content Show r",
+        "fessional email marketing. Limited-time pricing: $599 $79 30-day money-back guarantee • No technical s",
+        "onal email marketing. Limited-time pricing: $599 $79 30-day money-back guarantee • No technical skill"
+      ],
+      "description": "Grow your small business with easy-to-use email marketing tools. AWeber helps you write emails faster, automate campaigns, and convert more customers.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Poppins",
+            "body": "Heebo",
+            "distinct": [
+              "Heebo",
+              "Poppins"
+            ]
+          },
+          "h1Px": 50,
+          "bodyPx": 18,
+          "bodyLineHeight": "32px",
+          "backgrounds": [
+            "#ffffff",
+            "#d3f5fe",
+            "#f0f3f5",
+            "#ffaf62"
+          ],
+          "accents": [
+            "#ffaf62",
+            "#246be8"
+          ],
+          "textColor": "#151b1e",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 43,
+          "images": 41,
+          "videos": 0,
+          "svgs": 9,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11583,
+          "domNodes": 732,
+          "domContentLoadedMs": 319,
+          "loadMs": 2695
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 3,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "30-day money-back guarantee • No technical skills required • Setup in 7 days"
+          ],
+          "links": 73
+        }
+      }
+    },
+    {
+      "n": 4,
+      "kind": "platform",
+      "title": "App Integrations | AWeber Email Marketing",
+      "url": "https://www.aweber.com/integrations/",
+      "screenshot": "shots/aweber/step-4.webp",
+      "textFile": "data/captures/aweber/page-4.txt",
+      "elapsedMs": 30882,
+      "clicks": 0,
+      "via": "nav: 750+ integrations",
+      "headings": [
+        "h1: AWeber Integrations",
+        "h3: Featured Integrations",
+        "h3: Content Management",
+        "h3: E-Commerce",
+        "h3: Landing Page",
+        "h3: Lead Generation",
+        "h3: Membership",
+        "h3: Productivity Tools",
+        "h3: Social",
+        "h3: Survey",
+        "h3: Video",
+        "h3: Webinar",
+        "h3: Other",
+        "h2: Stop losing customers to email procrastination",
+        "h3: Support center",
+        "h3: About",
+        "h3: Developers",
+        "h3: Press & media",
+        "h3: Comparisons"
+      ],
+      "ctas": [
+        "Start for $79",
+        "Get AWeber Free",
+        "Sign up form builder",
+        "Contact Customer Solutions 24/7",
+        "Free account migration service",
+        "Free workshops",
+        "Start your setup today",
+        "Contact us"
+      ],
+      "prices": [
+        "row your online store with ease. Starting at just $29/mo and we have free 15-day trial. Airbit Buy beats",
+        "ur website that can raise your conversion rate by 30%. AddThis AddThis is a content sharing and socia",
+        "st conversions on your website or landing page by 10% or more, with just 10 minutes of work. FastField",
+        "Social Proof Increase website conversion rate by 17% using social proof notifications. Influence socia",
+        "wser video calls, and secure payments all in one. 100% free. ON24 The ON24 Engagement Platform provide",
+        "ify Email Verification can reduce bounce rates by 98% & help emails reach the inbox. Instantly and safe",
+        "ime. Email List Validation is a reliable, robust, 99% accurate, and affordable solution to ensure your",
+        "he most trusted event management software. With a 97% client support satisfaction. Evenium Use Eveniu",
+        "th a referral program and grow your email list by 10% to 30% at the lowest possible cost. GrowSurf cust",
+        "ferral program and grow your email list by 10% to 30% at the lowest possible cost. GrowSurf customers e",
+        "owest possible cost. GrowSurf customers enjoy 300-1000% ROI and 9-40% monthly growth. HappyFox Chat Hap",
+        "ost. GrowSurf customers enjoy 300-1000% ROI and 9-40% monthly growth. HappyFox Chat HappyFox Chat off",
+        "arehouse tools. SegMetrics SegMetrics gives you 100% clarity on where your leads come from, how they a",
+        "fessional email marketing. Limited-time pricing: $599 $79 30-day money-back guarantee • No technical s",
+        "onal email marketing. Limited-time pricing: $599 $79 30-day money-back guarantee • No technical skill"
+      ],
+      "description": "Get the most of your email marketing campaign when you start integrating your AWeber email account with these various applications.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Source Sans Pro",
+            "body": "Source Sans Pro",
+            "distinct": [
+              "Source Sans Pro"
+            ]
+          },
+          "h1Px": 44,
+          "bodyPx": 16,
+          "bodyLineHeight": "24px",
+          "backgrounds": [
+            "#0c7ac0",
+            "#b7e0fb",
+            "#ffffff",
+            "#f4a700"
+          ],
+          "accents": [
+            "#f4a700",
+            "#b7e0fb"
+          ],
+          "textColor": "#151b1e",
+          "buttonRadius": null,
+          "buttonHeightPx": null,
+          "images": 770,
+          "videos": 0,
+          "svgs": 9,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 96704,
+          "domNodes": 6598,
+          "domContentLoadedMs": 696,
+          "loadMs": 0
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 3,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [
+            "Use Join It for simple membership management made for growing organizations. Start a free trial today.",
+            "30-day money-back guarantee • No technical skills required • Setup in 7 days"
+          ],
+          "links": 841
+        }
+      }
+    },
+    {
+      "n": 5,
+      "kind": "product",
+      "title": "Sell Online With Landing Pages and Email | AWeber",
+      "url": "https://www.aweber.com/solutions/ecommerce.htm",
+      "screenshot": "shots/aweber/step-5.webp",
+      "textFile": "data/captures/aweber/page-5.txt",
+      "elapsedMs": 37469,
+      "clicks": 0,
+      "via": "nav: Online stores",
+      "headings": [
+        "h1: Sell from your landing pages and your emails",
+        "h2: Take payments on a landing page with Stripe",
+        "h3: What you can sell",
+        "h2: Put your Shopify products on a landing page",
+        "h2: Put a buy button in your email",
+        "h2: Use PayPal or a checkout you already have",
+        "h2: What happens after someone buys",
+        "h2: Fees and limits",
+        "h2: Questions people ask",
+        "h3: Can I sell products with AWeber?",
+        "h3: Does AWeber work with Shopify?",
+        "h3: Can I put a buy button in an email?",
+        "h3: How much does AWeber charge per sale?",
+        "h3: Do I need a website to sell with AWeber?",
+        "h3: Can I sell subscriptions and payment plans?",
+        "h3: Can I sell physical products?",
+        "h3: What happens after someone buys?",
+        "h3: What do I need to get started?",
+        "h2: Make your first sale from a landing page",
+        "h3: Support center",
+        "h3: About",
+        "h3: Developers",
+        "h3: Press & media",
+        "h3: Comparisons"
+      ],
+      "ctas": [
+        "Start for $79",
+        "Get AWeber Free",
+        "Contact Customer Solutions 24/7",
+        "Free account migration service",
+        "Free workshops",
+        "Start selling free",
+        "Contact us"
+      ],
+      "prices": [
+        "Free, Lite, Plus, and Unlimited OUR FEE PER SALE 1.0% on Free and Lite. 0.6% on Plus and Unlimited. You",
+        "Unlimited OUR FEE PER SALE 1.0% on Free and Lite. 0.6% on Plus and Unlimited. Your payment processor's f",
+        "u want. For example, \"Add a payment button for my $50 gift card.\" The builder adds a button that match",
+        "n between. Picture a Friday email about your new $19 workbook. Your subscriber reads it, clicks Buy, p",
+        "ayPal button so visitors can buy the workbook for $19.\" You get a working Buy Now or Subscribe button t",
+        "on top. Plan Our fee per sale Landing pages Free 1.0% 1 Lite 1.0% 3 Plus 0.6% Unlimited Unlimited 0.6%",
+        "n Our fee per sale Landing pages Free 1.0% 1 Lite 1.0% 3 Plus 0.6% Unlimited Unlimited 0.6% Unlimited A",
+        "r sale Landing pages Free 1.0% 1 Lite 1.0% 3 Plus 0.6% Unlimited Unlimited 0.6% Unlimited A few limits",
+        "1.0% 1 Lite 1.0% 3 Plus 0.6% Unlimited Unlimited 0.6% Unlimited A few limits to know before you build:"
+      ],
+      "description": "Take payments on a landing page with Stripe, add your Shopify products and cart, and put buy buttons in your emails. Ecommerce comes with every plan, including Free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Inter",
+            "body": "Heebo",
+            "distinct": [
+              "Heebo",
+              "Inter",
+              "Poppins"
+            ]
+          },
+          "h1Px": 67,
+          "bodyPx": 18,
+          "bodyLineHeight": "32px",
+          "backgrounds": [
+            "#fffdf9",
+            "#ffffff",
+            "#2f464e",
+            "#f4f7f8"
+          ],
+          "accents": [
+            "#ff8c00",
+            "#ffc641"
+          ],
+          "textColor": "#151b1e",
+          "buttonRadius": "4px",
+          "buttonHeightPx": 43,
+          "images": 21,
+          "videos": 0,
+          "svgs": 22,
+          "stickyHeader": false,
+          "colorSchemeMeta": null,
+          "pageHeightPx": 11074,
+          "domNodes": 737,
+          "domContentLoadedMs": 914,
+          "loadMs": 2980
+        },
+        "merch": {
+          "planCards": 2,
+          "priceElements": 2,
+          "badges": [],
+          "billingToggles": [],
+          "tables": 2,
+          "promos": [],
+          "links": 66
+        }
+      }
+    },
+    {
+      "n": 6,
+      "kind": "signup",
+      "title": "An Email Marketing Team for One-Person Businesses | AWeber",
+      "url": "https://www.aweber.com/",
+      "screenshot": "shots/aweber/step-6.webp",
+      "textFile": "data/captures/aweber/page-6.txt",
+      "elapsedMs": 10395,
+      "clicks": 1,
+      "via": "click: \"Start free\"",
+      "headings": [
+        "h1: An email marketing team for the one-person business.",
+        "h2: The team you'd hire if you could.",
+        "h3: Digital Designer",
+        "h3: Conversion Copywriter",
+        "h3: Inbox specialist",
+        "h3: Sales expert",
+        "h3: Marketing analyst",
+        "h3: Human support",
+        "h2: The proof is in the inbox.",
+        "h3: Your team builds your booking page and welcome series, so people book that first call.",
+        "h2: Ask your team from ChatGPT or Claude.",
+        "h3: Knows what generic AI doesn't.",
+        "h3: Person or AI? Both.",
+        "h3: The people make the product.",
+        "h2: A day with your team.",
+        "h2: Your team checks every email before it goes out.",
+        "h3: Every link, name, and list",
+        "h3: Unsubscribe, sender, and spam check",
+        "h2: Names you know send with AWeber.",
+        "h2: The people behind AWeber",
+        "h3: What we know, built in.",
+        "h3: Built to reach the inbox.",
+        "h3: Your list stays yours.",
+        "h3: Real people, 24/7.",
+        "h2: Stuck? Talk to a person.",
+        "h2: Start with your team for free.",
+        "h3: Included on the free plan",
+        "h2: Email marketing, answered.",
+        "h2: Ready to hire your marketing team?",
+        "h2: One useful email a week. From us, about yours.",
+        "h2: Start with your team for free"
+      ],
+      "ctas": [
+        "Start free",
+        "Contact support",
+        "Still unsure? Talk to our team.",
+        "Free workshops",
+        "Contact",
+        "Start growing today"
+      ],
+      "prices": [
+        "now Email designed On brand 6 Purchase Order +$48.00 Maya bought +37 this week An email marketing te",
+        "very plan, the free plan too. Paid plans start at $15 a month. Digital Designer Emails, forms, and la",
+        "ched workouts a week. Starts June 3. Small group $129 1:1 $249 At home $79 Save my spot On brand Conver",
+        "outs a week. Starts June 3. Small group $129 1:1 $249 At home $79 Save my spot On brand Conversion Copy",
+        "Starts June 3. Small group $129 1:1 $249 At home $79 Save my spot On brand Conversion Copywriter Emai",
+        "keeps your emails landing in the inbox, backed by 99%+ monthly deliverability. Primary 5 Promotions So",
+        "day New This week's market box Wildflower honey $14 Add to order Sourdough loaf $9 Add to order C",
+        "ildflower honey $14 Add to order Sourdough loaf $9 Add to order Cold brew 32 oz $12 Add to order",
+        "Sourdough loaf $9 Add to order Cold brew 32 oz $12 Add to order 18 orders from this email · $642 i",
+        "oz $12 Add to order 18 orders from this email · $642 in sales Marketing analyst A clear read on what",
+        "d on what's working and what to try next. Opened 52.4% Clicked 8.3% Clicks by send day Last 30 days M",
+        "king and what to try next. Opened 52.4% Clicked 8.3% Clicks by send day Last 30 days M T W T F S S",
+        "of Exploding Topics. 1M+ small businesses served 99%+ monthly deliverability 4.9 from 2,056 Google rev",
+        "mail you send. Monthly deliverability stays above 99%. Your list stays yours. You own your data. Your",
+        "team for free. Free plan No card. No time limit. $ 0 Everything you need to build a list and send you"
+      ],
+      "description": "Hire your own AI-powered team of designers, writers, and deliverability pros, with real people on support 24/7. Five AI specialists on every plan. Start free.",
+      "signals": {
+        "design": {
+          "fonts": {
+            "h1": "Gabarito",
+            "body": "Figtree",
+            "distinct": [
+              "Figtree",
+              "Gabarito",
+              "Georgia"
+            ]
+          },
+          "h1Px": 65,
+          "bodyPx": 14,
+          "bodyLineHeight": "20px",
+          "backgrounds": [
+            "#ffffff",
+            "#f3f5fa",
+            "#121a47",
+            "#ff6a1f"
+          ],
+          "accents": [
+            "#ff6a1f",
+            "#121a47"
+          ],
+          "textColor": "#c3cdee",
+          "buttonRadius": "999px",
+          "buttonHeightPx": 48,
+          "images": 71,
+          "videos": 0,
+          "svgs": 82,
+          "stickyHeader": true,
+          "colorSchemeMeta": "light dark",
+          "pageHeightPx": 13578,
+          "domNodes": 1526,
+          "domContentLoadedMs": 427,
+          "loadMs": 2524
+        },
+        "merch": {
+          "planCards": 3,
+          "priceElements": 6,
+          "badges": [
+            "New"
+          ],
+          "billingToggles": [],
+          "tables": 0,
+          "promos": [],
+          "links": 47
+        }
+      },
+      "form": {
+        "fields": [
+          {
+            "type": "email",
+            "label": "Email address"
+          },
+          {
+            "type": "text",
+            "label": "First Name"
+          },
+          {
+            "type": "text",
+            "label": "Last Name"
+          },
+          {
+            "type": "text",
+            "label": "Email Address"
+          }
+        ],
+        "alternatives": [
+          "Continue with Google"
+        ],
+        "submit": [
+          "Continue with Google",
+          "Start growing today"
+        ],
+        "consent": [
+          "© AWeber Communications. Chalfont, Pennsylvania. Privacy Contact"
+        ],
+        "pageHeightPx": 13578,
+        "passwordAsked": false
+      },
+      "note": "Stopped here: the page asks for an email or password. Nothing is typed."
+    }
+  ],
+  "navMap": [
+    {
+      "label": "Pricing",
+      "href": "https://www.aweber.com/pricing.htm",
+      "area": "header",
+      "kind": "pricing"
+    },
+    {
+      "label": "Tagging and segments",
+      "href": "https://www.aweber.com/email-marketing-features.htm",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "750+ integrations",
+      "href": "https://www.aweber.com/integrations/",
+      "area": "header",
+      "kind": "platform"
+    },
+    {
+      "label": "Coaches",
+      "href": "https://www.aweber.com/coaching.htm",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Creators",
+      "href": "https://www.aweber.com/youtuber.htm",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Makers and shops",
+      "href": "https://www.aweber.com/etsy.htm",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Nonprofits",
+      "href": "https://www.aweber.com/solutions/nonprofits.htm",
+      "area": "header",
+      "kind": "solutions"
+    },
+    {
+      "label": "Online stores",
+      "href": "https://www.aweber.com/solutions/ecommerce.htm",
+      "area": "header",
+      "kind": "product"
+    },
+    {
+      "label": "Free workshops",
+      "href": "https://www.aweber.com/events/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "The Shift AI Show",
+      "href": "https://www.aweber.com/shift/index.htm",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Blog",
+      "href": "https://blog.aweber.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Help center",
+      "href": "https://docs.aweber.com/",
+      "area": "header",
+      "kind": "resources"
+    },
+    {
+      "label": "Still unsure? Talk to our team.",
+      "href": "https://www.aweber.com/contact-us.htm",
+      "area": "header",
+      "kind": "other"
+    },
+    {
+      "label": "Landing pages",
+      "href": "https://www.aweber.com/ai/landing-page-builder.htm",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Signup forms",
+      "href": "https://www.aweber.com/ai/signup-form.htm",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Automation",
+      "href": "https://www.aweber.com/email-automation.htm",
+      "area": "footer",
+      "kind": "product"
+    },
+    {
+      "label": "Your AI team",
+      "href": "https://www.aweber.com/ai/index.htm",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "Compare",
+      "href": "https://www.aweber.com/compare/",
+      "area": "footer",
+      "kind": "other"
+    },
+    {
+      "label": "About",
+      "href": "https://www.aweber.com/about.htm",
+      "area": "footer",
+      "kind": "company"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.aweber.com/careers.htm",
+      "area": "footer",
+      "kind": "other"
+    }
+  ],
+  "stack": {
+    "generator": null,
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "www.gstatic.com",
+      "s.yimg.com",
+      "connect.facebook.net",
+      "assets.aweber-static.com",
+      "companion.frontapp.com",
+      "googleads.g.doubleclick.net",
+      "ph.aweber.com",
+      "accounts.google.com",
+      "analytics.aweber.com",
+      "www.google.com",
+      "cdn.siftscience.com"
+    ],
+    "signals": [
+      "Google Tag Manager dataLayer"
+    ],
+    "server": "cloudflare",
+    "poweredBy": null
+  },
+  "sources": [
+    "https://www.aweber.com"
+  ],
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "AWeber sells email marketing to one-person businesses and now frames it as an AI team: designer, copywriter, inbox specialist, sales expert, analyst and human support.",
+        "keyPoints": [
+          "Home headline: 'An email marketing team for the one-person business.'",
+          "Audience pages in navigation: Coaches, Creators, Makers and shops, Nonprofits.",
+          "Home also promotes connecting AWeber to ChatGPT or Claude."
+        ],
+        "gaps": [
+          "Company and about pages were not surveyed."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three plans on a 14-day trial, priced annually first, plus a done-for-you setup offer with a struck-through price.",
+        "keyPoints": [
+          "Plus is $20.00 a month billed annually; Lite is $12.50 a month billed annually.",
+          "Done For You adds $79 setup, shown beside a struck-through $599, on top of $20.00 a month.",
+          "Plus caps sends at 12x subscriber volume; Lite at 10x, with 3 landing pages, 3 automations and 3 users.",
+          "Conflict: the home page says 'Paid plans start at $15 a month' while the pricing page shows Lite at $12.50 a month billed annually."
+        ],
+        "table": {
+          "columns": [
+            "Plan",
+            "Price",
+            "Limits"
+          ],
+          "rows": [
+            [
+              "Done For You",
+              "$20.00/month + $79 setup fee",
+              "Expert-built setup, 30 days of unlimited edits"
+            ],
+            [
+              "Plus",
+              "$20.00/month, billed annually",
+              "Unlimited landing pages and automations"
+            ],
+            [
+              "Lite",
+              "$12.50/month, billed annually",
+              "3 landing pages, 3 automations, 3 users"
+            ]
+          ]
+        },
+        "gaps": [
+          "The free plan's limits were not in the saved text."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "AWeber merchandises with a free tier, a 14-day trial, a banner for 'up to 4 Months Free' and a discounted done-for-you add-on. For merchants it adds sales from landing pages and email.",
+        "keyPoints": [
+          "Entry ladder: Free, Lite, Plus, Unlimited, with Done For You as a service upsell.",
+          "A 'Get up to 4 Months Free' banner and Monthly/Annually toggle sit above the plans.",
+          "Ecommerce is included on every plan; the fee per sale drops from 1.0% on Free and Lite to 0.6% on Plus and Unlimited.",
+          "Merchants can sell ebooks, courses, memberships and gift cards through Stripe, Shopify Buy Button or PayPal.",
+          "No catalogue, collection or search tools are shown; it is a buy-button model."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "A directory of integrations plus an AI builder surface; no developer API reference was surveyed.",
+        "keyPoints": [
+          "Integrations page lists categories such as E-Commerce, Landing Page, Membership and Webinar.",
+          "Plan table lists a ChatGPT plugin and Claude connector as AI features.",
+          "Landing pages can be built by an AI builder or a drag-and-drop editor."
+        ],
+        "gaps": [
+          "No API or developer docs were seen."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "Home and pricing look like two different sites.",
+        "keyPoints": [
+          "Home uses Gabarito headings and Figtree body text with navy #121a47 and orange #ff6a1f, and 999px pill buttons.",
+          "Pricing uses Poppins and Heebo with sand and yellow accents (#ffaf62, #ffc641) and 4px button corners.",
+          "The home page header is sticky; pricing's is not."
+        ],
+        "gaps": [
+          "No screenshots were viewed."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The 'Start free' button on the home page did not leave the page; the saved signup step is the home page again. The features page shows an embedded form with Continue with Google, first name, last name and email address, a 'Start for free' button and a consent line pointing to the Service Agreement and Data Processing Terms. That form was not submitted.",
+  "scores": {
+    "jtbd_fit": {
+      "score": 4,
+      "evidence": "Home states the job: email marketing for one-person businesses, with named audiences.",
+      "step": 1
+    },
+    "capability_visible": {
+      "score": 3,
+      "evidence": "Features and pricing pages list capabilities in detail, but no demo or trial screens were reached.",
+      "step": 3
+    },
+    "pricing_transparency": {
+      "score": 4,
+      "evidence": "Prices, limits, trial, setup fee and ecommerce fee per sale are published; the free plan limits were not captured.",
+      "step": 2
+    },
+    "product_breadth": {
+      "score": 3,
+      "evidence": "Email, landing pages, forms, automation and ecommerce are listed; how the AI team maps to plans is unclear.",
+      "step": 1
+    },
+    "platform_depth": {
+      "score": 3,
+      "evidence": "Integrations directory and AI connectors listed; no API reference was seen.",
+      "step": 4
+    },
+    "time_to_value": {
+      "score": null,
+      "evidence": "Not reached.",
+      "step": null
+    },
+    "friction": {
+      "score": 4,
+      "evidence": "The visible signup form asks for Google or first name, last name and email only.",
+      "step": 3
+    },
+    "trust": {
+      "score": 3,
+      "evidence": "Home cites 1M+ small businesses and a Google rating, but not in a verifiable form.",
+      "step": 1
+    },
+    "mobile": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "states": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "a11y_basics": {
+      "score": null,
+      "evidence": "Not assessed.",
+      "step": null
+    },
+    "value_prop_clarity": {
+      "score": 4,
+      "evidence": "One sentence names the buyer and the offer.",
+      "step": 1
+    },
+    "proof_quality": {
+      "score": 3,
+      "evidence": "Specific numbers (99%+ deliverability, 4.9 from 2,056 Google reviews) appear without a source link in the saved text.",
+      "step": 1
+    },
+    "persuasion_integrity": {
+      "score": 3,
+      "evidence": "A struck-through $599 against $79 and 'up to 4 Months Free' are standard pressure.",
+      "step": 2
+    },
+    "cta_logic": {
+      "score": 2,
+      "evidence": "'Start free' on the home page returned to the home page instead of a form.",
+      "step": 6
+    },
+    "company_narrative": {
+      "score": 2,
+      "evidence": "Home says paid plans start at $15 a month; pricing shows $12.50 a month.",
+      "step": 2
+    },
+    "offer_packaging": {
+      "score": 4,
+      "evidence": "Free, Lite, Plus and a Done For You service form a clear ladder with a trial.",
+      "step": 2
+    },
+    "offer_architecture": {
+      "score": 4,
+      "evidence": "Annual-first pricing, strike-through setup price and a lower ecommerce fee on higher plans.",
+      "step": 2
+    },
+    "merchant_merch_tools": {
+      "score": 3,
+      "evidence": "Buy buttons and payment pages on landing pages and in email; no catalogue or search.",
+      "step": 5
+    },
+    "visual_craft": {
+      "score": null,
+      "evidence": "No screenshots viewed.",
+      "step": null
+    },
+    "system_coherence": {
+      "score": 2,
+      "evidence": "Different typefaces, accents and button radii between home and pricing.",
+      "step": 2
+    },
+    "merchant_design_control": {
+      "score": 3,
+      "evidence": "Canva in the email editor, theme settings and a drag-and-drop landing page editor.",
+      "step": 3
+    }
+  },
+  "read": {
+    "summary": "A small-business email tool with a clean ladder and an ecommerce fee that falls as the plan rises. It contradicts itself on its own entry price.",
+    "pros": [
+      "Fees, limits and trial terms are published in one table.",
+      "Ecommerce is included on every plan with a stated fee per sale.",
+      "Free, Lite, Plus and a done-for-you service make the upsell path obvious."
+    ],
+    "cons": [
+      "Home says paid plans start at $15 a month; pricing says $12.50.",
+      "'Start free' on the home page did not reach a form.",
+      "Home and pricing differ in fonts, colours and buttons."
+    ],
+    "howItSells": "Sells a team instead of a tool: roles for design, copy and analysis, backed by a trial and a done-for-you option, with price anchors via a struck-through setup fee.",
+    "copy": [
+      "Publish the fee per sale by plan.",
+      "Offer a service upsell next to the self-serve plans."
+    ],
+    "avoid": [
+      "Quote a different entry price on the home page than on pricing.",
+      "A primary button that returns to the page it is on."
+    ],
+    "tactics": [
+      "anchoring",
+      "scarcity",
+      "commitment_ladder"
+    ],
+    "confidence": "low",
+    "unknowns": [
+      "What the free plan includes.",
+      "Whether 'Start free' works in a normal browser.",
+      "Mobile experience."
+    ],
+    "hypothesis": {
+      "statement": "Showing the same entry price ($12.50 a month annual) on the home page and pricing page will raise trial starts.",
+      "metric": "Pricing-page-to-trial-start rate",
+      "guardrail": "Lite-to-Plus upgrade share",
+      "decisionRule": "Ship if trial starts rise over two weeks and upgrade share does not fall."
+    }
+  },
+  "claims": [
+    {
+      "text": "Paid plans start at $15 a month.",
+      "verdict": "plausible",
+      "step": 6,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Try AWeber free with a 14-day trial.",
+      "verdict": "proven",
+      "step": 2,
+      "evidenceStep": 2
+    },
+    {
+      "text": "Ecommerce comes with every plan, including Free.",
+      "verdict": "plausible",
+      "step": 5,
+      "evidenceStep": 5
+    }
+  ],
+  "focus": "whole-site survey"
+}

@@ -1,0 +1,348 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "Sendlane sells email and SMS marketing to ecommerce brands, framed as a 'retention' tool that unifies customer data. The most important fact on the site is that it has been acquired by Privy and no longer takes new signups.",
+    "keyPoints": [
+     "Home headline: 'Smarter Email & SMS', aimed at eCommerce brands, with a 'retention revolution' section.",
+     "A banner on the pricing page says Sendlane has been acquired by Privy.",
+     "The signup page says new Sendlane signups are closed and sends new customers to Privy.",
+     "The home page, product pages and pricing page still carry 'Try For Free' and 'Get Started' calls to action."
+    ],
+    "gaps": [
+     "No Privy pages were surveyed, so what happens to existing customers is not known."
+    ]
+   },
+   {
+    "id": "offerings",
+    "title": "Products and offerings",
+    "summary": "Four named products sit under one platform: email, SMS, forms and reviews, with automations, segmentation and analytics listed as capabilities.",
+    "keyPoints": [
+     "Navigation also lists Audiences, Multivariate Testing, Real-Time Analytics and Sendlane Beacon, which were not opened.",
+     "Reviews are described as free, with collection, moderation and display included."
+    ],
+    "table": {
+     "columns": [
+      "Product",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Email Marketing",
+       "Pre-built templates, dynamic abandoned cart emails and send-time prediction from contact behaviour"
+      ],
+      [
+       "SMS Marketing",
+       "Two-way reply, built-in compliance features and pre-built automation funnels"
+      ],
+      [
+       "Forms",
+       "Targeted, multi-step forms and questionnaires with drag-and-drop layouts"
+      ],
+      [
+       "Reviews",
+       "Review collection, moderation and dynamic reviews inserted into abandoned cart emails"
+      ]
+     ]
+    },
+    "gaps": [
+     "Beacon, Audiences and Deep-Data Integrations pages were in navigation but not opened."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Pricing is by send volume, not by contact count. The page leads with 'Unlimited Contacts - Pay for sends, not profiles' and a volume selector.",
+    "keyPoints": [
+     "The selector starts at 50,000 emails and goes up to 1,000,000, with a quote route above that.",
+     "At 50,000 emails per month the plan shown is $100, billed monthly or annually.",
+     "Overage is a $2.00 CPM; SMS starts at $0.009 per credit including carrier fees.",
+     "Three support tiers (Professional, Enterprise, Enterprise Plus) add onboarding and a dedicated contact; the page says dedicated services need an annual contract."
+    ],
+    "table": {
+     "columns": [
+      "Item",
+      "Rate"
+     ],
+     "rows": [
+      [
+       "50,000 emails per month",
+       "$100"
+      ],
+      [
+       "Overage",
+       "CPM $2.00"
+      ],
+      [
+       "SMS",
+       "from $0.009 per credit, carrier fees included"
+      ]
+     ]
+    },
+    "gaps": [
+     "Prices for the other volume steps are only visible by moving the selector, so they are not in the saved text.",
+     "The page asks 'Do you offer a free trial?' but the answer was not captured."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "Sendlane packages one usage-priced plan and puts the differentiator, unlimited contacts, in the page title. Merchant-facing tools are about audience capture and messaging, not catalogue merchandising.",
+    "keyPoints": [
+     "Entry offer is a volume selector with a single plan card, so the shopper chooses a number rather than a tier.",
+     "Support is the upsell ladder: Professional, Enterprise, Enterprise Plus.",
+     "Reviews are bundled free and used as a cross-sell into abandoned cart emails.",
+     "Forms with targeting rules and questionnaires are the merchant's data-capture tools.",
+     "No product catalogue, collection or search tooling is shown; the product feeds come from the store platform."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "Little is public. The survey found a partner programme and an integration pitch, but no API reference or developer docs.",
+    "keyPoints": [
+     "Partner page splits Agency Partner and Tech Partner, and says integrations extend the core product.",
+     "The partner page claims reach to 2,000+ merchants and businesses.",
+     "A Knowledge Base exists in navigation but was not opened.",
+     "Site runs on Webflow-hosted assets behind Cloudflare, with HubSpot and Google tags."
+    ],
+    "gaps": [
+     "No API or developer documentation was seen in the surveyed pages."
+    ]
+   },
+   {
+    "id": "design",
+    "title": "Design",
+    "summary": "A bright, rounded marketing design with a pink accent that changes typeface between the home page and pricing page.",
+    "keyPoints": [
+     "Home uses Poppins with a 68px headline, accents #ff3c78 and #325aff, and 20px rounded buttons.",
+     "Pricing switches to Gt walsheim with a 52px headline and 19px button corners.",
+     "Pages are long: 7899px on the home page and 5975px on pricing.",
+     "Merchants get drag-and-drop form layouts; no theme or brand tools were surveyed."
+    ],
+    "gaps": [
+     "No screenshots were viewed, so layout and imagery are not assessed."
+    ]
+   },
+   {
+    "id": "company",
+    "title": "Company presentation",
+    "summary": "The site is built on customer-outcome numbers, but the central company fact, the acquisition, is a banner rather than the story.",
+    "keyPoints": [
+     "Customer stories list outcomes such as 35% email revenue, 41% attributed revenue and 127% ROI.",
+     "A pricing testimonial quotes a 39% deliverability gain.",
+     "Events page shows 'No upcoming events & webinars'.",
+     "The acquisition is stated on pricing, the blog feature and the signup page, but the home page headline still sells new signups."
+    ]
+   }
+  ]
+ },
+ "signupPath": "The 'Get Started' button on the pricing page leads to auth.sendlane.com/register, which is not a form. It states that Sendlane has been acquired by Privy, that new Sendlane signups are no longer accepted, and offers a 'Sign up with Privy' button plus login and support links for existing customers.",
+ "signupEnd": "Button: 'Get Started'. Led to a notice page, not an account form. It asks for nothing; it offers 'Sign up with Privy' and 'Log in' for existing customers. Nothing was entered, and the Privy signup was not followed.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home and product pages name ecommerce retention via email and SMS as the job.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Product pages describe features in copy; no screenshots or demo were part of the saved text.",
+   "step": 7
+  },
+  "pricing_transparency": {
+   "score": 3,
+   "evidence": "A $100 price at 50,000 emails and a $2.00 CPM overage are shown, but other volumes sit behind a selector and the trial answer was not captured.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 4,
+   "evidence": "Email, SMS, Forms and Reviews each have a page with a clear job.",
+   "step": 7
+  },
+  "platform_depth": {
+   "score": 2,
+   "evidence": "Only a partner programme page was found; no API reference or docs were surveyed.",
+   "step": 4
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "The signup path is closed, so time to value could not be assessed.",
+   "step": null
+  },
+  "friction": {
+   "score": 1,
+   "evidence": "Every 'Get Started' path ends at a notice that new signups are closed.",
+   "step": 10
+  },
+  "trust": {
+   "score": 3,
+   "evidence": "Named customer stories and quotes with outcome figures, but the acquisition notice sits outside the main pitch.",
+   "step": 5
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 4,
+   "evidence": "'Smarter Email & SMS' plus ecommerce brands is clear at the top of the home page.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "Customer stories carry specific percentages, but each is the customer's own claim with no method.",
+   "step": 5
+  },
+  "persuasion_integrity": {
+   "score": 2,
+   "evidence": "The site keeps selling 'Try For Free' while signups are closed.",
+   "step": 10
+  },
+  "cta_logic": {
+   "score": 1,
+   "evidence": "The primary CTA leads to a page saying the product cannot be signed up for.",
+   "step": 10
+  },
+  "company_narrative": {
+   "score": 2,
+   "evidence": "Pricing and the blog announce the Privy acquisition; the home page and product pages do not.",
+   "step": 2
+  },
+  "offer_packaging": {
+   "score": 3,
+   "evidence": "One volume-priced plan with support tiers; no free tier or trial answer captured.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 3,
+   "evidence": "Pay for sends, not profiles is a distinct anchor, and reviews are bundled as a free add-on.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": 2,
+   "evidence": "Forms with targeting and dynamic reviews in email help capture and conversion; catalogue merchandising is not offered.",
+   "step": 3
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "No screenshots viewed.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": 2,
+   "evidence": "Typeface changes from Poppins on the home page to Gt walsheim on pricing, and the accent set differs.",
+   "step": 2
+  },
+  "merchant_design_control": {
+   "score": 3,
+   "evidence": "Drag-and-drop form layouts and email templates are offered; no brand kit or theming was surveyed.",
+   "step": 3
+  }
+ },
+ "read": {
+  "summary": "A usage-priced email and SMS platform whose live site still sells a product it has stopped selling to new customers. The priced-on-sends idea is worth copying; the live funnel is not.",
+  "pros": [
+   "Pricing by sends instead of contacts is stated in the page title and tied to unlimited profiles.",
+   "Reviews are bundled free and wired into abandoned cart emails.",
+   "Named customer stories carry specific outcome percentages."
+  ],
+  "cons": [
+   "Every signup path ends at a closed-signup notice that points to Privy.",
+   "The home page does not mention the acquisition.",
+   "No API or developer documentation surfaced.",
+   "Only one price point is visible without using the selector."
+  ],
+  "howItSells": "Sells outcomes to ecommerce brands: revenue per contact, deliverability and ROI percentages from customers, with a free reviews module as a bonus. The pitch is intact; the close is not.",
+  "copy": [
+   "Price on the unit the merchant controls (sends) and say so in the title.",
+   "Bundle a free module that feeds the core product."
+  ],
+  "avoid": [
+   "Keep 'Try For Free' buttons live after signups close.",
+   "Announce an acquisition on some pages and not on the home page."
+  ],
+  "tactics": [
+   "social_proof",
+   "anchoring"
+  ],
+  "confidence": "medium",
+  "unknowns": [
+   "What happens to existing customers after the acquisition.",
+   "Prices at volumes other than 50,000.",
+   "Whether any developer docs exist.",
+   "Mobile experience."
+  ],
+  "hypothesis": {
+   "statement": "Replacing 'Try For Free' and 'Get Started' with a single 'Sign up with Privy' route will raise completed signups from the paid and organic landing pages.",
+   "metric": "Share of CTA clicks that reach a Privy account form",
+   "guardrail": "Existing-customer login and support contact volume",
+   "decisionRule": "Ship if the share of CTA clicks reaching an account form rises over two weeks without a rise in support contacts."
+  },
+  "subjects": {
+   "merchandising": {
+    "summary": "One volume-priced plan with support tiers on top, plus a free reviews module. The packaging is simple; the unit of price is the idea.",
+    "pros": [
+     "Unlimited contacts is the pricing anchor.",
+     "Reviews are free and feed abandoned cart emails.",
+     "Support tiers give a clear upsell path."
+    ],
+    "cons": [
+     "Only one plan card is shown at a time.",
+     "No catalogue or collection tools.",
+     "The free-trial answer was not captured."
+    ]
+   },
+   "design": {
+    "summary": "Bright and rounded, but the typeface and accents change between home and pricing.",
+    "pros": [
+     "Rounded buttons and a strong pink accent give a recognisable look.",
+     "Drag-and-drop form layouts give merchants some control."
+    ],
+    "cons": [
+     "Poppins on home, Gt walsheim on pricing.",
+     "Long pages with repeated testimonial blocks."
+    ]
+   }
+  }
+ },
+ "claims": [
+  {
+   "text": "Unlimited Contacts - Pay for sends, not profiles",
+   "verdict": "proven",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "As soon as we switched to Sendlane, email deliverability went up by 39%",
+   "verdict": "unsupported",
+   "step": 2,
+   "evidenceStep": null
+  },
+  {
+   "text": "Turn sales into reviews and reviews into more sales. All for FREE.",
+   "verdict": "plausible",
+   "step": 9,
+   "evidenceStep": 9
+  },
+  {
+   "text": "we are no longer accepting new Sendlane signups",
+   "verdict": "proven",
+   "step": 10,
+   "evidenceStep": 10
+  }
+ ]
+}

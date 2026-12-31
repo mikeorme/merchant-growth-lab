@@ -1,0 +1,268 @@
+{
+ "dossier": {
+  "sections": [
+   {
+    "id": "positioning",
+    "title": "Positioning",
+    "summary": "AWeber sells email marketing to one-person businesses and now frames it as an AI team: designer, copywriter, inbox specialist, sales expert, analyst and human support.",
+    "keyPoints": [
+     "Home headline: 'An email marketing team for the one-person business.'",
+     "Audience pages in navigation: Coaches, Creators, Makers and shops, Nonprofits.",
+     "Home also promotes connecting AWeber to ChatGPT or Claude."
+    ],
+    "gaps": [
+     "Company and about pages were not surveyed."
+    ]
+   },
+   {
+    "id": "pricing",
+    "title": "Pricing",
+    "summary": "Three plans on a 14-day trial, priced annually first, plus a done-for-you setup offer with a struck-through price.",
+    "keyPoints": [
+     "Plus is $20.00 a month billed annually; Lite is $12.50 a month billed annually.",
+     "Done For You adds $79 setup, shown beside a struck-through $599, on top of $20.00 a month.",
+     "Plus caps sends at 12x subscriber volume; Lite at 10x, with 3 landing pages, 3 automations and 3 users.",
+     "Conflict: the home page says 'Paid plans start at $15 a month' while the pricing page shows Lite at $12.50 a month billed annually."
+    ],
+    "table": {
+     "columns": [
+      "Plan",
+      "Price",
+      "Limits"
+     ],
+     "rows": [
+      [
+       "Done For You",
+       "$20.00/month + $79 setup fee",
+       "Expert-built setup, 30 days of unlimited edits"
+      ],
+      [
+       "Plus",
+       "$20.00/month, billed annually",
+       "Unlimited landing pages and automations"
+      ],
+      [
+       "Lite",
+       "$12.50/month, billed annually",
+       "3 landing pages, 3 automations, 3 users"
+      ]
+     ]
+    },
+    "gaps": [
+     "The free plan's limits were not in the saved text."
+    ]
+   },
+   {
+    "id": "merchandising",
+    "title": "Merchandising",
+    "summary": "AWeber merchandises with a free tier, a 14-day trial, a banner for 'up to 4 Months Free' and a discounted done-for-you add-on. For merchants it adds sales from landing pages and email.",
+    "keyPoints": [
+     "Entry ladder: Free, Lite, Plus, Unlimited, with Done For You as a service upsell.",
+     "A 'Get up to 4 Months Free' banner and Monthly/Annually toggle sit above the plans.",
+     "Ecommerce is included on every plan; the fee per sale drops from 1.0% on Free and Lite to 0.6% on Plus and Unlimited.",
+     "Merchants can sell ebooks, courses, memberships and gift cards through Stripe, Shopify Buy Button or PayPal.",
+     "No catalogue, collection or search tools are shown; it is a buy-button model."
+    ]
+   },
+   {
+    "id": "platform",
+    "title": "Technical platform",
+    "summary": "A directory of integrations plus an AI builder surface; no developer API reference was surveyed.",
+    "keyPoints": [
+     "Integrations page lists categories such as E-Commerce, Landing Page, Membership and Webinar.",
+     "Plan table lists a ChatGPT plugin and Claude connector as AI features.",
+     "Landing pages can be built by an AI builder or a drag-and-drop editor."
+    ],
+    "gaps": [
+     "No API or developer docs were seen."
+    ]
+   },
+   {
+    "id": "design",
+    "title": "Design",
+    "summary": "Home and pricing look like two different sites.",
+    "keyPoints": [
+     "Home uses Gabarito headings and Figtree body text with navy #121a47 and orange #ff6a1f, and 999px pill buttons.",
+     "Pricing uses Poppins and Heebo with sand and yellow accents (#ffaf62, #ffc641) and 4px button corners.",
+     "The home page header is sticky; pricing's is not."
+    ],
+    "gaps": [
+     "No screenshots were viewed."
+    ]
+   }
+  ]
+ },
+ "signupPath": "The 'Start free' button on the home page did not leave the page; the saved signup step is the home page again. The features page shows an embedded form with Continue with Google, first name, last name and email address, a 'Start for free' button and a consent line pointing to the Service Agreement and Data Processing Terms. That form was not submitted.",
+ "signupEnd": "Button: 'Start free'. It led back to the home page rather than an account form. A form with Google, name and email fields and a consent line is shown on the features page; nothing was entered and nothing beyond that was reached.",
+ "scores": {
+  "jtbd_fit": {
+   "score": 4,
+   "evidence": "Home states the job: email marketing for one-person businesses, with named audiences.",
+   "step": 1
+  },
+  "capability_visible": {
+   "score": 3,
+   "evidence": "Features and pricing pages list capabilities in detail, but no demo or trial screens were reached.",
+   "step": 3
+  },
+  "pricing_transparency": {
+   "score": 4,
+   "evidence": "Prices, limits, trial, setup fee and ecommerce fee per sale are published; the free plan limits were not captured.",
+   "step": 2
+  },
+  "product_breadth": {
+   "score": 3,
+   "evidence": "Email, landing pages, forms, automation and ecommerce are listed; how the AI team maps to plans is unclear.",
+   "step": 1
+  },
+  "platform_depth": {
+   "score": 3,
+   "evidence": "Integrations directory and AI connectors listed; no API reference was seen.",
+   "step": 4
+  },
+  "time_to_value": {
+   "score": null,
+   "evidence": "Not reached.",
+   "step": null
+  },
+  "friction": {
+   "score": 4,
+   "evidence": "The visible signup form asks for Google or first name, last name and email only.",
+   "step": 3
+  },
+  "trust": {
+   "score": 3,
+   "evidence": "Home cites 1M+ small businesses and a Google rating, but not in a verifiable form.",
+   "step": 1
+  },
+  "mobile": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  },
+  "states": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  },
+  "a11y_basics": {
+   "score": null,
+   "evidence": "Not assessed.",
+   "step": null
+  },
+  "value_prop_clarity": {
+   "score": 4,
+   "evidence": "One sentence names the buyer and the offer.",
+   "step": 1
+  },
+  "proof_quality": {
+   "score": 3,
+   "evidence": "Specific numbers (99%+ deliverability, 4.9 from 2,056 Google reviews) appear without a source link in the saved text.",
+   "step": 1
+  },
+  "persuasion_integrity": {
+   "score": 3,
+   "evidence": "A struck-through $599 against $79 and 'up to 4 Months Free' are standard pressure.",
+   "step": 2
+  },
+  "cta_logic": {
+   "score": 2,
+   "evidence": "'Start free' on the home page returned to the home page instead of a form.",
+   "step": 6
+  },
+  "company_narrative": {
+   "score": 2,
+   "evidence": "Home says paid plans start at $15 a month; pricing shows $12.50 a month.",
+   "step": 2
+  },
+  "offer_packaging": {
+   "score": 4,
+   "evidence": "Free, Lite, Plus and a Done For You service form a clear ladder with a trial.",
+   "step": 2
+  },
+  "offer_architecture": {
+   "score": 4,
+   "evidence": "Annual-first pricing, strike-through setup price and a lower ecommerce fee on higher plans.",
+   "step": 2
+  },
+  "merchant_merch_tools": {
+   "score": 3,
+   "evidence": "Buy buttons and payment pages on landing pages and in email; no catalogue or search.",
+   "step": 5
+  },
+  "visual_craft": {
+   "score": null,
+   "evidence": "No screenshots viewed.",
+   "step": null
+  },
+  "system_coherence": {
+   "score": 2,
+   "evidence": "Different typefaces, accents and button radii between home and pricing.",
+   "step": 2
+  },
+  "merchant_design_control": {
+   "score": 3,
+   "evidence": "Canva in the email editor, theme settings and a drag-and-drop landing page editor.",
+   "step": 3
+  }
+ },
+ "read": {
+  "summary": "A small-business email tool with a clean ladder and an ecommerce fee that falls as the plan rises. It contradicts itself on its own entry price.",
+  "pros": [
+   "Fees, limits and trial terms are published in one table.",
+   "Ecommerce is included on every plan with a stated fee per sale.",
+   "Free, Lite, Plus and a done-for-you service make the upsell path obvious."
+  ],
+  "cons": [
+   "Home says paid plans start at $15 a month; pricing says $12.50.",
+   "'Start free' on the home page did not reach a form.",
+   "Home and pricing differ in fonts, colours and buttons."
+  ],
+  "howItSells": "Sells a team instead of a tool: roles for design, copy and analysis, backed by a trial and a done-for-you option, with price anchors via a struck-through setup fee.",
+  "copy": [
+   "Publish the fee per sale by plan.",
+   "Offer a service upsell next to the self-serve plans."
+  ],
+  "avoid": [
+   "Quote a different entry price on the home page than on pricing.",
+   "A primary button that returns to the page it is on."
+  ],
+  "tactics": [
+   "anchoring",
+   "scarcity",
+   "commitment_ladder"
+  ],
+  "confidence": "low",
+  "unknowns": [
+   "What the free plan includes.",
+   "Whether 'Start free' works in a normal browser.",
+   "Mobile experience."
+  ],
+  "hypothesis": {
+   "statement": "Showing the same entry price ($12.50 a month annual) on the home page and pricing page will raise trial starts.",
+   "metric": "Pricing-page-to-trial-start rate",
+   "guardrail": "Lite-to-Plus upgrade share",
+   "decisionRule": "Ship if trial starts rise over two weeks and upgrade share does not fall."
+  }
+ },
+ "claims": [
+  {
+   "text": "Paid plans start at $15 a month.",
+   "verdict": "plausible",
+   "step": 6,
+   "evidenceStep": 2
+  },
+  {
+   "text": "Try AWeber free with a 14-day trial.",
+   "verdict": "proven",
+   "step": 2,
+   "evidenceStep": 2
+  },
+  {
+   "text": "Ecommerce comes with every plan, including Free.",
+   "verdict": "plausible",
+   "step": 5,
+   "evidenceStep": 5
+  }
+ ]
+}
