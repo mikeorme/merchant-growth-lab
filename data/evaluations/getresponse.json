@@ -1,0 +1,229 @@
+{
+  "dossier": {
+    "sections": [
+      {
+        "id": "positioning",
+        "title": "Positioning",
+        "summary": "GetResponse now leads with ecommerce retention: turn first-time buyers into repeat customers with email, automation and SMS. The older creator and knowledge-selling story still sits on the solutions page and the Creator plan.",
+        "keyPoints": [
+          "Homepage promise: 'Convert more customers. Keep them coming back.', labelled an email marketing and automation platform.",
+          "Proof frame: trusted by 350K+ entrepreneurs, ecommerce stores and global brands, with 99% deliverability across 160+ countries.",
+          "A banner on every page offers a free ecommerce audit, so the site pushes a lead-gen path before a trial.",
+          "The trial page is written for store owners: connect a store, first order, abandoned carts, win-back, revenue attribution.",
+          "Content monetization (courses, paid newsletters, webinars) is a second positioning that the homepage does not mention."
+        ],
+        "gaps": [
+          "Only the English site was surveyed; localised pages were not opened."
+        ]
+      },
+      {
+        "id": "offerings",
+        "title": "Products and offerings",
+        "summary": "Email marketing, marketing automation and landing pages form the core. Ecommerce tooling, SMS and web push sit around it, and a separate creator bundle adds courses, webinars and a website builder.",
+        "keyPoints": [
+          "Three homepage pillars: email marketing, marketing automation, landing pages, each described with an AI angle.",
+          "Ecommerce use cases are listed by name in the navigation: welcome series, cart abandonment, post-purchase, winback, product recommendations.",
+          "GetResponse MAX is the higher tier for medium and large companies and carries the extra ecommerce features."
+        ],
+        "table": {
+          "columns": ["Product", "What it does"],
+          "rows": [
+            ["Email marketing", "Promotional, triggered and lifecycle emails with AI content and send-time recommendations"],
+            ["Marketing automation", "Journeys for welcoming customers, recovering carts and winning back subscribers"],
+            ["Landing pages and forms", "Pages for launches, flash sales or lead capture, plus signup forms and popups"],
+            ["AI Product Recommendations", "Store-page widgets driven by shopper behaviour, with 8 ready-made models; MAX only"],
+            ["Course creator and premium newsletters", "Sell courses to up to 500 students and paid newsletters on the Creator plan"],
+            ["Paid ads and webinars", "Meta and Google ads campaigns and live webinars"]
+          ]
+        },
+        "gaps": [
+          "SMS and web push were in the navigation but their own pages were not opened."
+        ]
+      },
+      {
+        "id": "pricing",
+        "title": "Pricing",
+        "summary": "Three published self-serve plans plus a custom Enterprise tier, priced by list size with a slider. A yearly toggle takes 18% off. The captured price is for a 1,000-contact list.",
+        "keyPoints": [
+          "Billing toggle shows Monthly or Yearly -18%; the yearly price is shown beside the monthly one on each card.",
+          "Every paid plan lists unlimited monthly email sends; the plans differ on automation, ecommerce and creator features.",
+          "A 14-day free trial needs no credit card; the features page also describes a Free plan with 2,500 newsletters a month and a list of up to 500 contacts.",
+          "A contract buyout offer says GetResponse will cover the remaining cost of a qualifying customer's current contract.",
+          "Enterprise allows monthly, 12 month and 24 month billing; the other plans allow monthly or 12 months."
+        ],
+        "table": {
+          "columns": ["Plan (1,000 contacts)", "Monthly", "Paid yearly", "Adds"],
+          "rows": [
+            ["Starter", "$19/mo", "$15.58/mo", "1 custom automation workflow, landing pages, forms and popups"],
+            ["Marketer", "$59/mo", "$48.38/mo", "Unlimited automation workflows, abandoned cart recovery, promo codes, segmentation, web push"],
+            ["Creator", "$69/mo", "$56.58/mo", "Webinars, website builder, course creator up to 500 students, premium newsletters"],
+            ["Enterprise", "Custom", "Custom", "Dedicated IP and sending domain, SSO, SMS, AI product recommendations, transactional email"]
+          ]
+        },
+        "gaps": [
+          "Prices at larger list sizes were not captured; the slider was not moved.",
+          "The SEO description on the pricing page says plans start at $13.30/mo, a figure that does not appear in the page body."
+        ]
+      },
+      {
+        "id": "merchandising",
+        "title": "Merchandising",
+        "summary": "The plan ladder is built around the ecommerce upsell: cart recovery and promo codes unlock on Marketer, and the recommendation engine sits one level above. For merchants it offers email-side merchandising (product blocks, recommendations, promo codes), not a storefront.",
+        "keyPoints": [
+          "Marketer carries a MOST POPULAR badge and is the first plan with abandoned cart recovery, promo codes and unlimited automations.",
+          "Entry offer is a 14-day trial with no card, then a choice of plan or the Free plan, plus a free custom domain for a year on annual plans.",
+          "Creator costs more than Marketer ($56.58 against $48.38 a month paid yearly) and bundles webinars, courses and a website builder.",
+          "AI Product Recommendations ship with 8 models: Bestsellers, For You, New Arrivals, Others Also Bought, Others Also Viewed, Recently Viewed, Similar Products and Trending.",
+          "Other merchant tools shown: welcome series with a first-order discount code, price drop campaigns, revenue attribution and A/B tests that pick a winner by revenue.",
+          "Not shown: catalogue, collections or site search; the product data comes from six connected store platforms."
+        ],
+        "gaps": [
+          "The recommendations add-on price was not stated on the pages read."
+        ]
+      },
+      {
+        "id": "platform",
+        "title": "Technical platform",
+        "summary": "An integration-led platform: six ecommerce store connectors, an API on Marketer and above, and an unusually current AI-agent layer (MCP and agent skills). No public API reference was surveyed.",
+        "keyPoints": [
+          "Store connectors named on the trial page: Shopify, WooCommerce, Magento, PrestaShop, Shoper and IdoSell, sending orders, products and customer data in real time.",
+          "The site claims 150+ integrations and a directory where partners can connect or build an app.",
+          "Integrations and API access is listed as a feature from the Marketer plan up.",
+          "GetResponse MCP lets Claude or ChatGPT manage newsletters; a November 26, 2026 release added more than 20 methods for autoresponders, templates and translations.",
+          "A separate release announces AI Agent Skills that teach an agent to run email marketing on the platform.",
+          "Page tags include Google Tag Manager, Amplitude, HubSpot, LiveChat and OneTrust; the marketing site is built on Next.js."
+        ],
+        "gaps": [
+          "API reference, rate limits, webhooks and SDKs were not read."
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "summary": "Measured style is uniform across the surveyed pages: one typeface, one button shape and a blue-and-yellow accent pair. No screenshots were viewed, so this section rests on measured values only.",
+        "keyPoints": [
+          "Rubik is the font for headings and body on every page measured.",
+          "Accent colours are #00a2ff (blue) and #fbe30c (yellow) on the homepage, pricing and trial pages, with a pale #f5f7fa background.",
+          "Buttons measure a 12px corner radius and 42px height on all three pages with design data.",
+          "Homepage h1 measures 54px on a 16px body; the homepage is 6879px tall, pricing 4802px and the trial page 7719px.",
+          "For merchants, recommendation widgets are editable in a visual editor to 'match your store'; the website builder has a drag-and-drop editor, templates and an AI wizard."
+        ],
+        "gaps": [
+          "Layout, imagery and motion were not assessed.",
+          "Docs and the in-app editor were not surveyed."
+        ]
+      },
+      {
+        "id": "company",
+        "title": "Company presentation",
+        "summary": "A long-established email vendor (email marketing industry leader since 1998, 25+ years) presenting a current, AI- and ecommerce-first story, backed by named customer outcomes. Several headline numbers are stated without a source.",
+        "keyPoints": [
+          "Scale claims: 350K+ customers worldwide, 109M+ emails delivered every day and 10,000+ reviews.",
+          "Customer proof is numeric: $43,000 in 5 months at 873% ROI, $13,000 from a single campaign, and a 72% rise in turnover at Würth MODYF.",
+          "The What's new feed is dated and recent, with a release on December 14, 2026.",
+          "Home and customers pages tell the same $43,000 story, but one says '10 emails' and the other '10 newsletters'.",
+          "A comparison set (vs Klaviyo, Mailchimp, ActiveCampaign) and a contract buyout position the company against named rivals."
+        ]
+      }
+    ]
+  },
+  "signupPath": "The captured path stops short of a real account form. The trial buttons ('Start free trial') were not followed in this survey, so the trial form was not seen. The one form page captured is the free ecommerce automation audit: it shows an embedded business email box plus two unchecked consent lines (marketing email, and contact by phone for marketing), and promises a 1 to 100 score and a PDF report in under 10 minutes. Nothing was entered, and what happens after the email is submitted was not seen.",
+  "signupEnd": "Button: 'Start free trial'. The trial form itself was not reached. The audit page captured asks for a business email address only, with consent lines for marketing email and for phone contact, and no password or card. Nothing was entered.",
+  "scores": {
+    "jtbd_fit": { "score": 4, "evidence": "Homepage names the job (convert first-time buyers into repeat customers) and the trial page lays out six store jobs: first order, list growth, cart recovery, win-back, attribution.", "step": 9 },
+    "capability_visible": { "score": 3, "evidence": "An interactive abandoned-cart demo and a 15-demo blueprint are public; the product UI itself sits behind the trial.", "step": 11 },
+    "pricing_transparency": { "score": 3, "evidence": "Three plan prices and an 18% yearly saving are published, but only for a 1,000 list size; larger sizes sit behind a slider and Enterprise is custom.", "step": 2 },
+    "product_breadth": { "score": 4, "evidence": "Features page groups email, automation, ecommerce, ads, webinars, website builder and courses with a named job for each.", "step": 3 },
+    "platform_depth": { "score": 3, "evidence": "Six store connectors, 150+ integrations, API on Marketer and up, MCP and agent skills; no API reference or SDKs were read.", "step": 7 },
+    "time_to_value": { "score": null, "evidence": "Trial form not reached; time to first campaign was not observed.", "step": null },
+    "friction": { "score": null, "evidence": "Signup form not reached.", "step": null },
+    "trust": { "score": 3, "evidence": "Named customers with figures (Eveline Cosmetics, Würth MODYF, Med&Beauty) but the 10,000+ reviews and 99% deliverability claims have no source.", "step": 6 },
+    "mobile": { "score": null, "evidence": "Not assessed.", "step": null },
+    "states": { "score": null, "evidence": "No error or empty states reached.", "step": null },
+    "a11y_basics": { "score": null, "evidence": "Not tested.", "step": null },
+    "value_prop_clarity": { "score": 4, "evidence": "'Convert more customers. Keep them coming back.' plus a one-line subhead on AI email, automation and SMS; clear in a few seconds to a store owner.", "step": 1 },
+    "proof_quality": { "score": 3, "evidence": "Case studies give revenue and ROI figures, but homepage totals (350K+ customers, 99% deliverability, 100% list growth) carry no source or method.", "step": 9 },
+    "persuasion_integrity": { "score": 4, "evidence": "No countdown or scarcity on the pages read; 'No credit card required' and the trial end are stated plainly.", "step": 9 },
+    "cta_logic": { "score": 3, "evidence": "Primary call to action changes by page: 'Start free trial' on home and pricing, 'Create FREE account' and 'Start for free' on the features page, 'Book a demo' for Enterprise.", "step": 3 },
+    "company_narrative": { "score": 3, "evidence": "Home sells ecommerce retention; the solutions page and Creator plan sell content monetization, and the pricing meta description quotes a plan price not in the body.", "step": 5 },
+    "offer_packaging": { "score": 4, "evidence": "Three plans plus Enterprise, a MOST POPULAR badge on Marketer, a Monthly or Yearly -18% toggle and a list-size slider.", "step": 2 },
+    "offer_architecture": { "score": 4, "evidence": "Cart recovery and promo codes unlock on Marketer; recommendations and SMS sit on Enterprise or MAX; free domain and contract buyout act as switching incentives.", "step": 2 },
+    "merchant_merch_tools": { "score": 3, "evidence": "Eight recommendation models, promo codes, price-drop campaigns and revenue attribution are offered, but recommendations are MAX only and there is no catalogue or search tooling.", "step": 7 },
+    "visual_craft": { "score": null, "evidence": "No screenshots viewed.", "step": null },
+    "system_coherence": { "score": 4, "evidence": "Measured Rubik font, 12px button radius, 42px button height and #00a2ff and #fbe30c accents are the same on home, pricing and trial pages.", "step": 2 },
+    "merchant_design_control": { "score": 3, "evidence": "Recommendation widgets are edited in a visual editor and matched to the store's look; a drag-and-drop website builder and templates are offered; no brand kit was surveyed.", "step": 7 }
+  },
+  "read": {
+    "summary": "An established email platform repositioning as an ecommerce retention tool. The plan ladder and trial page are coherent for a store owner; the older creator story and several unsourced headline numbers blur it.",
+    "pros": [
+      "Trial page maps six store jobs to features and ends with plan prices, so a visitor can choose before signing up.",
+      "Marketer is badged and is the first plan with cart recovery, so the upsell logic is visible.",
+      "Case studies carry revenue, ROI and conversion figures rather than adjectives.",
+      "A dated What's new feed shows an active roadmap, including revenue tracking in A/B tests and AI recommendations."
+    ],
+    "cons": [
+      "Price is shown only for 1,000 contacts, and the pricing page description quotes $13.30/mo, a figure the body never shows.",
+      "Recommendations are described as an Enterprise feature on the pricing page and as a MAX add-on on the What's new page.",
+      "The call to action changes wording across pages (trial, free account, start for free).",
+      "Home sells ecommerce retention while the solutions page sells courses and paid newsletters."
+    ],
+    "howItSells": "Sells repeat revenue with an ecommerce-first frame: a free audit banner, a no-card 14-day trial, a tiered ladder with a badged middle plan, and named case studies with dollar outcomes. Against rivals it uses comparison pages and a contract buyout.",
+    "copy": [
+      "Put a free audit in the banner of every page as a lead path that sits before the trial.",
+      "Write the trial page as a list of store jobs that each map to a feature, then end it with plan prices.",
+      "Attach revenue to A/B test winners so the test picks the version that sells."
+    ],
+    "avoid": [
+      "An SEO description that quotes a plan price the page body never shows.",
+      "Two different plan names for the same gated feature across pricing and release pages."
+    ],
+    "tactics": ["free_trial_gate", "default_plan", "social_proof", "reciprocity"],
+    "confidence": "medium",
+    "unknowns": [
+      "What the trial signup form asks for.",
+      "Prices at list sizes above 1,000 and the source of the $13.30/mo figure.",
+      "Whether AI Product Recommendations are an Enterprise feature or a MAX add-on.",
+      "Mobile experience and how the site looks on screen."
+    ],
+    "hypothesis": {
+      "statement": "Showing list-size price bands on the pricing page (without the slider) will raise trial starts from visitors with lists above 1,000 contacts.",
+      "metric": "Pricing-page to trial-start rate for visitors with lists above 1,000 contacts",
+      "guardrail": "Paid conversion after trial and Marketer plan mix",
+      "decisionRule": "Ship to all traffic if trial starts rise by a pre-agreed margin over two weeks and paid conversion does not fall."
+    },
+    "subjects": {
+      "merchandising": {
+        "summary": "A clear ladder that sells cart recovery and promo codes at the middle plan and reserves recommendations for the top. The gating of the recommendations feature is described two ways.",
+        "pros": [
+          "Marketer is badged MOST POPULAR and holds the first ecommerce features.",
+          "Free custom domain on yearly plans and a contract buyout lower switching cost.",
+          "Eight named recommendation models with revenue attribution for each widget."
+        ],
+        "cons": [
+          "Price depends on a slider set at 1,000 contacts.",
+          "Recommendations gating differs between the pricing and What's new pages.",
+          "No catalogue or search tooling is presented."
+        ]
+      },
+      "design": {
+        "summary": "Measured styling is consistent across the pages read. Visual judgement is withheld because no screenshots were viewed.",
+        "pros": [
+          "One typeface (Rubik) and one button shape (12px radius, 42px high) on every page measured.",
+          "A two-colour accent pair (#00a2ff and #fbe30c) repeats across home, pricing and trial."
+        ],
+        "cons": [
+          "Layout and imagery were not assessed.",
+          "Merchant design control was seen only in release notes and feature copy."
+        ]
+      }
+    }
+  },
+  "claims": [
+    { "text": "We generated $43,000 in sales with just 10 emails using GetResponse.", "verdict": "plausible", "step": 1, "evidenceStep": 6 },
+    { "text": "We increased our turnover by 72% by using GetResponse’s targeted marketing and automation.", "verdict": "plausible", "step": 2, "evidenceStep": 6 },
+    { "text": "average list growth for all paid plans in the first 30 days", "verdict": "unsupported", "step": 9, "evidenceStep": null },
+    { "text": "No credit card required | Cancel anytime", "verdict": "plausible", "step": 1, "evidenceStep": 9 },
+    { "text": "Plans from $13.30/mo", "verdict": "unsupported", "step": 2, "evidenceStep": null },
+    { "text": "Try premium features free for 14 days", "verdict": "plausible", "step": 3, "evidenceStep": 2 }
+  ]
+}
